@@ -259,7 +259,62 @@
       ]
     },
     "2024-05": {
-      "status": "pending"
+      "status": "done",
+      "started": "2026-12-14T16:06:44-05:00",
+      "finished": "2026-12-14T16:06:44-05:00",
+      "threshold": 25,
+      "candidates": 1791,
+      "merged": 926,
+      "kept": 18,
+      "dropped_low_score": 212,
+      "dropped_not_in_scope": 690,
+      "dropped_unverified": 0,
+      "by_origin": {
+        "pubmed": 435,
+        "openalex": 792,
+        "europepmc": 291,
+        "reporter": 11,
+        "crossref": 1,
+        "nsf": 25,
+        "usaspending": 100,
+        "gdelt": 11,
+        "courtlistener": 0
+      },
+      "by_type": {
+        "publication": 17,
+        "risk": 1
+      },
+      "by_college": {
+        "Osteopathic Medicine": 3,
+        "Human Medicine": 15
+      },
+      "risk": 1,
+      "henry_ford": 15,
+      "notes": [
+        "Carried from earlier queries: 130",
+        "OpenAlex institution I87216513",
+        "PubMed msu pmids 434",
+        "PubMed chm pmids 79",
+        "PubMed com pmids 22",
+        "PubMed nursing pmids 12",
+        "PubMed hfh pmids 21",
+        "PubMed risk pmids 2",
+        "PubMed articles parsed 435",
+        "OpenAlex works 792 institution I87216513",
+        "Europe PMC records 291",
+        "NIH RePORTER records 11",
+        "biorxiv failed: The read operation timed out",
+        "Crossref risk records 1",
+        "NSF records 25",
+        "USAspending records 100",
+        "GDELT query 4 status 429",
+        "GDELT candidates 11",
+        "CourtListener status 401 (no token; public search blocked)",
+        "wayback failed: The read operation timed out",
+        "News pages confirmed 6 of 11; capped 0",
+        "Bot wall on https://doi.org/10.1097/01.aog.0001012968.92718.3c",
+        "Re-opened 13 items; dropped 6"
+      ]
     },
     "2024-06": {
       "status": "pending"

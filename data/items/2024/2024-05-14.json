@@ -1,0 +1,30 @@
+{
+  "date": "2024-05-14",
+  "items": [
+    {
+      "id": "20240514-001",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "George Divine"
+      ],
+      "type": "publication",
+      "headline": "Lowering the Acquisition of Multidrug-Resistant Organisms (MDROs) With Pulsed-xenon (LAMP) Study: A Cluster-Randomized, Controlled, Double-Blinded, Interventional Crossover Trial",
+      "summary": "George Divine in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Clinical Infectious Diseases.",
+      "sources": [
+        {
+          "name": "Clinical Infectious Diseases",
+          "url": "https://doi.org/10.1093/cid/ciae240",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

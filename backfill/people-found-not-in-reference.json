@@ -559,6 +559,83 @@
       "department": "Internal Medicine",
       "evidence_url": "https://doi.org/10.3390/vaccines12050460",
       "date": "2024-04-25"
+    },
+    {
+      "name": "Kainat Khan",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.3389/fsoc.2024.1430369",
+      "date": "2024-05-10"
+    },
+    {
+      "name": "Bradley S Fleenor",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.3389/fnut.2024.1428397",
+      "date": "2024-05-06"
+    },
+    {
+      "name": "Lauren Elizabeth Chapman",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/01.aog.0001012968.92718.3c",
+      "date": "2024-05-01"
+    },
+    {
+      "name": "Mandy S. Hall",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/01.aog.0001012968.92718.3c",
+      "date": "2024-05-01"
+    },
+    {
+      "name": "Quaker E. Harmon",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/01.aog.0001012968.92718.3c",
+      "date": "2024-05-01"
+    },
+    {
+      "name": "Lauren Anne Wise",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/01.aog.0001012968.92718.3c",
+      "date": "2024-05-01"
+    },
+    {
+      "name": "Henry W. Lim",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.3389/fphbi.2024.1346921",
+      "date": "2024-05-24"
+    },
+    {
+      "name": "Indermeet Kohli",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.3389/fphbi.2024.1346921",
+      "date": "2024-05-24"
+    },
+    {
+      "name": "Mohammad Fahad Salam",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "evidence_url": "https://doi.org/10.3390/jcm13113161",
+      "date": "2024-05-28"
+    },
+    {
+      "name": "Henry W. Lim",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1002/der2.230",
+      "date": "2024-05-29"
+    },
+    {
+      "name": "Tasneem F. Mohammad",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1002/der2.230",
+      "date": "2024-05-29"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "date": "2024-05-06",
+  "items": [
+    {
+      "id": "20240506-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [
+        "Bradley S Fleenor"
+      ],
+      "type": "risk",
+      "headline": "Corrigendum: A natural sustained-intestinal release formulation of red chili pepper extracted capsaicinoids (Capsifen®) safely modulates energy balance and endurance performance: a randomized, double-blind, placebo-controlled study.",
+      "summary": "A correction notice was published for work involving Bradley S Fleenor at the College of Osteopathic Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Frontiers in nutrition",
+          "url": "https://doi.org/10.3389/fnut.2024.1428397",
+          "tier": 3
+        }
+      ],
+      "score": 27,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "high"
+    }
+  ]
+}

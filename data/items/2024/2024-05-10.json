@@ -1,0 +1,56 @@
+{
+  "date": "2024-05-10",
+  "items": [
+    {
+      "id": "20240510-001",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "people": [
+        "Herbert Aronow"
+      ],
+      "type": "publication",
+      "headline": "Procedural trends and event rates in severe renovascular hypertension.",
+      "summary": "Herbert Aronow in Cardiovascular Medicine at the College of Human Medicine published a paper in EuroIntervention : journal of EuroPCR in collaboration with the Working Group on Interventional Cardiology of the European Society of Cardiology.",
+      "sources": [
+        {
+          "name": "EuroIntervention : journal of EuroPCR in collaboration with the Working Group on Interventional Cardiology of the European Society of Cardiology",
+          "url": "https://doi.org/10.4244/eij-d-23-01030",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20240510-002",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [
+        "Kainat Khan",
+        "Mohammed Rehman"
+      ],
+      "type": "publication",
+      "headline": "Are females in classical hematology getting a fair share? Uncovering gender disparities in NIH R01 grants.",
+      "summary": "Kainat Khan and colleagues at the College of Osteopathic Medicine published a paper in Frontiers in sociology.",
+      "sources": [
+        {
+          "name": "Frontiers in sociology",
+          "url": "https://doi.org/10.3389/fsoc.2024.1430369",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

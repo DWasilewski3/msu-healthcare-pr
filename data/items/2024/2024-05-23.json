@@ -1,0 +1,82 @@
+{
+  "date": "2024-05-23",
+  "items": [
+    {
+      "id": "20240523-001",
+      "college": "Human Medicine",
+      "department": "Food Science and Human Nutrition",
+      "people": [
+        "Sarah Comstock",
+        "Christine Johnson"
+      ],
+      "type": "publication",
+      "headline": "Host factors are associated with vaginal microbiome structure in pregnancy in the ECHO Cohort Consortium.",
+      "summary": "Sarah Comstock and colleagues in Food Science and Human Nutrition at the College of Human Medicine published a paper in Scientific Reports.",
+      "sources": [
+        {
+          "name": "Scientific Reports",
+          "url": "https://doi.org/10.1038/s41598-024-62537-7",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20240523-002",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "people": [
+        "Ghassan Allo",
+        "Jennifer Straughen"
+      ],
+      "type": "publication",
+      "headline": "Maternal COVID-19 exposure and placental characteristics.",
+      "summary": "Ghassan Allo and colleagues in Obstetrics, Gynecology and Reproductive Biology at the College of Human Medicine published a paper in PLoS ONE.",
+      "sources": [
+        {
+          "name": "PLoS ONE",
+          "url": "https://doi.org/10.1371/journal.pone.0302682",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20240523-003",
+      "college": "Human Medicine",
+      "department": "Neurology",
+      "people": [
+        "Ashhar Ali"
+      ],
+      "type": "publication",
+      "headline": "Radiological features of patients with headache as a presenting symptom of neurosarcoidosis.",
+      "summary": "Ashhar Ali in Neurology at the College of Human Medicine published a paper in Headache The Journal of Head and Face Pain.",
+      "sources": [
+        {
+          "name": "Headache The Journal of Head and Face Pain",
+          "url": "https://doi.org/10.1111/head.14738",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}
