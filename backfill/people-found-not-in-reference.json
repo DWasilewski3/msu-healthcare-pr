@@ -636,6 +636,48 @@
       "department": "College-level",
       "evidence_url": "https://doi.org/10.1002/der2.230",
       "date": "2024-05-29"
+    },
+    {
+      "name": "Aamir Siddiqui",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.2147/amep.s482437",
+      "date": "2024-06-12"
+    },
+    {
+      "name": "Satheesh Gunaga",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.7759/cureus.63288",
+      "date": "2024-06-27"
+    },
+    {
+      "name": "Kirby W Swan",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.7759/cureus.63288",
+      "date": "2024-06-27"
+    },
+    {
+      "name": "Abe Al Hage",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.7759/cureus.63288",
+      "date": "2024-06-27"
+    },
+    {
+      "name": "Madison George",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1200/jco.2024.42.16_suppl.e16314",
+      "date": "2024-06-01"
+    },
+    {
+      "name": "Indra Adrianto",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1136/annrheumdis-2024-eular.1518",
+      "date": "2024-06-01"
     }
   ]
 }

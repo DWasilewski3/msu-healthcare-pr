@@ -114,7 +114,13 @@
     "10.3390/biom14060625": "20240525-001",
     "10.1016/s1470-2045(24)00038-x": "20240528-001",
     "10.3390/jcm13113161": "20240528-002",
-    "10.1002/der2.230": "20240529-001"
+    "10.1002/der2.230": "20240529-001",
+    "10.2147/amep.s482437": "20240612-001",
+    "10.7759/cureus.63288": "20240627-001",
+    "10.21203/rs.3.rs-4469232/v1": "20240628-001",
+    "10.1037/ser0000869": "20240606-001",
+    "10.1200/jco.2024.42.16_suppl.e16314": "20240601-002",
+    "10.1136/annrheumdis-2024-eular.1518": "20240601-001"
   },
   "pmids": {
     "41661792": "20240121-002",
@@ -187,7 +193,11 @@
     "38781150": "20240523-002",
     "38780214": "20240523-003",
     "38927028": "20240525-001",
-    "38892871": "20240528-002"
+    "38892871": "20240528-002",
+    "39464207": "20240612-001",
+    "39070318": "20240627-001",
+    "38947100": "20240628-001",
+    "38842850": "20240606-001"
   },
   "urls": {
     "https://doi.org/10.1371/journal.pmen.0000005": "20240121-002",
@@ -316,7 +326,14 @@
     "https://doi.org/10.3390/biom14060625": "20240525-001",
     "https://doi.org/10.1016/s1470-2045(24)00038-x": "20240528-001",
     "https://doi.org/10.3390/jcm13113161": "20240528-002",
-    "https://doi.org/10.1002/der2.230": "20240529-001"
+    "https://doi.org/10.1002/der2.230": "20240529-001",
+    "https://doi.org/10.2147/amep.s482437": "20240612-001",
+    "https://doi.org/10.7759/cureus.63288": "20240627-001",
+    "https://doi.org/10.21203/rs.3.rs-4469232/v1": "20240628-001",
+    "https://doi.org/10.1037/ser0000869": "20240606-001",
+    "https://doi.org/10.1200/jco.2024.42.16_suppl.e16314": "20240601-002",
+    "https://doi.org/10.1136/annrheumdis-2024-eular.1518": "20240601-001",
+    "https://www.miningjournal.net/obituaries/2024/06/dr-john-r-downs/": "20240629-001"
   },
   "titles": {
     "impact mental health burden illness septicemia mortality among patients hospitalized cancer": "20240121-002",
@@ -435,7 +452,14 @@
     "bub1 inhibition sensitizes tnbc cell lines chemotherapy radiotherapy": "20240525-001",
     "addressing challenges low income middle income countries through novel radiotherapy research opportunities": "20240528-001",
     "mechanical circulatory support devices patients high risk pulmonary embolism": "20240528-002",
-    "sunscreens where are now": "20240529-001"
+    "sunscreens where are now": "20240529-001",
+    "educational benefits plastic surgery rotations off service residents": "20240612-001",
+    "multi organ thromboembolic crisis case report concomitant stroke myocardial infarction pulmonary embolism": "20240627-001",
+    "probabilistic nested model selection pharmacokinetic analysis dce mri data animal model cerebral": "20240628-001",
+    "feasibility acceptability mobile intervention patients psychosis following psychiatric hospitalization pilot randomized controlled": "20240606-001",
+    "longitudinal tissue based evaluation tigit expression patients pancreatic cancer effect expression advancing": "20240601-002",
+    "spatial transcriptomics implicates glandular cell involvement pathophysiology gren disease": "20240601-001",
+    "john downs news sports jobs mining journal": "20240629-001"
   },
   "awards": {}
 }

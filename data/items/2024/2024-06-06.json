@@ -1,0 +1,27 @@
+{
+  "date": "2024-06-06",
+  "items": [
+    {
+      "id": "20240606-001",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "people": [
+        "Jennifer Johnson"
+      ],
+      "type": "publication",
+      "headline": "Feasibility and acceptability of a mobile intervention for patients with psychosis following psychiatric hospitalization: A pilot randomized controlled trial.",
+      "summary": "Jennifer Johnson in Public Health at the College of Human Medicine published a paper in Psychological services.",
+      "sources": [
+        {
+          "name": "Psychological services",
+          "url": "https://doi.org/10.1037/ser0000869",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
