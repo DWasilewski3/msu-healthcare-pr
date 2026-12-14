@@ -131,7 +131,11 @@
     "10.1080/17581869.2024.2400951": "20240926-001",
     "10.3389/fonc.2024.1498329": "20240918-001",
     "10.21203/rs.3.rs-4791069/v1": "20240923-001",
-    "10.1161/circulationaha.124.069917": "20240902-001"
+    "10.1161/circulationaha.124.069917": "20240902-001",
+    "10.1017/s1463423624000471": "20241025-001",
+    "10.1007/s11920-024-01550-z": "20241010-001",
+    "10.1089/jicm.2024.0308": "20241007-001",
+    "10.1097/pas.0000000000002317": "20241007-002"
   },
   "pmids": {
     "41661792": "20240121-002",
@@ -219,7 +223,11 @@
     "39324565": "20240926-001",
     "39743999": "20240918-001",
     "39315268": "20240923-001",
-    "39221566": "20240902-001"
+    "39221566": "20240902-001",
+    "39450755": "20241025-001",
+    "39446295": "20241010-001",
+    "39373144": "20241007-001",
+    "39371039": "20241007-002"
   },
   "urls": {
     "https://doi.org/10.1371/journal.pmen.0000005": "20240121-002",
@@ -366,7 +374,11 @@
     "https://doi.org/10.1080/17581869.2024.2400951": "20240926-001",
     "https://doi.org/10.3389/fonc.2024.1498329": "20240918-001",
     "https://doi.org/10.21203/rs.3.rs-4791069/v1": "20240923-001",
-    "https://doi.org/10.1161/circulationaha.124.069917": "20240902-001"
+    "https://doi.org/10.1161/circulationaha.124.069917": "20240902-001",
+    "https://doi.org/10.1017/s1463423624000471": "20241025-001",
+    "https://doi.org/10.1007/s11920-024-01550-z": "20241010-001",
+    "https://doi.org/10.1089/jicm.2024.0308": "20241007-001",
+    "https://doi.org/10.1097/pas.0000000000002317": "20241007-002"
   },
   "titles": {
     "impact mental health burden illness septicemia mortality among patients hospitalized cancer": "20240121-002",
@@ -503,7 +515,11 @@
     "pain specialists management sickle cell disease call action": "20240926-001",
     "corrigendum germline mutations patients early onset prostate cancer": "20240918-001",
     "cellular indexing transcriptomes epitopes cite seq hidradenitis suppurativa identifies dysregulated cell types": "20240923-001",
-    "restrictive liberal transfusion strategy patients acute myocardial infarction anemia month mortality mint": "20240902-001"
+    "restrictive liberal transfusion strategy patients acute myocardial infarction anemia month mortality mint": "20240902-001",
+    "utilizing primary care engage underserved patients psychological intervention chronic pain": "20241025-001",
+    "current evidence regarding evaluation management neonatal delirium": "20241010-001",
+    "pilot randomized controlled trial yoga based intervention targeting anger management people who": "20241007-001",
+    "tfe3 rearranged pecoma like neoplasm kidney case report letter editor": "20241007-002"
   },
   "awards": {}
 }

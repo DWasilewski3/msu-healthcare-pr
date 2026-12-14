@@ -734,6 +734,13 @@
       "department": "Public Health Sciences",
       "evidence_url": "https://doi.org/10.21203/rs.3.rs-4791069/v1",
       "date": "2024-09-23"
+    },
+    {
+      "name": "Khaleel I Al-Obaidy",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1097/pas.0000000000002317",
+      "date": "2024-10-07"
     }
   ]
 }

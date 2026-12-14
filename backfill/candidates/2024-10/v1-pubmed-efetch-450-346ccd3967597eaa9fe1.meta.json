@@ -1,0 +1,4 @@
+{
+  "status": 200,
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=37803920%2C37751096%2C37736003%2C37717728%2C37269217%2C36788677%2C35930378%2C35834783%2C39405753%2C39332431&tool=msu-healthpr-backfill&email=h0ravpjf%40mail.grokbot.com"
+}
