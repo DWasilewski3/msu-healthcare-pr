@@ -112,6 +112,14 @@
           },
           "confidence": {
             "enum": ["high", "medium", "low"]
+          },
+          "categories": {
+            "type": "array",
+            "description": "Optional topic categories. Leave it out when none apply. Currently only 'Henry Ford Health + MSU' for Henry Ford Health + MSU collaboration news.",
+            "uniqueItems": true,
+            "items": {
+              "enum": ["Henry Ford Health + MSU"]
+            }
           }
         }
       }

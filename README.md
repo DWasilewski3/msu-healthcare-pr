@@ -51,8 +51,11 @@ Each file is an object with `date` and `items`. Each item has:
 | `score` | Integer 0–100 |
 | `flag` | `none` or `risk` |
 | `confidence` | `high`, `medium`, or `low` |
+| `categories` | Optional array. The only allowed value is `Henry Ford Health + MSU`, for any item about Henry Ford Health and MSU collaboration. Leave the field out when none applies |
 
 When an item has more than one source, put them all on that item. The site labels that list **Merged sources**.
+
+Items in the `Henry Ford Health + MSU` category show a **Category** line on the page, appear under the **Category** filter, and are included in the CSV as a `categories` column. Older files without `categories` stay valid.
 
 An item needs attention when `flag` is `risk` or `type` is `risk`. The summary bar, the Needs attention section, and the Risk only filter all use that rule.
 

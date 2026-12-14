@@ -55,6 +55,13 @@
           </select>
         </div>
         <div>
+          <label for="category">Category</label>
+          <select id="category" name="category">
+            <option value="all">All categories</option>
+            @@CATEGORY_OPTIONS@@
+          </select>
+        </div>
+        <div>
           <label for="min-score">Minimum score</label>
           <input id="min-score" name="min-score" type="number" min="0" max="100" step="1" inputmode="numeric">
         </div>

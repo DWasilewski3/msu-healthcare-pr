@@ -27,6 +27,8 @@ TOP_STORY_LIMIT = 8
 ITEM_FILE = re.compile(r"^(?P<date>\d{4}-\d{2}-\d{2})\.json$")
 YEAR_DIR = re.compile(r"^\d{4}$")
 
+CATEGORIES = ["Henry Ford Health + MSU"]
+
 TYPE_LABELS = {
     "publication": "Publication",
     "news": "News",
@@ -223,6 +225,12 @@ def render_item(item: dict, heading: str, show_date: bool) -> str:
         )
     type_label = TYPE_LABELS.get(str(item.get("type")), str(item.get("type", "")))
     confidence = str(item.get("confidence", "")).capitalize()
+    categories = item.get("categories") or []
+    category_html = ""
+    if categories:
+        category_html = (
+            f'<div><dt>Category</dt><dd class="categories">{", ".join(esc(c) for c in categories)}</dd></div>'
+        )
     return (
         f'<article class="item{risk_class}" data-id="{esc(item["id"])}">'
         f"{date_html}"
@@ -234,6 +242,7 @@ def render_item(item: dict, heading: str, show_date: bool) -> str:
         f'<div><dt>Department</dt><dd>{esc(item.get("department", ""))}</dd></div>'
         f'<div><dt>College</dt><dd>{esc(item.get("college", ""))}</dd></div>'
         f"<div><dt>Type</dt><dd>{esc(type_label)}</dd></div>"
+        f"{category_html}"
         "<div><dt>Score</dt><dd>"
         f'<span class="score">{esc(item.get("score", ""))}</span> '
         f'<span class="score-reason">{esc(item.get("score_reason", ""))}</span>'
@@ -455,6 +464,7 @@ def render_page(
             "SUMMARY": render_summary(items, changes),
             "COLLEGE_OPTIONS": option_list([(college, college) for college in COLLEGES]),
             "DEPARTMENT_OPTIONS": option_list([(name, name) for name in departments]),
+            "CATEGORY_OPTIONS": option_list([(name, name) for name in CATEGORIES]),
             "TYPE_OPTIONS": option_list([(key, TYPE_LABELS[key]) for key in TYPE_LABELS]),
             "DATE_MIN_ATTR": min_attr,
             "DATE_MAX_ATTR": max_attr,

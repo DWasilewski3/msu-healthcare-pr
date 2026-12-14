@@ -35,6 +35,7 @@
       college: document.getElementById("college").value,
       department: document.getElementById("department").value,
       type: document.getElementById("type").value,
+      category: document.getElementById("category") ? document.getElementById("category").value : "all",
       riskOnly: document.getElementById("risk-only").checked,
       minScore: minScore,
       from: document.getElementById("date-from").value,
@@ -47,6 +48,7 @@
     return filters.college === "all" &&
       filters.department === "all" &&
       filters.type === "all" &&
+      filters.category === "all" &&
       !filters.riskOnly &&
       filters.minScore <= 0 &&
       !filters.from &&
@@ -68,6 +70,7 @@
       item.department,
       item.college,
       item.type,
+      (item.categories || []).join(" "),
       (item.people || []).join(" "),
       sourceNames.join(" ")
     ]);
@@ -98,6 +101,9 @@
     if (filters.type !== "all" && item.type !== filters.type) {
       return false;
     }
+    if (filters.category !== "all" && (item.categories || []).indexOf(filters.category) === -1) {
+      return false;
+    }
     if (filters.riskOnly && !needsAttention(item)) {
       return false;
     }
@@ -117,7 +123,7 @@
   }
 
   function matchesChange(change, filters) {
-    if (filters.riskOnly || filters.type !== "all" || filters.minScore > 0) {
+    if (filters.riskOnly || filters.type !== "all" || filters.category !== "all" || filters.minScore > 0) {
       return false;
     }
     if (filters.college !== "all" && change.college !== filters.college) {
@@ -273,7 +279,7 @@
     });
     var header = [
       "date", "id", "college", "department", "people", "type", "headline",
-      "summary", "score", "score_reason", "flag", "confidence", "sources"
+      "summary", "score", "score_reason", "flag", "confidence", "categories", "sources"
     ];
     var lines = [header.join(",")];
     rows.forEach(function (item) {
@@ -290,6 +296,7 @@
         item.score_reason,
         item.flag,
         item.confidence,
+        (item.categories || []).join("; "),
         sourceCell(item)
       ].map(csvEscape).join(","));
     });
