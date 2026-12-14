@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "id": "20261214-001",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Roberto Romero"
+      ],
+      "type": "publication",
+      "headline": "Expert review links adenomyosis and endometriosis to serious pregnancy complications",
+      "summary": "An expert review in the American Journal of Obstetrics and Gynecology examines how adenomyosis and endometriosis raise the risk of preterm labor, preeclampsia and placental abruption. It proposes sterile inflammation and progesterone resistance as links. Roberto Romero lists a Michigan State University Epidemiology and Biostatistics affiliation.",
+      "sources": [
+        {
+          "name": "American Journal of Obstetrics and Gynecology (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43181364/",
+          "tier": 2
+        }
+      ],
+      "score": 51,
+      "score_reason": "Respected specialty journal (tier 2, about 28 of 40), expert review type (8 of 25), 1 outlet (3 of 15), pregnancy health interest (8 of 15), published Dec 13 (4 of 5). Confidence medium: Romero is not on the roster and one of several affiliations listed is MSU Epidemiology and Biostatistics.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261214-002",
+      "college": "Human Medicine",
+      "department": "Dermatology",
+      "people": [
+        "Aimin Jiang",
+        "David M. Ozog",
+        "Li Zhou",
+        "Qing-Sheng Mi"
+      ],
+      "type": "publication",
+      "headline": "Henry Ford + MSU dermatology researchers review Tim-3 vaccine approach for tumor immunotherapy",
+      "summary": "A review in Frontiers in Immunology describes a Tim-3-targeted vaccine platform meant to improve tumor antigen cross-presentation beyond type 1 dendritic cells. The authors list both Henry Ford Health and the MSU College of Human Medicine as affiliations.",
+      "sources": [
+        {
+          "name": "Frontiers in Immunology",
+          "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1996761/full",
+          "tier": 2
+        }
+      ],
+      "score": 44,
+      "score_reason": "Established open-access immunology journal (tier 2, about 22 of 40), review article (8 of 25), 1 outlet (3 of 15), cancer immunotherapy interest (6 of 15), published Dec 14 (5 of 5). Henry Ford authors Zhou, Mi and Jiang are credited because the paper lists MSU College of Human Medicine affiliations.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261214-003",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Kimberly Arcoleo",
+        "Jane Thomas",
+        "Alli Walsh"
+      ],
+      "type": "publication",
+      "headline": "MSU nursing researchers report school nurses' views on the School-Based Asthma Therapy program",
+      "summary": "A qualitative study in The Journal of School Nursing drew on focus groups of 26 licensed school nurses and 8 unlicensed medication monitors in Columbus, Ohio. It covers what helped and hindered rollout of the School-Based Asthma Therapy program and what could be improved.",
+      "sources": [
+        {
+          "name": "The Journal of School Nursing (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43181037/",
+          "tier": 2
+        }
+      ],
+      "score": 41,
+      "score_reason": "Specialty nursing journal (tier 2, about 20 of 40), qualitative study (8 of 25), 1 outlet (3 of 15), child asthma and school health interest (6 of 15), published Dec 13 (4 of 5).",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261214-004",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "people": [
+        "Kurt Bjorkman"
+      ],
+      "type": "publication",
+      "headline": "Case report ties a new RASA1 variant to severe pulmonary arterial hypertension in a child",
+      "summary": "A case report in Pulmonary Circulation describes a 7-year-old girl with severe pulmonary arterial hypertension and a de novo RASA1 variant, a gene not previously linked to this condition in capillary malformation-arteriovenous malformation syndrome. The author is in pediatric cardiology at the MSU College of Human Medicine in Grand Rapids.",
+      "sources": [
+        {
+          "name": "Pulmonary Circulation (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43180627/",
+          "tier": 2
+        }
+      ],
+      "score": 38,
+      "score_reason": "Respected specialty journal (tier 2, about 20 of 40), single case report (5 of 25), 1 outlet (3 of 15), rare pediatric disease finding (6 of 15), published Dec 13 (4 of 5). Confidence medium: Bjorkman is not on the roster, matched on the MSU College of Human Medicine affiliation in the paper.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261214-005",
+      "college": "Human Medicine",
+      "department": "Translational Neuroscience",
+      "people": [
+        "Nicholas M. Kanaan",
+        "Kelly N. DuBois"
+      ],
+      "type": "conference",
+      "headline": "Translational Neuroscience researchers appear in Alzheimer's Association conference abstract supplement",
+      "summary": "The Alzheimer's & Dementia biomarkers abstract supplement includes an abstract by Kelly DuBois and Nicholas Kanaan on plasma TDP-43 and brain gray matter changes, plus an abstract on biofluid biomarker handling guidelines that lists Kanaan.",
+      "sources": [
+        {
+          "name": "Alzheimer's & Dementia abstract supplement (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43184473/",
+          "tier": 2
+        },
+        {
+          "name": "Alzheimer's & Dementia (Wiley DOI)",
+          "url": "https://doi.org/10.1002/alz71966_005833",
+          "tier": 2
+        }
+      ],
+      "score": 30,
+      "score_reason": "Conference abstracts in a leading Alzheimer's journal supplement (tier 2, about 18 of 40), abstracts only (4 of 25), 2 listings of 1 supplement (3 of 15), neurodegeneration interest (4 of 15), posted Dec 14 (4 of 5).",
+      "flag": "none",
+      "confidence": "high"
+    }
+  ]
+}
