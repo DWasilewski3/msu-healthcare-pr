@@ -1,0 +1,32 @@
+{
+  "date": "2024-07-10",
+  "items": [
+    {
+      "id": "20240710-001",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Wan-Ting Su",
+        "Indra Adrianto",
+        "Albert Levin"
+      ],
+      "type": "publication",
+      "headline": "Synergistic effects of social determinants of health and race-ethnicity on 30-day all-cause readmission disparities: a retrospective cohort study.",
+      "summary": "Wan-Ting Su and colleagues in Epidemiology and Biostatistics at the College of Human Medicine published a paper in BMJ open.",
+      "sources": [
+        {
+          "name": "BMJ open",
+          "url": "https://doi.org/10.1136/bmjopen-2023-080313",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}
