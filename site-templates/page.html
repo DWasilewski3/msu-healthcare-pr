@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="@@ROBOTS@@">
+  <meta name="theme-color" content="#18453B">
+  <title>@@TITLE@@</title>
+  <link rel="icon" href="@@ASSET_PREFIX@@assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="@@ASSET_PREFIX@@assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="kicker">Michigan State University</p>
+      <h1>Healthcare PR archive</h1>
+      <p class="page-year">@@YEAR@@</p>
+      <p class="lede">Human Medicine, Osteopathic Medicine, and Nursing</p>
+      <p class="updated">Updated <time datetime="@@UPDATED_ISO@@">@@UPDATED_DISPLAY@@</time></p>
+      @@CLOSED_NOTE@@
+      <nav class="year-nav" aria-label="Years">
+        <ul class="years">@@YEAR_NAV@@</ul>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="wrap">
+    <section class="summary" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">@@YEAR@@ at a glance</h2>
+      @@SUMMARY@@
+    </section>
+
+    <section class="filters-panel" aria-labelledby="filters-heading">
+      <h2 id="filters-heading">Filter this year</h2>
+      <form id="filters" class="filters-form">
+        <div>
+          <label for="college">College</label>
+          <select id="college" name="college">
+            <option value="all">All colleges</option>
+            @@COLLEGE_OPTIONS@@
+          </select>
+        </div>
+        <div>
+          <label for="department">Department</label>
+          <select id="department" name="department">
+            <option value="all">All departments</option>
+            @@DEPARTMENT_OPTIONS@@
+          </select>
+        </div>
+        <div>
+          <label for="type">Type</label>
+          <select id="type" name="type">
+            <option value="all">All types</option>
+            @@TYPE_OPTIONS@@
+          </select>
+        </div>
+        <div>
+          <label for="min-score">Minimum score</label>
+          <input id="min-score" name="min-score" type="number" min="0" max="100" step="1" inputmode="numeric">
+        </div>
+        <div>
+          <label for="date-from">From</label>
+          <input id="date-from" name="date-from" type="date"@@DATE_MIN_ATTR@@@@DATE_MAX_ATTR@@>
+        </div>
+        <div>
+          <label for="date-to">To</label>
+          <input id="date-to" name="date-to" type="date"@@DATE_MIN_ATTR@@@@DATE_MAX_ATTR@@>
+        </div>
+        <div class="search-field">
+          <label for="q">Person or keyword</label>
+          <input id="q" name="q" type="search" autocomplete="off" spellcheck="false">
+        </div>
+        <div class="check-field">
+          <label class="check" for="risk-only">
+            <input id="risk-only" name="risk-only" type="checkbox">
+            Risk only
+          </label>
+        </div>
+      </form>
+      <p id="filter-status" role="status" aria-live="polite"></p>
+      <div class="toolbar">
+        <button type="button" id="clear-filters">Clear filters</button>
+        <button type="button" id="csv-export">Download CSV</button>
+        <a class="button secondary" href="@@JSON_HREF@@">Download JSON</a>
+        <button type="button" id="print-report" class="secondary">Print / Save as PDF</button>
+      </div>
+      <p class="hint">Print and CSV use the items currently shown. Clear filters for the full year. The JSON file is the full year, including roster changes.</p>
+      <noscript>
+        <p>Filters, live counts, and CSV need JavaScript. The lists below are the full year, and the JSON download works without it.</p>
+      </noscript>
+    </section>
+
+    @@SECTIONS@@
+
+    <footer class="site-footer">
+      @@FOOTER@@
+    </footer>
+  </main>
+  <script id="archive-data" type="application/json">@@EMBEDDED_JSON@@</script>
+  <script src="@@ASSET_PREFIX@@assets/app.js"></script>
+</body>
+</html>

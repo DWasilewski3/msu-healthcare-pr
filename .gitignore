@@ -1,0 +1,7 @@
+# Built by scripts/build_site.py and by GitHub Actions. Do not commit.
+/site/
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/

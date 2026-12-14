@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/DWasilewski3/msu-healthcare-pr/schemas/item.schema.json",
+  "title": "Daily archive file",
+  "description": "One calendar day of items. The file name is data/items/YYYY/YYYY-MM-DD.json and the date property must match that file name. scripts/build_site.py ignores files named YYYY-MM-DD.sample.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["date", "items"],
+  "properties": {
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "Calendar date this file covers, YYYY-MM-DD."
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "college",
+          "department",
+          "people",
+          "type",
+          "headline",
+          "summary",
+          "sources",
+          "score",
+          "score_reason",
+          "flag",
+          "confidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200,
+            "pattern": "^[^\\r\\n]+$",
+            "description": "Stable id, unique across published day files. Do not reuse an id for a different story."
+          },
+          "college": {
+            "enum": ["Human Medicine", "Osteopathic Medicine", "Nursing"]
+          },
+          "department": {
+            "type": "string",
+            "minLength": 1
+          },
+          "people": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "type": {
+            "enum": [
+              "publication",
+              "news",
+              "grant",
+              "award",
+              "press-release",
+              "social",
+              "conference",
+              "appointment",
+              "risk"
+            ]
+          },
+          "headline": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["name", "url", "tier"],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https://\\S+$"
+                },
+                "tier": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 3
+                }
+              }
+            }
+          },
+          "score": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "score_reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "flag": {
+            "enum": ["none", "risk"]
+          },
+          "confidence": {
+            "enum": ["high", "medium", "low"]
+          }
+        }
+      }
+    }
+  }
+}
