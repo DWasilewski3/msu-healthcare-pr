@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>WAF Block</title>
+</head>
+
+<body>
+
+    
+    <style>*,:after,:before{box-sizing:border-box;margin:0;padding:0;font-weight:400;color:#5c5e60}h1{margin-top:.7rem}h1,h2,h3,p{text-align:left;padding-bottom:.5rem}h2{color:#9f303c;font-size:1rem;margin-bottom:1.5rem}h3{font-weight:700}div{margin-left:auto;margin-right:auto;padding-top:1rem}@media screen and (min-width:66em){div{width:960px}}@media screen and (max-width:65.99em){div{width:100%}h1,h2,h3,p{text-align:left;padding-bottom:.5rem}*{font-size:2rem;padding-left:.5rem;padding-right:.5rem}h2,small{font-size:1rem}h2,h3{font-size:1.4rem}p{font-size:1.3rem}}</style>
+
+    
+    <div>
+        <small>American Journal of Case Reports</small>
+        <h1> WAF Block </h1>
+        <h2> Ray ID: a6a1066be8def83f | 2022-03-16 09:54:00</h2>
+        <h3> Access denied</h3>
+        <p>You have violated the Web Application Firewall rule.</p>
+    </div>
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6a1066be8def83f',t:'MTc5NzI5MTMyNw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6a1066be8def83f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+</html>

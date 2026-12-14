@@ -1,0 +1,29 @@
+{
+  "date": "2024-11-05",
+  "items": [
+    {
+      "id": "20241105-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [
+        "Eisa Azhar",
+        "James Elste",
+        "Vaibhav Tiwari"
+      ],
+      "type": "risk",
+      "headline": "Correction to: Tunneling Nanotubes: The Cables for Viral Spread and Beyond.",
+      "summary": "A correction notice was published for work involving Eisa Azhar and colleagues at the College of Osteopathic Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Results and problems in cell differentiation",
+          "url": "https://doi.org/10.1007/978-3-031-62036-2_23",
+          "tier": 2
+        }
+      ],
+      "score": 35,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "high"
+    }
+  ]
+}

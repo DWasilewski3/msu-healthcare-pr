@@ -741,6 +741,27 @@
       "department": "Medicine",
       "evidence_url": "https://doi.org/10.1097/pas.0000000000002317",
       "date": "2024-10-07"
+    },
+    {
+      "name": "Eisa Azhar",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/978-3-031-62036-2_23",
+      "date": "2024-11-05"
+    },
+    {
+      "name": "James Elste",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/978-3-031-62036-2_23",
+      "date": "2024-11-05"
+    },
+    {
+      "name": "Vaibhav Tiwari",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/978-3-031-62036-2_23",
+      "date": "2024-11-05"
     }
   ]
 }
