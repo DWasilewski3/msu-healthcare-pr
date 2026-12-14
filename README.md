@@ -11,12 +11,14 @@ The pages ask search engines not to index them. That is a `noindex` tag, not a l
 data/items/YYYY/            one JSON file per day, plus .gitkeep so an empty year is kept
 data/roster.json            current people
 data/roster-changes.json    hires and departures
+data/researchers.json       reference list of people, units and categories (not validated, not read by the site)
 data/source-tiers.json      optional labels for source tiers 1–3
 data/state.json             bot bookkeeping, not shown on the site
 schemas/item.schema.json    daily file
 schemas/roster.schema.json  roster, plus roster changes, source tiers, and bot state
 scripts/validate.py
 scripts/build_site.py
+BACKFILL_PROMPT.md          instructions for backfilling 2024-01-01 to 2026-12-13
 site-templates/             HTML, CSS, and JavaScript the build copies into the site
 site/                       generated output, gitignored, rebuilt by Actions
 ```
@@ -60,6 +62,19 @@ Items in the `Henry Ford Health + MSU` category show a **Category** line on the 
 An item needs attention when `flag` is `risk` or `type` is `risk`. The summary bar, the Needs attention section, and the Risk only filter all use that rule.
 
 A file named `YYYY-MM-DD.sample.json` is validated and then left out of the site.
+
+### Researchers reference file
+
+`data/researchers.json` is a richer, read-only reference for the bot and for anyone matching news to people. It is **not** validated by `scripts/validate.py` (the script only checks the four required data files and `data/items/`) and the site build does not read it. Top-level keys:
+
+- `meta`: build date, sources, counts, and the rules the list follows (public information only, students only with a named research role, the Natural Science rule, and the Henry Ford Health rule).
+- `categories`: the three colleges, every department and unit name used, the item types, flags, confidence values, source tiers, and the special `Henry Ford Health + MSU` category with its definition and attribution rule.
+- `units`: departments, divisions, centers and institutes with `url`, `news_url` and `news_url_check` (how the news link was verified).
+- `people`: name, credentials, title, college, primary department, other affiliations, role category, campus, publicly listed MSU email, ORCID (empty), profile URL, research keywords, status (`active` or `unverified`), source URL, and `henry_ford`.
+
+`henry_ford` is `null`, `"msu-employee"` or `"hfh-employee"`. People marked `hfh-employee` work for Henry Ford Health, not MSU. They are kept for reference with an `attribution_rule`: credit them in an item only when the work directly involves MSU (an MSU co-author or affiliation, a joint grant, or a joint program). College of Natural Science people appear only when tied to Human Medicine, Osteopathic Medicine or Nursing.
+
+`data/roster.json` remains the schema-checked snapshot; `researchers.json` carries the extra fields.
 
 ### Roster, tiers, and bot state
 
