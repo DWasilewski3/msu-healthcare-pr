@@ -1,0 +1,180 @@
+{
+  "date": "2024-04-20",
+  "items": [
+    {
+      "id": "20240420-001",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "A Pilot Study Examining the Relationship Between Work Productivity and Circadian Misalignment in Night Shift Work",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsae067.0007",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20240420-002",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Construct Validation of the Perinatal Rumination Scale at Night in Pregnant Patients Seeking Insomnia Treatment",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsae067.0381",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20240420-003",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Development of the Affective Neuroscience Dream Rating Scale",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsae067.0937",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20240420-004",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Improving Adherence to Sleep Restriction in Digital CBT-I",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsae067.0446",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20240420-005",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Insomnia in State Medicaid Administrative Claims: Missed Opportunity for Implementation and Dissemination?",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsae067.0366",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20240420-006",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Measuring Sleep with the Apple Watch: A Comparison of a Machine Learning versus Traditional Algorithms to Actiwatch",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsae067.0285",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20240420-007",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Personalized Light Therapy for Night Shift Work: A Precision Medicine Approach to Reducing Insomnia and Sleepiness",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsae067.0027",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -461,6 +461,104 @@
       "department": "Endocrinology",
       "evidence_url": "https://doi.org/10.1007/s00198-024-07062-z",
       "date": "2024-03-20"
+    },
+    {
+      "name": "Brian R Lane",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/ju.0000000000003860",
+      "date": "2024-04-09"
+    },
+    {
+      "name": "Charles S. Day",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/corr.0000000000003069",
+      "date": "2024-04-04"
+    },
+    {
+      "name": "Mei Lü",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1007/s12325-024-02858-1",
+      "date": "2024-04-10"
+    },
+    {
+      "name": "David T. Coleman",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1016/j.anai.2024.04.011",
+      "date": "2024-04-16"
+    },
+    {
+      "name": "V Bhan",
+      "college": "Human Medicine",
+      "department": "Endocrinology",
+      "evidence_url": "https://doi.org/10.54178/jsedmv6i1001",
+      "date": "2024-04-17"
+    },
+    {
+      "name": "Pedro S. Bonilla",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.jid.2024.02.033",
+      "date": "2024-04-22"
+    },
+    {
+      "name": "Rana Awdish",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.amjcard.2024.04.016",
+      "date": "2024-04-23"
+    },
+    {
+      "name": "Khaldoon Alaswad",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.amjcard.2024.04.016",
+      "date": "2024-04-23"
+    },
+    {
+      "name": "Zibin Tan",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41467-024-47457-4",
+      "date": "2024-04-24"
+    },
+    {
+      "name": "Terence L. Marsh",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41467-024-47457-4",
+      "date": "2024-04-24"
+    },
+    {
+      "name": "Chunmei Fu",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.3390/vaccines12050460",
+      "date": "2024-04-25"
+    },
+    {
+      "name": "Jie Wang",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.3390/vaccines12050460",
+      "date": "2024-04-25"
+    },
+    {
+      "name": "Congcong Yin",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.3390/vaccines12050460",
+      "date": "2024-04-25"
+    },
+    {
+      "name": "Qing‐Sheng Mi",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "evidence_url": "https://doi.org/10.3390/vaccines12050460",
+      "date": "2024-04-25"
     }
   ]
 }

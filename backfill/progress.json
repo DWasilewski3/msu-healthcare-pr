@@ -196,7 +196,67 @@
       ]
     },
     "2024-04": {
-      "status": "pending"
+      "status": "done",
+      "started": "2026-12-14T15:41:50-05:00",
+      "finished": "2026-12-14T15:41:50-05:00",
+      "threshold": 25,
+      "candidates": 1365,
+      "merged": 817,
+      "kept": 26,
+      "dropped_low_score": 202,
+      "dropped_not_in_scope": 585,
+      "dropped_unverified": 0,
+      "by_origin": {
+        "pubmed": 389,
+        "openalex": 720,
+        "reporter": 9,
+        "biorxiv": 17,
+        "crossref": 0,
+        "nsf": 25,
+        "usaspending": 100,
+        "gdelt": 52
+      },
+      "by_type": {
+        "publication": 22,
+        "risk": 1,
+        "news": 3
+      },
+      "by_college": {
+        "Human Medicine": 24,
+        "Osteopathic Medicine": 2
+      },
+      "risk": 1,
+      "henry_ford": 18,
+      "notes": [
+        "Carried from earlier queries: 85",
+        "OpenAlex institution I87216513",
+        "PubMed msu pmids 391",
+        "PubMed chm pmids 68",
+        "PubMed com pmids 23",
+        "PubMed nursing pmids 17",
+        "PubMed hfh pmids 24",
+        "PubMed risk pmids 1",
+        "PubMed articles parsed 389",
+        "OpenAlex works 720 institution I87216513",
+        "europepmc failed: The read operation timed out",
+        "NIH RePORTER records 9",
+        "bioRxiv/medRxiv records 17",
+        "Crossref risk records 0",
+        "NSF records 25",
+        "USAspending records 100",
+        "GDELT query 1 status 429",
+        "GDELT query 4 status 429",
+        "GDELT candidates 52",
+        "courtlistener failed: The read operation timed out",
+        "wayback failed: The read operation timed out",
+        "News pages confirmed 20 of 45; capped 7",
+        "Bot wall on https://doi.org/10.1097/corr.0000000000003069",
+        "Bot wall on https://doi.org/10.1093/sleep/zsae067.0285",
+        "Bot wall on https://doi.org/10.1093/sleep/zsae067.0937",
+        "Bot wall on https://doi.org/10.1093/sleep/zsae067.0007",
+        "Bot wall on https://doi.org/10.1093/sleep/zsae067.0366",
+        "Re-opened 16 items; dropped 4"
+      ]
     },
     "2024-05": {
       "status": "pending"

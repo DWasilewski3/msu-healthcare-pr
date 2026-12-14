@@ -1,0 +1,72 @@
+{
+  "date": "2024-04-10",
+  "items": [
+    {
+      "id": "20240410-001",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Ganesa Wegienka"
+      ],
+      "type": "publication",
+      "headline": "Uterine Fibroids",
+      "summary": "Ganesa Wegienka in Public Health Sciences at the College of Human Medicine published a paper in JAMA.",
+      "sources": [
+        {
+          "name": "JAMA",
+          "url": "https://doi.org/10.1001/jama.2024.0447",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low"
+    },
+    {
+      "id": "20240410-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "MSU College of Human Medicine hosts inaugural Remembrance Conference to address gun violence",
+      "summary": "wkar.org published a story involving the College of Human Medicine. People named here are those the page ties to that college.",
+      "sources": [
+        {
+          "name": "wkar.org",
+          "url": "https://www.wkar.org/show/msu-today-with-russ-white/2024-04-10/msu-college-of-human-medicine-hosts-inaugural-remembrance-conference-to-address-gun-violence",
+          "tier": 2
+        }
+      ],
+      "score": 43,
+      "score_reason": "Source tier 2 18; type 12; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20240410-003",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Mei Lü"
+      ],
+      "type": "risk",
+      "headline": "Correction to: Real-World Safety and Effectiveness of an 8-Week Regimen of Glecaprevir/Pibrentasvir in Patients with Hepatitis C and Cirrhosis",
+      "summary": "A correction notice was published for work involving Mei Lü in Epidemiology and Biostatistics at the College of Human Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Advances in Therapy",
+          "url": "https://doi.org/10.1007/s12325-024-02858-1",
+          "tier": 2
+        }
+      ],
+      "score": 35,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

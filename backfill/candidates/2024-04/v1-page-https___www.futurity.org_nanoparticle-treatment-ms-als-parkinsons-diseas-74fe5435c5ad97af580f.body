@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+	<meta charset="UTF-8">
+<script>
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+</script>
+
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<link rel="pingback" href="https://www.futurity.org/wp/xmlrpc.php">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+		integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+		crossorigin="anonymous" referrerpolicy="no-referrer" />
+	
+
+
+	<script>
+		(function (w, d, s, l, i) {
+			w[l] = w[l] || [];
+			w[l].push({
+				'gtm.start': new Date().getTime(),
+				event: 'gtm.js'
+			});
+			var f = d.getElementsByTagName(s)[0],
+				j = d.createElement(s),
+				dl = l != 'dataLayer' ? '&l=' + l : '';
+			j.async = true;
+			j.src =
+				'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+			f.parentNode.insertBefore(j, f);
+		})(window, document, 'script', 'dataLayer', 'GTM-P48FHMK');
+	</script>
+	<!-- End Google Tag Manager -->
+
+
+	<style>
+		.tr {
+			left: inherit !important;
+		}
+
+		.br {
+			left: inherit !important;
+		}
+
+		@media (min-width: 992px) {
+			.featured-topics [class*="col-"]:nth-child(2n+1) {
+				clear: left;
+			}
+		}
+	</style>
+	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+<!-- Google Tag Manager for WordPress by gtm4wp.com -->
+<script data-cfasync="false" data-pagespeed-no-defer>
+	var gtm4wp_datalayer_name = "dataLayer";
+	var dataLayer = dataLayer || [];
+	(function(){dataLayer.push(arguments);})('set', 'developer_id.dNGJiYT', true);
+</script>
+<!-- End Google Tag Manager for WordPress by gtm4wp.com -->
+	<!-- This site is optimized with the Yoast SEO Premium plugin v28.6 (Yoast SEO v29.0) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->
+	<title>Nanoparticles could help patients with MS, ALS, and Parkinson&#039;s - Futurity</title>
+<link data-rocket-prefetch href="https://www.googletagmanager.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://cdnjs.cloudflare.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://fonts.googleapis.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://dc8xl0ndzn2cb.cloudfront.net" rel="dns-prefetch">
+<link data-rocket-preload as="style" href="https://fonts.googleapis.com/css?family=Roboto%20Condensed%3A700&#038;display=swap" rel="preload">
+<link href="https://fonts.googleapis.com/css?family=Roboto%20Condensed%3A700&#038;display=swap" media="print" onload="this.media=&#039;all&#039;" rel="stylesheet">
+<noscript data-wpr-hosted-gf-parameters=""><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto%20Condensed%3A700&#038;display=swap"></noscript><link rel="preload" data-rocket-preload as="image" href="https://www.futurity.org/wp/wp-content/themes/futurity/assets/img/logo-2018.svg" fetchpriority="high">
+	<meta name="description" content="Researchers say it&#039;s possible for nanoparticles to go through the digestive system and deliver medicine directly to the brain tissue." />
+	<link rel="canonical" href="https://www.futurity.org/nanoparticle-treatment-ms-als-parkinsons-disease-3209752/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Nanoparticles could help patients with MS, ALS, and Parkinson&#039;s" />
+	<meta property="og:description" content="Researchers say it&#039;s possible for nanoparticles to go through the digestive system and deliver medicine directly to the brain tissue." />
+	<meta property="og:url" content="https://www.futurity.org/nanoparticle-treatment-ms-als-parkinsons-disease-3209752/" />
+	<meta property="og:site_name" content="Futurity" />
+	<meta property="article:publisher" content="https://www.facebook.com/pages/Futurity/143906865226" />
+	<meta property="article:published_time" content="2024-04-22T16:17:41+00:00" />
+	<meta property="og:image" content="https://www.futurity.org/wp/wp-content/uploads/2024/04/nanoparticles-neurodegenerative-diseases-ms-parkinsons-als-1600.jpg" />
+	<meta property="og:image:width" content="1600" />
+	<meta property="og:image:height" content="915" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="author" content="Dalin Clark-Michigan State" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:creator" content="@FuturityNews" />
+	<meta name="twitter:site" content="@FuturityNews" />
+	<meta name="twitter:label1" content="Written by" />
+	<meta name="twitter:data1" content="Dalin Clark-Michigan State" />
+	<meta name="twitter:label2" content="Est. reading time" />
+	<meta name="twitter:data2" content="3 minutes" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"Article","@id":"https:\/\/www.futurity.org\/nanoparticle-treatment-ms-als-parkinsons-disease-3209752\/#article","isPartOf":{"@id":"https:\/\/www.futurity.org\/nanoparticle-treatment-ms-als-parkinsons-disease-3209752\/"},"author":{"name":"Dalin Clark-Michigan State","@id":"https:\/\/www.futurity.org\/#\/schema\/person\/63906b3a1906e879c7ac81cbefebc93d"},"headline":"Nanoparticles could help patients with MS, ALS, and Parkinson&#8217;s","datePublished":"2024-04-22T16:17:41+00:00","mainEntityOfPage":{"@id":"https:\/\/www.futurity.org\/nanoparticle-treatment-ms-als-parkinsons-disease-3209752\/"},"wordCount":430,"commentCount":0,"publisher":{"@id":"https:\/\/www.futurity.org\/#organization"},"image":{"@id":"https:\/\/www.futurity.org\/nanoparticle-treatment-ms-als-parkinsons-disease-3209752\/#primaryimage"},"thumbnailUrl":"https:\/\/www.futurity.org\/wp\/wp-content\/uploads\/2024\/04\/nanoparticles-neurodegenerative-diseases-ms-parkinsons-als-1600.jpg","keywords":["ALS","multiple sclerosis","nanotechnology","Parkinson's disease"],"articleSection":["Health and Medicine"],"inLanguage":"en-US","potentialAction":[{"@type":"CommentAction","name":"Comment","target":["https:\/\/www.futurity.org\/nanoparticle-treatment-ms-als-parkinsons-disease-3209752\/#respond"]}]},{"@type":"WebPage","@id":"https:\/\/www.futurity.org\/nanoparticle-treatment-ms-als-parkinsons-disease-3209752\/","url":"https:\/\/www.futurity.org\/nanoparticle-treatment-ms-als-parkinsons-disease-3209752\/","name":"Nanoparticles could help patients with MS, ALS, and Parkinson's - Futurity","isPartOf":{"@id":"https:\/\/www.futurity.org\/#website"},"primaryImageOfPage":{"@id":"https:\/\/www.futurity.org\/nanoparticle-treatment-ms-als-parkinsons-disease-3209752\/#primaryimage"},"image":{"@id":"https:\/\/www.futurity.org\/nanoparticle-treatment-ms-als-parkinsons-disease-3209752\/#primaryimage"},"thumbnailUrl":"https:\/\/www.futurity.org\/wp\/wp-content\/uploads\/2024\/04\/nanoparticles-neurodegenerative-diseases-ms-parkinsons-als-1600.jpg","datePublished":"2024-04-22T16:17:41+00:00","description":"Researchers say it's possible for nanoparticles to go through the digestive system and deliver medicine directly to the brain tissue.","breadcrumb":{"@id":"https:\/\/www.futurity.org\/nanoparticle-treatment-ms-als-parkinsons-disease-3209752\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.futurity.org\/nanoparticle-treatment-ms-als-parkinsons-disease-3209752\/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/www.futurity.org\/nanoparticle-treatment-ms-als-parkinsons-disease-3209752\/#primaryimage","url":"https:\/\/www.futurity.org\/wp\/wp-content\/uploads\/2024\/04\/nanoparticles-neurodegenerative-diseases-ms-parkinsons-als-1600.jpg","contentUrl":"https:\/\/www.futurity.org\/wp\/wp-content\/uploads\/2024\/04\/nanoparticles-neurodegenerative-diseases-ms-parkinsons-als-1600.jpg","width":1600,"height":915,"caption":"(Credit: Getty Images)"},{"@type":"BreadcrumbList","@id":"https:\/\/www.futurity.org\/nanoparticle-treatment-ms-als-parkinsons-disease-3209752\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/www.futurity.org\/"},{"@type":"ListItem","position":2,"name":"Archives","item":"https:\/\/www.futurity.org\/archives\/"},{"@type":"ListItem","position":3,"name":"Nanoparticles could help patients with MS, ALS, and Parkinson&#8217;s"}]},{"@type":"WebSite","@id":"https:\/\/www.futurity.org\/#website","url":"https:\/\/www.futurity.org\/","name":"Futurity","description":"Research news from top universities.","publisher":{"@id":"https:\/\/www.futurity.org\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.futurity.org\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/www.futurity.org\/#organization","name":"Futurity","url":"https:\/\/www.futurity.org\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/www.futurity.org\/#\/schema\/logo\/image\/","url":"https:\/\/www.futurity.org\/wp\/wp-content\/uploads\/2019\/05\/logo-2018.png","contentUrl":"https:\/\/www.futurity.org\/wp\/wp-content\/uploads\/2019\/05\/logo-2018.png","width":332,"height":105,"caption":"Futurity"},"image":{"@id":"https:\/\/www.futurity.org\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.facebook.com\/pages\/Futurity\/143906865226","https:\/\/x.com\/FuturityNews"]},{"@type":"Person","@id":"https:\/\/www.futurity.org\/#\/schema\/person\/63906b3a1906e879c7ac81cbefebc93d","name":"Dalin Clark-Michigan State","image":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/secure.gravatar.com\/avatar\/a4fae8878d1638c4637c0ae5414e9679922c6f8e6116e6f76acf08647fe72ced?s=96&d=mm&r=pg","url":"https:\/\/secure.gravatar.com\/avatar\/a4fae8878d1638c4637c0ae5414e9679922c6f8e6116e6f76acf08647fe72ced?s=96&d=mm&r=pg","contentUrl":"https:\/\/secure.gravatar.com\/avatar\/a4fae8878d1638c4637c0ae5414e9679922c6f8e6116e6f76acf08647fe72ced?s=96&d=mm&r=pg","caption":"Dalin Clark-Michigan State"},"url":"https:\/\/www.futurity.org\/author\/michigan-state-clark\/"}]}</script>
+	<!-- / Yoast SEO Premium plugin. -->
+
+
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="Futurity &raquo; Feed" href="https://www.futurity.org/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Futurity &raquo; Comments Feed" href="https://www.futurity.org/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Futurity &raquo; Nanoparticles could help patients with MS, ALS, and Parkinson&#8217;s Comments Feed" href="https://www.futurity.org/nanoparticle-treatment-ms-als-parkinsons-disease-3209752/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.futurity.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.futurity.org%2Fnanoparticle-treatment-ms-als-parkinsons-disease-3209752%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.futurity.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.futurity.org%2Fnanoparticle-treatment-ms-als-parkinsons-disease-3209752%2F&#038;format=xml" />
+		<!-- This site uses the Google Analytics by ExactMetrics plugin v10.3.1 - Using Analytics tracking - https://www.exactmetrics.com/ -->
+		<!-- Note: ExactMetrics is not currently configured on this site. The site owner needs to authenticate with Google Analytics in the ExactMetrics settings panel. -->
+					<!-- No tracking code set -->
+				<!-- / Google Analytics by ExactMetrics -->
+		<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+
+
+<link rel='stylesheet' id='searchandfilter-css' href='https://www.futurity.org/wp/wp-content/plugins/search-filter/style.css?ver=1' media='all' />
+<link rel='stylesheet' id='futurity-style-css' href='https://www.futurity.org/assets/css/style.css?ver=7.1.5' media='all' />
+<script id="jquery-js" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js?ver=1.8.2"></script>
+<link rel="https://api.w.org/" href="https://www.futurity.org/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.futurity.org/wp-json/wp/v2/posts/3209752" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.futurity.org/wp/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+<link rel='shortlink' href='https://www.futurity.org/?p=3209752' />
+<!-- Google Tag Manager -->
+	<script>
+		(function (w, d, s, l, i) {
+			w[l] = w[l] || [];
+			w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+			var f = d.getElementsByTagName(s)[0],
+				j = d.createElement(s),
+				dl = l != "dataLayer" ? "&amp;l=" + l : "";
+			j.async = true;
+			j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+			f.parentNode.insertBefore(j, f);
+		})(window, document, "script", "dataLayer", "GTM-TT7PP8Z");
+	</script>
+	<!-- End Google Tag Manager -->
+<!-- Google Tag Manager for WordPress by gtm4wp.com -->
+<!-- GTM Container placement set to off -->
+<script data-cfasync="false" data-pagespeed-no-defer>
+	var dataLayer_content = {"pageTitle":"Nanoparticles could help patients with MS, ALS, and Parkinson\u0027s - Futurity","pagePostType":"post","pagePostType2":"single-post","pageCategory":["health-medicine"],"pageAttributes":["als","multiple-sclerosis","nanotechnology","parkinsons-disease"],"pagePostAuthor":"Dalin Clark-Michigan State","pagePostDate":"April 22, 2024","pagePostDateYear":"2024","pagePostDateMonth":"04","pagePostDateDay":"22","pagePostDateDayName":"Monday","pagePostDateHour":"12","pagePostDateMinute":"17","pagePostDateIso":"2024-04-22T12:17:41-04:00","pagePostDateUnix":1713788261};
+	dataLayer.push( dataLayer_content );
+</script>
+<script data-cfasync="false" data-pagespeed-no-defer>
+	console.warn && console.warn("[GTM4WP] Google Tag Manager container code placement set to OFF !!!");
+	console.warn && console.warn("[GTM4WP] Data layer codes are active but GTM container must be loaded using custom coding !!!");
+</script>
+<!-- End Google Tag Manager for WordPress by gtm4wp.com --><style>.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style><link rel="icon" href="https://www.futurity.org/wp/wp-content/uploads/2018/08/futurity_ico-70x70.png" sizes="32x32" />
+<link rel="icon" href="https://www.futurity.org/wp/wp-content/uploads/2018/08/futurity_ico.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.futurity.org/wp/wp-content/uploads/2018/08/futurity_ico.png" />
+<meta name="msapplication-TileImage" content="https://www.futurity.org/wp/wp-content/uploads/2018/08/futurity_ico.png" />
+<link rel='stylesheet' id='gforms_reset_css-css' href='https://www.futurity.org/wp/wp-content/plugins/gravityforms/legacy/css/formreset.min.css?ver=3.2.3.1' media='all' />
+<link rel='stylesheet' id='gforms_formsmain_css-css' href='https://www.futurity.org/wp/wp-content/plugins/gravityforms/legacy/css/formsmain.min.css?ver=3.2.3.1' media='all' />
+<link rel='stylesheet' id='gforms_ready_class_css-css' href='https://www.futurity.org/wp/wp-content/plugins/gravityforms/legacy/css/readyclass.min.css?ver=3.2.3.1' media='all' />
+<link rel='stylesheet' id='gforms_browsers_css-css' href='https://www.futurity.org/wp/wp-content/plugins/gravityforms/legacy/css/browsers.min.css?ver=3.2.3.1' media='all' />
+
+<meta name="generator" content="WP Rocket 3.24.3" data-wpr-features="wpr_preconnect_external_domains wpr_oci wpr_image_dimensions wpr_cdn wpr_desktop wpr_insights" /></head>
+
+<body data-rsssl=1 class="wp-singular post-template-default single single-post postid-3209752 single-format-standard wp-theme-futurity group-blog" id="body">
+
+	<!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P48FHMK" height="0" width="0"
+			style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript) -->
+
+	<div  id="mobile-search"><form role="search" method="get" class="search-form" action="https://www.futurity.org/">
+				<label>
+					<span class="screen-reader-text">Search for:</span>
+					<input type="search" class="search-field" placeholder="Search &hellip;" value="" name="s" />
+				</label>
+				<input type="submit" class="search-submit" value="Search" />
+			</form></div>
+	<header  class="site-header" role="banner">
+
+		<div  class="side-bar-menu">
+			<div  class="side-navigation-widget"><form role="search" method="get" class="search-form" action="https://www.futurity.org/">
+				<label>
+					<span class="screen-reader-text">Search for:</span>
+					<input type="search" class="search-field" placeholder="Search &hellip;" value="" name="s" />
+				</label>
+				<input type="submit" class="search-submit" value="Search" />
+			</form></div><div  class="side-navigation-widget">			<div class="textwidget"><p>Futurity is your source of research news from leading universities.</p>
+</div>
+		</div><div  class="side-navigation-widget"><div class="menu-sidebar-one-container"><ul id="menu-sidebar-one" class="menu"><li id="menu-item-1805916" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1805916"><a href="https://www.futurity.org/about/">About Futurity</a></li>
+<li id="menu-item-2930162" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2930162"><a href="https://www.futurity.org/about/#universities">Universities</a></li>
+</ul></div></div><div  class="side-navigation-widget"><div class="menu-primary-navigation-container"><ul id="menu-primary-navigation" class="menu"><li id="menu-item-1805846" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1805846"><a href="https://www.futurity.org/category/science-technology/">Science</a></li>
+<li id="menu-item-1805836" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-1805836"><a href="https://www.futurity.org/category/health-medicine/">Health</a></li>
+<li id="menu-item-1805856" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1805856"><a href="https://www.futurity.org/category/society-culture/">Culture</a></li>
+<li id="menu-item-1805866" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1805866"><a href="https://www.futurity.org/category/earth-environment/">Environment</a></li>
+</ul></div></div><div  class="side-navigation-widget"><div class="menu-secondary-menu-container"><ul id="menu-secondary-menu" class="menu"><li id="menu-item-1170676" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1170676"><a href="https://www.futurity.org/videos/">Videos</a></li>
+<li id="menu-item-1170656" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1170656"><a href="https://www.futurity.org/interviews/">Interviews</a></li>
+<li id="menu-item-1170666" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1170666"><a href="https://www.futurity.org/slideshows/">Slideshows</a></li>
+<li id="menu-item-1170646" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1170646"><a href="https://www.futurity.org/audio/">Audio</a></li>
+</ul></div></div><div  class="widget_text side-navigation-widget"><div class="textwidget custom-html-widget"><div  class="social-icons">
+        <ul>
+            <li><a href="https://www.facebook.com/futuritynews" class="icon" id="fb"><i class="fab fa-facebook-f"></i></a></li>
+            <li><a href="https://twitter.com/FuturityNews" class="icon" id="tw"><i class="fab fa-twitter"></i></a></li>
+            <li><a href="/subscribe/" class="icon" id="subscribe"><i class="far fa-envelope-open"></i></a></li>
+        </ul>
+    </div></div></div>		</div>
+
+		<nav class="main-nav navbar navbar-default" role="navigation">
+
+			<div class="toggle-button" onclick="toggleFunction()">
+				<div class="tog_line"><span class="dot"></span><span class="line"></span></div>
+				<div class="tog_line"><span class="dot"></span><span class="line"></span></div>
+				<div class="tog_line"><span class="dot"></span><span class="line"></span></div>
+			</div>
+
+			<div  class="container-fluid">
+
+				<div class="collapse navbar-collapse navbar-nav" id="collapse_nav">
+					<div class="menu-wrap">
+						<ul class="menu-primary nav navbar-nav">
+							<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1805846"><a title="Science" href="https://www.futurity.org/category/science-technology/">Science</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-1805836"><a title="Health" href="https://www.futurity.org/category/health-medicine/">Health</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1805856"><a title="Culture" href="https://www.futurity.org/category/society-culture/">Culture</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1805866"><a title="Environment" href="https://www.futurity.org/category/earth-environment/">Environment</a></li>
+						</ul>
+					</div>
+				</div>
+
+
+				<div class="navbar-header">
+											<div class="navbar-brand">
+							<a href="https://www.futurity.org/" class="logo">
+								<img fetchpriority="high" width="330" height="104" src="https://www.futurity.org/wp/wp-content/themes/futurity/assets/img/logo-2018.svg" alt="Futurity Logo">
+								<span class="sr-only">Research news from top universities</span>
+							</a>
+						</div>
+									</div>
+
+			</div>
+			<button class="mobile-search-button" onclick="searchFunction()">&nbsp;</button>
+		</nav>
+
+		<div class="social-icons">
+			<ul>
+				<li><a href="https://www.facebook.com/futuritynews" class="icon" id="fb"><i class="fab fa-facebook-f"></i></a>
+				</li>
+				<li><a href="https://twitter.com/FuturityNews" class="icon" id="tw"><i class="fab fa-x-twitter"></i></a></li>
+				<li><a href="https://www.futurity.org/subscribe/" class="icon" id="subscribe"><i
+							class="far fa-envelope-open"></i> <span>Subscribe</span></a></li>
+			</ul>
+		</div>
+
+	</header>
+
+	<div  class="mobile-footer-menu">
+		<ul class="menu-primary nav navbar-nav">
+			<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1805846"><a title="Science" href="https://www.futurity.org/category/science-technology/">Science</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-1805836"><a title="Health" href="https://www.futurity.org/category/health-medicine/">Health</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1805856"><a title="Culture" href="https://www.futurity.org/category/society-culture/">Culture</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1805866"><a title="Environment" href="https://www.futurity.org/category/earth-environment/">Environment</a></li>
+		</ul>
+	</div>
+	<!-- Header -->
+
+	<!--Main-->
+    <main  class="site-content" role="main">
+                <div id="ajax-load-more" class="ajax-load-more-wrap infinite fading-circles"  data-alm-id="" data-canonical-url="https://www.futurity.org/nanoparticle-treatment-ms-als-parkinsons-disease-3209752/" data-slug="nanoparticle-treatment-ms-als-parkinsons-disease-3209752" data-post-id="3209752"  data-localized="ajax_load_more_vars" data-alm-object="ajax_load_more"><style type="text/css">.alm-btn-wrap{display:block;margin:0 0 25px;padding:10px 0 0;position:relative;text-align:center}.alm-btn-wrap .alm-load-more-btn{appearance:none;background:#ed7070;border:none;border-radius:3px;box-shadow:0 1px 1px rgba(0,0,0,.05);color:#fff;cursor:pointer;display:inline-block;font-size:14px;font-weight:500;height:44px;line-height:1;margin:0;padding:0 22px;position:relative;text-align:center;text-decoration:none;transition:all .1s ease;user-select:none;width:auto}.alm-btn-wrap .alm-load-more-btn:focus,.alm-btn-wrap .alm-load-more-btn:hover{background:#cb5151;color:#fff;text-decoration:none}.alm-btn-wrap .alm-load-more-btn:active{background:#ed7070;box-shadow:inset 0 1px 2px rgba(0,0,0,.1),0 0 0 2px rgba(0,0,0,.05);text-decoration:none;transition:none}.alm-btn-wrap .alm-load-more-btn:before{background-color:rgba(0,0,0,0);background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' xml:space='preserve' viewBox='0 0 2400 2400'%3E%3Cg fill='none' stroke='%237f8287' stroke-linecap='round' stroke-width='200'%3E%3Cpath d='M1200 600V100'/%3E%3Cpath d='M1200 2300v-500' opacity='.5'/%3E%3Cpath d='m900 680.4-250-433' opacity='.917'/%3E%3Cpath d='m1750 2152.6-250-433' opacity='.417'/%3E%3Cpath d='m680.4 900-433-250' opacity='.833'/%3E%3Cpath d='m2152.6 1750-433-250' opacity='.333'/%3E%3Cpath d='M600 1200H100' opacity='.75'/%3E%3Cpath d='M2300 1200h-500' opacity='.25'/%3E%3Cpath d='m680.4 1500-433 250' opacity='.667'/%3E%3Cpath d='m2152.6 650-433 250' opacity='.167'/%3E%3Cpath d='m900 1719.6-250 433' opacity='.583'/%3E%3Cpath d='m1750 247.4-250 433' opacity='.083'/%3E%3CanimateTransform attributeName='transform' attributeType='XML' begin='0s' calcMode='discrete' dur='0.83333s' keyTimes='0;0.08333;0.16667;0.25;0.33333;0.41667;0.5;0.58333;0.66667;0.75;0.83333;0.91667' repeatCount='indefinite' type='rotate' values='0 1199 1199;30 1199 1199;60 1199 1199;90 1199 1199;120 1199 1199;150 1199 1199;180 1199 1199;210 1199 1199;240 1199 1199;270 1199 1199;300 1199 1199;330 1199 1199'/%3E%3C/g%3E%3C/svg%3E");background-position:50%;background-repeat:no-repeat;background-size:24px 24px;border-radius:0;content:"";display:block;height:100%;left:0;opacity:0;overflow:hidden;position:absolute;top:0;transition:all .1s ease;visibility:hidden;width:100%;z-index:1}.alm-btn-wrap .alm-load-more-btn.loading{background-color:rgba(0,0,0,0)!important;border-color:rgba(0,0,0,0)!important;box-shadow:none!important;color:rgba(0,0,0,0)!important;cursor:wait;outline:none!important;text-decoration:none}.alm-btn-wrap .alm-load-more-btn.loading:before{opacity:1;visibility:visible}.alm-btn-wrap .alm-load-more-btn.done,.alm-btn-wrap .alm-load-more-btn:disabled{background-color:#ed7070;box-shadow:none!important;opacity:.15;outline:none!important;pointer-events:none}.alm-btn-wrap .alm-load-more-btn.done:before,.alm-btn-wrap .alm-load-more-btn:before,.alm-btn-wrap .alm-load-more-btn:disabled:before{opacity:0;visibility:hidden}.alm-btn-wrap .alm-load-more-btn.done{cursor:default}.alm-btn-wrap .alm-load-more-btn:after{display:none!important}.alm-btn-wrap .alm-elementor-link{display:block;font-size:13px;margin:0 0 15px}@media screen and (min-width:768px){.alm-btn-wrap .alm-elementor-link{left:0;margin:0;position:absolute;top:50%;transform:translateY(-50%)}}.ajax-load-more-wrap.blue .alm-load-more-btn{background-color:#0284c7}.ajax-load-more-wrap.blue .alm-load-more-btn.loading,.ajax-load-more-wrap.blue .alm-load-more-btn:focus,.ajax-load-more-wrap.blue .alm-load-more-btn:hover{background:#0369a1;color:#fff;text-decoration:none}.ajax-load-more-wrap.blue .alm-load-more-btn:active{background-color:#0284c7}.ajax-load-more-wrap.green .alm-load-more-btn{background-color:#059669}.ajax-load-more-wrap.green .alm-load-more-btn.loading,.ajax-load-more-wrap.green .alm-load-more-btn:focus,.ajax-load-more-wrap.green .alm-load-more-btn:hover{background:#047857;color:#fff;text-decoration:none}.ajax-load-more-wrap.green .alm-load-more-btn:active{background-color:#059669}.ajax-load-more-wrap.purple .alm-load-more-btn{background-color:#7e46e5}.ajax-load-more-wrap.purple .alm-load-more-btn.loading,.ajax-load-more-wrap.purple .alm-load-more-btn:focus,.ajax-load-more-wrap.purple .alm-load-more-btn:hover{background:#6e3dc8;color:#fff;text-decoration:none}.ajax-load-more-wrap.purple .alm-load-more-btn:active{background-color:#7e46e5}.ajax-load-more-wrap.grey .alm-load-more-btn{background-color:#7c8087}.ajax-load-more-wrap.grey .alm-load-more-btn.loading,.ajax-load-more-wrap.grey .alm-load-more-btn:focus,.ajax-load-more-wrap.grey .alm-load-more-btn:hover{background:#65686d;color:#fff;text-decoration:none}.ajax-load-more-wrap.grey .alm-load-more-btn:active{background-color:#7c8087}.ajax-load-more-wrap.dark .alm-load-more-btn{background-color:#3f3f46}.ajax-load-more-wrap.dark .alm-load-more-btn.loading,.ajax-load-more-wrap.dark .alm-load-more-btn:focus,.ajax-load-more-wrap.dark .alm-load-more-btn:hover{background:#18181b;color:#fff;text-decoration:none}.ajax-load-more-wrap.dark .alm-load-more-btn:active{background-color:#3f3f46}.ajax-load-more-wrap.is-outline .alm-load-more-btn.loading,.ajax-load-more-wrap.light-grey .alm-load-more-btn.loading,.ajax-load-more-wrap.white .alm-load-more-btn.loading,.ajax-load-more-wrap.white-inverse .alm-load-more-btn.loading{background-color:rgba(0,0,0,0)!important;border-color:rgba(0,0,0,0)!important;box-shadow:none!important;color:rgba(0,0,0,0)!important}.ajax-load-more-wrap.is-outline .alm-load-more-btn{background-color:#fff;border:1px solid hsla(0,78%,68%,.75);color:#ed7070}.ajax-load-more-wrap.is-outline .alm-load-more-btn.done,.ajax-load-more-wrap.is-outline .alm-load-more-btn:focus,.ajax-load-more-wrap.is-outline .alm-load-more-btn:hover{background-color:hsla(0,78%,68%,.05);border-color:#cb5151;color:#cb5151}.ajax-load-more-wrap.is-outline .alm-load-more-btn:active{background-color:hsla(0,78%,68%,.025);border-color:#ed7070}.ajax-load-more-wrap.white .alm-load-more-btn{background-color:#fff;border:1px solid #d6d9dd;color:#59595c}.ajax-load-more-wrap.white .alm-load-more-btn.done,.ajax-load-more-wrap.white .alm-load-more-btn:focus,.ajax-load-more-wrap.white .alm-load-more-btn:hover{background-color:#fff;border-color:#afb3b9;color:#303032}.ajax-load-more-wrap.white .alm-load-more-btn:active{background-color:#f9fafb;border-color:hsla(216,7%,71%,.65)}.ajax-load-more-wrap.light-grey .alm-load-more-btn{background-color:#f3f4f6;border:1px solid hsla(218,4%,51%,.25);color:#3f3f46}.ajax-load-more-wrap.light-grey .alm-load-more-btn.done,.ajax-load-more-wrap.light-grey .alm-load-more-btn:focus,.ajax-load-more-wrap.light-grey .alm-load-more-btn:hover{background-color:#f9fafb;border-color:hsla(218,4%,51%,.5);color:#18181b}.ajax-load-more-wrap.light-grey .alm-load-more-btn:active{border-color:hsla(218,4%,51%,.25)}.ajax-load-more-wrap.white-inverse .alm-load-more-btn{background-color:hsla(0,0%,100%,.3);border:none;box-shadow:none;color:#fff}.ajax-load-more-wrap.white-inverse .alm-load-more-btn:before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' xml:space='preserve' viewBox='0 0 2400 2400'%3E%3Cg fill='none' stroke='%23f3f4f6' stroke-linecap='round' stroke-width='200'%3E%3Cpath d='M1200 600V100'/%3E%3Cpath d='M1200 2300v-500' opacity='.5'/%3E%3Cpath d='m900 680.4-250-433' opacity='.917'/%3E%3Cpath d='m1750 2152.6-250-433' opacity='.417'/%3E%3Cpath d='m680.4 900-433-250' opacity='.833'/%3E%3Cpath d='m2152.6 1750-433-250' opacity='.333'/%3E%3Cpath d='M600 1200H100' opacity='.75'/%3E%3Cpath d='M2300 1200h-500' opacity='.25'/%3E%3Cpath d='m680.4 1500-433 250' opacity='.667'/%3E%3Cpath d='m2152.6 650-433 250' opacity='.167'/%3E%3Cpath d='m900 1719.6-250 433' opacity='.583'/%3E%3Cpath d='m1750 247.4-250 433' opacity='.083'/%3E%3CanimateTransform attributeName='transform' attributeType='XML' begin='0s' calcMode='discrete' dur='0.83333s' keyTimes='0;0.08333;0.16667;0.25;0.33333;0.41667;0.5;0.58333;0.66667;0.75;0.83333;0.91667' repeatCount='indefinite' type='rotate' values='0 1199 1199;30 1199 1199;60 1199 1199;90 1199 1199;120 1199 1199;150 1199 1199;180 1199 1199;210 1199 1199;240 1199 1199;270 1199 1199;300 1199 1199;330 1199 1199'/%3E%3C/g%3E%3C/svg%3E")}.ajax-load-more-wrap.white-inverse .alm-load-more-btn.done,.ajax-load-more-wrap.white-inverse .alm-load-more-btn:focus,.ajax-load-more-wrap.white-inverse .alm-load-more-btn:hover{background-color:hsla(0,0%,100%,.925);color:#3f3f46}.ajax-load-more-wrap.white-inverse .alm-load-more-btn:active{background-color:hsla(0,0%,100%,.85);box-shadow:inset 0 1px 2px rgba(0,0,0,.1)}.ajax-load-more-wrap.infinite>.alm-btn-wrap .alm-load-more-btn{background:none!important;border:none!important;box-shadow:none!important;cursor:default!important;opacity:0;outline:none!important;overflow:hidden;padding:0;text-indent:-9999px;width:100%}.ajax-load-more-wrap.infinite>.alm-btn-wrap .alm-load-more-btn:before{background-size:28px 28px}.ajax-load-more-wrap.infinite>.alm-btn-wrap .alm-load-more-btn:active,.ajax-load-more-wrap.infinite>.alm-btn-wrap .alm-load-more-btn:focus{outline:none}.ajax-load-more-wrap.infinite>.alm-btn-wrap .alm-load-more-btn.done{opacity:0}.ajax-load-more-wrap.infinite>.alm-btn-wrap .alm-load-more-btn.loading{opacity:1;padding:0}.ajax-load-more-wrap.infinite.classic>.alm-btn-wrap .alm-load-more-btn:before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' xml:space='preserve' viewBox='0 0 2400 2400'%3E%3Cg fill='none' stroke='%237f8287' stroke-linecap='round' stroke-width='200'%3E%3Cpath d='M1200 600V100'/%3E%3Cpath d='M1200 2300v-500' opacity='.5'/%3E%3Cpath d='m900 680.4-250-433' opacity='.917'/%3E%3Cpath d='m1750 2152.6-250-433' opacity='.417'/%3E%3Cpath d='m680.4 900-433-250' opacity='.833'/%3E%3Cpath d='m2152.6 1750-433-250' opacity='.333'/%3E%3Cpath d='M600 1200H100' opacity='.75'/%3E%3Cpath d='M2300 1200h-500' opacity='.25'/%3E%3Cpath d='m680.4 1500-433 250' opacity='.667'/%3E%3Cpath d='m2152.6 650-433 250' opacity='.167'/%3E%3Cpath d='m900 1719.6-250 433' opacity='.583'/%3E%3Cpath d='m1750 247.4-250 433' opacity='.083'/%3E%3CanimateTransform attributeName='transform' attributeType='XML' begin='0s' calcMode='discrete' dur='0.83333s' keyTimes='0;0.08333;0.16667;0.25;0.33333;0.41667;0.5;0.58333;0.66667;0.75;0.83333;0.91667' repeatCount='indefinite' type='rotate' values='0 1199 1199;30 1199 1199;60 1199 1199;90 1199 1199;120 1199 1199;150 1199 1199;180 1199 1199;210 1199 1199;240 1199 1199;270 1199 1199;300 1199 1199;330 1199 1199'/%3E%3C/g%3E%3C/svg%3E")}.ajax-load-more-wrap.infinite.circle-spinner>.alm-btn-wrap .alm-load-more-btn:before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%237f8287' viewBox='0 0 24 24'%3E%3Cpath d='M12 1a11 11 0 1 0 11 11A11 11 0 0 0 12 1m0 19a8 8 0 1 1 8-8 8 8 0 0 1-8 8' opacity='.25'/%3E%3Cpath d='M10.14 1.16a11 11 0 0 0-9 8.92A1.59 1.59 0 0 0 2.46 12a1.52 1.52 0 0 0 1.65-1.3 8 8 0 0 1 6.66-6.61A1.42 1.42 0 0 0 12 2.69a1.57 1.57 0 0 0-1.86-1.53'%3E%3CanimateTransform attributeName='transform' dur='0.75s' repeatCount='indefinite' type='rotate' values='0 12 12;360 12 12'/%3E%3C/path%3E%3C/svg%3E")}.ajax-load-more-wrap.infinite.fading-circles>.alm-btn-wrap .alm-load-more-btn:before,.ajax-load-more-wrap.infinite.fading-squares>.alm-btn-wrap .alm-load-more-btn:before,.ajax-load-more-wrap.infinite.ripples>.alm-btn-wrap .alm-load-more-btn:before{background-size:38px 38px}.ajax-load-more-wrap.infinite.fading-circles>.alm-btn-wrap .alm-load-more-btn:before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='40' cy='100' r='15' fill='%237f8287' stroke='%237f8287' stroke-width='5'%3E%3Canimate attributeName='opacity' begin='-.4' calcMode='spline' dur='1.5' keySplines='.5 0 .5 1;.5 0 .5 1' repeatCount='indefinite' values='1;0;1;'/%3E%3C/circle%3E%3Ccircle cx='100' cy='100' r='15' fill='%237f8287' stroke='%237f8287' stroke-width='5'%3E%3Canimate attributeName='opacity' begin='-.2' calcMode='spline' dur='1.5' keySplines='.5 0 .5 1;.5 0 .5 1' repeatCount='indefinite' values='1;0;1;'/%3E%3C/circle%3E%3Ccircle cx='160' cy='100' r='15' fill='%237f8287' stroke='%237f8287' stroke-width='5'%3E%3Canimate attributeName='opacity' begin='0' calcMode='spline' dur='1.5' keySplines='.5 0 .5 1;.5 0 .5 1' repeatCount='indefinite' values='1;0;1;'/%3E%3C/circle%3E%3C/svg%3E")}.ajax-load-more-wrap.infinite.fading-squares>.alm-btn-wrap .alm-load-more-btn:before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath fill='%237f8287' stroke='%237f8287' stroke-width='10' d='M25 85h30v30H25z'%3E%3Canimate attributeName='opacity' begin='-.4' calcMode='spline' dur='1.5' keySplines='.5 0 .5 1;.5 0 .5 1' repeatCount='indefinite' values='1;0.25;1;'/%3E%3C/path%3E%3Cpath fill='%237f8287' stroke='%237f8287' stroke-width='10' d='M85 85h30v30H85z'%3E%3Canimate attributeName='opacity' begin='-.2' calcMode='spline' dur='1.5' keySplines='.5 0 .5 1;.5 0 .5 1' repeatCount='indefinite' values='1;0.25;1;'/%3E%3C/path%3E%3Cpath fill='%237f8287' stroke='%237f8287' stroke-width='10' d='M145 85h30v30h-30z'%3E%3Canimate attributeName='opacity' begin='0' calcMode='spline' dur='1.5' keySplines='.5 0 .5 1;.5 0 .5 1' repeatCount='indefinite' values='1;0.25;1;'/%3E%3C/path%3E%3C/svg%3E")}.ajax-load-more-wrap.infinite.ripples>.alm-btn-wrap .alm-load-more-btn:before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='0' fill='none' stroke='%237f8287' stroke-width='.5'%3E%3Canimate attributeName='r' calcMode='spline' dur='1' keySplines='0 .2 .5 1' keyTimes='0;1' repeatCount='indefinite' values='1;80'/%3E%3Canimate attributeName='stroke-width' calcMode='spline' dur='1' keySplines='0 .2 .5 1' keyTimes='0;1' repeatCount='indefinite' values='0;25'/%3E%3Canimate attributeName='stroke-opacity' calcMode='spline' dur='1' keySplines='0 .2 .5 1' keyTimes='0;1' repeatCount='indefinite' values='1;0'/%3E%3C/circle%3E%3C/svg%3E")}.ajax-load-more-wrap.alm-horizontal .alm-btn-wrap{align-items:center;display:flex;margin:0;padding:0}.ajax-load-more-wrap.alm-horizontal .alm-btn-wrap button{margin:0}.ajax-load-more-wrap.alm-horizontal .alm-btn-wrap button.done{display:none}.alm-btn-wrap--prev{clear:both;display:flex;justify-content:center;margin:0;padding:0;width:100%}.alm-btn-wrap--prev:after{clear:both;content:"";display:table;height:0}.alm-btn-wrap--prev a.alm-load-more-btn--prev{align-items:center;display:inline-flex;font-size:14px;font-weight:500;line-height:1;margin:0 0 10px;min-height:20px;padding:5px;position:relative;text-decoration:none;transition:none}.alm-btn-wrap--prev a.alm-load-more-btn--prev:focus,.alm-btn-wrap--prev a.alm-load-more-btn--prev:hover{text-decoration:underline}.alm-btn-wrap--prev a.alm-load-more-btn--prev:before{background:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' xml:space='preserve' viewBox='0 0 2400 2400'%3E%3Cg fill='none' stroke='%237f8287' stroke-linecap='round' stroke-width='200'%3E%3Cpath d='M1200 600V100'/%3E%3Cpath d='M1200 2300v-500' opacity='.5'/%3E%3Cpath d='m900 680.4-250-433' opacity='.917'/%3E%3Cpath d='m1750 2152.6-250-433' opacity='.417'/%3E%3Cpath d='m680.4 900-433-250' opacity='.833'/%3E%3Cpath d='m2152.6 1750-433-250' opacity='.333'/%3E%3Cpath d='M600 1200H100' opacity='.75'/%3E%3Cpath d='M2300 1200h-500' opacity='.25'/%3E%3Cpath d='m680.4 1500-433 250' opacity='.667'/%3E%3Cpath d='m2152.6 650-433 250' opacity='.167'/%3E%3Cpath d='m900 1719.6-250 433' opacity='.583'/%3E%3Cpath d='m1750 247.4-250 433' opacity='.083'/%3E%3CanimateTransform attributeName='transform' attributeType='XML' begin='0s' calcMode='discrete' dur='0.83333s' keyTimes='0;0.08333;0.16667;0.25;0.33333;0.41667;0.5;0.58333;0.66667;0.75;0.83333;0.91667' repeatCount='indefinite' type='rotate' values='0 1199 1199;30 1199 1199;60 1199 1199;90 1199 1199;120 1199 1199;150 1199 1199;180 1199 1199;210 1199 1199;240 1199 1199;270 1199 1199;300 1199 1199;330 1199 1199'/%3E%3C/g%3E%3C/svg%3E") no-repeat 0/20px 20px;content:"";display:block;height:20px;left:50%;opacity:0;position:absolute;top:50%;transform:translate(-50%,-50%);transition:all 75ms ease;visibility:hidden;width:20px;z-index:1}.alm-btn-wrap--prev a.alm-load-more-btn--prev.loading,.alm-btn-wrap--prev a.alm-load-more-btn--prev.loading:focus{color:rgba(0,0,0,0)!important;cursor:wait;text-decoration:none}.alm-btn-wrap--prev a.alm-load-more-btn--prev.loading:before,.alm-btn-wrap--prev a.alm-load-more-btn--prev.loading:focus:before{opacity:1;visibility:visible}.alm-btn-wrap--prev a.alm-load-more-btn--prev.circle-spinner.loading:before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%237f8287' viewBox='0 0 24 24'%3E%3Cpath d='M12 1a11 11 0 1 0 11 11A11 11 0 0 0 12 1m0 19a8 8 0 1 1 8-8 8 8 0 0 1-8 8' opacity='.25'/%3E%3Cpath d='M10.14 1.16a11 11 0 0 0-9 8.92A1.59 1.59 0 0 0 2.46 12a1.52 1.52 0 0 0 1.65-1.3 8 8 0 0 1 6.66-6.61A1.42 1.42 0 0 0 12 2.69a1.57 1.57 0 0 0-1.86-1.53'%3E%3CanimateTransform attributeName='transform' dur='0.75s' repeatCount='indefinite' type='rotate' values='0 12 12;360 12 12'/%3E%3C/path%3E%3C/svg%3E")}.alm-btn-wrap--prev a.alm-load-more-btn--prev.fading-circles.loading:before,.alm-btn-wrap--prev a.alm-load-more-btn--prev.fading-squares.loading:before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='40' cy='100' r='15' fill='%237f8287' stroke='%237f8287' stroke-width='5'%3E%3Canimate attributeName='opacity' begin='-.4' calcMode='spline' dur='1.5' keySplines='.5 0 .5 1;.5 0 .5 1' repeatCount='indefinite' values='1;0;1;'/%3E%3C/circle%3E%3Ccircle cx='100' cy='100' r='15' fill='%237f8287' stroke='%237f8287' stroke-width='5'%3E%3Canimate attributeName='opacity' begin='-.2' calcMode='spline' dur='1.5' keySplines='.5 0 .5 1;.5 0 .5 1' repeatCount='indefinite' values='1;0;1;'/%3E%3C/circle%3E%3Ccircle cx='160' cy='100' r='15' fill='%237f8287' stroke='%237f8287' stroke-width='5'%3E%3Canimate attributeName='opacity' begin='0' calcMode='spline' dur='1.5' keySplines='.5 0 .5 1;.5 0 .5 1' repeatCount='indefinite' values='1;0;1;'/%3E%3C/circle%3E%3C/svg%3E")}.alm-btn-wrap--prev a.alm-load-more-btn--prev.ripples.loading:before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='0' fill='none' stroke='%237f8287' stroke-width='.5'%3E%3Canimate attributeName='r' calcMode='spline' dur='1' keySplines='0 .2 .5 1' keyTimes='0;1' repeatCount='indefinite' values='1;80'/%3E%3Canimate attributeName='stroke-width' calcMode='spline' dur='1' keySplines='0 .2 .5 1' keyTimes='0;1' repeatCount='indefinite' values='0;25'/%3E%3Canimate attributeName='stroke-opacity' calcMode='spline' dur='1' keySplines='0 .2 .5 1' keyTimes='0;1' repeatCount='indefinite' values='1;0'/%3E%3C/circle%3E%3C/svg%3E")}.alm-btn-wrap--prev a.alm-load-more-btn--prev button:not([disabled]),.alm-btn-wrap--prev a.alm-load-more-btn--prev:not(.disabled){cursor:pointer}.alm-btn-wrap--prev a.alm-load-more-btn--prev.done{display:none}.alm-listing,.alm-paging-content{outline:none}.alm-listing:after,.alm-paging-content:after{clear:both;content:"";display:table;height:0}.alm-listing{margin:0;padding:0}.alm-listing .alm-paging-content>li,.alm-listing>li{position:relative}.alm-listing .alm-paging-content>li.alm-item,.alm-listing>li.alm-item{background:none;list-style:none;margin:0 0 30px;padding:0 0 0 80px;position:relative}@media screen and (min-width:480px){.alm-listing .alm-paging-content>li.alm-item,.alm-listing>li.alm-item{padding:0 0 0 100px}}@media screen and (min-width:768px){.alm-listing .alm-paging-content>li.alm-item,.alm-listing>li.alm-item{padding:0 0 0 135px}}@media screen and (min-width:1024px){.alm-listing .alm-paging-content>li.alm-item,.alm-listing>li.alm-item{padding:0 0 0 160px}}.alm-listing .alm-paging-content>li.alm-item h3,.alm-listing>li.alm-item h3{margin:0}.alm-listing .alm-paging-content>li.alm-item p,.alm-listing>li.alm-item p{margin:10px 0 0}.alm-listing .alm-paging-content>li.alm-item p.entry-meta,.alm-listing>li.alm-item p.entry-meta{opacity:.75}.alm-listing .alm-paging-content>li.alm-item img,.alm-listing>li.alm-item img{border-radius:2px;left:0;max-width:65px;position:absolute;top:0}@media screen and (min-width:480px){.alm-listing .alm-paging-content>li.alm-item img,.alm-listing>li.alm-item img{max-width:85px}}@media screen and (min-width:768px){.alm-listing .alm-paging-content>li.alm-item img,.alm-listing>li.alm-item img{max-width:115px}}@media screen and (min-width:1024px){.alm-listing .alm-paging-content>li.alm-item img,.alm-listing>li.alm-item img{max-width:140px}}.alm-listing .alm-paging-content>li.no-img,.alm-listing>li.no-img{padding:0}.alm-listing.products li.product{padding-left:inherit}.alm-listing.products li.product img{border-radius:inherit;position:static}.alm-listing.stylefree .alm-paging-content>li,.alm-listing.stylefree>li{margin:inherit;padding:inherit}.alm-listing.stylefree .alm-paging-content>li img,.alm-listing.stylefree>li img{border-radius:inherit;margin:inherit;padding:inherit;position:static}.alm-listing.rtl .alm-paging-content>li{padding:0 170px 0 0;text-align:right}.alm-listing.rtl .alm-paging-content>li img{left:auto;right:0}.alm-listing.rtl.products li.product{padding-right:inherit}.alm-masonry{clear:both;display:block;overflow:hidden}.alm-placeholder{display:none;opacity:0;transition:opacity .2s ease}.ajax-load-more-wrap.alm-horizontal{display:flex;flex-wrap:nowrap;width:100%}.ajax-load-more-wrap.alm-horizontal .alm-listing{display:flex;flex-direction:row;flex-wrap:nowrap}.ajax-load-more-wrap.alm-horizontal .alm-listing>li.alm-item{background-color:#fff;border:1px solid #efefef;border-radius:4px;height:auto;margin:0 2px;padding:20px 20px 30px;text-align:center;width:300px}.ajax-load-more-wrap.alm-horizontal .alm-listing>li.alm-item img{border-radius:4px;box-shadow:0 2px 10px rgba(0,0,0,.075);margin:0 auto 15px;max-width:125px;position:static}.ajax-load-more-wrap.alm-horizontal .alm-listing:after{display:none}.alm-toc{display:flex;gap:5px;padding:10px 0;width:auto}.alm-toc button{background:#f3f4f6;border:1px solid hsla(218,4%,51%,.25);border-radius:3px;box-shadow:none;color:#3f3f46;cursor:pointer;font-size:14px;font-weight:500;height:auto;line-height:1;margin:0;outline:none;padding:8px 10px;transition:all .15s ease}.alm-toc button:focus,.alm-toc button:hover{border-color:hsla(218,4%,51%,.5);box-shadow:0 1px 3px rgba(0,0,0,.075);color:#3f3f46;text-decoration:none}.alm-toc button:focus{box-shadow:inset 0 1px 2px rgba(0,0,0,.05)}</style><div  aria-live="polite" aria-atomic="true" class="alm-listing alm-ajax main-posts" data-single-post="true" data-single-post-id="3209752" data-single-post-order="previous" data-single-post-taxonomy="post_tag" data-single-post-title-template="{post-title} - {site-title}" data-single-post-site-title="Futurity" data-single-post-site-tagline="Research news from top universities." data-single-post-scroll="false" data-single-post-scrolltop="30" data-single-post-controls="1" data-single-post-progress-bar="" data-container-type="div" data-loading-style="infinite fading-circles" data-repeater="template_6" data-post-type="post" data-tag="nanotechnology" data-order="DESC" data-orderby="date" data-offset="0" data-posts-per-page="1" data-pause-override="true" data-button-label="Load More" data-prev-button-label="Load Previous"><div class="alm-single-post post-3209752" data-url="https://www.futurity.org/nanoparticle-treatment-ms-als-parkinsons-disease-3209752/" data-title="Nanoparticles could help patients with MS, ALS, and Parkinson&#8217;s" data-id="3209752" data-page="0"><div id="post-timestamp" style="display:none;">1713788261</div>
+	<div style="margin-top: 50px;">
+        
+<div class="article">
+
+    <!--Article Image-->
+            <div class="article-hero">
+            <picture>
+                <!--[if IE 9]><video style="display: none;"><![endif]-->
+                <source srcset="https://www.futurity.org/wp/wp-content/uploads/2024/04/nanoparticles-neurodegenerative-diseases-ms-parkinsons-als-1600.jpg" media="(min-width: 768px)">
+                <source srcset="https://www.futurity.org/wp/wp-content/uploads/2024/04/nanoparticles-neurodegenerative-diseases-ms-parkinsons-als-1600-480x400.jpg">
+                <!--[if IE 9]></video><![endif]-->
+                <img srcset="https://www.futurity.org/wp/wp-content/uploads/2024/04/nanoparticles-neurodegenerative-diseases-ms-parkinsons-als-1600.jpg" alt="">
+            </picture>
+            <!--Article - Header-->
+            <header class="article-header">
+                <div class="inner-header">
+                    <div class="article-title">
+                        <h1 class="heading-primary">Nanoparticles could help patients with MS, ALS, and Parkinson&#8217;s</h1>
+                    </div>
+                    <span class="article-date">April 22nd, 2024</span>
+                    <span class="article-author">Posted by <a href="https://www.futurity.org/author/michigan-state-clark/" rel="author" class="fn">Dalin Clark-Michigan State</a></span>
+                </div>
+            </header>
+            <div class="hero-img-caption col-sm-12">
+                <p>(Credit: <a href="https://www.gettyimages.com/detail/photo/paraplegic-man-outdoor-royalty-free-image/2040090479" target="_Blank" rel="noopener noreferrer">Getty Images</a>)</p>
+            </div>
+        </div>
+    
+    <div class="article-wrap container">
+        <div class="row">
+            <div class="col-sm-12">
+
+                
+                <div class="sticky-wrap article-content">
+                    <div class="stickem-container">
+
+                        <div class="sticy-share-block">
+                            
+<div class="article-share">
+	<div class="social-icons">
+		<div class="title">Share this <br> Article</div>
+		<ul class="social list-inline">
+			<li><a href="https://www.facebook.com/sharer/sharer.php?u=https://www.futurity.org/nanoparticle-treatment-ms-als-parkinsons-disease-3209752/" target="_blank"
+					title="Facebook"><i class="fab fa-facebook-f"></i><span class="sr-only">Facebook</span></a></li>
+			<li><a
+					href="https://twitter.com/share?url=https://www.futurity.org/nanoparticle-treatment-ms-als-parkinsons-disease-3209752/&amp;via=FuturityNews&amp;text=Nanoparticles could help patients with MS, ALS, and Parkinson&#8217;s"
+					title="Twitter"><i class="fa-brands fa-x-twitter"></i><span class="sr-only">Twitter</span></a></li>
+			<li><a
+					href="http://www.reddit.com/submit?url=https://www.futurity.org/nanoparticle-treatment-ms-als-parkinsons-disease-3209752/&amp;via=FuturityNews&amp;title=Nanoparticles could help patients with MS, ALS, and Parkinson&#8217;s"
+					title="Reddit"><i class="fa-brands fa-reddit-alien"></i><span class="sr-only">Reddit</span></a></li>
+			<li><a href="mailto:?subject=Nanoparticles could help patients with MS, ALS, and Parkinson&#8217;s&amp;body=https://www.futurity.org/nanoparticle-treatment-ms-als-parkinsons-disease-3209752/" title="Email"><i
+						class="fa-regular fa-envelope"></i><span class="sr-only">Email</span></a></li>
+		</ul>
+		<div class="social-copyright">
+			<div class="media-body">
+				<p>You are free to share this article under the Attribution 4.0 International license.</p>
+			</div>
+		</div>
+	</div>
+	<!--    <div class="topic share-section">
+				<div class="title">Topic</div>
+				<a href="-->
+	<!--" title="-->
+	<!--">-->
+	<!--</a>
+				</div>-->
+	<div class="tags share-section">
+		<div class="title">Tags</div>
+		<ul><li><a href="https://www.futurity.org/topic/als/" rel="tag">ALS</a></li><li><a href="https://www.futurity.org/topic/multiple-sclerosis/" rel="tag">multiple sclerosis</a></li><li><a href="https://www.futurity.org/topic/nanotechnology/" rel="tag">nanotechnology</a></li><li><a href="https://www.futurity.org/topic/parkinsons-disease/" rel="tag">Parkinson's disease</a></li></ul>	</div>
+	<div class="university share-section">
+		<div class="title">University</div>
+		<a href="https://www.futurity.org/university/michigan-state-university/" rel="tag">Michigan State University</a>	</div>
+</div>                        </div>
+
+                        <p>New research shows how a new treatment helps patients with MS, ALS, or Parkinson&#8217;s disease.</p>
+<p>Is it possible for nanoparticles to go through the digestive system and <a href="https://www.futurity.org/color-coded-test-nanoparticles-drug-delivery-2679342/">deliver medicine</a> directly to the brain tissue?</p>
+<p>Researchers from Michigan State University say yes, and their latest findings are expected to benefit patients with neurodegenerative disorders like multiple sclerosis, or MS; amyotrophic lateral sclerosis, or ALS; and Parkinson&#8217;s disease, or PD.</p>
+<p>&#8220;Our work is focused on identifying the biological identity of nanoparticles, including the type of proteins that come to their surfaces,&#8221; says Morteza Mahmoudi, an associate professor in the radiology department and the precision health program in the MSU College of Human Medicine. &#8220;This is important because the type of proteins that come to the surface provide a unique pattern that can give the green light to pass the blood brain barrier and work directly in the brain tissues.&#8221;</p>
+<p>Mahmoudi and his research team recently published two papers on the biological identity of <a href="https://www.futurity.org/silver-nanoparticles-antibiotic-resistant-bacteria-2867352/">nanoparticles</a>. These papers (<a href="https://doi.org/10.1038/s41467-022-34438-8">one</a>, <a href="https://doi.org/10.1038/s41467-023-44678-x">two</a>), both published in <em>Nature Communications</em>, establish the need for standardized procedures in protein corona analysis, which is vital for advancing clinical applications of nanoscale biotechnologies.</p>
+<p>&#8220;We prepared identical nanoparticles with the protein corona and sent them to 17 different evaluation centers,&#8221; Mahmoudi says. &#8220;We found significant data variability with only 1.8% of proteins consistently identified by all, so we developed a method of analysis to help labs more accurately reproduce data from the biological identity of nanoparticles. This will help the scientific community be more harmonized.&#8221;</p>
+<p>Related work appeared in <em><a href="https://doi.org/10.1021/acsptsci.4c00028">ACS Pharmacology &amp; Translational Science</a></em>. This analysis, done for Clene Nanomedicine, Inc., or Clene, a clinical-stage biopharmaceutical company, explains how the protein corona of their gold nanocrystals in CNM-Au8® help treat neurodegenerative diseases.</p>
+<p>&#8220;Because we have more than 15 years of evolving experience with robust analysis of protein corona, we were able to work with Clene to shed light on the biological identity of their <a href="https://www.futurity.org/lipid-based-nanoparticles-gene-therapy-rare-lung-disease-2704052/">nanoparticles</a>,&#8221; Mahmoudi says.</p>
+<p>CNM-Au8 is comprised of a suspension of clean-surfaced, faceted gold nanocrystals that patients can take orally. The nanocrystals pass through the gastrointestinal tract and enter the body&#8217;s circulatory system where they interact with, and become coated by, blood proteins and other biomolecules. This forms the protein/biomolecular corona.</p>
+<p>&#8220;This composition enhances the nanocrystals&#8217; ability to traverse the <a href="https://www.futurity.org/brain-cancer-nanomedicine-blood-brain-barrier-2470122-2/">blood-brain barrier</a>,&#8221; Mahmoudi explains. &#8220;Our research shows that these gold nanocrystals, manufactured using a novel method to form specific structures and without surfactants, can form a distinct protein corona that facilitates access to brain tissue.&#8221;</p>
+<p><em>Source: <a href="https://msutoday.msu.edu/news/2024/new-treatment-MS-ALS-Parkinsons-disease">Michigan State University</a></em></p>
+
+                    </div>
+                
+
+					<footer class="article-meta">
+												<p>
+                                                            <a href="https://doi.org/10.1038/s41467-022-34438-8" target="_blank" class="source-link">Original Study</a>
+                                                        DOI: 10.1038/s41467-022-34438-8                                                    </p>
+											</footer>
+
+                    
+<!--Related Articles-->
+<div class="related-articles">
+    <div class="row">
+        <header class="heading-article col-md-12">
+            <div class="heading-tertiary"><span>Related</span></div>
+        </header>
+    </div>
+
+            <div class="shim row">
+                            
+
+                            <span class="article-sm col-sm-12">
+                                <a href="https://www.futurity.org/parkinsons-disease-origins-3205322/" class="article-link" title="New theory may clarify &#8216;mysteries&#8217; of Parkinson&#8217;s disease">
+                                    <figure>
+                                        <div class="img">
+                                            <!--[if IE 9]><video style="display: none;"><![endif]-->
+                                            <source srcset="https://www.futurity.org/wp/wp-content/uploads/2024/04/Parkinsons-disease-origins-1600.jpg" media="(min-width: 768px)">
+                                            <source srcset="https://www.futurity.org/wp/wp-content/uploads/2024/04/Parkinsons-disease-origins-1600.jpg">
+                                            <!--[if IE 9]></video><![endif]-->
+                                            <img srcset="https://www.futurity.org/wp/wp-content/uploads/2024/04/Parkinsons-disease-origins-1600.jpg" alt="">
+                                        </div>
+                                    </figure>
+                                    <div class="caption-sm">
+                                        <h2 class="heading-tertiary">New theory may clarify &#8216;mysteries&#8217; of Parkinson&#8217;s disease</h2>
+                                    </div>
+                                </a>
+                            </span>
+
+
+                            
+
+                            <span class="article-sm col-sm-12">
+                                <a href="https://www.futurity.org/chemicals-als-garage-3205732/" class="article-link" title="Chemicals in your garage may boost ALS risk">
+                                    <figure>
+                                        <div class="img">
+                                            <!--[if IE 9]><video style="display: none;"><![endif]-->
+                                            <source srcset="https://www.futurity.org/wp/wp-content/uploads/2024/04/chemicals-garage-storage-als-1600.jpg" media="(min-width: 768px)">
+                                            <source srcset="https://www.futurity.org/wp/wp-content/uploads/2024/04/chemicals-garage-storage-als-1600.jpg">
+                                            <!--[if IE 9]></video><![endif]-->
+                                            <img srcset="https://www.futurity.org/wp/wp-content/uploads/2024/04/chemicals-garage-storage-als-1600.jpg" alt="">
+                                        </div>
+                                    </figure>
+                                    <div class="caption-sm">
+                                        <h2 class="heading-tertiary">Chemicals in your garage may boost ALS risk</h2>
+                                    </div>
+                                </a>
+                            </span>
+
+
+                            
+
+                            <span class="article-sm col-sm-12">
+                                <a href="https://www.futurity.org/multiple-sclerosis-smartwatch-data-3207872/" class="article-link" title="Fitness trackers and phones can help monitor multiple sclerosis">
+                                    <figure>
+                                        <div class="img">
+                                            <!--[if IE 9]><video style="display: none;"><![endif]-->
+                                            <source srcset="https://www.futurity.org/wp/wp-content/uploads/2024/04/multiple-sclerosis-wearable-devices-data-1600.jpg" media="(min-width: 768px)">
+                                            <source srcset="https://www.futurity.org/wp/wp-content/uploads/2024/04/multiple-sclerosis-wearable-devices-data-1600.jpg">
+                                            <!--[if IE 9]></video><![endif]-->
+                                            <img srcset="https://www.futurity.org/wp/wp-content/uploads/2024/04/multiple-sclerosis-wearable-devices-data-1600.jpg" alt="">
+                                        </div>
+                                    </figure>
+                                    <div class="caption-sm">
+                                        <h2 class="heading-tertiary">Fitness trackers and phones can help monitor multiple sclerosis</h2>
+                                    </div>
+                                </a>
+                            </span>
+
+
+                    </div>
+                
+</div>
+
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+</div>
+<div class="full-bleed signup-section article-signup">
+    <div class="signup-inner">
+        <h2>Stay Connected. Subscribe to our Newsletter.</h2>
+        <p>Add your information below to receive daily updates.</p>
+        <button class="signup_button" onclick="myFunction()">Sign Up</button>
+    </div>
+</div>
+
+	</div></div></div><div  class="alm-btn-wrap" style="visibility: hidden" data-rel="ajax-load-more"><button class="alm-load-more-btn " type="button">Load More</button></div></div>    </main>
+
+<div  class="signup-modal"><div  class="inner"><button class="close" onclick="closeFunction()"><i class="fa fa-times" aria-hidden="true"></i></button> 
+                <div class='gf_browser_unknown gform_wrapper gform_legacy_markup_wrapper gform-theme--no-framework' data-form-theme='legacy' data-form-index='0' id='gform_wrapper_3' ><div id='gf_3' class='gform_anchor' tabindex='-1'></div><form method='post' enctype='multipart/form-data' target='gform_ajax_frame_3' id='gform_3'  action='/nanoparticle-treatment-ms-als-parkinsons-disease-3209752/#gf_3' data-formid='3' novalidate>
+                        <div class='gform-body gform_body'><ul id='gform_fields_3' class='gform_fields top_label form_sublabel_below description_below validation_below' data-column-layout='fill'><li id="field_3_8" class="gfield gfield--type-honeypot gform_validation_container field_sublabel_below gfield--has-description field_description_below field_validation_below gfield_visibility_visible"><label id='gfield_label_3_8' class='gfield_label gform-field-label' for='input_3_8'><span class='gform-field-label__text'>Instagram</span></label><div class='ginput_container'><input name='input_8' id='input_3_8' type='text' value='' autocomplete='new-password'/></div><div class='gfield_description' id='gfield_description_3_8'>This field is for validation purposes and should be left unchanged.</div></li><li id="field_3_6" class="gfield gfield--type-text gfield--width-full field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"><label id='gfield_label_3_6' class='gfield_label gform-field-label' for='input_3_6'><span class='gform-field-label__text'>First Name</span></label><div class='ginput_container ginput_container_text'><input name='input_6' id='input_3_6' type='text' value='' class='large'      aria-invalid="false"   /></div></li><li id="field_3_7" class="gfield gfield--type-text gfield--width-full field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"><label id='gfield_label_3_7' class='gfield_label gform-field-label' for='input_3_7'><span class='gform-field-label__text'>Last Name</span></label><div class='ginput_container ginput_container_text'><input name='input_7' id='input_3_7' type='text' value='' class='large'      aria-invalid="false"   /></div></li><li id="field_3_2" class="gfield gfield--type-email gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="902345ff" data-field-span="12"><label id='gfield_label_3_2' class='gfield_label gform-field-label' for='input_3_2'><span class='gform-field-label__text'>Email</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_email'>
+                            <input name='input_2' id='input_3_2' type='email' value='' class='large'    aria-required="true" aria-invalid="false"  />
+                        </div></li></ul></div><div class='gform-footer gform_footer top_label'> <button type='submit' id='gform_submit_button_3' class='gform_button button' onclick='gform.submission.handleButtonClick(this);' data-submission-type='submit' >Submit</button> <input type='hidden' name='gform_ajax' value='form_id=3&amp;title=&amp;description=&amp;tabindex=0&amp;theme=legacy&amp;styles=[]&amp;hash=b6aa3377b50b1013e6a60e4107f33c13' />
+            <input type='hidden' class='gform_hidden' name='gform_submission_method' data-js='gform_submission_method_3' value='iframe' />
+            <input type='hidden' class='gform_hidden' name='gform_theme' data-js='gform_theme_3' id='gform_theme_3' value='legacy' />
+            <input type='hidden' class='gform_hidden' name='gform_style_settings' data-js='gform_style_settings_3' id='gform_style_settings_3' value='[]' />
+            <input type='hidden' class='gform_hidden' name='is_submit_3' value='1' />
+            <input type='hidden' class='gform_hidden' name='gform_submit' value='3' />
+            
+            <input type='hidden' class='gform_hidden' name='gform_currency' data-currency='USD' value='zLZjk5+oZEaGDoFu9YJanyJtJ8qEdK+02AZNaZxBm7SUF3zXarHmakt6u7UkvfwhD3udpYBR+wxUqvTaNXnMjL9OQNUoDhTe35q8OT/vQT2luuo=' />
+            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />
+            <input type='hidden' class='gform_hidden' name='state_3' value='WyJ7XCJnZm9ybV9zdWJtaXNzaW9uX21ldGhvZFwiOltcIjlhZDhiMTU5MDZjYTU0NDE5MjFlMDg4YjUxNmE2NjM0ODYxMGY1OWI2ODNjODQwZGE1NzBlNzdmNmY5MzBjODJcIixcIjdhNWNkMGEzOTkxMzUxZDk4NjdjYzFmYWY4MjJhMTNjNWU2Njg4YjU1ZDAwYzYwZDZhNmFlYzIwNjFlMzkyMzZcIixcIjY2ZTk5M2IxYmQ1YzgwOTQ0Y2I2ZTZjMjc2YjAzZGMyOWU4NTkwOThjMTY1OTE2ZTM1ZWRhMTQwZDc5Y2EzMDBcIl0sXCJnZm9ybV90aGVtZVwiOlwiNWQ0ZmQ5MjI4ODUzZDU4NThiOGM3MzliODExZjY1MDFjYTg0ODBlZjRhY2ZiNzRiODJlZGNmODRjODM5NWEzM1wiLFwiZ2Zvcm1fc3R5bGVfc2V0dGluZ3NcIjpcIjViNDk1YTY1MDc2NjczMTlhMjU2ZmEwNThkOWY3OWQ4N2Q1ZWI1OTI2NTQ3NmEzMzNhNjI2MDJhYjJjMTU4YThcIixcImZvcm1faWRcIjpcImIwMjQyNDJkZDIyZTY3OWQyNGRhNWQzYTFkMzM1OTFjMGM3N2FiNmEwZDUyZmFiMWNiZmJlZWZiNTkxNDU5MDdcIixcInVybFwiOlwiYjcyMzNhMTNkMDYzYmI3YWMyOGRhOTc3YmY3MjI5M2VlYTU2MzYzNzc0MWZhN2QyZWVkZjg0ODEwMTZjOTcyZlwiLFwic3RhdGVfdGltZXN0YW1wXCI6XCIwODliYjNlMzM5ODEwMGQ1M2QwNTNhMzNhOGQ1MWVlODg2M2ZmYjQzZTFiNDIzNTUzMDM3NmRjMjUwMTM1OTE4XCJ9IiwiNzMwZDdmOTcyMjRhZmIxNjFjNDhmZTdmY2I3Y2Y4MDg1YTA5ODc3N2E3YzlmNmIxZGRjZmE3NGYyZmQ1NzMyZSIsMTc5NzI4MDc2M10=' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_target_page_number_3' id='gform_target_page_number_3' value='0' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_source_page_number_3' id='gform_source_page_number_3' value='1' />
+            <input type='hidden' name='gform_field_values' value='' />
+            
+        </div>
+                        </form>
+                        </div>
+		                <iframe style='display:none;width:0px;height:0px;' src='about:blank' name='gform_ajax_frame_3' id='gform_ajax_frame_3' title='This iframe contains the logic required to handle Ajax powered Gravity Forms.'></iframe>
+		                <script>
+gform.initializeOnLoaded( function() {jQuery('#gform_ajax_frame_3').on('load',function(){var contents = jQuery(this).contents().find('*').html();var is_postback = contents.indexOf('GF_AJAX_POSTBACK') >= 0;if(!is_postback){return;}var form_content = jQuery(this).contents().find('#gform_wrapper_3');var is_confirmation = jQuery(this).contents().find('#gform_confirmation_wrapper_3').length > 0;var is_redirect = contents.indexOf('gformRedirect(){') >= 0;var is_form = form_content.length > 0 && ! is_redirect && ! is_confirmation;var mt = parseInt(jQuery('html').css('margin-top'), 10) + parseInt(jQuery('body').css('margin-top'), 10) + 100;if(is_redirect){jQuery('#gform_3').append(contents);if(window['gformRedirect']) {gformRedirect();}return;}if(is_form){jQuery('#gform_wrapper_3').html(form_content.html());if(form_content.hasClass('gform_validation_error')){jQuery('#gform_wrapper_3').addClass('gform_validation_error');} else {jQuery('#gform_wrapper_3').removeClass('gform_validation_error');}setTimeout( function() { /* delay the scroll by 50 milliseconds to fix a bug in chrome */ jQuery(document).scrollTop(jQuery('#gform_wrapper_3').offset().top - mt); }, 50 );var current_page = jQuery('#gform_source_page_number_3').val();jQuery(document).trigger('gform_page_loaded', [3, current_page]);window['gf_submitting_3'] = false;}else{var confirmation_content = jQuery(this).contents().find('.GF_AJAX_POSTBACK').html();if(!confirmation_content){confirmation_content = contents;}jQuery('#gform_wrapper_3').replaceWith(confirmation_content);jQuery(document).scrollTop(jQuery('#gf_3').offset().top - mt);jQuery(document).trigger('gform_confirmation_loaded', [3]);if(window.gform && gform.pagination && gform.pagination.removePageQueryArg){gform.pagination.removePageQueryArg(3);}window['gf_submitting_3'] = false;wp.a11y.speak(jQuery('#gform_confirmation_message_3').text());}jQuery(document).trigger("gform_pre_post_render", [{ formId: "3", currentPage: "current_page", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_3" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_3";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_3" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 3, current_page );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );} );
+</script>
+</div></div>
+
+    <!--Footer-->
+    <footer  class="site-footer navbar navbar-default" role="contentinfo">
+        <div class="container-fluid">
+            <a href="https://www.futurity.org/" class="logo" rel="home" title="Research news from top universities">
+                <span class="sr-only">Research news from top universities</span>
+            </a>
+
+            <div  class="copyright row">
+                <div class="hidden-xs hidden-ms col-sm-6">
+                    ©2026. Futurity. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+<!-- Keywee -->
+<script src="//dc8xl0ndzn2cb.cloudfront.net/js/futurityorg/v0/keywee.min.js" type="text/javascript" async></script>
+
+<script>
+    function myFunction() {
+        var element = document.getElementById("body");
+        element.classList.add("signup_open");
+    }
+    function closeFunction() {
+        var element = document.getElementById("body");
+        element.classList.remove("signup_open");
+    }
+    function toggleFunction() {
+        var element = document.getElementById("body");
+        element.classList.toggle("mobileOpen");
+        element.classList.remove("searchOpen");
+        $('.side-bar-menu').animate({width: 'toggle'}, 400);
+    }
+    function searchFunction() {
+        var element = document.getElementById("body");
+        element.classList.toggle("searchOpen");
+    }
+</script>
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp/wp-*.php","/wp/wp-admin/*","/wp/wp-content/uploads/*","/wp/wp-content/*","/wp/wp-content/plugins/*","/wp/wp-content/themes/futurity/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<!-- Google Tag Manager (noscript) -->
+	
+	<!-- End Google Tag Manager (noscript) --><script type="text/javascript" id="ajax_load_more_vars">var ajax_load_more_vars = {"id":"ajax-load-more","script":"ajax_load_more_vars","defaults":{"previous_post":"true","previous_post_id":"3209752","previous_post_taxonomy":"post_tag","progress_bar":"false","posts_per_page":"1","repeater":"template_6","post_type":"post","tag":"nanotechnology"}}</script><script id="futurity-scripts-js-extra">
+var ajaxInfo = {"ajaxUrl":"https://www.futurity.org/wp/wp-admin/admin-ajax.php","query_vars":"{\"page\":0,\"name\":\"nanoparticle-treatment-ms-als-parkinsons-disease-3209752\",\"error\":\"\",\"m\":\"\",\"p\":0,\"post_parent\":\"\",\"subpost\":\"\",\"subpost_id\":\"\",\"attachment\":\"\",\"attachment_id\":0,\"pagename\":\"\",\"page_id\":0,\"second\":\"\",\"minute\":\"\",\"hour\":\"\",\"day\":0,\"monthnum\":0,\"year\":0,\"w\":0,\"category_name\":\"\",\"tag\":\"\",\"cat\":\"\",\"tag_id\":\"\",\"author\":\"\",\"author_name\":\"\",\"feed\":\"\",\"tb\":\"\",\"paged\":0,\"meta_key\":\"\",\"meta_value\":\"\",\"preview\":\"\",\"s\":\"\",\"sentence\":\"\",\"title\":\"\",\"fields\":\"all\",\"menu_order\":\"\",\"embed\":\"\",\"category__in\":[],\"category__not_in\":[],\"category__and\":[],\"post__in\":[],\"post__not_in\":[],\"post_name__in\":[],\"tag__in\":[],\"tag__not_in\":[],\"tag__and\":[],\"tag_slug__in\":[],\"tag_slug__and\":[],\"post_parent__in\":[],\"post_parent__not_in\":[],\"author__in\":[],\"author__not_in\":[],\"search_columns\":[],\"ignore_sticky_posts\":false,\"suppress_filters\":false,\"cache_results\":true,\"update_post_term_cache\":true,\"update_menu_item_cache\":false,\"lazy_load_term_meta\":true,\"update_post_meta_cache\":true,\"post_type\":\"\",\"posts_per_page\":6,\"nopaging\":false,\"comments_per_page\":\"50\",\"no_found_rows\":false,\"order\":\"DESC\"}"};
+//# sourceURL=futurity-scripts-js-extra
+</script>
+<script id="futurity-scripts-js" src="https://www.futurity.org/assets/js/app.js"></script>
+<script id="ajax-load-more-js-extra">
+var alm_localize = {"pluginurl":"https://www.futurity.org/wp/wp-content/plugins/ajax-load-more","version":"8.0.3","adminurl":"https://www.futurity.org/wp/wp-admin/","ajaxurl":"https://www.futurity.org/wp/wp-admin/admin-ajax.php","alm_nonce":"ad696f2fe5","rest_api_url":"","rest_api":"https://www.futurity.org/wp-json/","rest_nonce":"d089554f2b","trailing_slash":"true","is_front_page":"false","retain_querystring":"1","speed":"250","results_text":"Viewing {post_count} of {total_posts} results.","no_results_text":"No results found.","alm_debug":"","a11y_focus":"1","site_title":"Futurity","site_tagline":"Research news from top universities.","button_label":"Load More","single_posts_endpoint":"https://www.futurity.org/wp/wp-admin/admin-ajax.php"};
+//# sourceURL=ajax-load-more-js-extra
+</script>
+<script id="ajax-load-more-js" src="https://www.futurity.org/wp/wp-content/plugins/ajax-load-more/build/frontend/ajax-load-more.min.js?ver=8.0.3"></script>
+<script id="alm-single-posts-js" src="https://www.futurity.org/wp/wp-content/plugins/ajax-load-more-previous-post/dist/js/alm-single-posts.min.js?ver=1.6.0"></script>
+<script id="wp-dom-ready-js" src="https://www.futurity.org/wp/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23"></script>
+<script id="wp-hooks-js" src="https://www.futurity.org/wp/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://www.futurity.org/wp/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="wp-a11y-js" src="https://www.futurity.org/wp/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d"></script>
+<script id="gform_json-js" defer='defer' src="https://www.futurity.org/wp/wp-content/plugins/gravityforms/js/jquery.json.min.js?ver=3.2.3.1"></script>
+<script id="gform_gravityforms-js-extra">
+var gform_i18n = {"datepicker":{"wdOffset":1,"helpTextShort":"Press F1 for help","helpText":"Press the arrow keys to navigate by day, PageUp and PageDown to navigate by month, Alt+PageUp and Alt+PageDown to navigate by year, or Escape to cancel.","openOnFocusHelpText":"Press Down arrow to browse the calendar, or Escape to close.","tooltipTxt":"Press Escape to cancel","disabledTxt":"Disabled","markedTxt":"Selected","prevTxt":"Previous","nextTxt":"Next","monthTxt":"Month","yearTxt":"Year","months":["January","February","March","April","May","June","July","August","September","October","November","December"],"days":[{"s":"S","l":"Sunday"},{"s":"M","l":"Monday"},{"s":"T","l":"Tuesday"},{"s":"W","l":"Wednesday"},{"s":"T","l":"Thursday"},{"s":"F","l":"Friday"},{"s":"S","l":"Saturday"}]}};
+var gf_legacy_multi = [];
+var gform_gravityforms = {"strings":{"invalid_file_extension":"This type of file is not allowed. Must be one of the following:","file_uploaded":"File uploaded","delete_file":"Delete this file","in_progress":"in progress","file_exceeds_limit":"File exceeds size limit","illegal_extension":"This type of file is not allowed.","max_reached":"Maximum number of files reached","unknown_error":"There was a problem while saving the file on the server","currently_uploading":"Please wait for the uploading to complete","cancel":"Cancel","cancel_upload":"Cancel this upload","cancelled":"Cancelled","error":"Error","message":"Message"},"vars":{"images_url":"https://www.futurity.org/wp/wp-content/plugins/gravityforms/images"}};
+var gf_global = {"gf_currency_config":{"name":"U.S. Dollar","symbol_left":"$","symbol_right":"","symbol_padding":"","thousand_separator":",","decimal_separator":".","decimals":2,"code":"USD"},"base_url":"https://www.futurity.org/wp/wp-content/plugins/gravityforms","number_formats":[],"version_hash":"e808ef970b181e7af5a269e99bc6264e","countries":{"AF":"Afghanistan","AX":"\u00c5land Islands","AL":"Albania","DZ":"Algeria","AS":"American Samoa","AD":"Andorra","AO":"Angola","AI":"Anguilla","AQ":"Antarctica","AG":"Antigua and Barbuda","AR":"Argentina","AM":"Armenia","AW":"Aruba","AU":"Australia","AT":"Austria","AZ":"Azerbaijan","BS":"Bahamas","BH":"Bahrain","BD":"Bangladesh","BB":"Barbados","BY":"Belarus","BE":"Belgium","BZ":"Belize","BJ":"Benin","BM":"Bermuda","BT":"Bhutan","BO":"Bolivia","BQ":"Bonaire, Sint Eustatius and Saba","BA":"Bosnia and Herzegovina","BW":"Botswana","BV":"Bouvet Island","BR":"Brazil","IO":"British Indian Ocean Territory","BN":"Brunei Darussalam","BG":"Bulgaria","BF":"Burkina Faso","BI":"Burundi","CV":"Cabo Verde","KH":"Cambodia","CM":"Cameroon","CA":"Canada","KY":"Cayman Islands","CF":"Central African Republic","TD":"Chad","CL":"Chile","CN":"China","CX":"Christmas Island","CC":"Cocos Islands","CO":"Colombia","KM":"Comoros","CD":"Congo, Democratic Republic of the","CG":"Congo","CK":"Cook Islands","CR":"Costa Rica","CI":"C\u00f4te d'Ivoire","HR":"Croatia","CU":"Cuba","CW":"Cura\u00e7ao","CY":"Cyprus","CZ":"Czechia","DK":"Denmark","DJ":"Djibouti","DM":"Dominica","DO":"Dominican Republic","EC":"Ecuador","EG":"Egypt","SV":"El Salvador","GQ":"Equatorial Guinea","ER":"Eritrea","EE":"Estonia","SZ":"Eswatini","ET":"Ethiopia","FK":"Falkland Islands","FO":"Faroe Islands","FJ":"Fiji","FI":"Finland","FR":"France","GF":"French Guiana","PF":"French Polynesia","TF":"French Southern Territories","GA":"Gabon","GM":"Gambia","GE":"Georgia","DE":"Germany","GH":"Ghana","GI":"Gibraltar","GR":"Greece","GL":"Greenland","GD":"Grenada","GP":"Guadeloupe","GU":"Guam","GT":"Guatemala","GG":"Guernsey","GN":"Guinea","GW":"Guinea-Bissau","GY":"Guyana","HT":"Haiti","HM":"Heard Island and McDonald Islands","VA":"Holy See","HN":"Honduras","HK":"Hong Kong","HU":"Hungary","IS":"Iceland","IN":"India","ID":"Indonesia","IR":"Iran","IQ":"Iraq","IE":"Ireland","IM":"Isle of Man","IL":"Israel","IT":"Italy","JM":"Jamaica","JP":"Japan","JE":"Jersey","JO":"Jordan","KZ":"Kazakhstan","KE":"Kenya","KI":"Kiribati","KP":"Korea, Democratic People's Republic of","KR":"Korea, Republic of","KW":"Kuwait","KG":"Kyrgyzstan","LA":"Lao People's Democratic Republic","LV":"Latvia","LB":"Lebanon","LS":"Lesotho","LR":"Liberia","LY":"Libya","LI":"Liechtenstein","LT":"Lithuania","LU":"Luxembourg","MO":"Macao","MG":"Madagascar","MW":"Malawi","MY":"Malaysia","MV":"Maldives","ML":"Mali","MT":"Malta","MH":"Marshall Islands","MQ":"Martinique","MR":"Mauritania","MU":"Mauritius","YT":"Mayotte","MX":"Mexico","FM":"Micronesia","MD":"Moldova","MC":"Monaco","MN":"Mongolia","ME":"Montenegro","MS":"Montserrat","MA":"Morocco","MZ":"Mozambique","MM":"Myanmar","NA":"Namibia","NR":"Nauru","NP":"Nepal","NL":"Netherlands","NC":"New Caledonia","NZ":"New Zealand","NI":"Nicaragua","NE":"Niger","NG":"Nigeria","NU":"Niue","NF":"Norfolk Island","MK":"North Macedonia","MP":"Northern Mariana Islands","NO":"Norway","OM":"Oman","PK":"Pakistan","PW":"Palau","PS":"Palestine, State of","PA":"Panama","PG":"Papua New Guinea","PY":"Paraguay","PE":"Peru","PH":"Philippines","PN":"Pitcairn","PL":"Poland","PT":"Portugal","PR":"Puerto Rico","QA":"Qatar","RE":"R\u00e9union","RO":"Romania","RU":"Russian Federation","RW":"Rwanda","BL":"Saint Barth\u00e9lemy","SH":"Saint Helena, Ascension and Tristan da Cunha","KN":"Saint Kitts and Nevis","LC":"Saint Lucia","MF":"Saint Martin","PM":"Saint Pierre and Miquelon","VC":"Saint Vincent and the Grenadines","WS":"Samoa","SM":"San Marino","ST":"Sao Tome and Principe","SA":"Saudi Arabia","SN":"Senegal","RS":"Serbia","SC":"Seychelles","SL":"Sierra Leone","SG":"Singapore","SX":"Sint Maarten","SK":"Slovakia","SI":"Slovenia","SB":"Solomon Islands","SO":"Somalia","ZA":"South Africa","GS":"South Georgia and the South Sandwich Islands","SS":"South Sudan","ES":"Spain","LK":"Sri Lanka","SD":"Sudan","SR":"Suriname","SJ":"Svalbard and Jan Mayen","SE":"Sweden","CH":"Switzerland","SY":"Syria Arab Republic","TW":"Taiwan","TJ":"Tajikistan","TZ":"Tanzania, the United Republic of","TH":"Thailand","TL":"Timor-Leste","TG":"Togo","TK":"Tokelau","TO":"Tonga","TT":"Trinidad and Tobago","TN":"Tunisia","TR":"T\u00fcrkiye","TM":"Turkmenistan","TC":"Turks and Caicos Islands","TV":"Tuvalu","UG":"Uganda","UA":"Ukraine","AE":"United Arab Emirates","GB":"United Kingdom","US":"United States","UY":"Uruguay","UM":"US Minor Outlying Islands","UZ":"Uzbekistan","VU":"Vanuatu","VE":"Venezuela","VN":"Viet Nam","VG":"Virgin Islands, British","VI":"Virgin Islands, U.S.","WF":"Wallis and Futuna","EH":"Western Sahara","YE":"Yemen","ZM":"Zambia","ZW":"Zimbabwe"},"strings":{"newRowAdded":"New row added.","rowRemoved":"Row removed","formSaved":"The form has been saved.  The content contains the link to return and complete the form."}};
+//# sourceURL=gform_gravityforms-js-extra
+</script>
+<script id="gform_gravityforms-js" defer='defer' src="https://www.futurity.org/wp/wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=3.2.3.1"></script>
+<script id="gform_gravityforms_utils-js" defer='defer' src="https://www.futurity.org/wp/wp-content/plugins/gravityforms/assets/js/dist/utils.min.js?ver=d7e103405223e60d2719f4c330fd11cf"></script>
+<script id="gform_gravityforms_theme_vendors-js" defer='defer' src="https://www.futurity.org/wp/wp-content/plugins/gravityforms/assets/js/dist/vendor-theme.min.js?ver=ddae8d403393f0e5eaeedeb511ce46e0"></script>
+<script id="gform_gravityforms_theme-js-extra">
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"e808ef970b181e7af5a269e99bc6264e"},"ajax":{"ajaxurl":"https://www.futurity.org/wp/wp-admin/admin-ajax.php","ajax_submission_nonce":"1c142a09e0","i18n":{"step_announcement":"Step %1$s of %2$s, %3$s","unknown_error":"There was an unknown error processing your request. Please try again.","error_403":"The request was blocked (403 error) for unknown security reasons. Remove any code-like text (scripts or DB queries) and try again."}}}},"fields":{"repeater":{"strings":{"item_added":"added.","item_removed":"removed.","renumbered":"and above renumbered.","max_items":"You have reached the maximum number of repeated items.","confirm_delete":"Are you sure you want to remove {label} {number}?"}}},"hmr_dev":"","public_path":"https://www.futurity.org/wp/wp-content/plugins/gravityforms/assets/js/dist/","config_nonce":"52bf1620a9"};
+//# sourceURL=gform_gravityforms_theme-js-extra
+</script>
+<script id="gform_gravityforms_theme-js" defer='defer' src="https://www.futurity.org/wp/wp-content/plugins/gravityforms/assets/js/dist/scripts-theme.min.js?ver=a8d4a7930ad691a22b10c3831d089a1e"></script>
+<script>
+gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 3) {} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } );
+</script>
+<script>
+gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "3", currentPage: "1", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_3" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_3";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_3" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 3, 1 );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );
+</script>
+
+</body>
+</html>
+
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me -->

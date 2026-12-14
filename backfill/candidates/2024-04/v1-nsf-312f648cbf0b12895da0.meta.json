@@ -1,0 +1,4 @@
+{
+  "status": 200,
+  "url": "https://api.nsf.gov/services/v1/awards.json?awardeeName=Michigan+State+University&dateStart=04%2F01%2F2024&dateEnd=04%2F30%2F2024&offset=1&rpp=25"
+}

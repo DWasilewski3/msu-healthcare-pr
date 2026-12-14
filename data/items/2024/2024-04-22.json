@@ -1,0 +1,101 @@
+{
+  "date": "2024-04-22",
+  "items": [
+    {
+      "id": "20240422-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Children of Flint water crisis make change as environmental activists",
+      "summary": "10news.com published a story involving the College of Human Medicine. People named here are those the page ties to that college.",
+      "sources": [
+        {
+          "name": "10news.com",
+          "url": "https://www.10news.com/children-of-flint-water-crisis-make-change-as-environmental-activists",
+          "tier": 3
+        },
+        {
+          "name": "abcactionnews.com",
+          "url": "https://www.abcactionnews.com/children-of-flint-water-crisis-make-change-as-environmental-activists",
+          "tier": 3
+        },
+        {
+          "name": "scrippsnews.com",
+          "url": "https://scrippsnews.com/stories/children-of-flint-water-crisis-make-change-as-environmental-activists/",
+          "tier": 3
+        }
+      ],
+      "score": 33,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 15; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20240422-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Children of Flint water crisis make change as young environmental and health activists",
+      "summary": "clickondetroit.com published a story involving the College of Human Medicine. People named here are those the page ties to that college.",
+      "sources": [
+        {
+          "name": "clickondetroit.com",
+          "url": "https://www.clickondetroit.com/news/national/2024/04/22/children-of-flint-water-crisis-make-change-as-young-environmental-and-health-activists/",
+          "tier": 3
+        },
+        {
+          "name": "ksat.com",
+          "url": "https://www.ksat.com/news/national/2024/04/22/children-of-flint-water-crisis-make-change-as-young-environmental-and-health-activists/",
+          "tier": 3
+        },
+        {
+          "name": "news4jax.com",
+          "url": "https://www.news4jax.com/news/national/2024/04/22/children-of-flint-water-crisis-make-change-as-young-environmental-and-health-activists/",
+          "tier": 3
+        },
+        {
+          "name": "upnorthlive.com",
+          "url": "https://upnorthlive.com/news/local/children-of-flint-water-crisis-make-change-as-young-environmental-and-health-activists",
+          "tier": 3
+        },
+        {
+          "name": "wcsy.com",
+          "url": "https://www.wcsy.com/2024/04/22/children-of-flint-water-crisis-make-change-as-young-environmental-and-health-activists/",
+          "tier": 3
+        }
+      ],
+      "score": 33,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 15; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20240422-003",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Pedro S. Bonilla",
+        "Cristina de Guzman Strong"
+      ],
+      "type": "publication",
+      "headline": "Nanopore Long-Read Sequencing Solves the Conundrum of FLG Genetics",
+      "summary": "Pedro S. Bonilla and colleagues in Medicine at the College of Human Medicine published a paper in Journal of Investigative Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of Investigative Dermatology",
+          "url": "https://doi.org/10.1016/j.jid.2024.02.033",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}
