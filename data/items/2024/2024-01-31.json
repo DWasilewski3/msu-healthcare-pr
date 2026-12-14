@@ -1,0 +1,32 @@
+{
+  "date": "2024-01-31",
+  "items": [
+    {
+      "id": "20240131-001",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Charles Williams",
+        "Leif R. Neitzel",
+        "Charles Hong"
+      ],
+      "type": "publication",
+      "headline": "GPR68-ATF4 signaling is a novel prosurvival pathway in glioblastoma activated by acidic extracellular microenvironment.",
+      "summary": "Charles Williams and colleagues in Medicine at the College of Human Medicine published a paper in Experimental Hematology and Oncology.",
+      "sources": [
+        {
+          "name": "Experimental Hematology and Oncology",
+          "url": "https://doi.org/10.1186/s40164-023-00468-1",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

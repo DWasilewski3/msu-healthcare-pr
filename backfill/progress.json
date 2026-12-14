@@ -1,0 +1,180 @@
+{
+  "window": {
+    "start": "2024-01-01",
+    "end": "2026-12-13"
+  },
+  "threshold_by_year": {
+    "2024": 25,
+    "2025": 25,
+    "2026": 25
+  },
+  "months": {
+    "2024-01": {
+      "status": "done",
+      "started": "2026-12-14T14:32:07-05:00",
+      "finished": "2026-12-14T14:43:45-05:00",
+      "threshold": 25,
+      "candidates": 3479,
+      "merged": 1897,
+      "kept": 38,
+      "dropped_low_score": 361,
+      "dropped_not_in_scope": 1491,
+      "dropped_unverified": 0,
+      "by_origin": {
+        "pubmed": 1384,
+        "openalex": 1586,
+        "europepmc": 352,
+        "reporter": 2,
+        "biorxiv": 11,
+        "crossref": 1,
+        "nsf": 25,
+        "usaspending": 100,
+        "gdelt": 51,
+        "courtlistener": 0,
+        "wayback": 53
+      },
+      "by_type": {
+        "publication": 33,
+        "risk": 5
+      },
+      "by_college": {
+        "Human Medicine": 33,
+        "Osteopathic Medicine": 5
+      },
+      "risk": 5,
+      "henry_ford": 24,
+      "notes": [
+        "Carried from earlier queries: 0",
+        "OpenAlex institution I87216513",
+        "PubMed msu pmids 832",
+        "PubMed chm pmids 136",
+        "PubMed com pmids 690",
+        "PubMed nursing pmids 25",
+        "PubMed hfh pmids 44",
+        "PubMed risk pmids 4",
+        "PubMed articles parsed 1384",
+        "OpenAlex works 1586 institution I87216513",
+        "Europe PMC records 352",
+        "NIH RePORTER records 2",
+        "bioRxiv/medRxiv records 11",
+        "Crossref risk records 1",
+        "NSF records 25",
+        "USAspending records 100",
+        "GDELT candidates 51",
+        "CourtListener status 401 (no token; public search blocked)",
+        "Wayback msutoday.msu.edu/news/* status 504",
+        "Wayback nursing.msu.edu/news* status 200",
+        "Wayback candidate URLs 53",
+        "News pages confirmed 18 of 45; capped 59",
+        "Bot wall on https://doi.org/10.1016/j.jvsvi.2023.100033",
+        "Bot wall on https://doi.org/10.1177/23743735241272152",
+        "Re-opened 17 items; dropped 7"
+      ]
+    },
+    "2024-02": {
+      "status": "pending"
+    },
+    "2024-03": {
+      "status": "pending"
+    },
+    "2024-04": {
+      "status": "pending"
+    },
+    "2024-05": {
+      "status": "pending"
+    },
+    "2024-06": {
+      "status": "pending"
+    },
+    "2024-07": {
+      "status": "pending"
+    },
+    "2024-08": {
+      "status": "pending"
+    },
+    "2024-09": {
+      "status": "pending"
+    },
+    "2024-10": {
+      "status": "pending"
+    },
+    "2024-11": {
+      "status": "pending"
+    },
+    "2024-12": {
+      "status": "pending"
+    },
+    "2025-01": {
+      "status": "pending"
+    },
+    "2025-02": {
+      "status": "pending"
+    },
+    "2025-03": {
+      "status": "pending"
+    },
+    "2025-04": {
+      "status": "pending"
+    },
+    "2025-05": {
+      "status": "pending"
+    },
+    "2025-06": {
+      "status": "pending"
+    },
+    "2025-07": {
+      "status": "pending"
+    },
+    "2025-08": {
+      "status": "pending"
+    },
+    "2025-09": {
+      "status": "pending"
+    },
+    "2025-10": {
+      "status": "pending"
+    },
+    "2025-11": {
+      "status": "pending"
+    },
+    "2025-12": {
+      "status": "pending"
+    },
+    "2026-01": {
+      "status": "pending"
+    },
+    "2026-02": {
+      "status": "pending"
+    },
+    "2026-03": {
+      "status": "pending"
+    },
+    "2026-04": {
+      "status": "pending"
+    },
+    "2026-05": {
+      "status": "pending"
+    },
+    "2026-06": {
+      "status": "pending"
+    },
+    "2026-07": {
+      "status": "pending"
+    },
+    "2026-08": {
+      "status": "pending"
+    },
+    "2026-09": {
+      "status": "pending"
+    },
+    "2026-10": {
+      "status": "pending"
+    },
+    "2026-11": {
+      "status": "pending"
+    },
+    "2026-12": {
+      "status": "pending"
+    }
+  }
+}

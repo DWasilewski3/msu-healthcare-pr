@@ -1,0 +1,32 @@
+{
+  "date": "2024-01-08",
+  "items": [
+    {
+      "id": "20240108-001",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "David M. Ozog",
+        "Qing‐Sheng Mi",
+        "Jesse Veenstra"
+      ],
+      "type": "publication",
+      "headline": "A comparative analysis of keratoacanthomas and cutaneous squamous cell carcinoma treated with Mohs micrographic surgery.",
+      "summary": "David M. Ozog and colleagues in Medicine at the College of Human Medicine published a paper in Journal of the American Academy of Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of the American Academy of Dermatology",
+          "url": "https://doi.org/10.1016/j.jaad.2023.12.045",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

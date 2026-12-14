@@ -1,0 +1,4 @@
+{
+  "status": 200,
+  "url": "https://api.openalex.org/works?filter=authorships.institutions.lineage:I87216513,publication_date:2024-01-15&per-page=5&mailto=h0ravpjf@mail.grokbot.com&select=id,publication_date,display_name,authorships"
+}

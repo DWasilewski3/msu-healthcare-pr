@@ -1,3 +1,19 @@
 {
-  "tiers": []
+  "tiers": [
+    {
+      "tier": 1,
+      "name": "Primary",
+      "description": "Highest audience and reputation. Flagship and family journals: NEJM, JAMA and JAMA specialty journals, The Lancet family, Nature, Nature Medicine, Nature Genetics, Nature Biotechnology, Nature Immunology, Nature Neuroscience, Nature Reviews titles, Science, Science Translational Medicine, Science Advances, Cell, Cancer Cell, Molecular Cell, Immunity, and Cell Metabolism. National and international outlets: AP, Reuters, The New York Times, The Wall Street Journal, The Washington Post, NPR, BBC, and CNN. Major health news: STAT and KFF Health News."
+    },
+    {
+      "tier": 2,
+      "name": "Secondary",
+      "description": "Respected specialty and society journals, and major regional or trade outlets. Includes journals with solid field standing below the tier-1 families, plus Detroit Free Press, Bridge Michigan, Lansing State Journal, MLive, The Detroit News, Crain's Detroit Business, Michigan Public, WKAR, and national specialty trade press."
+    },
+    {
+      "tier": 3,
+      "name": "Tertiary",
+      "description": "Local news, university and department sites (MSU Today, college newsrooms, EurekAlert releases), blogs, official social accounts, aggregators, and record pages such as NIH RePORTER, PubMed, and OpenAlex when they are the only source."
+    }
+  ]
 }

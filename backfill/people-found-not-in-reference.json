@@ -1,0 +1,165 @@
+{
+  "people": [
+    {
+      "name": "Sudhaker D Rao",
+      "college": "Human Medicine",
+      "department": "Endocrinology",
+      "evidence_url": "https://doi.org/10.3389/fendo.2024.1426490",
+      "date": "2024-01-01"
+    },
+    {
+      "name": "Charles Schwartz",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.3389/fpsyt.2024.1375954",
+      "date": "2024-01-24"
+    },
+    {
+      "name": "Khaleel I Al-Obaidy",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1177/10668969231219653",
+      "date": "2024-01-23"
+    },
+    {
+      "name": "Nicholas Hartog",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1007/s10875-024-01655-3",
+      "date": "2024-01-22"
+    },
+    {
+      "name": "Roberto Romero",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1126/scitranslmed.adh8335",
+      "date": "2024-01-10"
+    },
+    {
+      "name": "Paige Coyne",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1177/23743735241272152",
+      "date": "2024-01-01"
+    },
+    {
+      "name": "Laura L. Susick",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1177/23743735241272152",
+      "date": "2024-01-01"
+    },
+    {
+      "name": "Lonni R Schultz",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1177/23743735241272152",
+      "date": "2024-01-01"
+    },
+    {
+      "name": "Larry Iv Charleston",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/978-3-031-62727-9_23",
+      "date": "2024-01-01"
+    },
+    {
+      "name": "Mei Lü",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1007/s12325-023-02748-y",
+      "date": "2024-01-02"
+    },
+    {
+      "name": "Robert J. Sokol",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1080/14767058.2024.2345852",
+      "date": "2024-01-02"
+    },
+    {
+      "name": "Ali Akbar Ashkarran",
+      "college": "Human Medicine",
+      "department": "Precision Health Program",
+      "evidence_url": "https://doi.org/10.1038/s41467-023-44678-x",
+      "date": "2024-01-06"
+    },
+    {
+      "name": "Qing‐Sheng Mi",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.jaad.2023.12.045",
+      "date": "2024-01-08"
+    },
+    {
+      "name": "Ashley K. Putman",
+      "college": "Human Medicine",
+      "department": "Large Animal Clinical Sciences",
+      "evidence_url": "https://doi.org/10.3390/antiox13010087",
+      "date": "2024-01-10"
+    },
+    {
+      "name": "Keran W. Chamberlin",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1001/jamaoto.2023.4375",
+      "date": "2024-01-18"
+    },
+    {
+      "name": "Teck Mun Soo",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1227/neu.0000000000002838",
+      "date": "2024-01-19"
+    },
+    {
+      "name": "Doris W. Tong",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1227/neu.0000000000002838",
+      "date": "2024-01-19"
+    },
+    {
+      "name": "Tengfei Ma",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.3390/microorganisms12010214",
+      "date": "2024-01-20"
+    },
+    {
+      "name": "Sihan Bu",
+      "college": "Human Medicine",
+      "department": "Food Science and Human Nutrition",
+      "evidence_url": "https://doi.org/10.3390/microorganisms12010214",
+      "date": "2024-01-20"
+    },
+    {
+      "name": "Adannaya C. Nzerem",
+      "college": "Human Medicine",
+      "department": "Food Science and Human Nutrition",
+      "evidence_url": "https://doi.org/10.3390/microorganisms12010214",
+      "date": "2024-01-20"
+    },
+    {
+      "name": "Kentaro Kai",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/s43032-024-01466-2",
+      "date": "2024-01-24"
+    },
+    {
+      "name": "Asgerally T. Fazleabas",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/s43032-024-01466-2",
+      "date": "2024-01-24"
+    },
+    {
+      "name": "Erin L. Vegter",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/s43032-024-01466-2",
+      "date": "2024-01-24"
+    }
+  ]
+}

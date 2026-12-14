@@ -1,0 +1,55 @@
+{
+  "date": "2024-01-09",
+  "items": [
+    {
+      "id": "20240109-001",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Herbert Aronow"
+      ],
+      "type": "publication",
+      "headline": "Intravascular Ultrasound Use in Peripheral Arterial and Deep Venous Interventions: Multidisciplinary Expert Opinion From SCAI/AVF/AVLS/SIR/SVM/SVS.",
+      "summary": "Herbert Aronow in Medicine at the College of Human Medicine published a paper in Journal of the Society for Cardiovascular Angiography & Interventions.",
+      "sources": [
+        {
+          "name": "Journal of the Society for Cardiovascular Angiography & Interventions",
+          "url": "https://doi.org/10.1016/j.jscai.2023.101205",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20240109-002",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Herbert Aronow"
+      ],
+      "type": "publication",
+      "headline": "Intravascular Ultrasound Use in Peripheral Arterial and Deep Venous Interventions: Multidisciplinary Expert Opinion From SCAI/AVF/AVLS/SIR/SVM/SVS.",
+      "summary": "Herbert Aronow in Medicine at the College of Human Medicine published a paper in Journal of Vascular and Interventional Radiology.",
+      "sources": [
+        {
+          "name": "Journal of Vascular and Interventional Radiology",
+          "url": "https://doi.org/10.1016/j.jvir.2023.11.006",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "date": "2024-01-15",
+  "items": [
+    {
+      "id": "20240115-001",
+      "college": "Human Medicine",
+      "department": "Psychology",
+      "people": [
+        "Ted Schwaba"
+      ],
+      "type": "publication",
+      "headline": "Beyond the factor indeterminacy problem using genome-wide association data.",
+      "summary": "Ted Schwaba in Psychology at the College of Human Medicine published a paper in Nature Human Behaviour.",
+      "sources": [
+        {
+          "name": "Nature Human Behaviour",
+          "url": "https://doi.org/10.1038/s41562-023-01789-1",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20240115-002",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "people": [
+        "Herbert Aronow"
+      ],
+      "type": "publication",
+      "headline": "An Endovascular- Versus a Surgery-First Revascularization Strategy for Chronic Limb-Threatening Ischemia: A Meta-Analysis of Randomized Controlled Trials.",
+      "summary": "Herbert Aronow in Cardiovascular Medicine at the College of Human Medicine published a paper in The American Journal of Cardiology.",
+      "sources": [
+        {
+          "name": "The American Journal of Cardiology",
+          "url": "https://doi.org/10.1016/j.amjcard.2024.01.007",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

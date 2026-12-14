@@ -1,0 +1,126 @@
+{
+  "date": "2024-01-02",
+  "items": [
+    {
+      "id": "20240102-001",
+      "college": "Human Medicine",
+      "department": "Chemistry",
+      "people": [
+        "Marcos Dantus"
+      ],
+      "type": "publication",
+      "headline": "Initial-site characterization of hydrogen migration following strong-field double-ionization of ethanol.",
+      "summary": "Marcos Dantus in Chemistry at the College of Human Medicine published a paper in Nature Communications.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://doi.org/10.1038/s41467-023-44311-x",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20240102-002",
+      "college": "Human Medicine",
+      "department": "Psychology",
+      "people": [
+        "Kelly Klump"
+      ],
+      "type": "risk",
+      "headline": "Correction to: Continuity and Change in the Genetic and Environmental Etiology of Youth Antisocial Behavior",
+      "summary": "A correction notice was published for work involving Kelly Klump in Psychology at the College of Human Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Behavior Genetics",
+          "url": "https://doi.org/10.1007/s10519-023-10175-6",
+          "tier": 3
+        }
+      ],
+      "score": 27,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "medium"
+    },
+    {
+      "id": "20240102-003",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Mei Lü"
+      ],
+      "type": "publication",
+      "headline": "Real-World Safety and Effectiveness of an 8-Week Regimen of Glecaprevir/Pibrentasvir in Patients with Hepatitis C and Cirrhosis.",
+      "summary": "Mei Lü in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Advances in Therapy.",
+      "sources": [
+        {
+          "name": "Advances in Therapy",
+          "url": "https://doi.org/10.1007/s12325-023-02748-y",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20240102-004",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Robert J. Sokol",
+        "Gregory Goyert"
+      ],
+      "type": "publication",
+      "headline": "COVID-19 is associated with early emergence of preeclampsia: results from a large regional collaborative",
+      "summary": "Robert J. Sokol and colleagues in Epidemiology and Biostatistics at the College of Human Medicine published a paper in The Journal of Maternal-Fetal & Neonatal Medicine.",
+      "sources": [
+        {
+          "name": "The Journal of Maternal-Fetal & Neonatal Medicine",
+          "url": "https://doi.org/10.1080/14767058.2024.2345852",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20240102-005",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Gary Ferenchick",
+        "Michael Ryan"
+      ],
+      "type": "publication",
+      "headline": "How well do workplace-based assessments support summative entrustment decisions? A multi-institutional generalisability study.",
+      "summary": "Gary Ferenchick and colleagues in Medicine at the College of Human Medicine published a paper in Medical Education.",
+      "sources": [
+        {
+          "name": "Medical Education",
+          "url": "https://doi.org/10.1111/medu.15291",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "built": "2026-12-14",
+  "method": "Audience and reputation, using the brief's examples. Journal impact uses OpenAlex summary_stats.2yr_mean_citedness when a source record was fetched; prestige-family placement follows the brief even when citedness is not yet cached. Scores use the best source on the item.",
+  "scoring": {
+    "tier_points": {"1": 40, "2": 18, "3": 10},
+    "type_points": {
+      "tier1_journal_or_national_news_or_major_award_or_grant_1m": 25,
+      "dean_chair_or_strong_regional_news": 12,
+      "routine": 0
+    },
+    "extra_outlets": {"1": 0, "2": 8, "3_or_more": 15},
+    "significance": "0-15",
+    "recency": "5 for every backfill item"
+  },
+  "outlets": [
+    {"name": "The New England Journal of Medicine", "tier": 1, "audience": "Clinicians and health press worldwide", "reputation": "Flagship clinical journal", "reason": "Named tier-1 example", "impact_signal": "OpenAlex 2yr mean citedness fetched per source when scored"},
+    {"name": "JAMA and JAMA specialty journals", "tier": 1, "audience": "Clinicians and national media", "reputation": "Flagship medical family", "reason": "JAMA family is named tier 1", "impact_signal": "family placement"},
+    {"name": "The Lancet family", "tier": 1, "audience": "Clinicians and global health press", "reputation": "Flagship clinical family", "reason": "Named tier-1 example", "impact_signal": "family placement"},
+    {"name": "Nature research journals", "tier": 1, "audience": "Scientists and science press", "reputation": "Nature, Nature Medicine, Nature Genetics, Nature Biotechnology, Nature Immunology, Nature Neuroscience, Nature Reviews", "reason": "Nature family named tier 1. Scientific Reports and Nature Communications are not given the tier-1 type bonus.", "impact_signal": "family placement"},
+    {"name": "Science and Science Translational Medicine and Science Advances", "tier": 1, "audience": "Scientists and science press", "reputation": "Science family", "reason": "Named tier-1 example", "impact_signal": "family placement"},
+    {"name": "Cell, Cancer Cell, Molecular Cell, Immunity, Cell Metabolism", "tier": 1, "audience": "Biomedical researchers", "reputation": "Cell family flagships", "reason": "Cell family named tier 1. Cell Reports is tier 2.", "impact_signal": "family placement"},
+    {"name": "Associated Press", "tier": 1, "audience": "National and local newspaper clients", "reputation": "Wire service", "reason": "Named tier-1 example", "impact_signal": "n/a"},
+    {"name": "Reuters", "tier": 1, "audience": "Global news clients", "reputation": "Wire service", "reason": "Named tier-1 example", "impact_signal": "n/a"},
+    {"name": "The New York Times", "tier": 1, "audience": "National", "reputation": "National newspaper", "reason": "Named tier-1 example", "impact_signal": "n/a"},
+    {"name": "The Wall Street Journal", "tier": 1, "audience": "National", "reputation": "National newspaper", "reason": "Named tier-1 example", "impact_signal": "n/a"},
+    {"name": "The Washington Post", "tier": 1, "audience": "National", "reputation": "National newspaper", "reason": "Named tier-1 example", "impact_signal": "n/a"},
+    {"name": "NPR", "tier": 1, "audience": "National radio and digital", "reputation": "National public media", "reason": "Named tier-1 example", "impact_signal": "n/a"},
+    {"name": "BBC", "tier": 1, "audience": "International", "reputation": "International public broadcaster", "reason": "Named tier-1 example", "impact_signal": "n/a"},
+    {"name": "CNN", "tier": 1, "audience": "National and international television", "reputation": "National news", "reason": "Named tier-1 example", "impact_signal": "n/a"},
+    {"name": "STAT", "tier": 1, "audience": "Health professionals and policy readers", "reputation": "Major health news", "reason": "Named tier-1 example", "impact_signal": "n/a"},
+    {"name": "KFF Health News", "tier": 1, "audience": "Health policy readers", "reputation": "Major health news", "reason": "Named tier-1 example", "impact_signal": "n/a"},
+    {"name": "Detroit Free Press", "tier": 2, "audience": "Metro Detroit and Michigan", "reputation": "Major regional newspaper", "reason": "Named tier-2 example", "impact_signal": "n/a"},
+    {"name": "Bridge Michigan", "tier": 2, "audience": "Statewide", "reputation": "Nonprofit state news", "reason": "Named tier-2 example", "impact_signal": "n/a"},
+    {"name": "Lansing State Journal", "tier": 2, "audience": "Mid-Michigan", "reputation": "Major regional newspaper", "reason": "Named tier-2 example", "impact_signal": "n/a"},
+    {"name": "MLive", "tier": 2, "audience": "Statewide local network", "reputation": "Major regional news", "reason": "Named tier-2 example", "impact_signal": "n/a"},
+    {"name": "The Detroit News", "tier": 2, "audience": "Metro Detroit", "reputation": "Major regional newspaper", "reason": "Same standing as the other Detroit daily", "impact_signal": "n/a"},
+    {"name": "Crain's Detroit Business", "tier": 2, "audience": "Michigan business readers", "reputation": "Trade and business press", "reason": "National-style trade press at regional scale", "impact_signal": "n/a"},
+    {"name": "Michigan Public / Michigan Radio", "tier": 2, "audience": "Statewide public radio", "reputation": "Public media", "reason": "Major Michigan newsroom below national NPR desk coverage", "impact_signal": "n/a"},
+    {"name": "Specialty society journals", "tier": 2, "audience": "Field specialists", "reputation": "Peer reviewed, below the tier-1 families", "reason": "Respected specialty journals. OpenAlex 2yr mean citedness of at least 4 also places a journal here when it is not tier 1.", "impact_signal": "OpenAlex 2yr_mean_citedness >= 4"},
+    {"name": "MSU Today and college newsrooms", "tier": 3, "audience": "Campus and alumni", "reputation": "Official university source", "reason": "Primary for appointments and releases, smaller outside audience", "impact_signal": "n/a"},
+    {"name": "EurekAlert", "tier": 3, "audience": "Science reporters", "reputation": "Press-release wire", "reason": "Release distribution, not independent reporting", "impact_signal": "n/a"},
+    {"name": "NIH RePORTER", "tier": 3, "audience": "Grant records", "reputation": "Official award record", "reason": "Record page, not a news audience", "impact_signal": "n/a"},
+    {"name": "Official social accounts", "tier": 3, "audience": "Followers of that account", "reputation": "Unreviewed", "reason": "Included only when the public post can be opened", "impact_signal": "n/a"}
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "date": "2024-01-10",
+  "items": [
+    {
+      "id": "20240110-001",
+      "college": "Human Medicine",
+      "department": "Computational Mathematics, Science and Engineering",
+      "people": [
+        "Jianrong Wang"
+      ],
+      "type": "publication",
+      "headline": "Allele-specific control of rodent and human lncRNA KMT2E-AS1 promotes hypoxic endothelial pathology in pulmonary hypertension.",
+      "summary": "Jianrong Wang in Computational Mathematics, Science and Engineering at the College of Human Medicine published a paper in Science translational medicine.",
+      "sources": [
+        {
+          "name": "Science translational medicine",
+          "url": "https://doi.org/10.1126/scitranslmed.add2029",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low"
+    },
+    {
+      "id": "20240110-002",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Roberto Romero"
+      ],
+      "type": "publication",
+      "headline": "Deciphering maternal-fetal cross-talk in the human placenta during parturition using single-cell RNA sequencing.",
+      "summary": "Roberto Romero in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Science translational medicine.",
+      "sources": [
+        {
+          "name": "Science translational medicine",
+          "url": "https://doi.org/10.1126/scitranslmed.adh8335",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20240110-003",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Medical Specialties",
+      "people": [
+        "Terrie Taylor"
+      ],
+      "type": "publication",
+      "headline": "Integrating vaccines and monoclonal antibodies into malaria prevention.",
+      "summary": "Terrie Taylor in Osteopathic Medical Specialties at the College of Osteopathic Medicine published a paper in Nature medicine.",
+      "sources": [
+        {
+          "name": "Nature medicine",
+          "url": "https://doi.org/10.1038/s41591-023-02745-2",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20240110-004",
+      "college": "Human Medicine",
+      "department": "Large Animal Clinical Sciences",
+      "people": [
+        "Ashley K. Putman",
+        "Emilio Mottillo"
+      ],
+      "type": "publication",
+      "headline": "The Intersection of Genetic Factors, Aberrant Nutrient Metabolism and Oxidative Stress in the Progression of Cardiometabolic Disease.",
+      "summary": "Ashley K. Putman and colleagues in Large Animal Clinical Sciences at the College of Human Medicine published a paper in Antioxidants.",
+      "sources": [
+        {
+          "name": "Antioxidants",
+          "url": "https://doi.org/10.3390/antiox13010087",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

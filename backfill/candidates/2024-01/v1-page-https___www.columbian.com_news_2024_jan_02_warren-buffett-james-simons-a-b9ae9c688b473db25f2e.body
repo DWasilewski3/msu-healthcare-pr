@@ -1,0 +1,1412 @@
+		<!doctype html>
+<html lang="en-US">
+	<head>
+		<title>Warren Buffett, James Simons and Phil Knight are among the top charity donors of 2023 - The Columbian</title>
+<meta name="description" content="The Chronicle of Philanthropy’s annual list of the biggest charitable donations from individuals or their foundations totaled more than $3.5 billion in 2023. Four universities received big gifts in 20">
+<link rel="canonical" href="https://www.columbian.com/news/2024/jan/02/warren-buffett-james-simons-and-phil-knight-are-among-the-top-charity-donors-of-2023/">
+<meta charset="UTF-8">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="32x32" href="https://www.columbian.com/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://www.columbian.com/favicon-16x16.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="https://www.columbian.com/wp-content/themes/columbian3/static/img/columbian-insignia-new.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="https://www.columbian.com/apple-touch-icon.png">
+<meta name="page_id" content="2508155"><meta property="og:title" content="Warren Buffett, James Simons and Phil Knight are among the top charity donors of 2023">
+<meta property="og:site_name" content="The Columbian">
+<meta property="og:url" content="https://www.columbian.com/news/2024/jan/02/warren-buffett-james-simons-and-phil-knight-are-among-the-top-charity-donors-of-2023/">
+<meta property="og:description" content="The Chronicle of Philanthropy’s annual list of the biggest charitable donations from individuals or their foundations totaled more than $3.5 billion in 2023. Four universities received big gifts in 20">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://www.columbian.com/wp-content/uploads/2024/01/Philanthropy-Top-Donors-2023_84486-be646.jpg">
+<meta property="og:image:width" content="899">
+<meta property="og:image:height" content="599">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.columbian.com/wp-content/uploads/2024/01/Philanthropy-Top-Donors-2023_84486-be646.jpg">
+<meta name="twitter:site" content="@thecolumbian">
+<meta name="twitter:creator" content="@thecolumbian">
+<meta name="twitter:domain" content="columbian.com">
+<meta name="twitter:title" content="Warren Buffett, James Simons and Phil Knight are among the top charity donors of 2023">
+<meta name="twitter:description" content="The Chronicle of Philanthropy’s annual list of the biggest charitable donations from individuals or their foundations totaled more than $3.5 billion in 2023. Four universities received big gifts in 20">
+<meta property="fb:app_id" content="122928857737763">
+<meta property="fb:admins" content="44503762">
+<meta property="fb:admins" content="39200767">
+<meta property="fb:admins" content="1256005586">
+<meta property="fb:pages" content="42522336505">
+<meta name="theme-color" content="#3a5b7c">
+<meta name="msapplication-navbutton-color" content="#3a5b7c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="application-name" content="The Columbian">
+<meta name="msapplication-config" content="https://www.columbian.com/browserconfig.xml">
+<meta name="msapplication-TileColor" content="#e0e0e0">
+<meta name="msapplication-TileImage" content="https://www.columbian.com/wp-content/themes/columbian3/static/img/windows-tiles/medium.png">
+<meta name="apple-itunes-app" content="app-id=1323054032"><meta name="google-play-app" content="app-id=com.vervewireless.columbian">
+<!-- Facebook Pixel -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','192888919167017');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=192888919167017&ev=PageView&noscript=1"></noscript>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-F2XF5E78GT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-F2XF5E78GT');</script>
+
+<script>
+  (function() {
+    // Intercept property setters to block sandbox overrides
+    var descriptor = Object.getOwnPropertyDescriptor(HTMLIFrameElement.prototype, 'sandbox');
+    if (descriptor && descriptor.set) {
+      var originalSet = descriptor.set;
+      Object.defineProperty(HTMLIFrameElement.prototype, 'sandbox', {
+        get: function() { return descriptor.get.call(this); },
+        set: function(val) {
+          if (typeof val === 'string') {
+            val = val.replace('allow-top-navigation-by-user-activation', '')
+                     .replace('allow-top-navigation', '')
+                     .replace('allow-popups-to-escape-sandbox', '')
+                     .replace(/\s+/g, ' ').trim();
+          }
+          originalSet.call(this, val);
+        },
+        configurable: true, enumerable: true
+      });
+    }
+
+    // A. Intercept forced top-level redirects coming from iframe focus
+    window.addEventListener('beforeunload', function(e) {
+      if (document.activeElement && document.activeElement.tagName === 'IFRAME') {
+        e.preventDefault();
+        e.returnValue = '';
+        window.stop();
+        console.warn('🛡️ Prevented forced ad redirect!');
+      }
+    }, true);
+
+    // B. Strip unsafe sandbox attributes the instant GPT inserts an iframe
+    var observer = new MutationObserver(function(mutations) {
+      for (var i = 0; i < mutations.length; i++) {
+        var added = mutations[i].addedNodes;
+        for (var j = 0; j < added.length; j++) {
+          var node = added[j];
+          if (node.nodeType === 1) {
+            var iframes = node.tagName === 'IFRAME' ? [node] : (node.querySelectorAll ? node.querySelectorAll('iframe') : []);
+            for (var k = 0; k < iframes.length; k++) {
+              var iframe = iframes[k];
+              var sb = iframe.getAttribute('sandbox');
+              if (sb && (sb.indexOf('allow-top-navigation') !== -1 || sb.indexOf('allow-popups-to-escape-sandbox') !== -1)) {
+                var cleanSb = sb
+                  .replace('allow-top-navigation-by-user-activation', '')
+                  .replace('allow-top-navigation', '')
+                  .replace('allow-popups-to-escape-sandbox', '')
+                  .replace(/\s+/g, ' ')
+                  .trim();
+                iframe.setAttribute('sandbox', cleanSb);
+              }
+            }
+          }
+        }
+      }
+    });
+
+    observer.observe(document.documentElement, { childList: true, subtree: true });
+  })();
+</script>
+
+<script type="module" src="https://embed.direqt-search.com/embed.js?id=695854124c2430d59b4a8562" async></script><script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script><script src="https://cdn.empowerlocal.co/dist/bundle.js?publicationKey=columbian-com" async></script>
+<meta name='robots' content='max-image-preview:large' />
+<script data-cfasync="false" data-cookieconsent="ignore" data-ezscrex="false" data-no-defer="1" data-pagespeed-no-defer>
+var ctPublicFunctions = {"_ajax_nonce":"d785098bb0","_rest_nonce":"cb10ba9558","_ajax_url":"\/wp-admin\/admin-ajax.php","_rest_url":"https:\/\/www.columbian.com\/wp-json\/","data__cookies_type":"none","data__ajax_type":"rest","bot_detector_enabled":true,"data__frontend_data_log_enabled":1,"data__bot_detector_enabled":1,"cookiePrefix":"","wprocket_detected":false,"text__ee_click_to_select":"Click to select the whole data","text__ee_original_email":"The complete one is","text__ee_got_it":"Got it","text__ee_blocked":"Blocked","text__ee_cannot_connect":"Cannot connect","text__ee_cannot_decode":"Can not decode email. Unknown reason","text__ee_email_decoder":"CleanTalk email decoder","text__ee_wait_for_decoding":"The magic is on the way!","text__ee_decoding_process":"Please wait a few seconds while we decode the contact data."}
+</script>
+<script data-cfasync="false" data-cookieconsent="ignore" data-ezscrex="false" data-no-defer="1" data-pagespeed-no-defer>
+var ctPublic = {"_ajax_nonce":"d785098bb0","settings__forms__check_internal":"0","settings__forms__check_external":"0","settings__forms__force_protection":"0","settings__forms__search_test":"1","settings__forms__wc_add_to_cart":"0","bot_detector_enabled":true,"settings__sfw__anti_crawler":0,"blog_home":"https:\/\/www.columbian.com\/","pixel__setting":"3","pixel__enabled":false,"pixel__url":null,"data__email_check_before_post":"1","data__email_check_exist_post":"0","data__cookies_type":"none","data__key_is_ok":true,"data__visible_fields_required":true,"wl_brandname":"Anti-Spam by CleanTalk","wl_brandname_short":"CleanTalk","ct_checkjs_key":586231789,"emailEncoderPassKey":"cf024a67e5bbc6bce421da6728e0cb29","bot_detector_forms_excluded":"W10=","advancedCacheExists":false,"varnishCacheExists":false,"wc_ajax_add_to_cart":false}
+</script>
+<link rel='dns-prefetch' href='//www.columbian.com' />
+<link rel='dns-prefetch' href='//fd.cleantalk.org' />
+<link rel='dns-prefetch' href='//tag.brandcdn.com' />
+<link rel='dns-prefetch' href='//www.google.com' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='cleantalk-public-css-css' href='https://www.columbian.com/wp-content/plugins/cleantalk-spam-protect/css/cleantalk-public.min.css?ver=6.94_1796920390' media='all' />
+<link rel='stylesheet' id='ep_general_styles-css' href='https://www.columbian.com/wp-content/plugins/elasticpress/dist/css/general-styles.css?ver=66295efe92a630617c00' media='all' />
+<link rel='stylesheet' id='google-fonts-css' href='https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&#038;display=swap' media='screen' />
+<link rel='stylesheet' id='theme-css' href='https://www.columbian.com/wp-content/themes/columbian3/static/css/theme.min.css?ver=1796931230' media='all' />
+<link rel='stylesheet' id='searchterm-highlighting-css' href='https://www.columbian.com/wp-content/plugins/elasticpress/dist/css/highlighting-styles.css?ver=252562c4ed9241547293' media='all' />
+<script id="apbct-public-bundle.min-js-js" src="https://www.columbian.com/wp-content/plugins/cleantalk-spam-protect/js/apbct-public-bundle.min.js?ver=6.94_1796920390"></script>
+<script async data-wp-strategy="async" id="ct_bot_detector-js" src="https://fd.cleantalk.org/ct-bot-detector-wrapper.js?ver=6.94"></script>
+<script id="jquery-js" src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js?ver=3.7.1"></script>
+<script id="theme-js-js" src="https://www.columbian.com/wp-content/themes/columbian3/static/js/theme.min.js?ver=1796931230"></script>
+<script id="article-js-js" src="https://www.columbian.com/wp-content/themes/columbian3/static/js/article.min.js?ver=1796931230"></script>
+<meta name="onesignal-plugin" content="wordpress-3.9.4">
+  <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+  <script>
+          window.OneSignalDeferred = window.OneSignalDeferred || [];
+          OneSignalDeferred.push(async function(OneSignal) {
+            await OneSignal.init({
+              appId: "e4ebf722-05e5-4590-8db5-b7b24b131b43",
+              serviceWorkerOverrideForTypical: true,
+              path: "https://www.columbian.com/wp-content/plugins/onesignal-free-web-push-notifications/sdk_files/",
+              serviceWorkerParam: { scope: "\/wp-content\/plugins\/onesignal-free-web-push-notifications\/sdk_files\/push\/onesignal\/" },
+              serviceWorkerPath: "OneSignalSDKWorker.js",
+            });
+          });
+
+          // Unregister the legacy OneSignal service worker to prevent scope conflicts
+          if (navigator.serviceWorker) {
+            navigator.serviceWorker.getRegistrations().then((registrations) => {
+              // Iterate through all registered service workers
+              registrations.forEach((registration) => {
+                // Check the script URL to identify the specific service worker
+                if (registration.active && registration.active.scriptURL.includes('OneSignalSDKWorker.js.php')) {
+                  // Unregister the service worker
+                  registration.unregister().then((success) => {
+                    if (success) {
+                      console.log('OneSignalSW: Successfully unregistered:', registration.active.scriptURL);
+                    } else {
+                      console.log('OneSignalSW: Failed to unregister:', registration.active.scriptURL);
+                    }
+                  });
+                }
+              });
+            }).catch((error) => {
+              console.error('Error fetching service worker registrations:', error);
+            });
+        }
+        </script>
+<link rel="preload" href="https://www.columbian.com/wp-content/uploads/2024/01/Philanthropy-Top-Donors-2023_84486-be646.jpg" as="image">
+<link rel="icon" href="https://www.columbian.com/wp-content/uploads/2025/02/columbian-insignia-2025-1-150x150.png" sizes="32x32" />
+<link rel="icon" href="https://www.columbian.com/wp-content/uploads/2025/02/columbian-insignia-2025-1-300x300.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.columbian.com/wp-content/uploads/2025/02/columbian-insignia-2025-1-300x300.png" />
+<meta name="msapplication-TileImage" content="https://www.columbian.com/wp-content/uploads/2025/02/columbian-insignia-2025-1-300x300.png" />
+
+
+<script>dataLayer.push({"cms":"Wordpress","publicationName":"The Columbian","articleId":2508155,"articlePublishTime":"2024-01-02T07:33:04-08:00","articleUpdateTime":"2024-01-02T07:33:04-08:00","characterCount":7000,"wordCount":1080,"categories":["Business"],"author":["The Columbian"],"paragraphCount":19,"articleSource":"The Columbian","articleType":"News","hierarchy":"News\/Business","pageType":"article","meterType":"metered","metered":true,"premium":false,"section":"business"});gtag('set','content_group','article');push_GA4_event('page_details',{"page_type":"article"});push_GA4_event('page_details',{"meter_type":"metered","post_id":2508155,"article_paragraph_count":19,"article_paragraph_count_range":"16-20","article_word_count":1080,"article_word_count_range":"1,000-1,499"});push_GA4_event('page_details',{"article_category":"Business"});push_GA4_event('page_details',{"article_author":"The Columbian"});</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.columbian.com/news/2024/jan/02/warren-buffett-james-simons-and-phil-knight-are-among-the-top-charity-donors-of-2023/"},"headline":"Warren Buffett, James Simons and Phil Knight are among the top charity donors of 2023","description":"The Chronicle of Philanthropy’s annual list of the biggest charitable donations from individuals or their foundations totaled more than $3.5 billion in 2023. Four universities received big gifts in 2023, along with four scientific research institutes and a health-care system. The other gifts went to a family foundation and a racial-justice group.","publisher":{"name":"The Columbian","@type":"NewsMediaOrganization","logo":{"@type":"ImageObject","url":"https://www.columbian.com/wp-content/themes/columbian3/static/img/columbian-logo.svg","creditText":"The Columbian"},"foundingDate":"1890-10-10","sameAs":"https://en.wikipedia.org/wiki/The_Columbian"},"inLanguage":"en","url":"https://www.columbian.com/news/2024/jan/02/warren-buffett-james-simons-and-phil-knight-are-among-the-top-charity-donors-of-2023/","copyrightYear":"2024","datePublished":"2024-01-02T07:33:04-08:00","articleSection":["Business"],"keywords":"","image":{"@type":"ImageObject","url":"https://www.columbian.com/wp-content/uploads/2024/01/Philanthropy-Top-Donors-2023_84486-be646.jpg","contentUrl":"https://www.columbian.com/wp-content/uploads/2024/01/Philanthropy-Top-Donors-2023_84486-be646.jpg","height":599,"width":899,"creditText":"AP Photo/Nati Harnik, File"},"isAccessibleForFree":"false","hasPart":{"@type":"WebPageElement","cssSelector":".interruption-message","isAccessibleForFree":"false"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"News","item":"https://www.columbian.com/news/"},{"@type":"ListItem","position":2,"name":"Business","item":"https://www.columbian.com/news/business/"},{"@type":"ListItem","position":3,"name":"Warren Buffett, James Simons and Phil Knight are among the top charity donors of 2023"}]}</script>
+<!-- Google Ad Manager configuration -->
+<script>window.is_columbian_subscriber='false';</script><script type="text/javascript">
+        if (!window.Zephr) window.Zephr = {};
+        if (!window.Zephr.outcomes) window.Zephr.outcomes = {};
+        window.Zephr.outcomes["google-ad-manager-targeting"] = {
+            featureLabel: "Google Ad Manager targeting",
+            outcomeId: "transformation/1",
+            outcomeLabel: "non-subscribers tag"
+        };
+    </script>
+<script>window.googletag=window.googletag||{};googletag.cmd=googletag.cmd||[];googletag.cmd.push(function(){var safeFrameConfig={safeFrame:{allowOverlayExpansion:false,allowPushExpansion:false,forceSafeFrame:true,sandbox:true},collapseDiv:'ON_NO_FILL'};googletag.setConfig({singleRequest:true,lazyLoad:{fetchMarginPercent:200,renderMarginPercent:100,mobileScaling:2.0},collapseDiv:"DISABLED",safeFrame:{allowOverlayExpansion:false,allowPushExpansion:false,forceSafeFrame:true,sandbox:true}});var medrec_standard_mapping=googletag.sizeMapping().addSize([330,320],[300,250]).addSize([0,0],[320,100]).build();var fullwidth_premium_mapping=googletag.sizeMapping().addSize([1310,320],[[1280,100],[970,250]]).addSize([1000,320],[970,250]).addSize([0,0],[300,250]).build();var fullwidth_standard_mapping=googletag.sizeMapping().addSize([1310,320],[[1280,100],[970,250]]).addSize([1000,320],[970,250]).addSize([350,320],[[300,250],[320,100]]).addSize([0,0],[320,100]).build();var masthead_standard_mapping=googletag.sizeMapping().addSize([1312,230],[[1280,150],[1280,100]]).addSize([350,320],[[300,250],[320,100]]).addSize([0,0],[320,100]).build();var halfpage_standard_mapping=googletag.sizeMapping().addSize([992,670],[300,600]).addSize([330,320],[300,250]).addSize([0,0],[320,100]).build();googletag.defineSlot('/2444258/v3_instory_full_width',[[1280,100],[970,250],[320,100]],'ad-instory-full-width-2').setConfig({collapseDiv:'ON_NO_FILL'}).defineSizeMapping(fullwidth_standard_mapping).addService(googletag.pubads());googletag.defineSlot('/2444258/v3_instory_full_width',[[1280,100],[970,250],[320,100]],'ad-instory-full-width-3').setConfig({collapseDiv:'ON_NO_FILL'}).defineSizeMapping(fullwidth_standard_mapping).addService(googletag.pubads());googletag.defineSlot('/2444258/v3_instory_full_width',[[1280,100],[970,250],[320,100]],'ad-instory-full-width-4').setConfig({collapseDiv:'ON_NO_FILL'}).defineSizeMapping(fullwidth_standard_mapping).addService(googletag.pubads());googletag.defineSlot('/2444258/v3_instory_full_width_above_story_body',[[300,600],[300,250],[320,100]],'ad-instory-full-width-above-story-body').setConfig({collapseDiv:'ON_NO_FILL'}).defineSizeMapping(fullwidth_standard_mapping).addService(googletag.pubads());googletag.defineSlot('/2444258/v3_instory_full_width_below',[[300,600],[300,250],[320,100]],'ad-instory-full-width-below').setConfig({collapseDiv:'ON_NO_FILL'}).defineSizeMapping(fullwidth_standard_mapping).addService(googletag.pubads());googletag.defineSlot('/2444258/v3_instory_medium_rectangle_a',[[320,100],[300,250]],'ad-instory-medium-rectangle-a').setConfig({collapseDiv:'ON_NO_FILL'}).defineSizeMapping(medrec_standard_mapping).addService(googletag.pubads());googletag.defineSlot('/2444258/v3_instory_below_related_stories',[[1280,100],[970,250],[728,90],[320,100]],'ad-instory-below-related-stories').setConfig({collapseDiv:'ON_NO_FILL'}).defineSizeMapping(fullwidth_standard_mapping).addService(googletag.pubads());googletag.defineSlot('/2444258/v3_instory_medium_rectangle_b',[[300,250],[320,100]],'ad-instory-medium-rectangle-b').setConfig({collapseDiv:'ON_NO_FILL'}).defineSizeMapping(medrec_standard_mapping).addService(googletag.pubads());googletag.defineSlot('/2444258/v3_default_masthead_billboard',[[1280,150],[1280,100],[300,250],[320,100]],'ad-default-masthead-billboard').defineSizeMapping(masthead_standard_mapping).addService(googletag.pubads());googletag.defineSlot('/2444258/v3_instory_full_width_above_footer',[[1280,100],[970,250],[320,100]],'ad-instory-full-width-above-footer').defineSizeMapping(fullwidth_standard_mapping).addService(googletag.pubads());var targeting={};targeting.category=[GoogleizeCategory("[A1] /Business")];targeting.object_id='story_2508155';if(typeof is_columbian_subscriber!=='undefined')targeting.is_subscriber=is_columbian_subscriber;console.log('🎯 Set GAM ad targeting variables:',targeting);googletag.setConfig({targeting:targeting});var refreshInterval=30;googletag.pubads().addEventListener('impressionViewable',function(event){var slotAdUnit=event.slot.getAdUnitPath().replace(/^\/2444258\//,'');var skipRefreshAdUnits=['v3_homepage_fixed_bottom','v3_default_masthead_billboard','v3_homepage_full_width_a',];if(skipRefreshAdUnits.indexOf(slotAdUnit)!==-1||slotAdUnit.startsWith('v3_summercamps_')){updateSlotStatus(event.slot,'skipped_refresh','is a sponsorship ad so skipping refresh');return;}
+updateSlotStatus(event.slot,'set_refresh','set to refresh in '+refreshInterval+' seconds');setTimeout(function(){googletag.pubads().refresh([event.slot]);updateSlotStatus(event.slot,'refreshed');},refreshInterval*1000);});googletag.pubads().addEventListener('slotRequested',function(event){updateSlotStatus(event.slot,'fetched');});googletag.pubads().addEventListener('slotOnload',function(event){updateSlotStatus(event.slot,'rendered');});googletag.companionAds().setRefreshUnfilledSlots(true);googletag.enableServices();});</script>
+
+		<meta name="page_type" content="Article">
+<meta name="page_meter" content="metered">
+<meta name="article_category" content="Business">
+
+
+	</head>
+
+	<body class="wp-singular post-template-default single single-post postid-2508155 single-format-standard wp-theme-columbian3">
+		
+		<div id="sentinal-top" class="bg-light">							<div class="container-fluid w-fit-content text-center">
+							<!-- /2444258/v3_default_masthead_billboard -->
+	<script>googletag.cmd.push(function(){googletag.display('ad-default-masthead-billboard');});</script>
+	<div class="advertisement masthead-ad my-4">
+		<div id="ad-default-masthead-billboard"></div>
+		<div class="place-ad-link d-flex justify-content-center justify-content-lg-between mt-2">
+			<div class="d-none d-lg-block mr-3">Sponsored advertisement</div>
+			<a href="https://marketing.columbian.com/services/advertising/" target="_blank">Click here to place an ad</a>
+		</div>
+	</div>
+				</div>
+					</div>
+
+					<header id="top-bar" class="row py-3 mx-0 w-100 flex-nowrap justify-content-between align-items-center menu-hide position-sticky stuck">
+
+	<div class="menu col col-md-4 pt-1 flex-grow-0">
+		<div class="d-flex">
+			<a href="javascript:;" id="open-menu-btn" class="btn btn-sm font-weight-bold btn-outline-primary border-0 px-2 px-md-auto d-inline-flex align-items-center">
+				<span class="menu-icon"><span></span></span>
+				<span class="menu-btn-label d-none d-sm-inline">Menu</span>
+			</a>
+			<a id="top-nav-search-btn" class="open-search-overlay btn btn-sm font-weight-bold btn-outline-primary border-0 ml-1 d-none d-md-inline-flex align-items-center" href="javascript:;">
+				<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.5"/><line x1="21" y1="21" x2="15.8" y2="15.8"/></svg>
+			</a>
+			<a href="https://epaper.columbian.com" target="_blank" class="epaper-link d-none d-lg-inline-block btn btn-outline-primary btn-sm font-weight-bold border-0 px-2 px-md-auto ml-1">Today's ePaper</a>
+		</div>
+
+				<nav id="nav-main" class="menu-condense">
+			
+						<script type="text/javascript">
+        if (!window.Zephr) window.Zephr = {};
+        if (!window.Zephr.outcomes) window.Zephr.outcomes = {};
+        window.Zephr.outcomes["mobile-main-menu-username-display"] = {
+            featureLabel: "Mobile Main Menu Username Display",
+            outcomeId: "graph/2#2",
+            outcomeLabel: "Show Mobile Main Menu Username Display"
+        };
+    </script>
+
+			<ul class="navbar-nav list-unstyled mt-3">				<!-- Anonymous user options -->
+<li class="menu-item"><a href="/subscribe/" class="nav-link subscribe-btn hide-for-digital-subscribers">Subscribe</a></li>
+<li class="menu-item"><a class="nav-link login-link">Login</a></li><script type="text/javascript">
+        if (!window.Zephr) window.Zephr = {};
+        if (!window.Zephr.outcomes) window.Zephr.outcomes = {};
+        window.Zephr.outcomes["mobile-main-menu-user-options"] = {
+            featureLabel: "Mobile Main Menu User Options",
+            outcomeId: "transformation/1",
+            outcomeLabel: "Anonymous users outcome"
+        };
+    </script>
+
+				<li class="menu-item d-none d-md-block d-lg-none"><a href="https://epaper.columbian.com" class="nav-link logout-btn">Today's ePaper</a></li>
+
+									
+					<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2762055">
+						<a href="https://www.columbian.com/newsletters/" class="nav-link" target="_self" tabindex="0">Newsletters</a>
+											</li>
+									
+					<li class="separate menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2761960 dropdown">
+						<a href="javascript:;" class="nav-link dropdown-toggle" id="navbarDropdown-2761960" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" target="_self" tabindex="0">News</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdown-2761960">
+		<div class="dropdown-menu-inside">
+					<a href="https://www.columbian.com/news/" class="drop-link dropdown-item dropdown-lead menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor menu-item-2761961" target="_self">All News</a>
+					<a href="https://www.columbian.com/news/local/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761962" target="_self">Clark County News</a>
+					<a href="https://www.columbian.com/news/northwest/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761963" target="_self">Northwest</a>
+					<a href="https://www.columbian.com/news/schools/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761964" target="_self">Schools</a>
+					<a href="https://www.columbian.com/news/courts-crime/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761965" target="_self">Crime & Courts</a>
+					<a href="https://www.columbian.com/news/business/" class="drop-link dropdown-item dropdown-lead menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761966" target="_self">Business</a>
+					<a href="https://www.columbian.com/news/health/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761967" target="_self">Health</a>
+					<a href="https://www.columbian.com/news/politics/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761968" target="_self">Politics</a>
+					<a href="https://www.columbian.com/elections/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2761969" target="_self">Elections</a>
+					<a href="https://www.columbian.com/news/nation-world/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761970" target="_self">Nation &amp; World</a>
+					<a href="https://www.columbian.com/traffic/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2761971" target="_self">Traffic</a>
+					<a href="https://www.columbian.com/weather/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2761972" target="_self">Weather</a>
+					<a href="https://www.columbian.com/school-closures/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2761973" target="_self">School Closures</a>
+				</div>
+	</div>
+					</li>
+									
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2761974 dropdown">
+						<a href="javascript:;" class="nav-link dropdown-toggle" id="navbarDropdown-2761974" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" target="_self" tabindex="0">Sports</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdown-2761974">
+		<div class="dropdown-menu-inside">
+					<a href="https://www.columbian.com/news/sports/" class="drop-link dropdown-item dropdown-lead menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-2761975" target="_self">All Sports</a>
+					<a href="https://www.columbian.com/news/sports/sports-local/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-2761976" target="_self">Clark County Sports</a>
+					<a href="https://www.columbian.com/news/sports/community-sports/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761977" target="_self">Community</a>
+					<a href="https://www.columbian.com/news/sports/outdoors/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761978" target="_self">Outdoors</a>
+					<a href="https://www.columbian.com/news/sports/preps/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761979" target="_self">High School Sports</a>
+					<a href="https://www.columbian.com/news/sports/seahawks/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761980" target="_self">Seahawks</a>
+					<a href="https://www.columbian.com/news/sports/blazers/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761981" target="_self">Blazers</a>
+					<a href="https://www.columbian.com/news/sports/college/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-2761982" target="_self">College</a>
+				</div>
+	</div>
+					</li>
+									
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2761983 dropdown">
+						<a href="javascript:;" class="nav-link dropdown-toggle" id="navbarDropdown-2761983" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" target="_self" tabindex="0">Life</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdown-2761983">
+		<div class="dropdown-menu-inside">
+					<a href="https://www.columbian.com/news/life/" class="drop-link dropdown-item dropdown-lead menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761984" target="_self">All Life</a>
+					<a href="https://www.columbian.com/news/life/local-life/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761985" target="_self">Clark County Life</a>
+					<a href="https://www.columbian.com/news/life/dining-out/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761986" target="_self">Dining Out</a>
+					<a href="https://www.columbian.com/news/life/food/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761987" target="_self">Food</a>
+					<a href="https://www.columbian.com/news/vitals/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761988" target="_self">Vital Statistics</a>
+				</div>
+	</div>
+					</li>
+									
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2761989 dropdown">
+						<a href="javascript:;" class="nav-link dropdown-toggle" id="navbarDropdown-2761989" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" target="_self" tabindex="0">Opinion</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdown-2761989">
+		<div class="dropdown-menu-inside">
+					<a href="https://www.columbian.com/news/opinion/" class="drop-link dropdown-item dropdown-lead menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761990" target="_self">All Opinion</a>
+					<a href="https://www.columbian.com/news/opinion/editorials/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761991" target="_self">Editorials</a>
+					<a href="https://www.columbian.com/news/opinion/columns/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761992" target="_self">Columnists</a>
+					<a href="https://www.columbian.com/news/opinion/letters/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761993" target="_self">Letters to the Editor</a>
+					<a href="https://www.columbian.com/news/opinion/greg-jayne/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761994" target="_self">Greg Jayne</a>
+					<a href="https://www.columbian.com/news/opinion/endorsements/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761995" target="_self">Endorsements</a>
+					<a href="/photos/galleries/sets/editorial-cartoons/" class="drop-link dropdown-item menu-item menu-item-type-custom menu-item-object-custom menu-item-2761996" target="_self">Editorial Cartoons</a>
+				</div>
+	</div>
+					</li>
+									
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2761997 dropdown">
+						<a href="javascript:;" class="nav-link dropdown-toggle" id="navbarDropdown-2761997" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" target="_self" tabindex="0">Obituaries</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdown-2761997">
+		<div class="dropdown-menu-inside">
+					<a href="https://obits.columbian.com/" class="drop-link dropdown-item dropdown-lead menu-item menu-item-type-custom menu-item-object-custom menu-item-2761998" target="_self">Obituaries</a>
+					<a href="https://www.columbian.com/news/death-notices/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761999" target="_self">Death Notices</a>
+					<a href="https://obits.columbian.com" class="drop-link dropdown-item menu-item menu-item-type-custom menu-item-object-custom menu-item-2762000" target="_self">Submit Paid Obituary</a>
+					<a href="https://www.columbian.com/deathnoticeform/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762001" target="_self">Submit Free Death Notice</a>
+				</div>
+	</div>
+					</li>
+									
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2762002 dropdown">
+						<a href="javascript:;" class="nav-link dropdown-toggle" id="navbarDropdown-2762002" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" target="_self" tabindex="0">Media</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdown-2762002">
+		<div class="dropdown-menu-inside">
+					<a href="https://www.columbian.com/media/" class="drop-link dropdown-item dropdown-lead menu-item menu-item-type-post_type menu-item-object-page menu-item-2762003" target="_self">All Media</a>
+					<a href="https://www.columbian.com/news/podcasts/" class="drop-link dropdown-item menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2762006" target="_self">Podcasts</a>
+				</div>
+	</div>
+					</li>
+									
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2762007">
+						<a href="https://projects.columbian.com" class="nav-link" target="_blank" tabindex="0">Newsroom Special Projects</a>
+											</li>
+									
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2762008">
+						<a href="https://columbian.newspapers.com" class="nav-link" target="_blank" tabindex="0">Newspaper Archives</a>
+											</li>
+									
+					<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2762009">
+						<a href="https://www.columbian.com/cfj/" class="nav-link" target="_self" tabindex="0">Community Funded Journalism</a>
+											</li>
+									
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2762010">
+						<a href="https://events.columbian.com/columbian-hosted/" class="nav-link" target="_blank" tabindex="0">Columbian-Hosted Events</a>
+											</li>
+									
+					<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2763968">
+						<a href="https://www.columbian.com/news/vitals/" class="nav-link" target="_self" tabindex="0">Vital Statistics</a>
+											</li>
+									
+					<li class="separate menu-item menu-item-type-custom menu-item-object-custom menu-item-2762011">
+						<a href="https://classifieds.columbian.com/legals/" class="nav-link" target="_self" tabindex="0">Legal Notices</a>
+											</li>
+									
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2762012 dropdown">
+						<a href="javascript:;" class="nav-link dropdown-toggle" id="navbarDropdown-2762012" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" target="_self" tabindex="0">Buy & Sell</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdown-2762012">
+		<div class="dropdown-menu-inside">
+					<a href="https://classifieds.columbian.com" class="drop-link dropdown-item menu-item menu-item-type-custom menu-item-object-custom menu-item-2762013" target="_blank">Classifieds</a>
+					<a href="https://garagesales.columbian.com" class="drop-link dropdown-item menu-item menu-item-type-custom menu-item-object-custom menu-item-2762014" target="_blank">Garage Sales</a>
+				</div>
+	</div>
+					</li>
+									
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2762015">
+						<a href="https://realestate.columbian.com" class="nav-link" target="_blank" tabindex="0">Real Estate</a>
+											</li>
+									
+					<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2762016">
+						<a href="https://www.columbian.com/jobs/" class="nav-link" target="_self" tabindex="0">Jobs</a>
+											</li>
+									
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2762017 dropdown">
+						<a href="javascript:;" class="nav-link dropdown-toggle" id="navbarDropdown-2762017" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" target="_self" tabindex="0">Out & About</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdown-2762017">
+		<div class="dropdown-menu-inside">
+					<a href="https://events.columbian.com" class="drop-link dropdown-item menu-item menu-item-type-custom menu-item-object-custom menu-item-2762018" target="_blank">Events</a>
+					<a href="https://www.columbian.com/special-sections/clark-county-compass/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762019" target="_self">Clark County Compass</a>
+					<a href="https://www.columbian.com/resource-guide/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762020" target="_self">Resource Guide</a>
+					<a href="https://www.columbian.com/special-sections/summer-camps/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762021" target="_self">Summer Camps</a>
+					<a href="https://www.columbian.com/movietimes/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762022" target="_self">Movie Listings</a>
+					<a href="https://www.columbian.com/placesofworship/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762023" target="_self">Places of Worship</a>
+				</div>
+	</div>
+					</li>
+									
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2762024 dropdown">
+						<a href="javascript:;" class="nav-link dropdown-toggle" id="navbarDropdown-2762024" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" target="_self" tabindex="0">Promotions</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdown-2762024">
+		<div class="dropdown-menu-inside">
+					<a href="https://www.columbian.com/contests/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762025" target="_self">Contests &#038; Special Promotions</a>
+					<a href="/contests/bocc/" class="drop-link dropdown-item menu-item menu-item-type-custom menu-item-object-custom menu-item-2762026" target="_blank">Best of Clark County</a>
+				</div>
+	</div>
+					</li>
+									
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2762027">
+						<a href="https://marketing.columbian.com" class="nav-link" target="_blank" tabindex="0">Marketing & Advertising Services</a>
+											</li>
+									
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2762028">
+						<a href="https://shop.columbian.com" class="nav-link" target="_blank" tabindex="0">The Columbian Shop</a>
+											</li>
+									
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2762029 dropdown">
+						<a href="javascript:;" class="nav-link dropdown-toggle" id="navbarDropdown-2762029" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" target="_self" tabindex="0">Contact Us</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdown-2762029">
+		<div class="dropdown-menu-inside">
+					<a href="https://www.columbian.com/contact/" class="drop-link dropdown-item dropdown-lead menu-item menu-item-type-post_type menu-item-object-page menu-item-2762030" target="_self">Contact Us</a>
+					<a href="/contact/newsroom/" class="drop-link dropdown-item menu-item menu-item-type-custom menu-item-object-custom menu-item-2762031" target="_self">Contact the Newsroom</a>
+					<a href="https://www.columbian.com/subscribe/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762032" target="_self">Subscribe</a>
+					<a href="https://www.columbian.com/faq/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762033" target="_self">FAQ – Frequently Asked Questions</a>
+					<a href="https://www.columbian.com/retail-locations/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762034" target="_self">Retail Locations</a>
+					<a href="https://www.columbian.com/nie/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762035" target="_self">Newspaper in Education</a>
+					<a href="https://www.columbian.com/community-partnership/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762036" target="_self">Community Partnerships</a>
+					<a href="https://www.columbian.com/lettertotheeditor/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762037" target="_self">Send a Letter to the Editor</a>
+					<a href="https://www.columbian.com/newstip/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762038" target="_self">Submit a News Tip or Photo</a>
+					<a href="https://www.columbian.com/about/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762039" target="_self">About The Columbian</a>
+					<a href="https://www.columbian.com/printing-services/" class="drop-link dropdown-item menu-item menu-item-type-post_type menu-item-object-page menu-item-2762040" target="_self">Commercial Printing Services</a>
+					<a href="https://jobs.columbian.com" class="drop-link dropdown-item menu-item menu-item-type-custom menu-item-object-custom menu-item-2762041" target="_blank">Careers at The Columbian</a>
+				</div>
+	</div>
+					</li>
+							</ul>
+			<section id="nav-footer">
+												<div class="search-widget container-fluid bg-light-alt">
+					<label for="nav-bottom-search-input">Looking for something specific?</label>
+					<div class="form-row w-100 mx-0">
+						<div class="col-10 px-0">
+							<input id="nav-bottom-search-input" type="text" name="s" placeholder="Search The Columbian..." class="open-search-overlay form-control form-control-lg shadow-sm" required>
+						</div>
+						<div class="col-2 px-0">
+							<button type="submit" class="open-search-overlay btn btn-primary d-inline-flex align-items-center justify-content-center form-control form-control-lg shadow-sm py-0"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/search-white.svg" alt="search icon white"></button>
+						</div>
+					</div>
+				</div>
+								<a href="https://www.columbian.com/contact/" class="btn btn-primary">Contact Customer Service</a>
+			</section>
+		</nav>
+			</div>
+
+	<div id="logo-col" class="col col-md-4 text-center">
+		<a href="https://www.columbian.com" class="d-block">
+			<img id="logo" src="https://www.columbian.com/wp-content/themes/columbian3/static/img/columbian-logo.svg" alt="The Columbian logo">
+			<div id="logo-tagline" class="d-flex justify-content-center"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/columbian-logo-tagline.svg" alt="The Columbian logo tagline"></div>
+		</a>
+	</div>
+
+	<!-- Anonymous User Menu -->
+<div id="account-buttons" class="col col-md-4 flex-grow-0 d-flex justify-content-end align-items-center">
+	<a class="open-search-overlay btn btn-sm font-weight-bold btn-outline-primary border-0 ml-1 d-md-none" href="javascript:;">
+		<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.5"></circle><line x1="21" y1="21" x2="15.8" y2="15.8"></line></svg>
+	</a>
+	
+	<a href="/newsletters/" class="d-none d-lg-inline-flex align-items-center btn btn-outline-primary btn-sm font-weight-bold border-0 mr-2 px-2 px-md-auto">Newsletters</a>
+	
+	<a id="top-nav-my-account-btn" class="shares-col-with-subscribe-btn btn btn-sm d-none d-md-inline-block font-weight-bold btn-outline-primary border-0 mr-2 px-2 px-md-auto" href="javascript:;" tabindex="0">
+		<span id="login-text" class="d-none d-md-inline">Login</span>
+	</a>
+	
+	<div id="account-menu">
+		<div class="inside logged-out">
+			<a class="login-link d-block btn btn-lg btn-light py-2 mb-2" data-event-label="Digital Subscription Login">
+				Login<span class="d-none d-sm-inline">/Register</span>
+			</a>
+			<a href="https://epaper.columbian.com" class="d-none d-lg-block btn btn-lg btn-light py-2 mb-2" target="_blank" data-event-label="Today's ePaper (larger screens)">Today's ePaper</a>
+			<a href="https://epaper.columbian.com" class="d-block d-lg-none btn btn-lg btn-light py-2 mb-2" target="_blank" data-event-label="Today's ePaper (smaller screens)">Today's ePaper</a>
+			<a href="/newsletters/" class="d-block btn btn-lg btn-light py-2 mb-2">Newsletters</a>
+			<a href="/contact/" class="d-block btn btn-lg btn-light py-2">Help/Contact Us</a>
+		</div>
+	</div>
+	
+	<a href="/subscribe/" class="subscribe-btn btn btn-sm btn-warning font-weight-bold px-md-auto d-none d-md-inline-block">Subscribe</a>
+</div><script type="text/javascript">
+        if (!window.Zephr) window.Zephr = {};
+        if (!window.Zephr.outcomes) window.Zephr.outcomes = {};
+        window.Zephr.outcomes["user-menu"] = {
+            featureLabel: "User Menu",
+            outcomeId: "transformation/1",
+            outcomeLabel: "Anonymous User Menu"
+        };
+    </script>
+
+</header>
+
+<div id="supplement-bar-mobile" class="container-fluid d-flex d-md-none align-items-start justify-content-between mt-md-1 mb-3">
+	<!-- Anonymous user supplement bar options -->
+<a href="https://epaper.columbian.com" class="item" target="_blank">Today's ePaper</a>
+<a href="/subscribe/" class="item hide-for-digital-subscribers">Subscribe</a>
+<a href="/newsletters/" class="item">Newsletters</a>
+<a class="item login-link">Login<span class="d-none d-sm-inline">/Register</span></a><script type="text/javascript">
+        if (!window.Zephr) window.Zephr = {};
+        if (!window.Zephr.outcomes) window.Zephr.outcomes = {};
+        window.Zephr.outcomes["mobile-supplement-bar-user-options"] = {
+            featureLabel: "Mobile Supplement Bar User Options",
+            outcomeId: "transformation/1",
+            outcomeLabel: "Anonymous user outcome"
+        };
+    </script>
+	<div id="weather-widget-mobile" class="item">
+		<a href="https://www.columbian.com/weather/" class="d-inline-flex align-items-center justify-content-end text-primary">
+			<img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs%3D" height="16" width="16" class="mr-2" alt="Current weather Vancouver, WA"><span></span>
+		</a>
+	</div>
+</div>
+
+<div class="container-fluid" id="supplement-bar">
+	<div class="d-none d-md-flex justify-content-center justify-content-lg-between border-bottom border-light">
+
+		<div id="supplement-bar-date" class="d-none d-lg-flex">
+			<span class="d-none d-xl-inline">Monday,&nbsp;</span>
+			<span>December 14</span>
+			<span>, 2026</span>
+		</div>
+
+				<nav id="secondary-menu" class="text-center">
+			<ul class="list-unstyled d-flex justify-content-center">
+												<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1943946 flex-shrink-0">
+					<a href="https://www.columbian.com/news/local/" class="nav-link px-3 text-secondary" target="_self">Clark County</a>
+									</li>
+												<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-1943945 flex-shrink-0">
+					<a href="https://www.columbian.com/news/sports/" class="nav-link px-3 text-secondary" target="_self">Sports</a>
+									</li>
+												<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2613509 flex-shrink-0">
+					<a href="https://www.columbian.com/news/politics/" class="nav-link px-3 text-secondary" target="_self">Politics</a>
+									</li>
+												<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1943948 flex-shrink-0">
+					<a href="https://www.columbian.com/news/life/" class="nav-link px-3 text-secondary" target="_self">Life</a>
+									</li>
+												<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1943949 flex-shrink-0">
+					<a href="https://www.columbian.com/news/opinion/" class="nav-link px-3 text-secondary" target="_self">Opinion</a>
+									</li>
+												<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1943911 flex-shrink-0">
+					<a href="https://obits.columbian.com/" class="nav-link px-3 text-secondary" target="_self">Obituaries</a>
+									</li>
+												<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1943913 flex-shrink-0">
+					<a href="https://realestate.columbian.com/" class="nav-link px-3 text-secondary" target="_blank">Homes</a>
+									</li>
+												<li class="d-none d-xl-inline-block menu-item menu-item-type-custom menu-item-object-custom menu-item-2699803 flex-shrink-0">
+					<a href="https://jobs.columbian.com" class="nav-link px-3 text-secondary" target="_blank">Jobs</a>
+									</li>
+												<li class="font-weight-bold menu-item menu-item-type-post_type menu-item-object-page menu-item-2673247 flex-shrink-0">
+					<a href="https://www.columbian.com/contests/bocc/" class="nav-link px-3 text-secondary" target="_self">Best of Clark County</a>
+									</li>
+												<li class="d-none d-xl-inline-block menu-item menu-item-type-post_type menu-item-object-page menu-item-2413267 flex-shrink-0">
+					<a href="https://www.columbian.com/cfj/" class="nav-link px-3 text-columbian-faded font-weight-bold" target="_self">Donate</a>
+									</li>
+							</ul>
+		</nav>
+		
+		<div id="weather-widget" class="d-none d-lg-block text-right" data-token="5e6e08a536e128bee9f9344f1535d23f">
+			<a href="https://www.columbian.com/weather/" class="d-inline-flex align-items-center justify-content-end btn btn-sm font-weight-bold btn-outline-light text-secondary border-0">
+				<img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs%3D" height="24" width="24" class="mr-2" alt="Current weather Vancouver, WA"><span></span>
+			</a>
+		</div>
+
+	</div>
+</div>
+
+<div id="search-action-form" class="container d-flex flex-column justify-content-center">
+	<input type="text" name="s" placeholder="Type your search here..." class="direqt-search-input form-control border-0" required>
+	<div class="mt-5 mt-md-3 mt-lg-5 text-center">
+		<div class="alert alert-secondary d-inline-flex align-items-center text-left">
+			<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="d-none d-sm-inline mr-2" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M3.5 10a.5.5 0 0 1-.5-.5v-8a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 .5.5v8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 0 0 1h2A1.5 1.5 0 0 0 14 9.5v-8A1.5 1.5 0 0 0 12.5 0h-9A1.5 1.5 0 0 0 2 1.5v8A1.5 1.5 0 0 0 3.5 11h2a.5.5 0 0 0 0-1z"/><path fill-rule="evenodd" d="M7.646 15.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 14.293V5.5a.5.5 0 0 0-1 0v8.793l-2.146-2.147a.5.5 0 0 0-.708.708z"/></svg>
+			<span>To search stories before 2011, <a href="https://columbian.newspapers.com" class="alert-link" target="_blank">click here</a> to access our archives.</span>
+		</div>
+	</div>
+			</div>
+				<div id="content-overlay" class="container-fluid">
+			<button type="button" class="close" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+		</div>
+
+		<div id="media-viewer" class="container-fluid">
+			<div class="inside-content row mx-md-0">
+				<div class="col-md-7 col-lg-8 col-xl-9 px-md-4 media">
+					<span><img id="photo"></span>
+				</div>
+				<div class="col-md-5 col-lg-4 col-xl-3 d-md-flex flex-column px-md-4 details">
+					<button type="button" class="close ml-3" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+					<h3 class="title h4"></h3>
+					<div class="caption mb-4"></div>
+					<nav class="mb-4 mt-md-auto font-headline d-flex align-items-center justify-content-around"></nav>
+					<div class="external-actions text-center mb-4">
+						<a class="facebook btn border-0" data-toggle="tooltip" title="Share on Facebook" target="_blank"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/facebook-white.svg" alt="Facebook"></a>
+						<a class="twitter btn border-0" data-toggle="tooltip" title="Share on X (formerly Twitter)" target="_blank"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/x-white.svg" alt="X (formerly Twitter)"></a>
+						<a class="linkedin btn border-0" data-toggle="tooltip" title="Share on Linkedin" target="_blank"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/linkedin-white.svg" alt="Linkedin"></a>
+						<a class="pinterest btn border-0" data-toggle="tooltip" title="Share on Pinterest" target="_blank"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/pinterest-white.svg" alt="Pinterest"></a>
+						<a class="email btn border-0" data-toggle="tooltip" title="Share via Email"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/mail-white.svg" alt="email icon"></a>
+					</div>
+					<div class="advertisement text-center mt-auto">						<!-- /2444258/v3_default_media_viewer -->
+						<div id="ad-default-media-viewer">
+							<script>window.googletag=window.googletag||{cmd:[]};googletag.cmd.push(function(){var adslot=googletag.defineSlot('/2444258/v3_default_media_viewer',[[320,100],[300,250]],'ad-default-media-viewer').setConfig({collapseDiv:'ON_NO_FILL'}).addService(googletag.pubads());googletag.setConfig({disableInitialLoad:true,singleRequest:true});googletag.enableServices();googletag.display('ad-default-media-viewer');const attrObserver=new MutationObserver((mutations)=>{mutations.forEach(mu=>{if(mu.type!=='attributes'&&mu.attributeName!=='class')return;if(mu.target.classList.contains('media-viewer-open')){googletag.pubads().refresh([adslot]);attrObserver.disconnect();}});});attrObserver.observe(document.querySelector('body'),{attributes:true});});</script>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		
+																	
+		
+
+
+<article class="post-type-post" id="post-2508155">
+	<header class="article-header container mb-5 pb-5">
+				
+		<div class="d-lg-flex justify-content-between mt-md-7 px-lg-6 mt-5">
+
+			<div class="border-top border-thick border-columbian-light w-100 pt-4">				
+				<breadcrumbs class="d-block text-dark small mb-4">
+											<a href="https://www.columbian.com/news/" class="text-secondary">News</a>
+						<span class="mx-1">/</span>											<a href="https://www.columbian.com/news/business/" class="text-secondary">Business</a>
+															</breadcrumbs>
+
+				<h1 class="mb-4">Warren Buffett, James Simons and Phil Knight are among the top charity donors of 2023</h1>
+				
+				<div class="d-md-flex">
+					<div class="details flex-grow-1 mb-4 mb-md-0 mr-md-3">
+																											By MARIA DI MENTO of The Chronicle of Philanthropy													
+												<div>Published: January 2, 2024, 7:33am</div>
+											</div>
+					<div id="article-share" class="flex-shrink-0">
+						
+<div class="share-dropdown">
+	<button class="share-dropdown-toggle d-inline-flex align-items-center btn btn-light btn-lg border-0" role="button">
+		<img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/share-fill.svg" alt="Share icon" class="mr-3">
+		Share
+	</button>
+	<div class="share-dropdown-menu">
+		<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.columbian.com%2Fnews%2F2024%2Fjan%2F02%2Fwarren-buffett-james-simons-and-phil-knight-are-among-the-top-charity-donors-of-2023%2F" class="btn btn-outline-light share-dropdown-item border-0" target="_blank"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/facebook.svg" alt="Facebook share icon">Facebook</a>
+		<a href="https://twitter.com/intent/tweet?text=Warren%20Buffett%2C%20James%20Simons%20and%20Phil%20Knight%20are%20among%20the%20top%20charity%20donors%20of%202023&url=https%3A%2F%2Fwww.columbian.com%2Fnews%2F2024%2Fjan%2F02%2Fwarren-buffett-james-simons-and-phil-knight-are-among-the-top-charity-donors-of-2023%2F" class="btn btn-outline-light share-dropdown-item border-0" target="_blank"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/x.svg" alt="X share icon">X <span class="text-muted ml-1">(formerly Twitter)</span></a>
+		<a href="https://www.threads.net/intent/post?text=Warren%20Buffett%2C%20James%20Simons%20and%20Phil%20Knight%20are%20among%20the%20top%20charity%20donors%20of%202023+https%3A%2F%2Fwww.columbian.com%2Fnews%2F2024%2Fjan%2F02%2Fwarren-buffett-james-simons-and-phil-knight-are-among-the-top-charity-donors-of-2023%2F" class="btn btn-outline-light share-dropdown-item border-0" target="_blank"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/threads.svg" alt="Threads share icon">Threads</a>
+		<a href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.columbian.com%2Fnews%2F2024%2Fjan%2F02%2Fwarren-buffett-james-simons-and-phil-knight-are-among-the-top-charity-donors-of-2023%2F&title=Warren%20Buffett%2C%20James%20Simons%20and%20Phil%20Knight%20are%20among%20the%20top%20charity%20donors%20of%202023&source=The%20Columbian" class="btn btn-outline-light share-dropdown-item border-0" target="_blank"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/linkedin.svg" alt="Linkedin share icon">Linkedin</a>
+		<a href="https://www.pinterest.com/pin/create/link/?url=https%3A%2F%2Fwww.columbian.com%2Fnews%2F2024%2Fjan%2F02%2Fwarren-buffett-james-simons-and-phil-knight-are-among-the-top-charity-donors-of-2023%2F&media=https://www.columbian.com/wp-content/uploads/2024/01/Philanthropy-Top-Donors-2023_84486-be646.jpg&description=Warren%20Buffett%2C%20James%20Simons%20and%20Phil%20Knight%20are%20among%20the%20top%20charity%20donors%20of%202023" class="btn btn-outline-light share-dropdown-item border-0" target="_blank"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/pinterest.svg" alt="Pinterest share icon">Pinterest</a>
+		<a href="/cdn-cgi/l/email-protection#023d717760686761763f55637070676c2730324077646467767627304127303248636f6771273032516b6f6d6c71273032636c66273032526a6b6e273032496c6b656a76273032637067273032636f6d6c65273032766a67273032766d72273032616a63706b767b273032666d6c6d70712730326d642730323032303124606d667b3f6a767672712731432730442730447575752c616d6e776f606b636c2c616d6f2730446c6775712730443032303627304468636c273044323027304475637070676c2f607764646776762f68636f67712f716b6f6d6c712f636c662f726a6b6e2f696c6b656a762f6370672f636f6d6c652f766a672f766d722f616a63706b767b2f666d6c6d70712f6d642f30323031273044" class="btn btn-outline-light share-dropdown-item border-0"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/mail.svg" alt="email share icon">E-mail</a>
+		<a href="sms:?body=https%3A%2F%2Fwww.columbian.com%2Fnews%2F2024%2Fjan%2F02%2Fwarren-buffett-james-simons-and-phil-knight-are-among-the-top-charity-donors-of-2023%2F&media=https://www.columbian.com/wp-content/uploads/2024/01/Philanthropy-Top-Donors-2023_84486-be646.jpg&description=Warren%20Buffett%2C%20James%20Simons%20and%20Phil%20Knight%20are%20among%20the%20top%20charity%20donors%20of%202023" class="btn btn-outline-light share-dropdown-item border-0 d-block d-md-none"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/sms-share.svg" alt="SMS share icon">Text message</a>
+		<a id="copyUrlButton" class="btn btn-outline-light share-dropdown-item border-0" data-share-url="https://www.columbian.com/news/2024/jan/02/warren-buffett-james-simons-and-phil-knight-are-among-the-top-charity-donors-of-2023/"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/link.svg" alt="Copy link icon">Copy article link</a>
+	</div>
+</div>
+					</div>
+				</div>
+			</div>
+
+						<div class="flex-shrink-0 text-center text-lg-right mt-5 mt-lg-0">						<!-- /2444258/v3_instory_medium_rectangle_a -->
+	<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>googletag.cmd.push(function(){googletag.display('ad-instory-medium-rectangle-a');});</script>
+	<div class="advertisement medium-rectangle-ad ad-label-above ml-lg-5 mb-md-5 mb-lg-0">
+		<div id="ad-instory-medium-rectangle-a"></div>
+		<div class="place-ad-link mt-2"><a href="https://marketing.columbian.com/services/advertising/" target="_blank">Click here to place an ad</a></div>
+	</div>
+			</div>
+			
+		</div>
+
+		
+						<section class="featured-image text-center px-lg-6 mt-5">
+			<figure class="figure">
+				<img src="https://www.columbian.com/wp-content/uploads/2024/01/Philanthropy-Top-Donors-2023_84486-be646-1226x0-c-center.jpg" class="figure-img img-fluid" alt="FILE - Warren Buffett, Chairman and CEO of Berkshire Hathaway, during a tour of the CHI Health convention center where various Berkshire Hathaway companies display their products, before presiding over the annual shareholders meeting in Omaha, Neb., Saturday, May 4, 2019.  Buffett topped The Chronicle of Philanthropy&amp;rsquo;s annual list of the biggest charitable donations in 2023, with his $541.5 million gift to the Susan Thompson Buffett Foundation." srcset="https://www.columbian.com/wp-content/uploads/2024/01/Philanthropy-Top-Donors-2023_84486-be646.jpg 899w, https://www.columbian.com/wp-content/uploads/2024/01/Philanthropy-Top-Donors-2023_84486-be646-300x200.jpg 300w, https://www.columbian.com/wp-content/uploads/2024/01/Philanthropy-Top-Donors-2023_84486-be646-768x512.jpg 768w">
+				<figcaption class="figure-caption text-left">
+					FILE - Warren Buffett, Chairman and CEO of Berkshire Hathaway, during a tour of the CHI Health convention center where various Berkshire Hathaway companies display their products, before presiding over the annual shareholders meeting in Omaha, Neb., Saturday, May 4, 2019.  Buffett topped The Chronicle of Philanthropy&rsquo;s annual list of the biggest charitable donations in 2023, with his $541.5 million gift to the Susan Thompson Buffett Foundation.  (AP Photo/Nati Harnik, File)
+				</figcaption>
+			</figure>
+		</section>
+
+					</header>
+
+			<div class="container-fluid w-fit-content text-center">
+					<!-- /2444258/v3_instory_full_width_above_story_body -->
+	<script>googletag.cmd.push(function(){googletag.display('ad-instory-full-width-above-story-body');});</script>
+	<div class="advertisement full-width-ad">
+		<div id="ad-instory-full-width-above-story-body"></div>
+		<div class="place-ad-link d-flex justify-content-center justify-content-lg-between mt-2">
+			<div class="d-none d-lg-block mr-3">Sponsored advertisement</div>
+			<a href="https://marketing.columbian.com/services/advertising/" target="_blank">Click here to place an ad</a>
+		</div>
+	</div>
+		</div>
+	
+	
+	<div style="position: relative;"><story>
+				<section class="container px-lg-7 my-6">
+			<div class="mx-lg-7 px-lg-5 px-xl-7">
+				<script type="module" crossorigin src="https://instaread.co/js/instaread.player.js"></script>
+				<instaread-player publication="columbian"></instaread-player>
+			</div>
+		</section>
+
+		
+								
+				<section class="article-content container px-lg-7">
+			<div class="mx-lg-7 px-lg-5 px-xl-7">
+				<p>The Chronicle of Philanthropy’s annual list of the biggest charitable donations from individuals or their foundations totaled more than $3.5 billion in 2023. Four universities received big gifts in 2023, along with four scientific research institutes and a health-care system. The other gifts went to a family foundation and a racial-justice group.</p></div></section></story><div style="height: 100%; max-height: 250px; position: absolute; width: 100%; bottom: 0; background-image: linear-gradient(0deg, #fff 0%, rgba(255, 255, 255, 0) 100%);"></div></div><style>
+/* Style for modal */
+.modal {
+	display: block;
+	position: fixed; /* Fixed position */
+	z-index: 19999; /* Set z-index to be on top of all other elements */
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	overflow: auto; /* Enable scroll if needed */
+	background-color: rgba(0, 0, 0, 0.5); /* Black background with opacity */
+	padding: 60px;
+}
+.modal-content {
+	background-color: #fff; /* Light grey background */
+	margin: 10% auto; /* Center modal on screen */
+	width: 88%; /* Set width of modal */
+	text-align: center; /* Center text */
+	position: relative; /* Position content relative to modal */
+	max-width: 750px;
+}
+.modal-content .h2 {
+		font-size:2.3em;
+}
+.modal-content p {
+	font-size:1.2em;
+	font-weight: 400;
+}
+.modal-content .cursor-pointer {
+	cursor: pointer;
+}
+instaread-player {
+	display: none !important;
+}
+</style>
+<div id="myModal" class="modal">
+	<div class="modal-content text-white shadow-lg" style="background-color: #000000;">
+		<div class="btn text-white btn-lg rounded-circle shadow-sm" onclick="closeModal()" style="position:absolute;right:2px;top:2px;line-height: 1em;padding: 0.75rem;z-index:1;background-color: #000000;"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"></path></svg></div>
+        <div class="modal-body p-4 pt-5">
+			<div class="text-center">
+				<img class="mb-4" style="width:400px; height:auto;" src="https://www.columbian.com/wp-content/themes/columbian2/static/img/columbian-logo-white.svg" />
+				<div class="h4 mb-4 font-sans"> For a limited time only,</div>
+				<div class="h2 mb-3 font-sans">
+					$1 for 4 weeks
+				</div>
+				<p class="mb-3 font-sans px-0 px-lg-5">
+					Unlock unlimited access to daily events,<br> breaking news, community stories and more.
+				</p>
+				<div class="mb-3 font-sans small">
+					Standard rates apply thereafter. Not valid for subscribers active in the past 30 days. 
+				</div>
+			</div>
+			<div class="d-flex flex-column flex-md-row justify-content-center align-items-center mb-3">
+
+				<a href="https://www.columbian.com/offers/unlock" class="subscribe-btn read-more btn btn-warning btn-lg font-sans text-blaack rounded font-weight-bold px-5 ">Unlock Offer</a>
+			</div>
+			<div class="mb-2 cursor-pointer" onclick="closeModal()" style="color:#928E8E;">Not now, maybe later.</div>
+			<div class="p-3"><a href="https://columbian.newzware.com/ss70v2/columbian/common/template.jsp?nwmodule=sso&nwpage=sso&remclear=Y&rpage=https%3A%2F%2Fwww.columbian.com%2Fprocess-login&skin=col" id="modal-login-link" class="footer-login-link text-white">Already a subscriber? Log in.</a></div>
+		</div>
+	</div>
+</div>
+
+<script>
+    // hide obstructing aside in remaining article body
+    $('body.single article section.article-content.has-sidebar-content aside').hide();
+
+    // push paywall events to Google Analytics
+    $('#myModal a.subscribe-btn').on('click', function() {
+		push_GA4_event( 'user_interaction', { 'interaction_section': 'Paywall', 'interaction_feature': 'Subscribe button', 'interaction_action': 'Click' } );
+	});
+	$('#myModal a.footer-login-link').on('click', function() {
+		push_GA4_event( 'user_interaction', { 'interaction_section': 'Paywall', 'interaction_feature': 'Login button', 'interaction_action': 'Click' } );
+	});
+	$('#myModal .maybe-later').on('click', function() {
+		push_GA4_event( 'user_interaction', { 'interaction_section': 'Paywall', 'interaction_feature': 'Maybe Later', 'interaction_action': 'Click' } );
+	});
+	
+	function closeModal() {
+		var modal = document.getElementById('myModal');
+		modal.style.display = 'none';
+		
+		// fire Mather paywall event after inline paywall that cuts off article text enters the viewport
+		if ( window.IntersectionObserver ) {
+			var inlinePaywallEl = document.querySelector('#inline-paywall');
+			var paywallObserverHandler = function(entries) {
+				if ( entries[0].isIntersecting ) {
+					console.log('inline paywall entered viewport, fired Mather event');
+					(window._matherq = window._matherq ||[]).push(['paywallEvent', {type: 'paywall', category: 'inline', action: 'stop'}, ]);
+					inlinePaywallObserver.unobserve(inlinePaywallEl);
+				}
+			}
+			var inlinePaywallObserver = new IntersectionObserver(paywallObserverHandler);
+			inlinePaywallObserver.observe(inlinePaywallEl);
+		}
+	}
+
+    var loginLink = new URL( 'https://columbian.newzware.com/ss70v2/columbian/common/template.jsp?nwmodule=sso&nwpage=sso&remclear=Y&skin=col' );
+    loginLink.searchParams.append( 'rpage', window.location.origin + '/process-login' );
+    loginLink.searchParams.append( 'article', window.location.origin + window.location.pathname );
+    document.getElementById('modal-login-link').setAttribute( 'href', loginLink.href );
+
+    // Mather
+	(window._matherq = window._matherq ||[]).push(['paywallEvent', {type: 'paywall', category: 'block', action: 'stop'}, ]);
+	
+	// Marfeel
+	window.marfeel.cmd.push(['compass', function(compass) {
+    	compass.setPageVar('closed', 'dynamic-paywall');
+    }]);
+</script><style>
+story aside { display: none; }
+</style>
+<div id="inline-paywall" class="interruption-message container text-center mb-7">
+    <p class="h3">Subscribe to unlock the full article.</p>
+    <p class="mb-4">Subscribe for only $1 for 4 weeks to get unlimited access.</p>
+    <div class="mb-3 font-sans small">
+		Standard rates apply thereafter. Not valid for subscribers active in the past 30 days. 
+	</div>
+    <p><a href="https://www.columbian.com/offers/unlock" class="btn btn-warning subscribe-btn btn-lg btn-arrow">Subscribe Now</a></p>
+    <div class="text-center small mt-5"><div class="d-inline-block bg-light p-2">Already a subscriber? <a href="https://columbian.newzware.com/ss70v2/columbian/common/template.jsp?nwmodule=sso&nwpage=sso&remclear=Y&rpage=https%3A%2F%2Fwww.columbian.com%2Fprocess-login&skin=col" id="interruption-login-link" class="d-inline-flex align-items-center">Sign in <img src="/wp-content/themes/columbian2/static/img/icons/chevron-right.svg" width="6" height="9" class="ml-1 opacity-50" alt="right arrow icon"></a></div></div>
+</div>
+<script type="text/javascript">
+    // inline paywall 
+    $('#inline-paywall a.subscribe-btn').on('click', function() {
+		push_GA4_event( 'user_interaction', { 'interaction_section': 'July Offer Test Inline Paywall', 'interaction_feature': 'Subscribe button', 'interaction_action': 'Click' } );
+	});
+	
+    var loginLink = new URL( 'https://columbian.newzware.com/ss70v2/columbian/common/template.jsp?nwmodule=sso&nwpage=sso&remclear=Y&skin=col' );
+    loginLink.searchParams.append( 'rpage', window.location.origin + '/process-login' );
+    loginLink.searchParams.append( 'article', window.location.origin + window.location.pathname );
+    document.getElementById('interruption-login-link').setAttribute( 'href', loginLink.href );
+</script><script type="text/javascript">
+        if (!window.Zephr) window.Zephr = {};
+        if (!window.Zephr.outcomes) window.Zephr.outcomes = {};
+        window.Zephr.outcomes["article"] = {
+            featureLabel: "Registration Wall/Paywall",
+            outcomeId: "transformation/12",
+            outcomeLabel: "Hard Paywall "
+        };
+    </script>
+</article>
+
+
+
+
+<div class="container-fluid w-fit-content text-center">
+			<!-- /2444258/v3_instory_full_width_below -->
+	<script>googletag.cmd.push(function(){googletag.display('ad-instory-full-width-below');});</script>
+	<div class="advertisement full-width-ad">
+		<div id="ad-instory-full-width-below"></div>
+		<div class="place-ad-link d-flex justify-content-center justify-content-lg-between mt-2">
+			<div class="d-none d-lg-block mr-3">Sponsored advertisement</div>
+			<a href="https://marketing.columbian.com/services/advertising/" target="_blank">Click here to place an ad</a>
+		</div>
+	</div>
+</div>
+
+
+	<div class="container mt-5 mb-7"><section class="related-stories">
+	<h3 class="title-lined"><span>Related Stories</span></h3>
+	<div class="row justify-content-center">
+				<div class="related-story col-md-4 mb-1 mb-md-2 mb-lg-3">
+			<div class="row h-100 pr-md-2 pr-lg-3 align-items-center align-items-md-stretch">
+				<a href="https://www.columbian.com/news/2026/dec/01/warren-buffett-stock-market-genius-and-one-of-the-worlds-richest-men-dies-at-96/" class="col-4 col-md-12 col-lg bg-cover" style="background-image:url(https://www.columbian.com/wp-content/uploads/2026/12/US-NEWS-BUFFETT-OBIT-FILEPIC-3-ZUM.jpg)"></a>				<div class="headline col p-3 d-flex flex-column justify-content-center">
+					<a href="https://www.columbian.com/news/2026/dec/01/warren-buffett-stock-market-genius-and-one-of-the-worlds-richest-men-dies-at-96/" class="d-block highlighted-headline mb-2">Warren Buffett, stock market genius and one of the world’s richest men, dies at 96</a>
+					<div class="details"><a href="https://www.columbian.com/news/business/" class="category border-right border-light pr-1 mr-1">Business</a><time datetime="2026-12-01T16:23:08-0800">December 1, 2026</time></div>				</div>
+			</div>
+		</div>
+				<div class="related-story col-md-4 mb-1 mb-md-2 mb-lg-3">
+			<div class="row h-100 pr-md-2 pr-lg-3 align-items-center align-items-md-stretch">
+				<a href="https://www.columbian.com/news/2026/sep/16/1-1-billion-from-nike-co-founder-will-build-oregons-first-womens-hospital/" class="col-4 col-md-12 col-lg bg-cover" style="background-image:url(https://www.columbian.com/wp-content/uploads/2026/09/Philanthropy_Knights_Womens_Hospital_88142-cd8d0.jpg)"></a>				<div class="headline col p-3 d-flex flex-column justify-content-center">
+					<a href="https://www.columbian.com/news/2026/sep/16/1-1-billion-from-nike-co-founder-will-build-oregons-first-womens-hospital/" class="d-block highlighted-headline mb-2">$1.1 billion from Nike co-founder will build Oregon’s first women’s hospital</a>
+					<div class="details"><a href="https://www.columbian.com/news/northwest/" class="category border-right border-light pr-1 mr-1">Northwest</a><time datetime="2026-09-16T06:00:42-0700">September 16, 2026</time></div>				</div>
+			</div>
+		</div>
+				<div class="related-story col-md-4 mb-1 mb-md-2 mb-lg-3">
+			<div class="row h-100 pr-md-2 pr-lg-3 align-items-center align-items-md-stretch">
+								<div class="headline col p-3 d-flex flex-column justify-content-center">
+					<a href="https://www.columbian.com/news/2026/mar/01/berkshire-hathaway-leader-praises-predesessor-warren-buffett-promises-company-wont-retreat-from-investing/" class="d-block highlighted-headline mb-2">Berkshire Hathaway leader praises predesessor Warren Buffett, promises company won't retreat from investing</a>
+					<div class="details"><a href="https://www.columbian.com/news/business/" class="category border-right border-light pr-1 mr-1">Business</a><time datetime="2026-03-01T10:29:48-0800">March 1, 2026</time></div>				</div>
+			</div>
+		</div>
+				<div class="related-story col-md-4 mb-1 mb-md-2 mb-lg-3">
+			<div class="row h-100 pr-md-2 pr-lg-3 align-items-center align-items-md-stretch">
+				<a href="https://www.columbian.com/news/2025/oct/17/big-tech-is-paying-millions-to-train-teachers-on-ai-in-a-push-to-bring-chatbots-into-classrooms/" class="col-4 col-md-12 col-lg bg-cover" style="background-image:url(https://www.columbian.com/wp-content/uploads/2025/10/Education_Artificial_Intelligence_84498-f3c16.jpg)"></a>				<div class="headline col p-3 d-flex flex-column justify-content-center">
+					<a href="https://www.columbian.com/news/2025/oct/17/big-tech-is-paying-millions-to-train-teachers-on-ai-in-a-push-to-bring-chatbots-into-classrooms/" class="d-block highlighted-headline mb-2">Big Tech is paying millions to train teachers on AI, in a push to bring chatbots into classrooms</a>
+					<div class="details"><a href="https://www.columbian.com/news/business/" class="category border-right border-light pr-1 mr-1">Business</a><time datetime="2025-10-17T11:00:32-0700">October 17, 2025</time></div>				</div>
+			</div>
+		</div>
+				<div class="related-story col-md-4 mb-1 mb-md-2 mb-lg-3">
+			<div class="row h-100 pr-md-2 pr-lg-3 align-items-center align-items-md-stretch">
+				<a href="https://www.columbian.com/news/2024/dec/21/billion-dollar-donation-from-netflixs-reed-hastings-leads-2024s-list-of-biggest-gifts/" class="col-4 col-md-12 col-lg bg-cover" style="background-image:url(https://www.columbian.com/wp-content/uploads/2024/12/Philanthropy-Biggest-Gifts-List_69337-47fae.jpg)"></a>				<div class="headline col p-3 d-flex flex-column justify-content-center">
+					<a href="https://www.columbian.com/news/2024/dec/21/billion-dollar-donation-from-netflixs-reed-hastings-leads-2024s-list-of-biggest-gifts/" class="d-block highlighted-headline mb-2">Billion-dollar donation from Netflix’s Reed Hastings leads 2024’s list of biggest gifts</a>
+					<div class="details"><a href="https://www.columbian.com/news/business/" class="category border-right border-light pr-1 mr-1">Business</a><time datetime="2024-12-21T06:00:06-0800">December 21, 2024</time></div>				</div>
+			</div>
+		</div>
+				<div class="related-story col-md-4 mb-1 mb-md-2 mb-lg-3">
+			<div class="row h-100 pr-md-2 pr-lg-3 align-items-center align-items-md-stretch">
+				<a href="https://www.columbian.com/news/2024/nov/25/warren-buffett-gives-away-another-1-1b-and-plans-for-distributing-his-147b-fortune-after-his-death/" class="col-4 col-md-12 col-lg bg-cover" style="background-image:url(https://www.columbian.com/wp-content/uploads/2024/11/Buffetts_Benevolence_14595-8a004.jpg)"></a>				<div class="headline col p-3 d-flex flex-column justify-content-center">
+					<a href="https://www.columbian.com/news/2024/nov/25/warren-buffett-gives-away-another-1-1b-and-plans-for-distributing-his-147b-fortune-after-his-death/" class="d-block highlighted-headline mb-2">Warren Buffett gives away another $1.1B and plans for distributing his $147B fortune after his death</a>
+					<div class="details"><a href="https://www.columbian.com/news/business/" class="category border-right border-light pr-1 mr-1">Business</a><time datetime="2024-11-25T13:37:59-0800">November 25, 2024</time></div>				</div>
+			</div>
+		</div>
+			</div>
+</section>
+</div>
+
+
+<div class="container-fluid w-fit-content text-center">
+			<!-- /2444258/v3_instory_below_related_stories -->
+	<script>googletag.cmd.push(function(){googletag.display('ad-instory-below-related-stories');});</script>
+	<div class="advertisement full-width-ad">
+		<div id="ad-instory-below-related-stories"></div>
+		<div class="place-ad-link d-flex justify-content-center justify-content-lg-between mt-2">
+			<div class="d-none d-lg-block mr-3">Sponsored advertisement</div>
+			<a href="https://marketing.columbian.com/services/advertising/" target="_blank">Click here to place an ad</a>
+		</div>
+	</div>
+</div>
+
+
+<script async src="https://cdn-gateflipp.flippback.com/tag/js/flipptag.js?site_id=1267633"></script>
+<script>window.flippxp=window.flippxp||{run:[]};window.flippxp.run.push(function(){window.flippxp.registerSlot('#flipp-ux-slot-akd71721','ONPA Standard',1267633,[303549]);});</script>
+<div id="flipp-ux-slot-akd71721" class="mb-7"></div>
+
+
+<section id="col-homes" class="mb-5 bg-light" data-token="5e6e08a536e128bee9f9344f1535d23f">
+	<div class="container py-4 py-lg-5">
+		<div class="row justify-content-center align-items-center align-items-lg-stretch">
+			<div class="listing1 col-6 col-lg-4 mb-2 mb-lg-0 order-2 order-lg-1">
+				<div class="spinner-grow text-columbian-light d-block mx-auto" role="status"></div>
+				<div class="photo"><a target="_blank"></a></div>
+			</div>
+			<div class="listing2 col-6 col-lg-4 mb-2 mb-lg-0 order-3 order-lg-2">
+				<div class="spinner-grow text-columbian-light d-block mx-auto" role="status"><span class="sr-only">Loading...</span></div>
+				<div class="photo"><a target="_blank"></a></div>
+			</div>
+			<div class="col-lg-4 order-6 order-md-6 order-lg-3 mt-4 mt-lg-0">
+				<div class="featured-agent text-white bg-dark border-top border-thick border-columbian-light p-3">
+					<div class="row align-items-center">
+						<div class="h3 mb-3 col-md-4 col-lg-12 text-md-center text-lg-left">Featured Realtor</div>
+						<div class="w-100 d-md-none d-lg-block"></div>
+						<div class="col-4">
+							<a class="photo" target="_blank"><img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs%3D" alt="Columbian Homes featured real estate agent"></a>
+						</div>
+						<div class="col-8 col-md-4 col-lg-8 align-self-center">
+							<div class="spinner-grow text-secondary" role="status"></div>
+							<div class="agent h6 mb-1 text-uppercase font-weight-bold"><a class="text-white" target="_blank"></a></div>
+							<div class="phone mb-1"></div>
+							<div class="agency small"></div>
+							<div class="mt-3"><a class="btn btn-secondary btn-arrow" target="_blank">View Listings</a></div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="row-separator w-100 mb-2 d-none d-lg-block order-lg-4"></div>
+			<div class="listing1 details col-6 col-lg-4 text-center text-dark order-4 order-lg-5">
+				<div class="price h4 mb-1"></div>
+				<div class="city text-uppercase font-weight-bold h3 small mb-1"></div>
+				<div class="credit small"></div>
+			</div>
+			<div class="listing2 details col-6 col-lg-4 text-center text-dark order-5 order-lg-6">
+				<div class="price h4 mb-1"></div>
+				<div class="city text-uppercase font-weight-bold h3 small mb-1"></div>
+				<div class="credit small"></div>
+			</div>
+			<div class="logo col-md-7 col-lg-4 mt-lg-3 mb-4 mb-lg-0 pb-1 pb-md-0 order-1 order-lg-7">
+				<a href="https://realestate.columbian.com" target="_blank"><img src="https://realestate.columbian.com/wp-content/themes/Timber-Bootstrap-colhomes/static/img/columbian-homes-logo.svg" alt="Columbian Homes logo" class="w-100"></a>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+
+
+
+
+
+
+
+
+					<div class="container-fluid w-fit-content text-center">
+						<!-- /2444258/v3_instory_full_width_above_footer -->
+	<script>googletag.cmd.push(function(){googletag.display('ad-instory-full-width-above-footer');});</script>
+	<div class="advertisement full-width-ad mb-4">
+		<div id="ad-instory-full-width-above-footer"></div>
+		<div class="place-ad-link d-flex justify-content-center justify-content-lg-between mt-2">
+			<div class="d-none d-lg-block mr-3">Sponsored advertisement</div>
+			<a href="https://marketing.columbian.com/services/advertising/" target="_blank">Click here to place an ad</a>
+		</div>
+	</div>
+			</div>
+		
+					<footer class="mt-auto">
+	<div class="bg-light-alt">
+		<div class="container py-4">
+			<div class="row">
+				<div class="col-lg-3">
+					<div id="footer-logo-column" class="text-center text-lg-left mb-4 pb-2">
+						<a href="https://www.columbian.com" class="d-inline-block"><img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/columbian-logo.svg" class="mx-auto" alt="The Columbian logo" width="350"></a>
+						<div class="small mt-2 d-md-none">Clark County's locally owned trusted journalism since 1890.</div>
+					</div>
+					<div id="footer-newsletter-signup" class="d-none d-md-block mb-4 pb-2">
+						<script>const newsletterSignUp=()=>{const email=document.querySelector('#footer-newsletter-signup input');if(email.value){location.href=location.origin+'/newsletters/?email='+encodeURIComponent(email.value);}else{email.focus();}};</script>
+						<label for="footer-newsletter-signup-email">Sign up for our FREE news updates.</label>
+						<div class="form-row mx-0 justify-content-center justify-content-md-start">
+							<div class="col px-0">
+								<input id="footer-newsletter-signup-email" type="text" class="form-control" placeholder="Email" onkeydown="if(event.key==='Enter'){newsletterSignUp();}">
+							</div>
+							<div class="col-2 col-md-3 col-lg-4 col-xl-3 px-0">
+								<button class="btn btn-sm btn-primary form-control px-0" onclick="newsletterSignUp()">Sign Up</button>
+							</div>
+						</div>
+					</div>
+					<div class="d-md-none mb-4 pb-2">
+						<div class="form-row mx-0 justify-content-center justify-content-md-start">
+							<div class="col px-0">
+								<input id="search-input" type="text" class="direqt-search-input form-control">
+							</div>
+							<div class="col-2 col-md-3 col-lg-4 col-xl-3 px-0">
+								<script>document.addEventListener('DOMContentLoaded',function(){const input=document.getElementById('search-input');const btn=document.getElementById('submit-search');if(!input||!btn)return;btn.addEventListener('click',function(e){input.focus();if(input.value==='')return;['keydown','keypress','keyup'].forEach(function(type){const evt=new KeyboardEvent(type,{key:'Enter',code:'Enter',keyCode:13,which:13,bubbles:true,cancelable:true});input.dispatchEvent(evt);});});});</script>
+								<button id="submit-search" class="open-search-overlay btn btn-sm btn-primary form-control px-0">Search</button>
+							</div>
+						</div>
+					</div>
+					<div class="d-none d-lg-block">
+						<div class="mb-2">Follow us to stay informed.</div>
+						<div class="social d-flex justify-content-center flex-wrap">
+							<a href="https://www.facebook.com/thecolumbian" target="_blank" data-toggle="tooltip" data-placement="top" title="Facebook">
+								<img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/facebook.svg" alt="Facebook" width="20" height="20">
+							</a>
+							<a href="https://x.com/thecolumbian" target="_blank" data-toggle="tooltip" data-placement="top" title="X (formerly Twitter)">
+								<img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/x.svg" alt="X (formerly Twitter)" width="20" height="20">
+							</a>
+							<a href="https://www.youtube.com/user/columbiannewspaper" target="_blank" data-toggle="tooltip" data-placement="top" title="YouTube">
+								<img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/youtube.svg" alt="YouTube" width="20" height="20">
+							</a>
+							<a href="https://www.tiktok.com/@the.columbian" target="_blank" data-toggle="tooltip" data-placement="top" title="TikTok">
+								<img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/tiktok.svg" alt="TikTok" width="20" height="20">
+							</a>
+							<a href="https://www.instagram.com/thecolumbian/" target="_blank" data-toggle="tooltip" data-placement="top" title="Instagram">
+								<img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/instagram.svg" alt="Instagram" width="20" height="20">
+							</a>
+							<a href="https://www.threads.net/@thecolumbian" target="_blank" data-toggle="tooltip" data-placement="top" title="Threads">
+								<img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/threads.svg" alt="Threads" width="20" height="20">
+							</a>
+							<a href="https://www.linkedin.com/company/the-columbian" target="_blank" data-toggle="tooltip" data-placement="top" title="Linkedin">
+								<img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/linkedin.svg" alt="Linkedin" width="20" height="20">
+							</a>
+							<a href="https://www.pinterest.com/thecolumbian" target="_blank" data-toggle="tooltip" data-placement="top" title="Pinterest">
+								<img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/pinterest.svg" alt="Pinterest" width="20" height="20">
+							</a>
+							<a href="https://nextdoor.com/page/the-columbian/" target="_blank" data-toggle="tooltip" data-placement="top" title="Nextdoor">
+								<img src="https://www.columbian.com/wp-content/themes/columbian3/static/img/icons/social/nextdoor.svg" alt="Nextdoor" width="20" height="20">
+							</a>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-9 pl-lg-6">
+					<div class="row footer-menu">
+																		<div class="col-md footer-menu-column hide-for-digital-subscribers menu-item menu-item-type-post_type menu-item-object-page menu-item-2761949 d-md-none">
+							<h5 class="footer-column-label" target="_self" tabindex="0"><a href="https://www.columbian.com/subscribe/">Subscribe</a></h5>
+													</div>
+												<div class="col-md footer-menu-column menu-item menu-item-type-post_type menu-item-object-page menu-item-2761952 d-md-none">
+							<h5 class="footer-column-label" target="_self" tabindex="0"><a href="https://www.columbian.com/newsletters/">Newsletters</a></h5>
+													</div>
+												<div class="col-md footer-menu-column menu-item menu-item-type-post_type menu-item-object-page menu-item-2761950 d-md-none">
+							<h5 class="footer-column-label" target="_self" tabindex="0"><a href="https://www.columbian.com/cfj/">Donate</a></h5>
+													</div>
+												<div class="col-md footer-menu-column menu-item menu-item-type-post_type menu-item-object-page menu-item-2762073 d-md-none">
+							<h5 class="footer-column-label" target="_self" tabindex="0"><a href="https://www.columbian.com/app/">Download the App</a></h5>
+													</div>
+												<div class="col-md footer-menu-column menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2761926">
+							<h5 class="footer-column-label" target="_self" tabindex="0">News</h5>
+														<div class="footer-menu-group">
+																	<div class="hide-for-digital-subscribers menu-item menu-item-type-post_type menu-item-object-page menu-item-2762074"><a href="https://www.columbian.com/subscribe/" target="_self">Subscribe</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2762075"><a href="https://www.columbian.com/cfj/" target="_self">Donate</a></div>
+																	<div class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2762077"><a href="https://epaper.columbian.com" target="_blank">Today's ePaper</a></div>
+																	<div class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761927"><a href="https://www.columbian.com/news/local/" target="_self">Clark County</a></div>
+																	<div class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-2761928"><a href="https://www.columbian.com/news/sports/" target="_self">Sports</a></div>
+																	<div class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761929"><a href="https://www.columbian.com/news/courts-crime/" target="_self">Courts &amp; Crime</a></div>
+																	<div class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761930"><a href="https://www.columbian.com/news/life/" target="_self">Life</a></div>
+																	<div class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761931"><a href="https://www.columbian.com/news/opinion/" target="_self">Opinion</a></div>
+																	<div class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2761932"><a href="https://obits.columbian.com" target="_blank">Obituaries</a></div>
+																	<div class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2761934"><a href="https://www.columbian.com/news/death-notices/" target="_self">Death Notices</a></div>
+																	<div class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2763969"><a href="https://www.columbian.com/news/vitals/" target="_self">Vital Statistics</a></div>
+																	<div class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2761933"><a href="https://classifieds.columbian.com/legals/" target="_blank">Legals</a></div>
+																	<div class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2762078"><a href="https://columbian.newspapers.com" target="_blank">Archives</a></div>
+															</div>
+													</div>
+												<div class="col-md footer-menu-column menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2761937">
+							<h5 class="footer-column-label" target="_self" tabindex="0">Get Help</h5>
+														<div class="footer-menu-group">
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2761938"><a href="https://www.columbian.com/contact/" target="_self">Contact Us</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2761939"><a href="https://www.columbian.com/contact/newsroom/" target="_self">Newsroom Contacts</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2761940"><a href="https://www.columbian.com/faq/" target="_self">Frequently Asked Questions</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2762084"><a href="https://www.columbian.com/newstip/" target="_self">Send a News Tip</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2761947"><a href="https://www.columbian.com/lettertotheeditor/" target="_self">Send a Letter to the Editor</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2761941"><a href="https://www.columbian.com/contact/report-bug/" target="_self">Report a Website Bug</a></div>
+																	<div class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2761944"><a href="https://events.columbian.com" target="_blank">Submit an Event</a></div>
+																	<div class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2762085"><a href="https://legacy.memoriams.com/network/thecolumbian/obituary?online=1" target="_self">Submit an Obituary</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2762086"><a href="https://www.columbian.com/deathnoticeform/" target="_self">Submit Death Notice</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2762087"><a href="https://www.columbian.com/clark-asks/" target="_self">Clark Asks</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2762089"><a href="https://www.columbian.com/nie/" target="_self">Newspaper in Education</a></div>
+															</div>
+													</div>
+												<div class="col-md footer-menu-column menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2762094">
+							<h5 class="footer-column-label" target="_self" tabindex="0">Services</h5>
+														<div class="footer-menu-group">
+																	<div class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2761943"><a href="https://marketing.columbian.com" target="_blank">Place an Ad</a></div>
+																	<div class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2761957"><a href="https://classifieds.columbian.com" target="_blank">Classifieds</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2762098"><a href="https://www.columbian.com/jobs/" target="_self">Jobs</a></div>
+																	<div class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2761956"><a href="https://realestate.columbian.com" target="_blank">Real Estate</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2761945"><a href="https://www.columbian.com/printing-services/" target="_self">Printing Services</a></div>
+																	<div class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2761954"><a href="/contests/bocc/" target="_self">Best of Clark County</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2762100"><a href="https://www.columbian.com/special-sections/" target="_self">Special Sections</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2762101"><a href="https://www.columbian.com/sponsored/" target="_self">Sponsored Content</a></div>
+															</div>
+													</div>
+												<div class="col-md footer-menu-column menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2761948">
+							<h5 class="footer-column-label" target="_self" tabindex="0">Connect</h5>
+														<div class="footer-menu-group">
+																	<div class="login-link menu-item menu-item-type-custom menu-item-object-custom menu-item-2762102"><a href="https://columbian.newzware.com/ss70v2/columbian/common/template.jsp?nwmodule=sso&nwpage=sso&skin=col&remclear=Y&rpage=https%3A%2F%2Flocal.columbian.com%2Fprocess-login" target="_self">Login</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2762103"><a href="https://www.columbian.com/contact/" target="_self">Customer Service</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2762105"><a href="https://www.columbian.com/newsletters/manage/" target="_self">Manage Newsletters</a></div>
+																	<div class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2762107"><a href="https://www.columbian.com/app/update/" target="_self">Download the App</a></div>
+																	<div class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2761958"><a href="https://shop.columbian.com/" target="_blank">Columbian Shop</a></div>
+																	<div class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2762108"><a href="https://events.columbian.com/columbian-hosted/" target="_blank">Columbian Events</a></div>
+															</div>
+													</div>
+																	</div>
+				</div>
+			</div>
+		</div>
+		<div class="copyright container py-3">
+			<div class="d-md-flex justify-content-between no-gutters small">
+				<div class="text-center text-md-left mb-2 mb-md-0">
+					Copyright &copy; 2026 <a href="https://www.columbian.com" class="text-dark link-underline">The Columbian</a>.  All rights reserved.  Use of this site constitutes acceptance of our <a href="https://www.columbian.com/terms/" class="text-dark link-underline">user agreement</a>.
+				</div>
+				<div class="text-center text-md-right menu">
+										<a href="https://www.columbian.com/privacy/" class="text-dark link-underline menu-item menu-item-type-post_type menu-item-object-page menu-item-1943941" target="_self">Privacy Policy</a><a href="https://www.columbian.com/terms/" class="text-dark link-underline menu-item menu-item-type-post_type menu-item-object-page menu-item-1943940" target="_self">Terms of Service</a><a href="https://www.columbian.com/about/" class="text-dark link-underline menu-item menu-item-type-post_type menu-item-object-page menu-item-1943943" target="_self">Columbian Publishing Co.</a><a href="https://www.columbian.com/printing-services/" class="text-dark link-underline menu-item menu-item-type-post_type menu-item-object-page menu-item-2494755" target="_self">Commercial Printing Services</a><a href="https://jobs.columbian.com/" class="text-dark link-underline menu-item menu-item-type-custom menu-item-object-custom menu-item-1943924" target="_blank">Careers</a>									</div>
+			</div>
+		</div>
+	</div>
+</footer>
+
+<div id="scroll-to-top-btn-container" class="d-none d-lg-none">
+	<button id="scroll-to-top-btn" class="btn btn-primary rounded"></button>
+</div>
+			<style>
+/* Style for modal */
+.modal {
+	display: block;
+	position: fixed; /* Fixed position */
+	z-index: 19999; /* Set z-index to be on top of all other elements */
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	overflow: auto; /* Enable scroll if needed */
+	background-color: rgba(0, 0, 0, 0.5); /* Black background with opacity */
+	padding: 60px;
+}
+.modal-content {
+	background-color: #fff; /* Light grey background */
+	margin: 10% auto; /* Center modal on screen */
+	width: 88%; /* Set width of modal */
+	text-align: center; /* Center text */
+	position: relative; /* Position content relative to modal */
+	max-width: 750px;
+}
+.modal-content .h2 {
+		font-size:2.3em;
+}
+.modal-content p {
+	font-size:1.2em;
+	font-weight: 400;
+}
+.modal-content .cursor-pointer {
+	cursor: pointer;
+}
+</style>
+<div id="promoModal" class="modal">
+	<div class="modal-content text-white shadow-lg" style="background-color: #000000;">
+		<div class="btn text-white btn-lg rounded-circle shadow-sm" onclick="closeSaleModal()" style="position:absolute;right:2px;top:2px;line-height: 1em;padding: 0.75rem;z-index:1;background-color: #000000;"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"></path></svg></div>
+        <div class="modal-body p-4 pt-5">
+			<div class="text-center">
+				<img class="mb-4" style="width:500px; height:auto;" src="https://www.columbian.com/wp-content/themes/columbian2/static/img/columbian-logo-white.svg" />
+				<div class="h3 mb-3 font-sans">Local news for $1 for 4 weeks</div>
+				<div class="h4 mb-3 font-sans">When the season slows, stay informed</div>
+				<p class="mb-3 font-sans px-0 px-lg-5">
+					Get full digital access to every story, breaking news alerts, newsletters tailored to you and the complete digital replica of the print edition.
+				</p>
+				<div class="mb-3 font-sans small">
+					Standard rates apply thereafter. Not valid for subscribers active in the past 30 days.
+				</div>
+			</div>
+			<div class="d-flex flex-column flex-md-row justify-content-center align-items-center mb-3">
+
+				<a href="https://www.columbian.com/offers/WINTER26" class="subscribe-btn read-more btn btn-warning btn-lg font-sans text-blaack rounded font-weight-bold px-5 ">Get Offer</a>
+			</div>
+			<div class="mb-1 cursor-pointer" onclick="closeSaleModal()" style="color:#928E8E;">Not now, maybe later.</div>
+		</div>
+	</div>
+</div>
+
+<script>
+	function closeSaleModal() {
+		push_GA4_event( 'user_interaction', { 'interaction_section': 'WINTER26 Modal', 'interaction_feature': 'Close Modal', 'interaction_action': 'Close' } );
+		document.getElementById('promoModal').style.display = 'none';
+	}
+	
+	// Hide the paywall modal if it is open when the sale modal is open
+		function check() {
+			var $paywall = $('#myModal');
+			if ($paywall.is(':visible')) {
+			$paywall.attr('aria-hidden', 'true')[0].style.setProperty('display', 'none', 'important');
+			}
+		}
+		var queued = false;
+		new MutationObserver(function () {
+			if (queued) return;
+			queued = true;
+			requestAnimationFrame(function () { queued = false; check(); });
+		}).observe(document.documentElement, {
+			childList: true, subtree: true, attributes: true, attributeFilter: ['style', 'class']
+		});
+		check();
+		
+    $(function(){
+		$('#promoModal .subscribe-btn.read-more').on('click', function(){
+    		push_GA4_event( 'user_interaction', { 'interaction_section': 'WINTER26 Modal', 'interaction_feature': 'Get Offer', 'interaction_action': 'Click' } );
+    	});
+    });
+</script><script type="text/javascript">
+        if (!window.Zephr) window.Zephr = {};
+        if (!window.Zephr.outcomes) window.Zephr.outcomes = {};
+        window.Zephr.outcomes["special-promo"] = {
+            featureLabel: "Special Promo",
+            outcomeId: "transformation/30",
+            outcomeLabel: "Winter Sale"
+        };
+    </script>
+			<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/columbian3/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="class-columbian-resource-guide-plugin-script-js" src="https://www.columbian.com/wp-content/plugins/columbian-resource-guide/public/assets/js/jquery.validate/jquery.validate.min.js?ver=1.0.0"></script>
+<script id="amplified-js" src="//tag.brandcdn.com/autoscript/thecolumbian_vgxstk1vntzwwgs9/The_Columbian.js?ver=7.2"></script>
+<script async defer id="google-recaptcha-js" src="https://www.google.com/recaptcha/api.js?render=6LcvePMUAAAAAKQytv_HfIQZnhIHHVAGdmKY3Xu7&#038;ver=3.0"></script>
+
+		
+
+
+<script>$(function($){if(Math.random()>0.8){$.post(api_base+'/trending/hit/2508155/',{key:"5e6e08a536e128bee9f9344f1535d23f"},function(data){console.log('⏺️ recording article hit:',data);});}else{console.log('🚫 skipped recording article hit');}});var galleries={"default":{"caption":"FILE - Warren Buffett, Chairman and CEO of Berkshire Hathaway, during a tour of the CHI Health convention center where various Berkshire Hathaway companies display their products, before presiding over the annual shareholders meeting in Omaha, Neb., Saturday, May 4, 2019.  Buffett topped The Chronicle of Philanthropy&rsquo;s annual list of the biggest charitable donations in 2023, with his $541.5 million gift to the Susan Thompson Buffett Foundation.  (AP Photo\/Nati Harnik, File)","link":"https:\/\/www.columbian.com\/news\/2024\/jan\/02\/warren-buffett-james-simons-and-phil-knight-are-among-the-top-charity-donors-of-2023\/","title":"Warren Buffett, James Simons and Phil Knight are among the top charity donors of 2023","photos":[{"slug":"philanthropy-top-donors-2023_84486-be646","url":"https:\/\/www.columbian.com\/wp-content\/uploads\/2024\/01\/Philanthropy-Top-Donors-2023_84486-be646.jpg","caption":"FILE - Warren Buffett, Chairman and CEO of Berkshire Hathaway, during a tour of the CHI Health convention center where various Berkshire Hathaway companies display their products, before presiding over the annual shareholders meeting in Omaha, Neb., Saturday, May 4, 2019.  Buffett topped The Chronicle of Philanthropy&rsquo;s annual list of the biggest charitable donations in 2023, with his $541.5 million gift to the Susan Thompson Buffett Foundation.  (AP Photo\/Nati Harnik, File)","disable_purchase":true}]}};if(typeof grecaptcha!=='undefined'&&typeof grecaptcha.ready==='function'&&typeof grecaptcha.execute==='function'){grecaptcha.ready(function(){grecaptcha.execute('6LcvePMUAAAAAKQytv_HfIQZnhIHHVAGdmKY3Xu7',{action:"newsletter_subscription"}).then(function(token){document.getElementsByName('col-recaptcha-token').forEach(function(element){element.value=token;});});setInterval(function(){grecaptcha.execute('6LcvePMUAAAAAKQytv_HfIQZnhIHHVAGdmKY3Xu7',{action:"newsletter_subscription"}).then(function(token){document.getElementsByName('col-recaptcha-token').forEach(function(element){element.value=token;});});},60000);});}</script>
+
+		<script type="text/javascript">
+        if (!window.Zephr) window.Zephr = {};
+        if (!window.Zephr.outcomes) window.Zephr.outcomes = {};
+        window.Zephr.outcomes["extra-code"] = {
+            featureLabel: "Add Extra Code",
+            outcomeId: "graph/2#8",
+            outcomeLabel: "Show Add Extra Code"
+        };
+    </script>
+	
+<script type="text/javascript">
+window.Zephr = window.Zephr || {};
+window.Zephr.includeOutcomes = true;
+window.Zephr.outcomesAsEvents = true;
+window.Zephr.groupFields = false;
+(function() {
+    var xhr = new(XMLHttpRequest || ActiveXObject)('MSXML2.XMLHTTP.3.0');
+    xhr.open('GET', '/blaize/datalayer', true);
+    xhr.onreadystatechange = function() {
+        if (xhr.readyState === 4) {
+            var response;
+            try {
+                response = JSON.parse(xhr.response);
+            } catch (e) {
+                response = xhr.response;
+            }
+            if (xhr.status === 200) {
+                for (var dataLayerFieldName in response) {
+                    if (!(dataLayerFieldName in window)) window[dataLayerFieldName] = [];
+
+                    var pageView = response[dataLayerFieldName];
+                    var events = [];
+
+                    if (window.Zephr && window.Zephr.includeOutcomes && window.Zephr.outcomes) {
+                        pageView.zephrOutcomes = window.Zephr.outcomes;
+
+                        if (window.Zephr.outcomesAsEvents) {
+                            Object.keys(window.Zephr.outcomes || []).forEach(function(outcomeKey) {
+                                var outcomeEvent = {
+                                    event: "zephr-outcome-" + outcomeKey,
+                                    featureId: outcomeKey,
+                                    featureLabel: window.Zephr.outcomes[outcomeKey].featureLabel,
+                                    outcomeId: window.Zephr.outcomes[outcomeKey].outcomeId,
+                                    outcomeLabel: window.Zephr.outcomes[outcomeKey].outcomeLabel,
+                                };
+                                events.push(outcomeEvent);
+                            });
+                        }
+                    }
+                    if (window.Zephr && window.Zephr.accessDetails) {
+                        Object.keys((window.Zephr.accessDetails.trials || {})).forEach(function(trialId){
+                            var trial = window.Zephr.accessDetails.trials[trialId]
+                            if(trial.reportInDataLayer){
+                                var usedCredits = trial.totalCredits - trial.remainingCredits
+                                if (window.Zephr.groupFields && !pageView.zephrTrials) pageView.zephrTrials = {};
+                                var target = window.Zephr.groupFields ? pageView.zephrTrials : pageView
+                                if (trial.dataLayerCreditsUsedKey) {
+                                   target[trial.dataLayerCreditsUsedKey] = usedCredits;
+                                }
+                                if (trial.dataLayerCreditsRemainingKey) {
+                                   target[trial.dataLayerCreditsRemainingKey] = trial.remainingCredits;
+                                }
+                            }
+                        });
+                        (window.Zephr.accessDetails.trialTrackingDetails || []).forEach(function(details) {
+                            var type = details.entitlementType === 'credits' ? 'credits' : 'meters';
+                            var trial = (window.Zephr.accessDetails[type] || {})[details.entitlementId];
+                            if (!trial) return;
+                            if (window.Zephr.groupFields && !pageView.zephrTrials) pageView.zephrTrials = {};
+                            if (details.creditsRemainingKey) {
+                                if (window.Zephr.groupFields) {
+                                    pageView.zephrTrials[details.creditsRemainingKey] = trial.remainingCredits;
+                                } else {
+                                    pageView[details.creditsRemainingKey] = trial.remainingCredits;
+                                }
+                            }
+                            if (details.creditsUsedKey) {
+                                if (window.Zephr.groupFields) {
+                                    pageView.zephrTrials[details.creditsUsedKey] = trial.totalCredits - trial.remainingCredits;
+                                } else {
+                                    pageView[details.creditsUsedKey] = trial.totalCredits - trial.remainingCredits;
+                                }
+                            }
+                        });
+                        try {
+                          (Object.keys(window.Zephr.accessDetails.timeTrials || {})).forEach(function(timeTrialId) {
+                               var timeTrial = window.Zephr.accessDetails.timeTrials[timeTrialId]
+                               if(timeTrial.reportInDataLayer){
+                                   if (window.Zephr.groupFields && !pageView.zephrTrials) pageView.zephrTrials = {};
+                                   var target = window.Zephr.groupFields ? pageView.zephrTrials : pageView
+
+                                   if (timeTrial.dataLayerTrialDurationKey) {
+                                    target[timeTrial.dataLayerTrialDurationKey] = timeTrial.trialDuration;
+                                   }
+                                   if (timeTrial.dataLayerTrialDurationUnitsKey) {
+                                    target[timeTrial.dataLayerTrialDurationUnitsKey] = timeTrial.trialDurationUnits;
+                                   }
+                                   if (timeTrial.dataLayerTrackerEntryTimeKey) {
+                                    target[timeTrial.dataLayerTrackerEntryTimeKey] = timeTrial.entryTime;
+                                   }
+                                   if (timeTrial.dataLayerTrackerHitsKey) {
+                                    target[timeTrial.dataLayerTrackerHitsKey] = timeTrial.trackerHits;
+                                   }
+                                   if (timeTrial.dataLayerTrialTimeRemainingKey) {
+                                    target[timeTrial.dataLayerTrialTimeRemainingKey] = timeTrial.timeRemainingInTrial;
+                                   }
+                               }
+                          });
+                        } catch (err) {
+                          console.error("Error aggregating Zephr time trials", err);
+                        }
+                    }
+                    if (Object.keys(pageView).length) {
+                        pageView.event = "zephr-pageview";
+                        events.unshift(pageView);
+                    }
+                    if (!events.length) continue;
+
+                    events.forEach(function(event) {
+                        window[dataLayerFieldName].push(event);
+                    });
+                }
+                var readyEvent = document.createEvent('Event');
+                readyEvent.initEvent('zephr.dataLayerReady', true, true);
+                document.dispatchEvent(readyEvent);
+            }
+        }
+    }
+    xhr.send({});
+})();
+</script><script type="text/javascript">
+	if (!window.Zephr) window.Zephr = {};
+	window.Zephr.accessDetails = {"isAuthenticated":false,"accessDecisions":{"qExwD0UHQ7NUTqayufaDQfisukMdDhmt":false},"entitlements":{},"credits":{},"meters":{},"trials":{"6JBntO":{"usedInDecision":false},"GykY1q":{"usedInDecision":false},"pD7Sbf":{"usedInDecision":false},"4flEae":{"usedInDecision":false},"LTZprs":{"usedInDecision":false},"lbbC15":{"usedInDecision":false},"rOYtQf":{"usedInDecision":false},"MNZ1j0":{"usedInDecision":false},"7p3EDn":{"usedInDecision":false},"orpjgW":{"usedInDecision":false},"WopVqb":{"usedInDecision":false},"N96chM":{"usedInDecision":false},"Akshgs":{"usedInDecision":false},"Gbe7PL":{"usedInDecision":false},"AzGWh6":{"usedInDecision":false},"CRiyIf":{"totalCredits":1,"remainingCredits":0,"creditsConsumed":1,"trialExpired":true,"tracker":"special-promo-default-anonymous-views","reportInDataLayer":false,"dataLayerCreditsUsedKey":"trial-CRiyIf-maxCreditsUsed","dataLayerCreditsRemainingKey":"trial-CRiyIf-maxCreditsRemaining","decrementedInDecision":true,"usedInDecision":true},"dasJYk":{"usedInDecision":false},"uJPM8O":{"totalCredits":1,"remainingCredits":0,"creditsConsumed":1,"trialExpired":true,"tracker":"special-promo-default-anonymous-views","reportInDataLayer":false,"dataLayerCreditsUsedKey":"trial-uJPM8O-creditsUsed","dataLayerCreditsRemainingKey":"trial-uJPM8O-creditsRemaining","decrementedInDecision":true,"usedInDecision":true},"bx0Eet":{"usedInDecision":false},"lTCSlF":{"usedInDecision":false},"fw7tON":{"usedInDecision":false},"jZuAvl":{"usedInDecision":false}},"timeTrials":{},"trialTrackingDetails":[],"testGroups":{"6d6398ad-f427-4a6e-8d4a-6d797cd79b52":"B","b2e2a0b1-8298-424f-af7a-802837aa1d6a":"B"},"activeProducts":[]};
+	</script></body>
+</html>
+
+<!-- plugin=object-cache-pro client=relay metric#hits=2369 metric#misses=79 metric#hit-ratio=96.8 metric#bytes=1770854 metric#prefetches=0 metric#store-reads=252 metric#store-writes=20 metric#store-hits=245 metric#store-misses=34 metric#sql-queries=99 metric#ms-total=647.05 metric#ms-cache=16.46 metric#ms-cache-avg=0.0607 metric#ms-cache-ratio=2.5 -->
