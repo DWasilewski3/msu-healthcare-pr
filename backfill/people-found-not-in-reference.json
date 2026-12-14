@@ -685,6 +685,34 @@
       "department": "Public Health Sciences",
       "evidence_url": "https://doi.org/10.1136/bmjopen-2023-080313",
       "date": "2024-07-10"
+    },
+    {
+      "name": "Adriana Ponton-Almodovar",
+      "college": "Human Medicine",
+      "department": "Pharmacology and Toxicology",
+      "evidence_url": "https://doi.org/10.20517/cdr.2024.111",
+      "date": "2024-08-13"
+    },
+    {
+      "name": "Samuel Sanderson",
+      "college": "Human Medicine",
+      "department": "Precision Health Program",
+      "evidence_url": "https://doi.org/10.20517/cdr.2024.111",
+      "date": "2024-08-13"
+    },
+    {
+      "name": "Khaleel I Al-Obaidy",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.anndiagpath.2024.152366",
+      "date": "2024-08-01"
+    },
+    {
+      "name": "Mustafa Turkmani",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "evidence_url": "https://doi.org/10.1080/0886022x.2024.2384590",
+      "date": "2024-08-01"
     }
   ]
 }

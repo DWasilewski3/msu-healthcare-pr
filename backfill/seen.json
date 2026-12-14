@@ -122,7 +122,12 @@
     "10.1200/jco.2024.42.16_suppl.e16314": "20240601-002",
     "10.1136/annrheumdis-2024-eular.1518": "20240601-001",
     "10.1080/02770903.2024.2380517": "20240715-001",
-    "10.1136/bmjopen-2023-080313": "20240710-001"
+    "10.1136/bmjopen-2023-080313": "20240710-001",
+    "10.20517/cdr.2024.111": "20240813-001",
+    "10.1002/sta4.674": "20240822-001",
+    "10.1016/j.otc.2024.06.005": "20240815-001",
+    "10.1016/j.anndiagpath.2024.152366": "20240801-002",
+    "10.1080/0886022x.2024.2384590": "20240801-001"
   },
   "pmids": {
     "41661792": "20240121-002",
@@ -201,7 +206,12 @@
     "38947100": "20240628-001",
     "38842850": "20240606-001",
     "39007921": "20240715-001",
-    "38991688": "20240710-001"
+    "38991688": "20240710-001",
+    "39802952": "20240813-001",
+    "39176388": "20240822-001",
+    "39147657": "20240815-001",
+    "39121515": "20240801-002",
+    "39091079": "20240801-001"
   },
   "urls": {
     "https://doi.org/10.1371/journal.pmen.0000005": "20240121-002",
@@ -339,7 +349,12 @@
     "https://doi.org/10.1136/annrheumdis-2024-eular.1518": "20240601-001",
     "https://www.miningjournal.net/obituaries/2024/06/dr-john-r-downs/": "20240629-001",
     "https://doi.org/10.1080/02770903.2024.2380517": "20240715-001",
-    "https://doi.org/10.1136/bmjopen-2023-080313": "20240710-001"
+    "https://doi.org/10.1136/bmjopen-2023-080313": "20240710-001",
+    "https://doi.org/10.20517/cdr.2024.111": "20240813-001",
+    "https://doi.org/10.1002/sta4.674": "20240822-001",
+    "https://doi.org/10.1016/j.otc.2024.06.005": "20240815-001",
+    "https://doi.org/10.1016/j.anndiagpath.2024.152366": "20240801-002",
+    "https://doi.org/10.1080/0886022x.2024.2384590": "20240801-001"
   },
   "titles": {
     "impact mental health burden illness septicemia mortality among patients hospitalized cancer": "20240121-002",
@@ -467,7 +482,12 @@
     "spatial transcriptomics implicates glandular cell involvement pathophysiology gren disease": "20240601-001",
     "john downs news sports jobs mining journal": "20240629-001",
     "implementation remote behavioral intervention older adults asthma pilot": "20240715-001",
-    "synergistic effects social determinants health race ethnicity day all cause readmission disparities": "20240710-001"
+    "synergistic effects social determinants health race ethnicity day all cause readmission disparities": "20240710-001",
+    "ovarian tumor microenvironment contributes tumor progression chemoresistance": "20240813-001",
+    "guide successful management collaborative partnerships quantitative research illustration science team science": "20240822-001",
+    "unilateral sinus disease what not odontogenic sinusitis": "20240815-001",
+    "advancing molecular understanding renal tumorigenesis acquired cystic disease associated renal cell carcinoma": "20240801-002",
+    "efficacy safety difelikefalin pruritus hemodialysis patients systematic review meta analysis randomized controlled": "20240801-001"
   },
   "awards": {}
 }

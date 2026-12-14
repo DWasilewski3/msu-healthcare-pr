@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<!--
+    NOTICE TO BOT ADMINISTRATORS:
+
+    If you are operating a bot or web crawler, please ensure proper identification
+    by using a descriptive User-Agent string that follows this format:
+    <bot-name> (+contact-url)
+
+    Example: MyBot/1.0 (+https://example.com/contact)
+
+    If you have a legitimate interest in crawling our site, please contact us
+    to request whitelisting. Properly identified bots may be granted access
+    without going through this verification process.
+
+    IMPORTANT: Your bot MUST respect HTTP 429 (Too Many Requests) response headers
+    and implement proper rate limiting. Failure to do so may result in blocking.
+
+    For questions or whitelisting requests, please use our contact form.
+-->
+<html lang="en" data-submit-url="/cf-2026-8jd6abw3" data-server-ts="1797286136" data-ref-id="N4-6B2068F8-403F39-3D68E">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Checking your connection</title>
+<link rel="preconnect" href="https://challenges.cloudflare.com">
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onTurnstileLoad" async defer></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%}
+body{font:400 16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:#fff;color:#212529;display:flex;flex-direction:column;min-height:100vh}
+a{color:#0049b0;text-decoration:none}a:hover{text-decoration:underline}
+.bar{background:#0049b0;height:64px}
+.bar .in{max-width:1170px;margin:0 auto;padding:0 20px;height:100%;display:flex;align-items:center}
+.sxl{display:flex;align-items:center;gap:8px;color:#fff;font:300 21px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;letter-spacing:4px}
+main{flex:1;width:100%;max-width:600px;margin:0 auto;padding:13vh 20px 40px}
+.host{font-size:34px;font-weight:700;letter-spacing:-.3px;margin-bottom:6px;word-break:break-all}
+h1{font-size:30px;line-height:1.25;font-weight:700;margin-bottom:10px}
+.def h1{font-size:22px;font-weight:600}
+.sub{color:#5e6970;font-size:17px;margin-bottom:28px}
+.turnstile-wrapper{min-height:65px;margin-bottom:20px}
+.status-message{display:none;align-items:flex-start;gap:8px;font-size:15px;line-height:20px;color:#5e6970}
+.status-message.active{display:flex}
+.status-icon{display:none}
+.status-message::before{content:"";flex:none;width:16px;height:16px;margin-top:2px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%227%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M8%207.2v4.3%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%224.8%22%20r%3D%22.95%22%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%227%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M8%207.2v4.3%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%224.8%22%20r%3D%22.95%22%2F%3E%3C%2Fsvg%3E") center/contain no-repeat}
+.status-message[data-kind=error]{color:#c5221f}
+.status-message[data-kind=error]::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%227%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M8%204.4v4.5%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%2211.3%22%20r%3D%22.95%22%2F%3E%3C%2Fsvg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%227%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M8%204.4v4.5%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%2211.3%22%20r%3D%22.95%22%2F%3E%3C%2Fsvg%3E")}
+.status-message[data-kind=progress]::before{width:14px;height:14px;margin:3px 1px 0;background:none;-webkit-mask:none;mask:none;border:2px solid #d1d1d6;border-top-color:#5e6970;border-radius:50%;animation:st-spin .9s linear infinite}
+@keyframes st-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.status-message[data-kind=progress]::before{animation:none}}
+footer{border-top:1px solid #e4e5ed;font-size:13px;color:#5e6970}
+footer .in{max-width:1170px;margin:0 auto;padding:18px 20px;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+code{font:12.5px ui-monospace,Consolas,monospace}
+@media (prefers-color-scheme:dark) and (pointer:coarse){body{background:#212529;color:#fff}a{color:#4d9eff}.sub,footer,.status-message{color:#a5a6b7}.status-message[data-kind=error]{color:#ff8a80}.status-message[data-kind=progress]::before{border-color:#4a4f57;border-top-color:#a5a6b7}footer{border-top-color:#000}.bar{background-color:#000;border-bottom:1px solid #000}}
+@media (max-width:640px){main{padding-top:9vh}h1{font-size:25px}.sub{font-size:16px}.bar{height:56px}.bar img{max-height:30px}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="in"><a href="/" aria-label="Medical Xpress home"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYkAAABoCAMAAAAzbPwcAAAC2VBMVEX///99sw6BuQ5mlA5jjg6AuA5ehg5qmA6BuA6Fuw5agBVomA58sw6GvQ+IvQ+ot4pWeg5kjw6Dug5jjRGFuw5mkw6GvQ9agA6KwQ+QxA5UbCBfhw5smBFljxGQxA9lkBFvog+OxA9nkw9jjQ6BuQ9rmQ9nlA91qg+Uxg9xpA9qnA93rA+Uxw+ZzA9voA94rQ95rw+WyQ5ypQ98tA90qg+Duw+Xyg+BuA9zoxB6pxJ1qA94rA96sA97sQ55rg+Ivw9Qcw1ypQ59sw+o2A6t2xB0mhBgfgdpjQmBuQ+CtA+FuA9UdAeBuQ////////+QwRCLuA5zohRmjBlbgRRAVBdiiw////////////////////////////////////////+UyA+azg6g0Q7///////////////////97sg+n1hD///////////////+j1A6v3BD///////////////////+e0A////////////////+Vxg+w3RCLwQ5/tQ////////////+w3RCczA////////////+v3g6Xyw7///+VyQ9QbRZObBVsmxCQxg////////////////+NvA+Rww6Nwg7///////////////////////////93qxCGtBJHZgiKvg3///+04BG34xGdzw6Zyw7///+45BG34xH///+24xGe0Q7///////////////////////////////+04RGdzw7///////////////////////////////////////+i0w5njRj///+ErxH///9beQd5rBGk1Q7///9qmQ+p2Q6n1w5tnw+t3Q6q2w7///9MZhye0A6i1A5kixdehBdZexhcgxJPaxxVdBlFWh1skxhSbx1LZBtLYiBUdRRLZRtPbhNOaB1PaxlMZR1IYBpLZhVYfQ5HXRlSdA5ASylGWx1IXhtXew88RSlDVCNDVSFDVCJunQ9PahhObBBejrN8AAAA83RSTlMAJ2Q2V8WfkoLy3qmd/w4B/7y0187j5///FwT/6UnM/+P/9f94///T3sX/uf9C/6luvP+NUv//MRn///9L////3vX//////////9//qQwQ////xczj7ND/o1a43dOQHMD///94YKDsL+7itKdoA/+mxOmc2ERcGCCwBx4r6zpQvYDVCfyIlf+OzP+frsv/9QL4i////y094INjUxL0////rP/fz/8n/9M6w6cVSEDwcJnj877/I2tze8g12yoLW//jGv8y////S4D///L//58I9rP///4bEP/2//s2KOdK8f5lfLzpeP//GZzUtSWGY6//0vzbs2UqAAASjElEQVR42uzR04EsUBQEwB7btm0L+Yc1iOCej37Y7Uqh8HN4vDDy+SEE3gCMgiEIQTgCo2gMQhBPJGGSSmcgBNmEFya+dA5CkE9kYRJKFyCUiSJMciVNkCbKFRhUa7U6hDPhhUFDE7yJJgxirVobQhBIlDsVOKt2Wz1NUGTfE3048w+GrRGEIP6eGMPZZDoYziAE4ffEfAFHnuV0MFhBCNafiQ0cxbfL6XQHIdgf3hPHE5ycL9ftcrmGEJy+Exs4id9u1+31DiFIfieOCzjwPJ7P2+V2gjBEXuzYA5fdQBTA8VvbSrdMbSdd2/Zd27bqte1ar1/zRTPJWpmeKX7Hkf6xUsLHZ9+uVdz21fn5+/t7eXgfhv9Y2CWIAYFrCApWhYSGhoZ5eYTDf0w8FUR5LSERKi+1hL9XJPwroqINUb9lqdulmNi4oKCg8/ErSkhUJYVqwq7BvyIZDSmgO5Kalp6RmQVbkr14qcQ2KeZejpybl3d/rZcsXZgncCY/m0gFqwI6vMCeEkcKUVVUzKbEkRKjROlhWIXLSVLiMHCmDInyFYZn2lOiAnUZlUxKQKSgl6iqXv2viEaSdgFvapBIB6taJOrsKVGPhgY2JbZLRonARljRfVH0UR0K3Qu8qUeqCUzNSLXYUqIViXw2JdrCSInAF7CCsy9JibBXwJtapF6DKRWpN7aUiEbiLZsScNOHlHjXDstyeSwaJaQSF+BNB1KdYOpCKtmWEpV0RRWMSuyVSInu6iOwnB5RIQiCj0/oQeBNFJqywdSLVLotJSANDc1sShzZ5n9PLZHT1yfLj68t0j8wMDA4REt4eQJvstA0PAJEawdSRfaUKB5FzRiwKKG6Oa6UCFxebHBwyMTQxMTEpELg8eZUjBZTQEyjqcOeEtAwoy5stpJZiUdhSokVxEYEx+Tk3BN1/k+BOw1oUQFEPlpE2VMCWhvm5t8DMCtx+IOYm/cxbllHP33OoSV8PLYBd+bRohCIL2jRZEcJgmEJOBimPrEDAgO/Kr61HbFw/f5DluWcIZUYdhf4U4EW9UDUosXPP6XENo97pITD4fh1GKj2x7laCdWQ6OEJ/HFybxbubRxZAH9lro6vzMwYPHYK7tUqawIykXyfkvUXSalkHdj5slbqI0PJtlxwvjuXbMuWLmYKO2VymegfuVl6O2+kXa1zfL9y9Wmlfb95b2berGqZiB/3dSIvQB5KPOFUs3zmS/+4iaRf8WYCubpUMLHrxR24kXhphWCi9HIfFEWpiCvgQlkiDoSOeCLudF3+UhLyGUzE7Si2MpEhrFn0/1KeTMVUbU3VtEEBmeH+jLYF6VXyTIxsNxmWv8+G0cpNkWysqRabg/7m8spu7TNywWha8W7idzwpbBO7/rbDErG72jZx4epboABj2w1qtTEw0qYypm7lt4EMmK/rk+nQVv76OCCJ7W3a0rBz60QfSCQmpzoZJxveIrobHKnMME6oZSIBGlGGCNvfciZCm7TTUwyZkaLqb8IWSVI20U0+BGnoV5lFBjSUDWGVCUS2+LyagKt/LJrgKkwRugmTH0spIa9dktCwiZkEZ8GimRlkATqMqI3gkK8X7mGCXN0fVRnSibeebO1kiJoCjhm6TtrYMIKtFtgU+2pJlNRxsjmJMSTlyYS/nslby6EskwnPeTWxcvUZtglDBRdRo7GbU129YsUZazAlCMO482zIMCQzLZvqxOE7Yr0SYSL9SUAa8GZIWzsRpO8QWrHmPzIdYmcikN+y840yiXlAymKio5wHE090M5EoVkaJFsWjCbh+dY1uYmdj48LCQs1te/7wh7tqiInVVxbZWTWTLxXZK5sarGPERFpllM0+vL8MI6TNEZtlhAngmHK6VHFv94IZmPx+VCuT6RwAi3pGKG5iOsMQvLU4K0CPVxOrfl6qm1hXorPv9tvvbeRwK6aJ0jUroSAD2N1hhH7Z1HSImBgmIkgRSeKlyH6gY4pR9gvL1UkzTnXi0nbcKjRgMcTy2Sjty72bSIQYZRvg4JB9Jzya8F2ypkozsWBw74FnG00Tel5UX3jdCVCYBHPgSXN8M5MpMnAGIyyPjDltb2eUGdDpZZScApxOMz/M/tyoMI3P1OVtkjGaaizHLKYxSJ5N4NCgVIBGl/UZTKDVowk46/LVjdzEowd1zn6WJ8ahQ7aJ1Rec7qEDRwg7mRqhhWAmJKVwElOenLn55ExpEc9vtvRgBxy3ApvT+FXkzcfGOJRFyfVpByvU6cHECBPoDkZYDhMv27UYV8CfjtmvezUBx1xXyk0YE/ZO7kE3wdFVlF53CzjgJ8NUXNrEXUzgXUemwVenMoOsQma8TO/eubH5sGrMqdOY6BOJuUR6szopDoQ6811q0p6wJ60rTYGBErHCMqf9V5v1OYq08u1+AZKpoibKMnbtmdRuNj5kZl4Q9yllAWaR8GoCDl93ITehkWfiwqtOAS8mehWlVyVl38nEeqz1pBwNAyclbY0HDKW10u4gkRCLX3oM34SeF61ZISif480DUf4kjTSb1VKw0s0ETYnQLDgxTJYd3kzs+NN1NYaJnTvXvcwpKXnFmCtWXIe1ydXEOHDGpfLkpxVlPD0/CzCo0oPJTrGYttDpQV7YdCqF7nQRcrZnc37Ya72YlR73yCXpIVMtcMakarhYxIQvRiYaB5QcfohnE3DUq2vW6SK4idc4r/O04CwsrLnqmKJnZpjkygyOlDwTmSG5bbeNHodVYpHPN9FU0EQzZpMpcD1mVTfsZwbtZlTapXkjILZw52mbyldWxMQTzOINcAEXUqPeTcAtVx3cpYtAE5xDjQevugFckL9QD7OISybUaYeo4nsypPM2TE1IWzG6oGqwrrEJd9ibYZaZdOAuQ2dSuuQU2WnkFIy8kwnaehyDwiSn01tqI9g+8WACOXxV6a6dsolSaZKQIRstvF+MpL/A7saXkabSOrGXGsakIiqiGKk02NRiNBbxEh3tZrFM0BbtFrkPlRLXNWH5NDzobiLs9MACttRUaS3p3YTvrFOuK+GsW6ebWKdR8uhlf3rTm4le0JljFnWSiT78lvK3wZo8QJJKbS0TRz8S7cvbM8ehDwtewloM9NF1SwrHzLBBv1i92rDh5M0E/mcX5DO9kclUejGB/Pot2cQ1l131O1iWCQhhEaAmKvN3uv3DBiO4ipHW9TFMC9JEiKTlTJkDmLFmxmar8inMpIGM4nyAk8Wv7clEh0oGHCGJ+XukJnb8pVEyUXXZpfdccaZ3E2RwlVMTPeScrTBDuHjC2WdODDoS7qOnpPbKuB9q8c47yYzT5moig0tATybipMVBqAiyf9CE7+3GRr5Y4iYsVlx2GX+g4LwdyzKxFdOcmhgHi0nmRDNwBnJMoC0BBnsjpAUyK95Yzl4/b4L1KD4jXhYCriba8T68mPAlmJ1wFH+M/aMmHuHNDc2Ejp4R5192Dz8nuvDuZZkIk/N9v/w6p9w9J2CDSmIet9ro5H9nx4ToRuyqpiYDeKksKSDdzIHc8k3AE44mNjJEnVo/dQQmHq7hJvhW7pVXSjimiOpqbuKMS/49JnDh2ktivlUBg3QnE4j57VjPCJsos1U9JwRzxN1EBqc37yYGnPZ1aXsI9c4BbF++iaPeMkxwDukmLnzn/Gt4908zcdrvlmGi5chN4Nn/UIgeRJjs75YPkEw3AWEw1hpFDThTGDvX6hQjgZ4oaoJ2PhcdHgnZyD14NUFn6901OtyGbuLRd86vWlgwTdx1uncTmI+jTiZamRMVYLK3n9mE/GDSl2I2agJXR1uF6Sdmry03ojMShOgEJU0C3+rJRJLJay3pFCDrhyMz8ciK6t0cwwTn3nfPX9HYaJm49TveTXTjV3QyMYF1Z0JCAaQ5W/CEczjGkFpcwYSxB0VGahPpJK0nl0PkotrvyQSEyOYZGaGptXwT1/JnBqqrqw0TnKffPX93SYlt4tajvZpQVPI/ZBOkxbMZXCjDyJFvnbRrWyWOwPX4VDLZRr5BgrudhFIGLzvjzQSGtLOMNipNXjgyE6dfUVW14q+mCc7T7767uoSY+NUqj92OBjL9yiboUcMUuOGrlxsKUmcrhGmQwrpI3pHCQyXsFmItkxmXH97Mupvoktr/8iw5dmQmHqlCExr7lk5+4N19xMQvri5moktu28edTGCbU/WDG3gWkwWEtHsxuF1ScFgKneH0DYOOC096ij2CLRknE7RrHhos9LO//aAzuiwTvpVVmglO9W6Np5dOfu99rqJRNLH2liImAtIWuxtkE8iUx5+sVeaZoAUf6qTgIGkyIW2SPjZQBgRa27L6q61FTCRzdpUULheWNrKx5Zk4jz+AzE1wqjn7uAiA9x9Y2rcgmrhgh4sJrIzbSJdcNiFvstsbwAW0GgNCP+7Iakll7GNInFSckFyApgbAIhHP25GtV/h9dDI6hVMTtPsS3ObTu+DiPBFUcEr0bML38IWaiSr+s6LfcxlPLy09cDfnO0+tKf2pgW7ipsNFTAT8AIksWb04mBhTMbObwcI/ZgV6SDFXhKq4PBm1TofjOczCVnrtIKPq6uhvWfwZZqGGx7dNDzePRGP4vXoZEouGVYY0FTYxoDKbUOXGts5KMw2xY9ZR127vTz2Y2HHFhTpGibp3aen2ktcoj+kmXl3lboJFouvtTw4pziagiSHBycXp6aHe8im1CZuu3V2LA32J3oi4GFDaWWQ0/cRgxYZN9mQwSk8cUviKtN9N0uVzwScM59AT4moCV2ZIjHaSMwHxigEPJi756RlnoIlHlz745R3VEo/rJgo/88Qc6AEXEw0qy2cGwyezF0+gCNNYpxZxeUzMbJOWQ0rAoTVH5neZsIOJeJZRcpiXBM8mTv+BaUIrUVzEhx9+uMfinXc+4qw+zTBx6XveTeT6XEzgMoegJunApjNObaEQttB+VQLVSctla1oYC7E8Qlges9ILRFW+CXghxyhlZCBRul1MYErYJi5c+vgTEPj0s6V7+G+7fmqaOMG7iV5wNaFUsnymC7eHQnFclMgPtAbIspQ0BEmb7gXsXEVYHnEwGSKZGo3iGtjBBCyiCkF4mAqw/jNT1MRZP/gph6vQePfjz4HwyRdL99gmLnrfxQRplG4GdxPQt5Uh9LhVlbNLD2NHhkksYnTsQ/3NmEQ0R4bAYox+Ln1xXMy45CTWFdkE0hDMfy62b4rZRMYwl5PFTBx9q23inS+/AonPP37HNnHZYRcTk1mGhJPFTEAyhSEn8+yQnNX7sbMmEtLj1y4dkc8HdNKWbnveQHx1QUaYehKQdEZY+cyTukJMIMmRrDyUwN9v69xrV6uxYia+p5vQbdz25deQx1dffnQGmnjoLJe+UwN+1x4F3EzgsTt10b1Ff0MqJyZEz5y53+4JiZUpZcS+3gTFS6w3GaYfvL2lW2VMzQSbehbjNFV7ZrTLh7U3zK436DKntnqTZhBRhsqntK8WaovO+/EnYu36VbS0HVtvYpiorTfJC8fvbjU47bSfrv7yD1CAr7+87zTLxMXHupiAvq6IlpCpMdLHI9GgVIz0Bzu1eM+0pOpwszXXnKqMdDI1FIimk+Itd7VkOxkLBd/AW/4H6PAZKQIy/rExZflXk/+74omKZV7lVDRR+uU3OOIJf/jy4J13mia+7d6L9e0diC//Ljz9X/zf/6f8vV16gLEjisI4fuqoqbvmZGZt24qL2I0abWxv/GKnjG00Uo1wbd3HO8+I3TszNUY5tzy/GF/0/5buzn8o0bMdCQTenfyRK2uT85OjQ0aJsk3bEuJixJ/ukYV5Q8/5dfZqdmbKVqMoEbUpQfy70DYyKYgSrTH+6tWLp7aMEreklCBLD4dGR0dEiREWe/z4cdlrOwNGiaJNGSXI8JBglNgL68JW6c/E2eBgq1kiKKMEOdc5OChKLKzd3gJby4mNTqtEUkYJUjcoSgyN3tjZBwepHc0qsVGKX4L0dwqiBUuDowxrNEtc3McvQSoaG1tbOzvXE6XgqDS7oZolgvglyDurxM4BuKDvVJklAvglyCVVzeVaN9LgSoaZJcbxS5BaTW1s1G4HLRV9DvJVmlJ0kW9hlyBbmqAy/so0e2fRBfUi34cv3fvoCRC/TilVmqbEXllmFt0YvMiPgCA7rShVVezxBxfn3VAu8igQZNEyRSnLpj7SnaV50UUeAILsbFlZGUuBB1s7okQYCLKkKJEFT9KiRB4IsltFRdv74InOOI8AQXZYVJQAj8KcF4Bgl7hYlAGPjqiEBMe8sAUelTIqIaNEAjwLUwkZJdLgWYZKyCihg2fLBSqBLsJ8ragEukgCfAgfA0GWyIIP6QgQZOEQ+HCUAIIsvg8+LIeBIMss+5vBn+I98IilRPziPX8AAAAASUVORK5CYII=" alt="Medical Xpress" style="height:38px;width:auto"></a></div></header>
+<main>
+  <h1>Just a quick check</h1>
+  <p class="sub">We&#x2019;re checking your connection to prevent automated abuse</p>
+  <div class="turnstile-wrapper" id="turnstileWrapper"><div id="turnstile-container"></div></div>
+  <div class="status-message" id="statusMessage" role="alert" aria-live="polite"><span class="status-icon" id="statusIcon"></span><span class="status-text" id="statusText"></span></div>
+</main>
+<footer><div class="in">
+  <span>Reference ID: <code>N4-6B2068F8-403F39-3D68E</code></span>
+  <a href="https://sciencex.com/help/antibot/">Why am I seeing this?</a>
+  <a href="https://sciencex.com/help/feedback/">Having problems? Contact support</a>
+</div></footer>
+<script>
+        (function () {
+            'use strict';
+
+            var FETCH_TIMEOUT_MS = 10000;
+
+            var widgetId = null;
+            var isVerifying = false;
+            var interactiveStart = null;
+            var interactiveMs = 0;
+
+            var turnstileWrapper = document.getElementById('turnstileWrapper');
+            var statusIcon = document.getElementById('statusIcon');
+            var statusText = document.getElementById('statusText');
+            var statusMessage = document.getElementById('statusMessage');
+
+            /* ── Status helpers ── */
+
+            function showStatus(icon, text) {
+                statusIcon.textContent = icon;
+                statusMessage.setAttribute('data-kind', icon === '\u23F3' ? 'progress' : (icon === '\u2139\uFE0F' ? 'info' : 'error'));
+                statusText.textContent = text;
+                statusMessage.classList.add('active');
+            }
+
+            function hideStatus() {
+                statusMessage.classList.remove('active');
+            }
+
+            /* ── Reset back to widget after a failed attempt ── */
+
+            function resetToWidget() {
+                isVerifying = false;
+                interactiveStart = null;
+                interactiveMs = 0;
+                turnstileWrapper.style.display = '';
+                if (widgetId !== null) {
+                    turnstile.reset(widgetId);
+                }
+            }
+
+            /* ── STEP 1: Render Turnstile immediately on load ── */
+
+            window.onTurnstileLoad = function () {
+                try {
+                    widgetId = turnstile.render('#turnstile-container', {
+                        sitekey: '0x4AAAAAACBj8bb1uwzC4vtL',
+                        theme: (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark) and (pointer: coarse)').matches) ? 'dark' : 'light',
+                        size: 'flexible',
+                        appearance: 'always',
+                        callback: onTurnstileSuccess,
+                        'error-callback': onTurnstileError,
+                        'expired-callback': onTurnstileExpired,
+                        'before-interactive-callback': function () {
+                            interactiveStart = Date.now();
+                        },
+                        'after-interactive-callback': function () {
+                            if (interactiveStart !== null) {
+                                interactiveMs = Date.now() - interactiveStart;
+                                interactiveStart = null;
+                            }
+                        }
+                    });
+                } catch (err) {
+                    console.error('Turnstile render error:', err);
+                    showStatus('\u26A0\uFE0F', 'Could not load security check. Please refresh the page.');
+                }
+            };
+
+            async function collectFingerprint() {
+                const start = performance.now()
+                const signals = {}
+
+                signals.webgl = (() => {
+                    try {
+                        const gl = document.createElement('canvas').getContext('webgl')
+                        const ext = gl?.getExtension('WEBGL_debug_renderer_info')
+                        return {
+                            renderer: ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : null,
+                            vendor: ext ? gl.getParameter(ext.UNMASKED_VENDOR_WEBGL) : null,
+                        }
+                    } catch (e) { return { error: e.constructor.name } }
+                })();
+
+                signals.hardware = (() => {
+                    try {
+                        return {
+                            cores: navigator.hardwareConcurrency ?? null,
+                            memory: navigator.deviceMemory ?? null,
+                            maxTouchPoints: navigator.maxTouchPoints ?? null,
+                            screen: {
+                                w: screen.width,
+                                h: screen.height,
+                                availW: screen.availWidth,
+                                availH: screen.availHeight,
+                                colorDepth: screen.colorDepth,
+                                pixelRatio: window.devicePixelRatio ?? null,
+                                outerW: window.outerWidth,
+                                outerH: window.outerHeight,
+                                outerHeightZero: window.outerHeight === 0,
+                                screenX: window.screenX != null ? window.screenX : (window.screenLeft != null ? window.screenLeft : null),
+                                screenY: window.screenY != null ? window.screenY : (window.screenTop != null ? window.screenTop : null),
+                                orientationType: screen.orientation ? screen.orientation.type : null,
+                            },
+                        }
+                    } catch (e) { return { error: e.constructor.name } }
+                })();
+
+                signals.fonts = (() => {
+                    try {
+                        const ctx = document.createElement('canvas').getContext('2d')
+                        const TEST = 'mmmmmmmmmmlli'
+                        const BASES = ['monospace', 'serif', 'sans-serif']
+                        const baseWidths = BASES.map(b => { ctx.font = `72px ${b}`; return ctx.measureText(TEST).width })
+
+                        if (baseWidths[0] === 0 || baseWidths.every(w => w === baseWidths[0])) {
+                            return { error: 'CanvasMeasurementSuppressed' }
+                        }
+
+                        const present = font => {
+                            const results = BASES.map((b, i) => {
+                                ctx.font = `72px '${font}', ${b}`
+                                return ctx.measureText(TEST).width !== baseWidths[i]
+                            })
+                            return results.filter(Boolean).length >= 2
+                        };
+
+                        return {
+                            'SegoeUI': present('Segoe UI'),
+                            'Cantarell': present('Cantarell'),
+                            'HiraginoSans': present('Hiragino Sans'),
+                            'Roboto': present('Roboto'),
+                            'DroidSans': present('Droid Sans Fallback'),
+                        }
+                    } catch (e) { return { error: e.constructor.name } }
+                })();
+
+
+                try {
+                    signals.uaData = navigator.userAgentData
+                        ? await navigator.userAgentData.getHighEntropyValues([
+                            'platform', 'platformVersion', 'architecture', 'fullVersionList', 'mobile'
+                        ]).then(hints => ({
+                            brands: hints.fullVersionList ?? null,
+                            platform: hints.platform ?? null,
+                            platformVersion: hints.platformVersion ?? null,
+                            architecture: hints.architecture ?? null,
+                            mobile: hints.mobile ?? null,
+                            uaString: navigator.userAgent,
+                            languages: navigator.languages ? navigator.languages.length : 0,
+                        }))
+                        : null
+                } catch { signals.uaData = null }
+
+                signals.collectionTimeMs = Math.round(performance.now() - start)
+
+                return signals
+            }
+
+            /* ── STEP 2: Token received — fire verification immediately ── */
+
+            function onTurnstileSuccess(token) {
+                if (isVerifying) return;
+                isVerifying = true;
+                hideStatus();
+
+                Promise.race([
+                    collectFingerprint(),
+                    new Promise(function (resolve) { setTimeout(function () { resolve({}); }, 3000); })
+                ])
+                    .catch(function () { return {}; })
+                    .then(function (fingerprint) { verifyToken(token, fingerprint); });
+            }
+
+            function onTurnstileError() {
+                var isFirefox = navigator.userAgent.indexOf('Firefox') !== -1;
+                var msg = isFirefox
+                    ? 'Security check failed. If you use Firefox with Strict tracking protection or have DevTools open, please disable them and reload.'
+                    : 'Security check failed. Please reload the page.';
+                showStatus('\u26A0\uFE0F', msg);
+            }
+
+            function onTurnstileExpired() {
+                showStatus('\u2139\uFE0F', 'Verification expired. Resetting\u2026');
+                resetToWidget();
+            }
+
+            /* ── STEP 3: Server-side token verification, then reload ── */
+
+            function verifyToken(token, fingerprint) {
+                var submitUrl = document.documentElement.getAttribute('data-submit-url')
+                    || window.location.pathname.replace(/\/$/, '');
+
+                var controller = new AbortController();
+                var timeoutId = setTimeout(function () { controller.abort(); }, FETCH_TIMEOUT_MS);
+
+                fetch(submitUrl, {
+                    method: 'POST',
+                    signal: controller.signal,
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'x-turnstile-token': token,
+                        'x-request-ts': document.documentElement.getAttribute('data-server-ts') || '',
+                        'x-interactive-solve-ms': String(interactiveMs),
+                        'x-ref-id': document.documentElement.getAttribute('data-ref-id') || ''
+                    },
+                    body: JSON.stringify(fingerprint || {})
+                })
+                    .then(function (response) {
+                        clearTimeout(timeoutId);
+
+                        if (response.ok) {
+                            setTimeout(function () {
+                                turnstileWrapper.style.display = 'none';
+                                showStatus('\u23F3', 'Redirecting\u2026');
+                            }, 1500);
+                            window.location.reload();
+                            return;
+                        }
+
+                        var msg = response.status === 422
+                            ? 'Verification was rejected. Please try again.'
+                            : 'Server error (' + response.status + '). Please try again.';
+
+                        handleVerificationError(msg);
+                    })
+                    .catch(function (err) {
+                        clearTimeout(timeoutId);
+
+                        var msg = err.name === 'AbortError'
+                            ? 'Request timed out. Please check your connection and try again.'
+                            : 'Network error. Please check your connection and try again.';
+
+                        console.error('Verification fetch error:', err);
+                        handleVerificationError(msg);
+                    });
+            }
+
+            /* ── Error handling ── */
+
+            function handleVerificationError(msg) {
+                isVerifying = false;
+                showStatus('\u26A0\uFE0F', msg);
+                if (widgetId !== null) {
+                    turnstile.remove(widgetId);
+                }
+            }
+
+        })();
+    </script>
+</body>
+</html>
