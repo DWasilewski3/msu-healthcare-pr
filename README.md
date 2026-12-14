@@ -9,7 +9,6 @@ The pages ask search engines not to index them. That is a `noindex` tag, not a l
 ```
 .github/workflows/          validate, publish, year rollover, bot health check
 data/items/YYYY/            one JSON file per day, plus .gitkeep so an empty year is kept
-data/items/2026/2026-06-15.sample.json
 data/roster.json            current people
 data/roster-changes.json    hires and departures
 data/source-tiers.json      optional labels for source tiers 1–3
@@ -57,7 +56,7 @@ When an item has more than one source, put them all on that item. The site label
 
 An item needs attention when `flag` is `risk` or `type` is `risk`. The summary bar, the Needs attention section, and the Risk only filter all use that rule.
 
-Files named `YYYY-MM-DD.sample.json` are validated and then ignored by the site build. The committed example is `data/items/2026/2026-06-15.sample.json`.
+A file named `YYYY-MM-DD.sample.json` is validated and then left out of the site.
 
 ### Roster, tiers, and bot state
 
@@ -134,67 +133,18 @@ If `main` requires a pull request, the January commit will fail until the rulese
 
 You can require the **Validate data** check before merging. The Pages workflow also refuses to deploy when validation fails, but a bad commit can still land on `main` until that check is required.
 
-## Test locally with the sample day
+## Build locally
 
-The sample day is fictional. It stays in git so the schema has a known-good example. The build skips any file ending in `.sample.json`.
-
-From the repo root, in PowerShell:
+From the repo root:
 
 ```powershell
 python -m pip install -r requirements.txt
-python scripts/validate.py
-Copy-Item data\items\2026\2026-06-15.sample.json data\items\2026\2026-06-15.json
-```
-
-Optional roster changes, so the hire and departure counts show. Replace the contents of `data/roster-changes.json` with:
-
-```json
-{
-  "changes": [
-    {
-      "date": "2026-06-01",
-      "name": "Alex Rivera",
-      "college": "Nursing",
-      "department": "Office of the Dean",
-      "change": "hire",
-      "title": "Associate dean for academic affairs",
-      "note": "Fictional sample. Remove before the bot uses this file."
-    },
-    {
-      "date": "2026-06-10",
-      "name": "Morgan Ellis",
-      "college": "Osteopathic Medicine",
-      "department": "Neuromusculoskeletal Medicine",
-      "change": "departure",
-      "title": "Clerkship director"
-    }
-  ]
-}
-```
-
-Then build and open the site:
-
-```powershell
 python scripts/validate.py
 python scripts/build_site.py
 python -m http.server 8000 --directory site
 ```
 
-Open `http://127.0.0.1:8000/` for the current year and `http://127.0.0.1:8000/2026/` for the year page. The build log should list `2026-06-15.sample.json` as ignored. Try a college filter, Risk only, a minimum score, a search for `Rivera` or `Okonkwo`, Download CSV, and Print / Save as PDF.
-
-Before you commit, put the empty roster log back and delete the copied day file. Leave the `.sample.json` file in place.
-
-```powershell
-Remove-Item data\items\2026\2026-06-15.json
-```
-
-```json
-{
-  "changes": []
-}
-```
-
-`site/` is gitignored. Actions builds a fresh copy on the runner.
+Open `http://127.0.0.1:8000/` for the current year and `http://127.0.0.1:8000/2026/` for the year page. `site/` is gitignored. Actions builds a fresh copy on the runner.
 
 ## Settings you do once
 
