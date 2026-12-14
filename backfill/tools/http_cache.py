@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import time
 import urllib.error
 import urllib.request
@@ -12,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / "backfill" / "candidates"
 UA = "MSU-HealthPR-backfill/1.0 (contact: h0ravpjf@mail.grokbot.com)"
+_GOOGLE_API_KEY = re.compile(br"AIza[0-9A-Za-z_-]{35}")
 LAST_BY_HOST: dict[str, float] = {}
 MIN_INTERVAL = {
     "eutils.ncbi.nlm.nih.gov": 0.4,
@@ -24,6 +26,10 @@ MIN_INTERVAL = {
     "api.nsf.gov": 1.1,
     "www.research.gov": 1.1,
 }
+
+
+def redact_secrets(body: bytes) -> bytes:
+    return _GOOGLE_API_KEY.sub(b"REDACTED_GOOGLE_API_KEY", body)
 
 
 def _host(url: str) -> str:
@@ -59,7 +65,7 @@ def get_bytes(url: str, month: str, name: str, data: bytes | None = None, header
     status = 0
     body = b""
     try:
-        with urllib.request.urlopen(request, timeout=90) as response:
+        with urllib.request.urlopen(request, timeout=25) as response:
             status = response.status
             body = response.read()
     except urllib.error.HTTPError as exc:
@@ -68,7 +74,7 @@ def get_bytes(url: str, month: str, name: str, data: bytes | None = None, header
         if status in {429, 500, 502, 503, 504}:
             time.sleep(8)
             try:
-                with urllib.request.urlopen(request, timeout=90) as response:
+                with urllib.request.urlopen(request, timeout=25) as response:
                     status = response.status
                     body = response.read()
             except urllib.error.HTTPError as exc2:
@@ -83,6 +89,7 @@ def get_bytes(url: str, month: str, name: str, data: bytes | None = None, header
     LAST_BY_HOST[host] = time.monotonic()
     if status == 0 or status in {429, 500, 502, 503, 504}:
         return status, body
+    body = redact_secrets(body)
     meta_path.write_text(json.dumps({"status": status, "url": url}, indent=2) + "\n", encoding="utf-8")
     body_path.write_bytes(body)
     return status, body
