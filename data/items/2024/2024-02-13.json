@@ -1,0 +1,32 @@
+{
+  "date": "2024-02-13",
+  "items": [
+    {
+      "id": "20240213-001",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "people": [
+        "Anthony N. Reffi",
+        "David A Moore",
+        "Christopher Lawrence Drake"
+      ],
+      "type": "publication",
+      "headline": "Objective sleep disturbance in nightmares: is prolonged sleep onset latency a proxy for fear-of-sleep-related arousal?",
+      "summary": "Anthony N. Reffi and colleagues in Psychiatry at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsae040",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -160,6 +160,195 @@
       "department": "College-level",
       "evidence_url": "https://doi.org/10.1007/s43032-024-01466-2",
       "date": "2024-01-24"
+    },
+    {
+      "name": "Abigail L Fabbrini",
+      "college": "Osteopathic Medicine",
+      "department": "Medical Education",
+      "evidence_url": "https://doi.org/10.3389/falgy.2024.1380490",
+      "date": "2024-02-01"
+    },
+    {
+      "name": "Andrew A Farrar",
+      "college": "Osteopathic Medicine",
+      "department": "Medical Education",
+      "evidence_url": "https://doi.org/10.3389/falgy.2024.1380490",
+      "date": "2024-02-01"
+    },
+    {
+      "name": "Lea V Oliveros",
+      "college": "Osteopathic Medicine",
+      "department": "Medical Education",
+      "evidence_url": "https://doi.org/10.3389/falgy.2024.1380490",
+      "date": "2024-02-01"
+    },
+    {
+      "name": "Vinita Singh-Gupta",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.jmccpl.2024.100067",
+      "date": "2024-02-29"
+    },
+    {
+      "name": "Kristina J Szekely",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.jmccpl.2024.100067",
+      "date": "2024-02-29"
+    },
+    {
+      "name": "Kefei Zhang",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.jmccpl.2024.100067",
+      "date": "2024-02-29"
+    },
+    {
+      "name": "Kelita Fox",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/38393800/",
+      "date": "2024-02-23"
+    },
+    {
+      "name": "Rachel Lee",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/38393800/",
+      "date": "2024-02-23"
+    },
+    {
+      "name": "Henry W. Lim",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jaad.2023.10.074",
+      "date": "2024-02-01"
+    },
+    {
+      "name": "Kelita Fox",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "evidence_url": "https://openalex.org/W7240490984",
+      "date": "2024-02-01"
+    },
+    {
+      "name": "Rachel Lee",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "evidence_url": "https://openalex.org/W7240490984",
+      "date": "2024-02-01"
+    },
+    {
+      "name": "Laura L. Susick",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.1186/s13104-024-06697-9",
+      "date": "2024-02-01"
+    },
+    {
+      "name": "Molly Bennette Moravek",
+      "college": "Human Medicine",
+      "department": "Endocrinology",
+      "evidence_url": "https://doi.org/10.1530/rep-24-0455",
+      "date": "2024-02-01"
+    },
+    {
+      "name": "Elizabeth E. Warner",
+      "college": "Human Medicine",
+      "department": "Endocrinology",
+      "evidence_url": "https://doi.org/10.1093/jbmr/zjae018",
+      "date": "2024-02-05"
+    },
+    {
+      "name": "Sudhaker D. Rao",
+      "college": "Human Medicine",
+      "department": "Endocrinology",
+      "evidence_url": "https://doi.org/10.1093/jbmr/zjae018",
+      "date": "2024-02-05"
+    },
+    {
+      "name": "Hassan Bagher‐Ebadian",
+      "college": "Osteopathic Medicine",
+      "department": "Radiation Oncology",
+      "evidence_url": "https://doi.org/10.48550/arxiv.2402.04075",
+      "date": "2024-02-06"
+    },
+    {
+      "name": "Madison Shivel",
+      "college": "Osteopathic Medicine",
+      "department": "Biochemistry and Molecular Biology",
+      "evidence_url": "https://doi.org/10.1038/s41586-024-07017-8",
+      "date": "2024-02-07"
+    },
+    {
+      "name": "Bruin Armwald",
+      "college": "Osteopathic Medicine",
+      "department": "Biochemistry and Molecular Biology",
+      "evidence_url": "https://doi.org/10.1038/s41586-024-07017-8",
+      "date": "2024-02-07"
+    },
+    {
+      "name": "Anthony N. Reffi",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1093/sleep/zsae040",
+      "date": "2024-02-13"
+    },
+    {
+      "name": "David A Moore",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1093/sleep/zsae040",
+      "date": "2024-02-13"
+    },
+    {
+      "name": "Christopher Lawrence Drake",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1093/sleep/zsae040",
+      "date": "2024-02-13"
+    },
+    {
+      "name": "Brian R. Lane",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.1038/s41585-023-00848-6",
+      "date": "2024-02-16"
+    },
+    {
+      "name": "Nureddin A. Ashammakhi",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "evidence_url": "https://doi.org/10.1002/smll.202308479",
+      "date": "2024-02-22"
+    },
+    {
+      "name": "Lois E. Lamerato",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.3390/ijerph21030256",
+      "date": "2024-02-23"
+    },
+    {
+      "name": "Andrea E. Cassidy‐Bushrow",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.3390/ijerph21030256",
+      "date": "2024-02-23"
+    },
+    {
+      "name": "Denise White Perkins",
+      "college": "Human Medicine",
+      "department": "Center for Bioethics and Social Justice",
+      "evidence_url": "https://doi.org/10.1016/j.pmedr.2024.102671",
+      "date": "2024-02-27"
+    },
+    {
+      "name": "S.S. Iyer",
+      "college": "Human Medicine",
+      "department": "Food Science and Human Nutrition",
+      "evidence_url": "https://doi.org/10.1016/j.ajcnut.2024.02.022",
+      "date": "2024-02-29"
     }
   ]
 }

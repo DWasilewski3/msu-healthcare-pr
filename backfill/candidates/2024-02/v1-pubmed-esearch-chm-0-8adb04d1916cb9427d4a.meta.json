@@ -1,0 +1,4 @@
+{
+  "status": 200,
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=10000&retstart=0&term=%22College+of+Human+Medicine%22%5BAffiliation%5D+AND+%28%222024%2F02%2F01%22%5Bdp%5D+%3A+%222024%2F02%2F29%22%5Bdp%5D%29&tool=msu-healthpr-backfill&email=h0ravpjf%40mail.grokbot.com"
+}

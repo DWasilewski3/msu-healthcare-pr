@@ -1,0 +1,133 @@
+{
+  "date": "2024-02-01",
+  "items": [
+    {
+      "id": "20240201-001",
+      "college": "Osteopathic Medicine",
+      "department": "Medical Education",
+      "people": [
+        "Abigail L Fabbrini",
+        "Andrew A Farrar",
+        "Lea V Oliveros"
+      ],
+      "type": "risk",
+      "headline": "Corrigendum: Navigating formula shortages: associations of parental perspectives on transitioning to alternative infant formulas for cow's milk protein allergy during the 2022 national formula shortage.",
+      "summary": "A correction notice was published for work involving Abigail L Fabbrini and colleagues in Medical Education at the College of Osteopathic Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Frontiers in allergy",
+          "url": "https://doi.org/10.3389/falgy.2024.1380490",
+          "tier": 3
+        }
+      ],
+      "score": 27,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "high"
+    },
+    {
+      "id": "20240201-002",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "people": [
+        "Kelita Fox",
+        "Rachel Lee"
+      ],
+      "type": "publication",
+      "headline": "Abnormal Uterine Bleeding Associated With Hormonal Contraception.",
+      "summary": "Kelita Fox and colleagues in Family Medicine at the College of Human Medicine published a paper in PubMed.",
+      "sources": [
+        {
+          "name": "PubMed",
+          "url": "https://openalex.org/W7240490984",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20240201-003",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "people": [
+        "Sara Santarossa",
+        "Laura L. Susick",
+        "Jean Kerver"
+      ],
+      "type": "publication",
+      "headline": "Exploring preliminary dietary intake results using a novel dietary assessment tool with pregnant participants enrolled in a birth cohort.",
+      "summary": "Sara Santarossa and colleagues in Obstetrics, Gynecology and Reproductive Biology at the College of Human Medicine published a paper in BMC Research Notes.",
+      "sources": [
+        {
+          "name": "BMC Research Notes",
+          "url": "https://doi.org/10.1186/s13104-024-06697-9",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20240201-004",
+      "college": "Human Medicine",
+      "department": "Dermatology",
+      "people": [
+        "David M. Ozog",
+        "Henry W. Lim"
+      ],
+      "type": "publication",
+      "headline": "Photobiomodulation CME part II: Clinical applications in dermatology.",
+      "summary": "David M. Ozog and colleagues in Dermatology at the College of Human Medicine published a paper in Journal of the American Academy of Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of the American Academy of Dermatology",
+          "url": "https://doi.org/10.1016/j.jaad.2023.10.074",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20240201-005",
+      "college": "Human Medicine",
+      "department": "Endocrinology",
+      "people": [
+        "Molly Bennette Moravek"
+      ],
+      "type": "publication",
+      "headline": "Special series on reproductive health in transgender and gender-diverse patients",
+      "summary": "Molly Bennette Moravek in Endocrinology at the College of Human Medicine published a paper in Reproduction.",
+      "sources": [
+        {
+          "name": "Reproduction",
+          "url": "https://doi.org/10.1530/rep-24-0455",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

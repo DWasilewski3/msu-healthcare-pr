@@ -1,0 +1,27 @@
+{
+  "date": "2024-02-24",
+  "items": [
+    {
+      "id": "20240224-001",
+      "college": "Human Medicine",
+      "department": "Chemical Engineering and Materials Science",
+      "people": [
+        "David Hickey"
+      ],
+      "type": "publication",
+      "headline": "Creation of a point-of-care therapeutics sensor using protein engineering, electrochemical sensing and electronic integration.",
+      "summary": "David Hickey in Chemical Engineering and Materials Science at the College of Human Medicine published a paper in Nature Communications.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://doi.org/10.1038/s41467-024-45789-9",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

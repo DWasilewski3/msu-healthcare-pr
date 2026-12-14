@@ -72,7 +72,69 @@
       ]
     },
     "2024-02": {
-      "status": "pending"
+      "status": "done",
+      "started": "2026-12-14T15:01:11-05:00",
+      "finished": "2026-12-14T15:01:11-05:00",
+      "threshold": 25,
+      "candidates": 1658,
+      "merged": 852,
+      "kept": 23,
+      "dropped_low_score": 166,
+      "dropped_not_in_scope": 657,
+      "dropped_unverified": 0,
+      "by_origin": {
+        "pubmed": 366,
+        "openalex": 715,
+        "europepmc": 278,
+        "reporter": 6,
+        "biorxiv": 8,
+        "crossref": 10,
+        "nsf": 25,
+        "usaspending": 100,
+        "gdelt": 26,
+        "wayback": 117
+      },
+      "by_type": {
+        "risk": 1,
+        "publication": 22
+      },
+      "by_college": {
+        "Osteopathic Medicine": 4,
+        "Human Medicine": 19
+      },
+      "risk": 1,
+      "henry_ford": 19,
+      "notes": [
+        "Carried from earlier queries: 141",
+        "OpenAlex institution I87216513",
+        "PubMed msu pmids 377",
+        "PubMed chm pmids 64",
+        "PubMed com pmids 23",
+        "PubMed nursing pmids 11",
+        "PubMed hfh pmids 26",
+        "PubMed risk pmids 3",
+        "PubMed articles parsed 366",
+        "OpenAlex works 715 institution I87216513",
+        "Europe PMC records 278",
+        "NIH RePORTER records 6",
+        "biorxiv status 0",
+        "bioRxiv/medRxiv records 8",
+        "Crossref risk records 10",
+        "NSF records 25",
+        "USAspending records 100",
+        "GDELT query 1 status 429",
+        "GDELT query 2 status 429",
+        "GDELT query 4 status 429",
+        "GDELT candidates 26",
+        "courtlistener failed: The read operation timed out",
+        "Wayback nursing.msu.edu/news* status 200",
+        "Wayback henryfordmsu.org/news* status 503",
+        "Wayback candidate URLs 117",
+        "News pages confirmed 9 of 45; capped 98",
+        "Bot wall on https://doi.org/10.1093/jbmr/zjae018",
+        "Bot wall on https://doi.org/10.1016/j.ajcnut.2024.02.022",
+        "Re-opened 14 items; dropped 6"
+      ]
     },
     "2024-03": {
       "status": "pending"
