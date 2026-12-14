@@ -1,0 +1,1303 @@
+<!DOCTYPE HTML>
+<!--[if IEMobile 7 ]><html class="no-js iem7" manifest="default.appcache?v=1"><![endif]-->
+<!--[if lt IE 7 ]><html class="no-js ie6" lang="en"><![endif]-->
+<!--[if IE 7 ]><html class="no-js ie7" lang="en"><![endif]-->
+<!--[if IE 8 ]><html class="no-js ie8" lang="en">&nbsp;<![endif]-->
+<!--[if (gte IE 9)|(gt IEMobile 7)|!(IEMobile)|!(IE)]><!--><html class="no-js" lang="en"><!--<![endif]-->
+<head>
+
+	<!-- Begin : Custom Head HTML -->
+	<script>
+  // Enable TCF support for gtag 2025 (global)
+  window['gtag_enable_tcf_support'] = true;
+</script>
+
+<style>
+/* Remove extra top margin on title when no featured image is set */
+#sc-content-area .content-header.template-image_above:not(:has(img)) .feature-info h1 { margin-top: 0; }
+
+/* Allow google ads to be aligned properly */
+[data-google-query-id], [data-google-query-id] > div {
+  display: flex;
+  justify-self: center;
+}
+/* Content area ad margin */
+div[id^="div-gpt-ad-content"] {
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Center event images */
+#event_info + .event_img { display: block; margin-left: auto; margin-right: auto; }
+
+/* Do not display bakery placeholders */
+.wpb_single_image:has(.vc_img-placeholder) { display: none; }
+
+/* Do not display author on FCC Applications category list */
+body.category-fcc-applications .sc-sidebar-wrapper .sc-content .sc-author { display: none; }
+
+/* Lessen gap on socast weather... */
+.sc-sidebar .scweather.scw-layout-horizontal .scw-row { gap: 10px; }
+</style><!-- TrustArc start -->
+<script src="https://consent.trustarc.com/v2/autoblockasset/core.min.js?cmId=wvjoxr"></script>
+<script src="https://consent.trustarc.com/v2/autoblock?cmId=wvjoxr"></script>
+<script type="text/javascript" async="async" src="https://consent.trustarc.com/v2/notice/wvjoxr?pcookie"></script>
+<!-- TrustArc end -->
+
+<!-- Begin Cumulus Corporate Google Tag Manager -->
+<!-- DO NOT PLACE ANYTHING EXCEPT CMP BEFORE THIS -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:''; j.setAttributeNode(d.createAttribute('data-ot-ignore')); j.setAttribute('data-ta-type', 'ignore'); j.async=true;j.src=
+'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KR5ZCW');</script>
+<!-- End Cumulus Corporate Google Tag Manager -->
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){ dataLayer.push(arguments); }
+gtag("js", new Date());
+gtag("config","G-7LHM6PBR21");gtag("config","G-DKP3YPH9V7");
+gtag("config", "G-6LXE857KHW");
+</script>
+<!-- End Google Analytics -->
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({"gtm.start":new Date().getTime(),event:"gtm.js"});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";j.async=true;j.src="https://www.googletagmanager.com/gtm.js?id="+i+dl;f.parentNode.insertBefore(j,f);})
+(window,document,"script","dataLayer","GTM-KWZCRR69");</script>
+<!-- End Google Tag Manager -->
+
+
+<style>
+.wpb_content_element, ul.wpb_thumbnails-fluid>li {margin-bottom: 10px !important;}
+.sc-heading-widget {margin-bottom: 15px !important;}
+.now-playing .sc-list.sc-list-sm .sc-list-item .sc-list-img {width: calc(35% - 15px) !important;}
+.nowPlayingWidget.sc-list-sm .sc-overlay-play-btn {bottom: calc(25% - 17px) !important;right: calc(25% - 17px) !important;}
+.social-header svg:hover {fill: #ffffff !important;}
+.social-header svg:hover path {fill: #ffffff !important;}
+.social-header svg:hover circle {fill: #ffffff !important;}
+.ad-space {padding: 0px 0 25px 0;text-align-last: center;}
+.sc-ad-block.slot-leaderboard {padding: 15px 0 20px 0;}
+.sc-ad-block.slot-footer {padding: 15px 0 20px 0;}
+.nowPlayingWidget .itunesBadgeLink {margin-top: 0;top: 0px;}
+.now-playing-body .scWidgetContainer {margin-bottom: 0px !important;}
+.scWidgetContainer {margin-bottom: 15px !important;}
+.now-playing-body .sc-img-overlay-item {margin-bottom: 0 !important;}
+.social-body .scWidgetContainer {margin-bottom: 10px !important;}
+.sc-card-info .sc-card-title {margin-bottom: 10px !important;}
+.newsletter_title h2 span {font-size: 35px;}
+#theHeader .sc-img-overlay-item {margin-bottom: 0px;}
+#theHeader .nowPlayingWidget {top: .9em;}
+.weather-widget {margin-bottom: 0 !important;}
+.sc-sidebar .sc-ad-block { margin-bottom: 15px !important; }
+@media (max-width: 960px) {
+.sc-center-box.align-right.wpb_column.vc_column_container.vc_col-sm-3 { padding-top: 1em; }
+section#theHeader { padding-top: 20px; }
+.weather-header .wpb_wrapper { align-self: center; }
+.weather-widget { margin: 15px 0 15px 0 !important; }
+}
+</style>
+	<!-- End : Custom Head HTML -->
+
+	<title>Henry Ford Health&#8217;s $3 Billion Project Set to Begin Work in Spring | WJR-AM</title>
+	
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=6.0">
+	<meta name="description" content="Photo: Courtesy of Henry Ford HealthDETROIT, March 25, 2024 ~ A $3 billion development for a Henry Ford Health..." />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Henry Ford Health’s $3 Billion Project Set to Begin Work in Spring" />
+	<meta property="og:description" content="Photo: Courtesy of Henry Ford HealthDETROIT, March 25, 2024 ~ A $3 billion development for a Henry Ford Health..." />
+	<meta property="og:url" content="https://www.wjr.com/2024/03/25/henry-ford-healths-3-billion-project-set-to-begin-work-in-spring/" />
+	<meta property="og:site_name" content="WJR-AM" />
+	<meta property="og:image" content="https://media-cdn.socastsrm.com/uploads/station/3240/fbShare.png?r=95316" />
+	<script type="application/ld+json">{"@context":"https:\/\/schema.org","@type":"NewsArticle","headline":"Henry Ford Health\u2019s $3 Billion Project Set to Begin Work in Spring","datePublished":"2024-03-25T15:26:35+00:00","dateModified":"2024-03-25T15:26:35+00:00"}</script>
+
+	<link rel="pingback" href="https://www.wjr.com/xmlrpc.php" />
+	<link rel="apple-touch-icon" href="https://media-cdn.socastsrm.com/uploads/station/3240/squareIcon.png?r=95317" />
+	<script>
+		var isIE8 = false; 
+	</script>
+	<!--[if lt IE 9]>
+	<script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+	<script src="http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js"></script>
+	<script>
+		isIE8 = true;
+		Date.now = Date.now || function() { return +new Date; };
+	</script>
+	<![endif]-->
+
+		
+	<script type="text/javascript">
+		//$headerType is "main"
+		//$request is "/2024/03/25/henry-ford-healths-3-billion-project-set-to-begin-work-in-spring/"
+		var socast_page = {
+    "cacheKey": "wp-postMacros-3567-wp-15439",
+    "companyID": 580,
+    "accountID": 3466,
+    "blogID": 3567,
+    "ownerBlogID": 3567,
+    "currentBlogID": 3567,
+    "callLetters": "WJR-AM1",
+    "siteName": "WJR-AM",
+    "squareLogo": "https:\/\/media-cdn.socastsrm.com\/uploads\/station\/3240\/squareIcon.png?r=95317",
+    "postID": 15439,
+    "title": "Henry Ford Health\u2019s $3 Billion Project Set to Begin Work in Spring",
+    "type": "post",
+    "referrer": null,
+    "userAgent": "MSU-HealthPR-backfill\/1.0 (contact: h0ravpjf@mail.grokbot.com)",
+    "eventID": null,
+    "location": "Detroit, MI, USA",
+    "navString": "",
+    "isSyn": false,
+    "hasContent": true,
+    "featured_image": false,
+    "featured_image_caption": null,
+    "featured_image_alt": "",
+    "url": "http:\/\/www.wjr.com\/2024\/03\/25\/henry-ford-healths-3-billion-project-set-to-begin-work-in-spring\/",
+    "is_yii": false,
+    "post_format": "standard",
+    "featured_image_facebook": "",
+    "featured_image_twitter": "",
+    "categories": [
+        "Content ~ JR Morning",
+        "Michigan News",
+        "What We\u2019re Talking About"
+    ],
+    "first_category_name": "Content ~ JR Morning",
+    "body_class": [
+        "cat-content-guy-gordon",
+        "cat-michigan-news",
+        "cat-what-were-talking-about"
+    ],
+    "timestamp_published": "1711380395",
+    "timestamp_modified": "1711380395",
+    "date_published": "Mar 25, 2024 | 11:26 AM",
+    "date_modified": "Mar 25, 2024 | 11:26 AM",
+    "platform": "web",
+    "target": "omniture",
+    "pageType": "blog",
+    "shareTemplate": "<a href='http:\/\/www.facebook.com\/sharer.php?u=POST_URL' target='_blank' class='socialShareLink facebook'><img src='https:\/\/media-cdn.socastsrm.com\/images\/social\/png\/facebook.png' alt='facebook' \/><\/a><a href='https:\/\/bsky.app\/intent\/compose?text=POST_URL' target='_blank' class='socialShareLink bluesky'><img src='https:\/\/media-cdn.socastsrm.com\/images\/social\/png\/bluesky.png' alt='bluesky' \/><\/a><a href='https:\/\/x.com\/intent\/post?url=POST_URL&text=POST_TITLE' target='_blank' class='socialShareLink twitter'><img src='https:\/\/media-cdn.socastsrm.com\/images\/social\/png\/xitter.png' alt='twitter' \/><\/a><a href='mailto:?body=POST_URL&subject=POST_TITLE' target='_blank' class='socialShareLink email'><img src='https:\/\/media-cdn.socastsrm.com\/images\/social\/png\/email.png' alt='email' \/><\/a>"
+};
+		socast_page.url = window.location;
+		var adMacros = socast_page;
+		var Page = socast_page;
+		var gvars = { cdnStatic : '' };
+		var CDN_HOST_MEDIA = 'https://media-cdn.socastsrm.com';
+		var GOOGLE_MAP_ID = '77d575c540d23575';
+		var isMobileUserAgent = false;
+		var communityUserName = null;
+		var communityUserIcon = null;
+		var V3_RECAPTCHA_SITE_KEY = '6LchdXMgAAAAAP4dU47UWMAhU0Tc8Uf0ldZrstqZ';
+	</script>
+	
+	<script>
+	var hasPlayer = true;
+	var isInsideSocastIframe = false;
+	var playerType = 'socast';
+	var popupPlayerURL = '/player/?playerID=3271';
+	var popupPlayerSize = '_blank';
+	var SCPlayer = {};
+	SCPlayer.playerType = 'socast';
+	SCPlayer.popupPlayerURL = '/player/?playerID=3271';
+	SCPlayer.popupPlayerSize = '_blank';
+	SCPlayer.persistentStart = 'onclick';
+	SCPlayer.persistentLocation = 'bottom';
+	SCPlayer.persistentHeight = '71';
+	SCPlayer.isMobileApp = false;
+</script>
+
+		<meta name='robots' content='max-image-preview:large' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<link rel='dns-prefetch' href='//maps.googleapis.com' />
+<link rel='dns-prefetch' href='//cdn-js.socastsrm.com' />
+<link rel='dns-prefetch' href='//www.google.com' />
+<link rel='dns-prefetch' href='//cdn-css.socastsrm.com' />
+<script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/www.wjr.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.2"}};
+/*! This file is auto-generated */
+!function(s,n){var o,i,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),a=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===a[t]})}function u(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);for(var n=e.getImageData(16,16,1,1),a=0;a<n.data.length;a++)if(0!==n.data[a])return!1;return!0}function f(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\udedf")}return!1}function g(e,t,n,a){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):s.createElement("canvas"),o=r.getContext("2d",{willReadFrequently:!0}),i=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(function(e){i[e]=t(o,e,n,a)}),i}function t(e){var t=s.createElement("script");t.src=e,t.defer=!0,s.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",i=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){s.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+g.toString()+"("+[JSON.stringify(i),f.toString(),p.toString(),u.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"}),r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=function(e){c(n=e.data),r.terminate(),t(n)})}catch(e){}c(n=g(i,f,p,u))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<link rel='stylesheet' id='wp-block-library-css' href='https://cdn-css.socastsrm.com/cdn_v19.0.2c/wordpress/wp-includes/css/dist/block-library/style.min.css?ver=6.8.2' type='text/css' media='all' />
+<link rel='stylesheet' id='js_composer_front-css' href='https://cdn-css.socastsrm.com/cdn_v19.0.2c/wordpress/wp-content/plugins/js_composer/assets/css/js_composer.min.css?ver=8.7.2' type='text/css' media='all' />
+<link rel='stylesheet' id='bootstrap-css' href='https://cdn-css.socastsrm.com/cdn_v19.0.2c/application/css/bootstrap/4.1.0/css/bootstrap.css?ver=6.8.2' type='text/css' media='all' />
+<link rel='stylesheet' id='custom-css' href='https://cdn-css.socastsrm.com/cdn_v19.0.2c/application/css/custom.css?v=2013-10-02&#038;ver=6.8.2' type='text/css' media='all' />
+<link rel='stylesheet' id='global-theme-css' href='https://cdn-css.socastsrm.com/cdn_v19.0.2c/application/css/global-theme.css?ver=6.8.2' type='text/css' media='all' />
+<link rel='stylesheet' id='global-frontend-css' href='https://cdn-css.socastsrm.com/cdn_v19.0.2c/application/stylesheets/frontend/frontend.css?ver=6.8.4' type='text/css' media='all' />
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<script data-category-consent="optanon-category-C0001" data-ot-ignore type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/wordpress/wp-includes/js/jquery/jquery.js" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/wordpress/wp-includes/js/jquery/jquery-migrate.min.js" id="jquery-migrate-js"></script>
+<script type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/application/js/jquery/jquery-ui-1.13.3/jquery-ui.min.js" id="jquery-ui-js"></script>
+<script type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/application/css/bootstrap/4.1.0/js/popper-1.14.3.min.js" id="popper-js"></script>
+<script type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/application/css/bootstrap/4.1.0/js/bootstrap.min.js" id="bootstrap-js"></script>
+<script type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/application/js/json/json2.js" id="json-js"></script>
+<script type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/application/js/custom.js?v=2017-05-29" id="custom-js"></script>
+<script type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/application/js/jquery/socast.jquery.frontend.js" id="frontend-plugins-js"></script>
+<script type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/wordpress/wp-content/plugins/socast-widgets/js/lightBox.js?v=2014-08-21" id="lightbox-js"></script>
+<script type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/application/js/frontend.js" id="frontend-js"></script>
+<script type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/application/js/jquery/jquery.ui.kk-chronomasonry.js" id="chronomasonry-js"></script>
+<script type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/application/js/jquery/jquery.ui.socastTouch.js" id="socasttouch-js"></script>
+<script type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/wordpress/wp-content/plugins/socast-widgets/js/widgets/poll.js" id="socastcms_poll_script-js"></script>
+<script type="text/javascript" src="https://www.google.com/recaptcha/api.js?render=6LchdXMgAAAAAP4dU47UWMAhU0Tc8Uf0ldZrstqZ" id="recaptcha-js"></script>
+<script></script><link rel="https://api.w.org/" href="https://www.wjr.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.wjr.com/wp-json/wp/v2/posts/15439" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.wjr.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.8.2" />
+<link rel="canonical" href="https://www.wjr.com/2024/03/25/henry-ford-healths-3-billion-project-set-to-begin-work-in-spring/" />
+<link rel='shortlink' href='https://www.wjr.com/?p=15439' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.wjr.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.wjr.com%2F2024%2F03%2F25%2Fhenry-ford-healths-3-billion-project-set-to-begin-work-in-spring%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.wjr.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.wjr.com%2F2024%2F03%2F25%2Fhenry-ford-healths-3-billion-project-set-to-begin-work-in-spring%2F&#038;format=xml" />
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TQ2K7TM');</script>
+<!-- End Google Tag Manager --><meta name="generator" content="Powered by WPBakery Page Builder - drag and drop page builder for WordPress."/>
+<link rel="icon" href="https://media-cdn.socastsrm.com/uploads/station/3240/squareIcon.png?r=95317" sizes="32x32" />
+<link rel="icon" href="https://media-cdn.socastsrm.com/uploads/station/3240/squareIcon.png?r=95317" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://media-cdn.socastsrm.com/uploads/station/3240/squareIcon.png?r=95317" />
+<meta name="msapplication-TileImage" content="https://media-cdn.socastsrm.com/uploads/station/3240/squareIcon.png?r=95317" />
+		<style type="text/css" id="wp-custom-css">
+			.programScheduleGrid a.smallText,
+.programScheduleGrid a.microText {
+  font-size: 12px !important; 
+  line-height: 1.4 !important;
+  font-weight: 600 !important;
+}
+
+.advertising-link a {
+    text-transform: uppercase;
+}		</style>
+		<noscript><style> .wpb_animate_when_almost_visible { opacity: 1; }</style></noscript>
+	<!-- v2025-05-21 Bulk Script -->
+<!-- BEGIN CMLS GPT Setup -->
+<script>
+  // Used as the ad unit path for all tags
+  var GPT_SITE_ID = '/6717/cd.wjr.am1';
+  // Mimics "site groups" 
+  var GPT_SITE_GROUPS = ['Cumulus O&O', 'Format - News/Talk', 'Market - Detroit - MI'];
+</script>
+
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+<script>
+window.googletag = window.googletag || {};
+window.googletag.cmd = window.googletag.cmd || [];
+googletag.cmd.push(function() {
+  // Begin page-level targeting
+  // Split comma-separated string into an array
+  function split_tags(str) {
+    if (str !== 'null') {
+      return str.split(',').map(Function.prototype.call, String.prototype.trim);
+    }
+    return [];
+  }
+
+  // Remove characters not allowed in targeting key/values
+  function sanitize(input) {
+    // Check if input is an array
+    if (Array.isArray(input)) {
+      // Recursively sanitize each element of the array
+      return input.map(sanitize);
+    } else if (typeof input === 'string') {
+      // Replace disallowed characters and trim the string
+      const disallowedChars = '"\'=!+#*~;^()<>[],&-\\/';
+      for (const char of disallowedChars) {
+        input = input.replace(new RegExp('\\' + char, 'g'), '');
+      }
+      return input.trim();
+    } else {
+      // If the input is neither a string nor an array, return it as is
+      return input;
+    }
+  }
+
+  googletag.pubads().setTargeting('cms-sgroup', sanitize(GPT_SITE_GROUPS));
+  googletag.pubads().setTargeting('cms-sname', sanitize('WJR-AM1'));
+  googletag.pubads().setTargeting('cms-ptitle', sanitize('henry ford healths 3 billion project set to begin work in spring'));
+  googletag.pubads().setTargeting('cms-pcat', sanitize(split_tags('contentguygordon,michigannews,whatweretalkingabout')));
+  googletag.pubads().setTargeting('cms-domain', sanitize(window.location.hostname));
+  googletag.pubads().setTargeting('cms-pathname', sanitize(window.location.pathname));
+  // End page-level targeting
+
+  googletag.pubads().collapseEmptyDivs();
+  googletag.enableServices();
+});
+</script>
+<style>
+  /* Allow google ads to be aligned properly */
+  [data-google-query-id], [data-google-query-id] > div {
+    display: flex;
+    justify-self: center;
+  }
+  /* Allow top leaderboard to expand */
+  body #companion-ad728x90 {
+    width: auto !important;
+  }
+    body #companion-ad728x90 > div[id^="div-gpt"] {
+      min-width: 728px;
+      min-height: 90px;
+      justify-content: center
+    }
+  /* Add padding to filled ads */
+  .gpt-slot.padding-bottom[data-google-query-id] {
+    padding-bottom: 15px;
+  }
+  /* Show mobile ad above overlay */
+  #bannerWrapper {
+    z-index: 9999;
+  }
+</style>
+<!-- END CMLS GPT Setup -->	<style>
+		</style>
+	<style>.font-barlow { font-family: Barlow, Sans-Serif; } 
+</style><link href='https://fonts.googleapis.com/css?family=Barlow:400,300,300italic,400italic,700,900,100' rel='stylesheet' type='text/css'>
+		<link type="text/css" href="https://cdn-js.socastsrm.com/cdn_v19.0.2c/wordpress/wp-content/themes/socast-3/assets/css/style.css" rel="stylesheet" data-cssvar />
+		<style data-cssvar>
+		:root {
+			/* body and content */
+			--body-bgd: #ffffff;
+			--sc-content-bgd: #ffffff;
+
+			--sc-text: #000000;
+			--text-header: #000000;
+			
+			--sc-primary: #c90913;
+			--ad-slot-bgd: transparent;
+			--ad-slot-text: var(--sc-text);
+			
+			/* head and nav */
+			--nav-bgd: #202225;
+			--nav-text: #ffffff;
+			--nav-text-hover: #ffffff;
+			--nav-child-text: #ffffff;
+			--nav-child-text-hover: #ffffff;
+			--player-btn-bgd: #012652;
+			--player-btn-text: #ffffff;
+			--player-btn-hover-bgd: #ac1e24;
+			--player-btn-hover-text: #ffffff;
+			--nav-font-size: 1.125rem;
+			--spacing-nav: calc(1.125rem / 2);
+			--nav-height: 75px;
+			
+			/* sidebar */
+			--sidebar-width: 320px;
+			--sidebar-bgd: transparent;
+			--sidebar-text: var(--sc-text);
+			--sidebar-highlight: var(--sc-primary);
+			--sidebar-btn-text: var(--sc-content-bgd);
+			
+			/* footer */
+			--footer-bgd: #111111;
+			--footer-text: #ffffff;
+			--footer-highlight: #ffffff;
+			
+						--heading-font: Barlow, Sans-Serif; 
+					}
+		
+				body { font-family: Barlow, Sans-Serif; }
+						#stickyHeader, #minimalMenu, #minimalMenu .text-h3 { font-family: Barlow, Sans-Serif !important; }
+				
+		
+		@media screen and (min-width: 1280px) {
+			.site_width { 
+				max-width: 1280px !important;  
+				
+				margin-left:auto;
+				margin-right:auto;
+			}
+			
+		}
+		@media screen and (min-width: 1280px) {
+			body.single main .site_width,
+			body.single nav.site_width,
+			body.single footer.site_width{ 
+				max-width: 1280px !important; 
+				
+				margin-left:auto;
+				margin-right:auto;
+			}
+		}
+		
+		@media screen and (min-width: 1280px) {
+					}
+		@media screen and (max-width: 1279px) {
+			a.floating-bgd-img { display: none; }
+		}
+		
+				</style>
+	<script type='text/javascript' src='https://cdn-js.socastsrm.com/cdn_v19.0.2c/wordpress/wp-content/themes/socast-3/assets/js/scripts.js'></script></head>
+<body class='wp-singular post-template-default single single-post postid-15439 single-format-standard wp-theme-socast-3 wpb-js-composer js-comp-ver-8.7.2 vc_responsive contentType-post socast-3 headerType-main header-not-sticky cat-content-guy-gordon cat-michigan-news cat-what-were-talking-about'><!--[if lte IE 9]><p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p><![endif]-->
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TQ2K7TM"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) --><div id="consent-banner"></div><nav id='stickyHeader' class='nav-align-left full_content hasLogo hasPlayBtn'>
+	<div  class='site_width nav-container'><div class='nav-left hasLogo'>
+	<a href='#' id='minimalMenuToggle'>
+		<svg class='icon' viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill='currentColor' d="M3,6H21V8H3V6M3,11H21V13H3V11M3,16H21V18H3V16Z" /></svg>
+				<span class='sr-text'>Menu</span>
+			</a>
+		<a class="header-logo sc-center-box" href="/">
+		<img src="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3759/files/2024/12/wjr-am1.png" alt="WJR-AM" />
+	</a>
+			<a href='#' class='socastPlayerBtn hover-effect'>
+		<span class='hover-effect'>
+			<span class='text icon-left'>LISTEN LIVE</span><svg  class='icon' xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 24 24">
+				<path fill='currentColor' d="M8,5.14V19.14L19,12.14L8,5.14Z" />
+			</svg>
+		</span>
+	</a>
+	</div>
+<div class='nav-middle '>
+	<div><!-- IE hack -->
+		<ul class="nav nav-lower">
+	<li class="home-icon">
+		<a href='/'><svg class='icon' xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 24 24"><path fill='currentColor' d="M10,20V14H14V20H19V12H22L12,3L2,12H5V20H10Z" /></svg></a>
+	</li>
+	<li class="hasSubnav">
+		<a href='https://www.wjr.com/shows' target="_self" class="nav-item-parent">SHOWS<span class='icon icon-right chevron'></span></a>
+					<div class='submenu'>
+				<ul>
+									<li><a href='https://www.wjr.com/schedule-of-programs' target="_self" class="nav-item-child">SCHEDULE OF PROGRAMS</a></li>
+									<li><a href='https://www.wjr.com/jr-morning' target="_self" class="nav-item-child">'JR MORNING</a></li>
+									<li><a href='https://www.wjr.com/all-talk' target="_self" class="nav-item-child">ALL TALK WITH KEVIN DIETZ</a></li>
+									<li><a href='https://www.wjr.com/focus-with-paul-w-smith' target="_self" class="nav-item-child">FOCUS WITH PAUL W. SMITH</a></li>
+									<li><a href='https://www.wjr.com/jr-afternoon' target="_self" class="nav-item-child">'JR AFTERNOON WITH RYAN ERMANNI</a></li>
+									<li><a href='https://www.wjr.com/the-mitch-albom-show' target="_self" class="nav-item-child">THE MITCH ALBOM SHOW</a></li>
+									<li><a href='https://www.wjr.com/sportswrap-with-lomas-and-anthony' target="_self" class="nav-item-child">SPORTSWRAP</a></li>
+									<li><a href='https://www.marklevinshow.com' target="_self" class="nav-item-child">THE MARK LEVIN SHOW</a></li>
+									<li><a href='https://www.wjr.com/the-guy-benson-show' target="_self" class="nav-item-child">THE GUY BENSON SHOW</a></li>
+									<li><a href='https://www.redeyeradioshow.com' target="_self" class="nav-item-child">RED EYE RADIO</a></li>
+									<li><a href='https://www.wjr.com/fox-news-rundown' target="_self" class="nav-item-child">FOX NEWS RUNDOWN</a></li>
+									<li><a href='https://www.wjr.com/spotlight' target="_self" class="nav-item-child">WJR SPOTLIGHT</a></li>
+									<li><a href='https://www.wjr.com/weekday-experts' target="_self" class="nav-item-child">WEEKDAY EXPERTS</a></li>
+									<li><a href='https://www.wjr.com/weekend-experts' target="_self" class="nav-item-child">WEEKEND EXPERTS</a></li>
+									<li><a href='https://www.wjr.com/sportscaster-high-school-football-game-of-the-week' target="_self" class="nav-item-child">SPORTSCASTER HIGH SCHOOL FOOTBALL GAME OF THE WEEK</a></li>
+									<li><a href='https://www.wjr.com/nfl-football' target="_self" class="nav-item-child">WESTWOOD ONE NFL FOOTBALL</a></li>
+								</ul>
+			</div>
+			</li>
+	<li class="">
+		<a href='https://thegreatvoice.com' target="_blank" class="nav-item-parent">PODCASTS</a>
+			</li>
+	<li class="">
+		<a href='https://www.wjr.com/events' target="_self" class="nav-item-parent">EVENTS</a>
+			</li>
+	<li class="hasSubnav">
+		<a href='https://www.wjr.com/features' target="_self" class="nav-item-parent">FEATURES<span class='icon icon-right chevron'></span></a>
+					<div class='submenu'>
+				<ul>
+									<li><a href='https://www.wjr.com/america-250' target="_self" class="nav-item-child">AMERICA 250: MICHIGAN MADE</a></li>
+									<li><a href='https://www.wjr.com/capital-report' target="_self" class="nav-item-child">CAPITAL REPORT</a></li>
+									<li><a href='https://www.wjr.com/ces' target="_self" class="nav-item-child">CES 2026</a></li>
+									<li><a href='https://www.wjr.com/detroit-auto-show' target="_self" class="nav-item-child">DETROIT AUTO SHOW</a></li>
+									<li><a href='https://www.wjr.com/healthwatch' target="_self" class="nav-item-child">HEALTHWATCH</a></li>
+									<li><a href='https://www.wjr.com/mackinac-policy-conference' target="_self" class="nav-item-child">MACKINAC POLICY CONFERENCE</a></li>
+									<li><a href='https://www.wjr.com/msu-athletics' target="_self" class="nav-item-child">MSU ATHLETICS</a></li>
+									<li><a href='https://www.wjr.com/pure-michigan-tour' target="_self" class="nav-item-child">PURE MICHIGAN TOUR</a></li>
+									<li><a href='https://www.wjr.com/pure-michigan-golf-tour' target="_self" class="nav-item-child">PURE MICHIGAN GOLF TOUR</a></li>
+									<li><a href='https://www.wjr.com/risingstars' target="_self" class="nav-item-child">RISING STARS</a></li>
+									<li><a href='https://www.wjr.com/school-closings' target="_self" class="nav-item-child">SCHOOL CLOSINGS</a></li>
+									<li><a href='https://www.wjr.com/sports' target="_self" class="nav-item-child">SPORTS</a></li>
+									<li><a href='https://www.wjr.com/state-of-the-state' target="_self" class="nav-item-child">STATE OF THE STATE</a></li>
+									<li><a href='https://www.wjr.com/college-tour' target="_self" class="nav-item-child">WJR COLLEGE TOUR</a></li>
+									<li><a href='https://www.wjr.com/wjr-news-now' target="_self" class="nav-item-child">WJR NEWS NOW PODCAST</a></li>
+									<li><a href='https://www.wjr.com/wjr-travel-club' target="_self" class="nav-item-child">WJR TRAVEL CLUB</a></li>
+									<li><a href='https://www.wjr.com/women-who-lead' target="_self" class="nav-item-child">WOMEN WHO LEAD</a></li>
+								</ul>
+			</div>
+			</li>
+	<li class="">
+		<a href='https://www.sweetdeals.com/detroit/deals?utm_source=WJR-AM1&amp;utm_medium=display&amp;utm_content=station_menu' target="_blank" class="nav-item-parent">SWEET DEALS</a>
+			</li>
+	<li class="">
+		<a href='https://www.wjr.com/contests' target="_self" class="nav-item-parent">CONTESTS</a>
+			</li>
+	<li class="">
+		<a href='https://www.wjr.com/contact' target="_self" class="nav-item-parent">ABOUT / CONTACT</a>
+			</li>
+</ul>
+	</div>
+</div>
+<div class='nav-right'>
+	<a href='/?s=' class='search-icon'><svg class='icon' x="0" y="0" viewBox="0 0 24 24"> 
+<path fill='currentColor' d="M9.5,3C13.1,3,16,5.9,16,9.5c0,1.6-0.6,3.1-1.6,4.2l0.3,0.3h0.8l5,5L19,20.5l-5-5v-0.8l-0.3-0.3c-1.1,1-2.6,1.6-4.2,1.6
+	C5.9,16,3,13.1,3,9.5S5.9,3,9.5,3 M9.5,5C7,5,5,7,5,9.5S7,14,9.5,14S14,12,14,9.5S12,5,9.5,5z"/>
+</svg></a>
+</div>
+</div></nav>
+<div id='minimalMenu' class='left_align'>
+	<div class='wrapper'>
+		<a href='#' class='close hover-effect'><span class='hover-effect'>&times;</span></a>
+		<ul class="nav nav-expanded member">
+	<li>
+		<a href='/login' target="_self" class="nav-item-parent hover-effect"><span class="hover-effect">Sign In</span></a></li>
+</ul>		<ul class="nav nav-expanded ">
+	<li>
+		<a href='/?s=' target="_self" class="nav-item-parent hover-effect"><span class="hover-effect">Search</span></a></li>
+	<li>
+		<a href='/' target="_self" class="nav-item-parent hover-effect"><span class="hover-effect">Home</span></a></li>
+	<li>
+		<a href='https://www.wjr.com/shows' target="_self" class="nav-item-parent hover-effect"><span class="hover-effect">SHOWS</span></a><div class='submenu'>
+				<ul>
+									<li><a href='https://www.wjr.com/schedule-of-programs' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">SCHEDULE OF PROGRAMS</span></a></li>
+									<li><a href='https://www.wjr.com/jr-morning' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">'JR MORNING</span></a></li>
+									<li><a href='https://www.wjr.com/all-talk' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">ALL TALK WITH KEVIN DIETZ</span></a></li>
+									<li><a href='https://www.wjr.com/focus-with-paul-w-smith' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">FOCUS WITH PAUL W. SMITH</span></a></li>
+									<li><a href='https://www.wjr.com/jr-afternoon' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">'JR AFTERNOON WITH RYAN ERMANNI</span></a></li>
+									<li><a href='https://www.wjr.com/the-mitch-albom-show' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">THE MITCH ALBOM SHOW</span></a></li>
+									<li><a href='https://www.wjr.com/sportswrap-with-lomas-and-anthony' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">SPORTSWRAP</span></a></li>
+									<li><a href='https://www.marklevinshow.com' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">THE MARK LEVIN SHOW</span></a></li>
+									<li><a href='https://www.wjr.com/the-guy-benson-show' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">THE GUY BENSON SHOW</span></a></li>
+									<li><a href='https://www.redeyeradioshow.com' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">RED EYE RADIO</span></a></li>
+									<li><a href='https://www.wjr.com/fox-news-rundown' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">FOX NEWS RUNDOWN</span></a></li>
+									<li><a href='https://www.wjr.com/spotlight' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">WJR SPOTLIGHT</span></a></li>
+									<li><a href='https://www.wjr.com/weekday-experts' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">WEEKDAY EXPERTS</span></a></li>
+									<li><a href='https://www.wjr.com/weekend-experts' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">WEEKEND EXPERTS</span></a></li>
+									<li><a href='https://www.wjr.com/sportscaster-high-school-football-game-of-the-week' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">SPORTSCASTER HIGH SCHOOL FOOTBALL GAME OF THE WEEK</span></a></li>
+									<li><a href='https://www.wjr.com/nfl-football' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">WESTWOOD ONE NFL FOOTBALL</span></a></li>
+								</ul>
+			</div></li>
+	<li>
+		<a href='https://thegreatvoice.com' target="_blank" class="nav-item-parent hover-effect"><span class="hover-effect">PODCASTS</span></a></li>
+	<li>
+		<a href='https://www.wjr.com/events' target="_self" class="nav-item-parent hover-effect"><span class="hover-effect">EVENTS</span></a></li>
+	<li>
+		<a href='https://www.wjr.com/features' target="_self" class="nav-item-parent hover-effect"><span class="hover-effect">FEATURES</span></a><div class='submenu'>
+				<ul>
+									<li><a href='https://www.wjr.com/america-250' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">AMERICA 250: MICHIGAN MADE</span></a></li>
+									<li><a href='https://www.wjr.com/capital-report' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">CAPITAL REPORT</span></a></li>
+									<li><a href='https://www.wjr.com/ces' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">CES 2026</span></a></li>
+									<li><a href='https://www.wjr.com/detroit-auto-show' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">DETROIT AUTO SHOW</span></a></li>
+									<li><a href='https://www.wjr.com/healthwatch' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">HEALTHWATCH</span></a></li>
+									<li><a href='https://www.wjr.com/mackinac-policy-conference' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">MACKINAC POLICY CONFERENCE</span></a></li>
+									<li><a href='https://www.wjr.com/msu-athletics' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">MSU ATHLETICS</span></a></li>
+									<li><a href='https://www.wjr.com/pure-michigan-tour' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">PURE MICHIGAN TOUR</span></a></li>
+									<li><a href='https://www.wjr.com/pure-michigan-golf-tour' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">PURE MICHIGAN GOLF TOUR</span></a></li>
+									<li><a href='https://www.wjr.com/risingstars' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">RISING STARS</span></a></li>
+									<li><a href='https://www.wjr.com/school-closings' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">SCHOOL CLOSINGS</span></a></li>
+									<li><a href='https://www.wjr.com/sports' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">SPORTS</span></a></li>
+									<li><a href='https://www.wjr.com/state-of-the-state' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">STATE OF THE STATE</span></a></li>
+									<li><a href='https://www.wjr.com/college-tour' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">WJR COLLEGE TOUR</span></a></li>
+									<li><a href='https://www.wjr.com/wjr-news-now' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">WJR NEWS NOW PODCAST</span></a></li>
+									<li><a href='https://www.wjr.com/wjr-travel-club' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">WJR TRAVEL CLUB</span></a></li>
+									<li><a href='https://www.wjr.com/women-who-lead' target="_self" class="nav-item-child hover-effect"><span class="hover-effect">WOMEN WHO LEAD</span></a></li>
+								</ul>
+			</div></li>
+	<li>
+		<a href='https://www.sweetdeals.com/detroit/deals?utm_source=WJR-AM1&amp;utm_medium=display&amp;utm_content=station_menu' target="_blank" class="nav-item-parent hover-effect"><span class="hover-effect">SWEET DEALS</span></a></li>
+	<li>
+		<a href='https://www.wjr.com/contests' target="_self" class="nav-item-parent hover-effect"><span class="hover-effect">CONTESTS</span></a></li>
+	<li>
+		<a href='https://www.wjr.com/contact' target="_self" class="nav-item-parent hover-effect"><span class="hover-effect">ABOUT / CONTACT</span></a></li>
+</ul>		
+		<ul class='nav social social-badge'>
+		<li><a href='https://www.facebook.com/wjrradio' title='Facebook' target='_blank' class='sc-center-box'><img alt='facebook' class='icon svg-loader' data-icon="facebook"  /></a></li>
+				<li><a href='https://twitter.com/wjrradio' title='X' target='_blank' class='sc-center-box'><img alt='twitter' class='icon svg-loader' data-icon="xitter" /></a></li>
+						<li><a href='https://www.instagram.com/wjrradio/?hl=en' title='Instagram' target='_blank' class='sc-center-box'><img alt='instagram' class='icon svg-loader' data-icon="instagram"  /></a></li>
+													</ul>	</div>
+</div>
+<div id='minimalMenuOverlay'></div>
+<div id='stickyNotifications'></div><main><div class='sc-ad-block slot-leaderboard'><!-- BEGIN Leaderboard Top 728x90/970x90/320x50 -->
+<div id="div-gpt-ad-leaderboard-top" class="gpt-slot" align="center">
+  <script>
+  (function(window, undefined) {
+    var div = document.currentScript.parentElement;
+
+    // Randomize ID for slot reuse
+    div.id = div.id + '-' + ((Date.now()*Math.random()).toString(36).replace('.', ''));
+
+    googletag.cmd.push(function() {
+      window.GPT_SITE_SLOTS = window.GPT_SITE_SLOTS || {};
+
+      // Do not call if slot is hidden
+      if (!div || !div.offsetParent) return;
+
+      var sizeMap = googletag.sizeMapping()
+        .addSize([970,0], [[728, 90], [970, 90]])
+        .addSize([780,0], [[728, 90], [320, 50]])
+        .addSize([0,0], [[320, 50], [300, 50]])
+        .build();
+
+      window.GPT_SITE_SLOTS[div.id] = googletag.defineSlot(
+        GPT_SITE_ID,
+        [[728, 90], [970, 90], [970, 250]],
+        div.id
+      )
+        .addService(googletag.pubads())
+        .defineSizeMapping(sizeMap)
+        .setCollapseEmptyDiv(true, false)
+        .setTargeting("pos", "top")
+      ;
+
+      googletag.display(div.id);
+    });
+  })(window.self);
+  </script>
+</div>
+<!-- END Leaderboard Top 728x90/970x90/320x50 --></div><div id='sc-content-area' class='site_width'><section class="content-header template-image_above">
+							<div class="feature-info">
+		<h1>Henry Ford Health&#8217;s $3 Billion Project Set to Begin Work in Spring</h1>
+							<div class="ch-detail text-sm">
+								<span class='sc-time'><span><svg class="icon" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 24 24"><path fill="currentColor" d="M12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22C6.47,22 2,17.5 2,12A10,10 0 0,1 12,2M12.5,7V12.25L17,14.92L16.25,16.15L11,13V7H12.5Z" /></svg>Mar 25, 2024 | 11:26 AM</span></span>
+							</div>
+			</div>
+</section><div class='sc-sidebar-wrapper  sidebar-align-right' data-hascontent="true">
+<div class='sc-content'>
+<article class='mainArticle'>
+<p><img loading="lazy" decoding="async" class="wp-image-2279784 size-full aligncenter" src="https://cdn.socast.io/6616/sites/112/2023/02/09121549/1263a7cd-92f4-4295-9fe5-de5be366e960-Detroit_Campus_Overhead_Rendering_3_FEB2023.webp" alt="" width="660" height="372" srcset="https://cdn.socast.io/6616/sites/112/2023/02/09121549/1263a7cd-92f4-4295-9fe5-de5be366e960-Detroit_Campus_Overhead_Rendering_3_FEB2023.webp 660w, https://cdn.socast.io/6616/sites/112/2023/02/09121549/1263a7cd-92f4-4295-9fe5-de5be366e960-Detroit_Campus_Overhead_Rendering_3_FEB2023-300x169.webp 300w" sizes="auto, (max-width: 660px) 100vw, 660px"><strong>Photo: Courtesy of Henry Ford Health</strong></p><div class="wp-block-ultimate-post-row ultp-block-cd89c0">
+<div class="ultp-row-wrapper">
+<div class="ultp-row-content">
+<div class="wp-block-ultimate-post-column ultp-block-d60f3f">
+<div class="ultp-column-wrapper">
+<p><strong>DETROIT, March 25, 2024</strong> ~ A $3 billion development for a <strong>Henry Ford Health</strong> expansion in <strong>Detroit</strong>‘s <strong>New Center</strong> area and apartment project is set to start construction this coming spring.</p>
+<p><strong>Crain’s Detroit Business</strong> managing editor <strong>Mike Lee</strong> spoke to <strong>WJR</strong>‘s <strong>Guy Gordon</strong>, <strong>Lloyd Jackson</strong>, and <strong>Jamie Edmonds</strong> about the project, which recently received <a href="https://www.wjr.com/2024/02/28/detroit-city-council-approves-tax-breaks-for-henry-ford-health-development-in-new-center/"><strong>$300 million in tax breaks from the Detroit City Council</strong></a>. The project, led by <strong>Henry Ford Health</strong>, <strong>Michigan State University</strong>, and the <strong>Detroit Pistons</strong>, will build mixed-income apartments, an expansion of <strong>Henry Ford Hospital</strong>, and a Henry Ford-MSU medical research center.</p>
+</div>
+</div>
+</div>
+</div>
+</div><hr class="wp-block-separator has-text-color has-cyan-bluish-gray-color has-alpha-channel-opacity has-cyan-bluish-gray-background-color has-background is-style-wide"><div class="wp-block-ultimate-post-row ultp-block-b936ac">
+<div class="ultp-row-wrapper">
+<div class="ultp-row-content">
+<div class="wp-block-ultimate-post-column ultp-block-6a7496">
+<div class="ultp-column-wrapper">
+<p style="text-align: center;"><strong><span style="text-decoration: underline;">PODCAST</span>:</strong></p>
+<p><iframe loading="lazy" src="https://player.simplecast.com/34fb3b93-2d48-44bf-94a2-3a30dfc0d3df?dark=false" width="100%" height="200px" frameborder="no" scrolling="no" seamless=""></iframe></p>
+<p><strong>March 25, 2024</strong> ~ <strong>Crain’s Detroit Business</strong> managing editor <strong>Mike Lee</strong> talks with <strong>Guy Gordon</strong>, <strong>Lloyd Jackson</strong>, and <strong>Jamie Edmonds</strong> about the top business headlines of the weekend, including the value of <strong>Oakland University</strong>‘s win in the <strong>NCAA Tournamen</strong>t, upcoming developments at <strong>Henry Ford Health</strong>, and a new housing market study.</p>
+</div>
+</div>
+</div>
+</div>
+</div><hr class="wp-block-separator has-text-color has-cyan-bluish-gray-color has-alpha-channel-opacity has-cyan-bluish-gray-background-color has-background is-style-wide"><p style="text-align: center;"><strong><span style="text-decoration: underline;">760 WJR TOP NEWS STORIES</span>:</strong></p><div class="wp-block-query is-layout-flow wp-block-query-is-layout-flow">
+<ul class="columns-3 wp-block-post-template is-layout-grid wp-container-core-post-template-layout-7 wp-block-post-template-is-layout-grid">
+<li class="wp-block-post post-2347423 post type-post status-publish format-standard has-post-thumbnail hentry category-content-guy-gordon category-health-medicine category-michigan-news category-what-were-talking-about">
+<figure class="wp-block-post-featured-image"><a href="https://cumuluspro.express-pro.socastcms.com/wjr-com/2025/06/21/local-philanthroper-makes-40-million-donation-for-new-michigan-medicine-clinic-in-troy/" target="_self"><img loading="lazy" decoding="async" width="654" height="368" src="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3567/files/2025/06/untitled-1-recovered-12.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Local Philanthroper Makes $40 Million Donation for New Michigan Medicine Clinic in Troy" style="object-fit:cover;" srcset="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3567/files/2025/06/untitled-1-recovered-12.jpg 654w, https://cdn.socast.io/6616/sites/112/2025/06/18163248/Untitled-1-Recovered-12-300x169.jpg 300w" sizes="auto, (max-width: 654px) 100vw, 654px"></a></figure>
+<h2 class="wp-block-post-title has-small-font-size"><a href="https://cumuluspro.express-pro.socastcms.com/wjr-com/2025/06/21/local-philanthroper-makes-40-million-donation-for-new-michigan-medicine-clinic-in-troy/" target="_self">Local Philanthroper Makes $40 Million Donation for New Michigan Medicine Clinic in Troy</a></h2>
+</li>
+<li class="wp-block-post post-2347414 post type-post status-publish format-standard has-post-thumbnail hentry category-content-guy-gordon category-michigan-news category-michigan-politics category-what-were-talking-about">
+<figure class="wp-block-post-featured-image"><a href="https://cumuluspro.express-pro.socastcms.com/wjr-com/2025/06/19/michigan-bill-aims-to-give-makcinac-island-ferry-control-amid-ballooning-costs/" target="_self"><img loading="lazy" decoding="async" width="658" height="364" src="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3567/files/2025/06/untitled-1-recovered-11.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Michigan Bill Aims to Give Mackinac Island Ferry Control Amid Ballooning Costs" style="object-fit:cover;" srcset="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3567/files/2025/06/untitled-1-recovered-11.jpg 658w, https://cdn.socast.io/6616/sites/112/2025/06/18145555/Untitled-1-Recovered-11-300x166.jpg 300w" sizes="auto, (max-width: 658px) 100vw, 658px"></a></figure>
+<h2 class="wp-block-post-title has-small-font-size"><a href="https://cumuluspro.express-pro.socastcms.com/wjr-com/2025/06/19/michigan-bill-aims-to-give-makcinac-island-ferry-control-amid-ballooning-costs/" target="_self">Michigan Bill Aims to Give Mackinac Island Ferry Control Amid Ballooning Costs</a></h2>
+</li>
+<li class="wp-block-post post-2347387 post type-post status-publish format-standard has-post-thumbnail hentry category-content-guy-gordon category-michigan-news category-michigan-politics category-what-were-talking-about">
+<figure class="wp-block-post-featured-image"><a href="https://cumuluspro.express-pro.socastcms.com/wjr-com/2025/06/18/about-30-michigan-state-legislators-meet-with-trump-administration/" target="_self"><img loading="lazy" decoding="async" width="658" height="364" src="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3567/files/2025/06/untitled-1-recovered-recovered-118.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="About 30 Michigan State Legislators Meet with Trump Administration" style="object-fit:cover;" srcset="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3567/files/2025/06/untitled-1-recovered-recovered-118.jpg 658w, https://cdn.socast.io/6616/sites/112/2025/06/18140757/Untitled-1-Recovered-Recovered-118-300x166.jpg 300w" sizes="auto, (max-width: 658px) 100vw, 658px"></a></figure>
+<h2 class="wp-block-post-title has-small-font-size"><a href="https://cumuluspro.express-pro.socastcms.com/wjr-com/2025/06/18/about-30-michigan-state-legislators-meet-with-trump-administration/" target="_self">About 30 Michigan State Legislators Meet with Trump Administration</a></h2>
+</li>
+</ul>
+</div><div class="clear"></div><footer class="entry-footer">
+	</footer><!-- #entry-meta -->
+</article>
+<img src='/wpBlogNewsService/logView?key=3567_15439_3567&ref=direct' alt='' style='height:1px;width:1px;' /><div class='post-footer-content'><div><div class="vc_row wpb_row vc_row-fluid sc-gridless"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner "><div class="wpb_wrapper"><div class="blogNewsWidget scWidgetContainer sc-list sc-list-lg sc-crop-list sc-multicolumn-fadein" data-uid="scbnl-6b20505e1d610"  data-layout="-12" data-stripped="yes" data-summary="180" data-imgsize="Default 16:9" data-author="no" data-view="no" data-date="yes" data-adpos="none" data-colwidth="280" data-excluded="" data-cache-namespace="925">
+	<div class='loader sc-center-box hidden'><img src='https://media-cdn.socastsrm.com/application/theme/images/loaders/indicator-big.gif' alt='' /></div>
+	<h2 class='sc-heading-widget'>More From WJR</h2>
+	
+	<div class="posts items-wrapper"><div class="sc-list-item sc-divider item">
+	<a href="https://www.wjr.com/2026/12/14/gary-brown-announces-retirement-after-decades-of-serving-detroit/"  class='sc-list-lg-link'>
+		<div class="sc-list-img" data-imgsrc="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3567/files/2026/12/gary-brown-800x450.png">
+		    <div class="aspect-ratio-container">
+			    <img class="sc-crop-list-img aspect-ratio-content" src="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3567/files/2026/12/gary-brown-800x450.png" alt=''/>
+		    </div>
+	    </div>
+		<div class="sc-list-title primary_color sc-list-display-link">Gary Brown Announces Retirement After Decades of Serving Detroit</div>
+	</a>
+	<div class='sc-list-content'>
+		<div class="text">Gary Brown, director of the Detroit Water and Sewerage Department, plans to retire in January after nearly 50 years of public service, beginning his career as a Detroit police offi...</div>
+		<div class="text-sm sc-item-detail">
+			<span class='sc-author'></span>
+			<span class='sc-time'><svg class="icon" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 24 24"><path fill="currentColor" d="M12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22C6.47,22 2,17.5 2,12A10,10 0 0,1 12,2M12.5,7V12.25L17,14.92L16.25,16.15L11,13V7H12.5Z" /></svg>3h ago</span>
+			<span class='sc-view'></span>
+			<span class="sc-image-attribution"></span>
+		</div>
+	</div>
+</div><div class="sc-list-item sc-divider item">
+	<a href="https://www.wjr.com/2026/12/14/goff-williams-lead-lions-past-titans-in-31-24-win/"  class='sc-list-lg-link'>
+		<div class="sc-list-img" data-imgsrc="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3567/files/2026/12/jamo-800x450.png">
+		    <div class="aspect-ratio-container">
+			    <img class="sc-crop-list-img aspect-ratio-content" src="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3567/files/2026/12/jamo-800x450.png" alt=''/>
+		    </div>
+	    </div>
+		<div class="sc-list-title primary_color sc-list-display-link">Goff, Williams Lead Lions Past Titans in 31-24 Win</div>
+	</a>
+	<div class='sc-list-content'>
+		<div class="text">The Detroit Lions gave their fans plenty to celebrate Sunday afternoon, defeating the Tennessee Titans 31-24 at Ford Field to improve to 10-3 on the season. Quarterback Jared Goff ...</div>
+		<div class="text-sm sc-item-detail">
+			<span class='sc-author'></span>
+			<span class='sc-time'><svg class="icon" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 24 24"><path fill="currentColor" d="M12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22C6.47,22 2,17.5 2,12A10,10 0 0,1 12,2M12.5,7V12.25L17,14.92L16.25,16.15L11,13V7H12.5Z" /></svg>5h ago</span>
+			<span class='sc-view'></span>
+			<span class="sc-image-attribution"></span>
+		</div>
+	</div>
+</div><div class="sc-list-item sc-divider item">
+	<a href="https://www.wjr.com/2026/12/14/deadly-mosque-shooting-prompts-increased-security-across-metro-detroit/"  class='sc-list-lg-link'>
+		<div class="sc-list-img" data-imgsrc="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3567/files/2026/12/mosqo-800x450.png">
+		    <div class="aspect-ratio-container">
+			    <img class="sc-crop-list-img aspect-ratio-content" src="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3567/files/2026/12/mosqo-800x450.png" alt=''/>
+		    </div>
+	    </div>
+		<div class="sc-list-title primary_color sc-list-display-link">Deadly Mosque Shooting Prompts Increased Security Across Metro Detroit</div>
+	</a>
+	<div class='sc-list-content'>
+		<div class="text">Police across Metro Detroit are increasing security at houses of worship following a deadly shooting at a Milwaukee mosque that left one person dead and another injured. The height...</div>
+		<div class="text-sm sc-item-detail">
+			<span class='sc-author'></span>
+			<span class='sc-time'><svg class="icon" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 24 24"><path fill="currentColor" d="M12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22C6.47,22 2,17.5 2,12A10,10 0 0,1 12,2M12.5,7V12.25L17,14.92L16.25,16.15L11,13V7H12.5Z" /></svg>6h ago</span>
+			<span class='sc-view'></span>
+			<span class="sc-image-attribution"></span>
+		</div>
+	</div>
+</div></div>
+	<div style='clear:both;'></div>
+	
+	
+	<div style='clear:both;'></div>
+</div><!-- Generated by: SoCast Blog List ({"last_updated":1797279838,"cache_namespace":925,"source":"elasticsearch","count":9182,"query_time":54,"query_time_es":15,"age":0}) --></div></div></div></div></div></div>		</div>
+		<div class='sc-sidebar'>
+<div class="sidebar-content"><div class="wpb-content-wrapper"><div class="vc_row wpb_row vc_row-fluid"><div class="on-air wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner "><div class="wpb_wrapper"><div class='scWidgetContainer currentProgramWidget scGenericList sc-card-list hide-desc' >
+	
+	<div class='items-wrapper'><div class="sc-card-item sc-divider item">
+	<a href='#' class='socastPlayerBtn' data-streamid="">
+		<div class='img-container sc-card-img sc-divider'>
+			<img class='program-img ' src='https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3567/files/2025/10/wjrjrafternoonpagemast070225.png' alt='' />
+			<div class='sc-overlay-play-btn btn btn-primary'><svg class="icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 24 24"><path fill="currentColor" d="M8,5.14V19.14L19,12.14L8,5.14Z"></path></svg></div>
+		</div>
+	</a>
+	<div class="sc-card-info">
+		<div class='sc-card-content'>
+			<div class='text-help np-text'><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 24 24" class="icon icon-left" ><path fill="currentColor" d="M12,10A2,2 0 0,1 14,12C14,12.5 13.82,12.94 13.53,13.29L16.7,22H14.57L12,14.93L9.43,22H7.3L10.47,13.29C10.18,12.94 10,12.5 10,12A2,2 0 0,1 12,10M12,8A4,4 0 0,0 8,12C8,12.5 8.1,13 8.28,13.46L7.4,15.86C6.53,14.81 6,13.47 6,12A6,6 0 0,1 12,6A6,6 0 0,1 18,12C18,13.47 17.47,14.81 16.6,15.86L15.72,13.46C15.9,13 16,12.5 16,12A4,4 0 0,0 12,8M12,4A8,8 0 0,0 4,12C4,14.36 5,16.5 6.64,17.94L5.92,19.94C3.54,18.11 2,15.23 2,12A10,10 0 0,1 12,2A10,10 0 0,1 22,12C22,15.23 20.46,18.11 18.08,19.94L17.36,17.94C19,16.5 20,14.36 20,12A8,8 0 0,0 12,4Z" /></svg>On Air Now</div>
+			<div class="sc-card-title program-title"><a href='/jr-afternoon'>&#039;JR Afternoon With Ryan Ermanni</a></div>
+			<div class="current-timeslot sc-single-line sc-item-detail"><svg class="icon" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 24 24"><path fill="currentColor" d="M12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22C6.47,22 2,17.5 2,12A10,10 0 0,1 12,2M12.5,7V12.25L17,14.92L16.25,16.15L11,13V7H12.5Z" /></svg><span class='timetext'>2:00 PM - 4:00 PM</span></div>
+			<div class="text program-description"></div>
+		</div>
+	</div>
+</div></div>
+</div><div class="vc_separator wpb_content_element vc_separator_align_center vc_sep_width_100 vc_sep_pos_align_center vc_separator_no_text vc_sep_color_grey wpb_content_element  wpb_content_element" ><span class="vc_sep_holder vc_sep_holder_l"><span class="vc_sep_line"></span></span><span class="vc_sep_holder vc_sep_holder_r"><span class="vc_sep_line"></span></span>
+</div></div></div></div></div><div class="vc_row wpb_row vc_row-fluid sc-gridless"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner "><div class="wpb_wrapper">
+	<div class="wpb_raw_code wpb_raw_html wpb_content_element" >
+		<div class="wpb_wrapper">
+			<!-- BEGIN Sidebar 1 300x250/300x600 -->
+
+<div class="sc-ad-block">
+<div id="div-gpt-ad-sidebar1" class="gpt-slot" align="center">
+
+<script>
+(function(window, undefined) {
+
+ var div = document.currentScript.parentElement;
+
+ googletag.cmd.push(function() {
+
+  window.GPT_SITE_SLOTS = window.GPT_SITE_SLOTS || {};
+
+  // Do not call if slot is hidden
+  if (!div || !div.offsetParent) return;
+
+  // Randomize ID for slot reuse
+  div.id = div.id + '-' + ((Date.now()*Math.random()).toString(36).replace('.', ''));
+
+  var sizeMap = googletag.sizeMapping()
+   .addSize([780,0], [[300, 250], [300, 600]])
+   .addSize([0,0], [[300, 250], [320, 50], [300, 50], [300, 100], [250, 250], [200, 200]])
+   .build();
+
+  window.GPT_SITE_SLOTS[div.id] = googletag.defineSlot(
+   GPT_SITE_ID,
+   [[300, 250], [300, 600]],
+   div.id
+  )
+  .addService(googletag.pubads())
+  .defineSizeMapping(sizeMap)
+  .setCollapseEmptyDiv(true, false)
+  .setTargeting("pos", "mid1");
+
+  googletag.display(div.id);
+
+ });
+
+})(window.self);
+</script>
+
+</div>
+</div>
+
+<!-- END Sidebar 1 300x250/300x600 -->
+		</div>
+	</div>
+</div></div></div></div><div class="vc_row wpb_row vc_row-fluid sc-gridless"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner "><div class="wpb_wrapper">
+	<div  class="wpb_single_image wpb_content_element vc_align_center">
+		
+		<figure class="wpb_wrapper vc_figure">
+			<a href="https://www.sweetdeals.com/detroit/deals?utm_source=WJR-AM1&amp;utm_medium=display&amp;utm_content=station_sidebar" target="_blank" class="vc_single_image-wrapper   vc_box_border_grey"><img loading="lazy" decoding="async" width="300" height="121" src="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3567/files/2025/11/sweetdealslarger.png" class="vc_single_image-img attachment-full" alt="" title="SweetDealsLarger" /></a>
+		</figure>
+	</div>
+<div class="vc_separator wpb_content_element vc_separator_align_center vc_sep_width_100 vc_sep_pos_align_center vc_sep_color_grey wpb_content_element vc_separator-has-text" ><span class="vc_sep_holder vc_sep_holder_l"><span class="vc_sep_line"></span></span><h4>SPOTLIGHT PODCAST</h4><span class="vc_sep_holder vc_sep_holder_r"><span class="vc_sep_line"></span></span>
+</div></div></div></div></div><div class="vc_row wpb_row vc_row-fluid sc-gridless"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner "><div class="wpb_wrapper">
+	<div class="wpb_raw_code wpb_raw_html wpb_content_element" >
+		<div class="wpb_wrapper">
+			<!-- PODCAST SCHEDULER -->
+<script>
+function shouldShowPodcast(showNumber){
+ const eastern = new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'}));
+ const day = eastern.getDay();
+ const hour = eastern.getHours();
+ const weekend = (day === 0 || day === 6);
+
+ const weekdayShows = {
+ 0:[2,4,5],1:[3,4,5],2:[2,3,5],3:[3,4,5],4:[2,3,4],5:[3,4,5],
+ 6:[3,4,5],7:[3,4,5],8:[3,4,5],9:[3,4,5],10:[2,4,5],11:[2,4,5],
+ 12:[2,4,5],13:[2,3,5],14:[2,3,5],15:[2,3,4],16:[2,3,4],17:[3,4,5],
+ 18:[2,4,5],19:[3,4,5],20:[2,3,5],21:[3,4,5],22:[2,3,4],23:[3,4,5]
+ };
+
+ const weekendShows = {
+ 0:[2,3,4],1:[3,4,5],2:[2,4,5],3:[2,3,5],4:[2,3,4],5:[3,4,5],
+ 6:[2,4,5],7:[2,3,5],8:[2,3,4],9:[3,4,5],10:[2,4,5],11:[2,3,5],
+ 12:[2,3,4],13:[3,4,5],14:[2,4,5],15:[2,3,5],16:[2,3,4],17:[3,4,5],
+ 18:[2,4,5],19:[2,3,5],20:[2,3,4],21:[3,4,5],22:[2,4,5],23:[2,3,5]
+ };
+
+ const active = weekend ? weekendShows[hour] : weekdayShows[hour];
+ return active.includes(showNumber);
+}
+
+async function loadPodcast(containerId, feedUrl, showNumber){
+ const container=document.getElementById(containerId);
+ if(!shouldShowPodcast(showNumber)){
+   container.style.display='none';
+   return;
+ }
+ try{
+  const response=await fetch(feedUrl);
+  const xmlText=await response.text();
+  const xml=new DOMParser().parseFromString(xmlText,'text/xml');
+  const item=xml.querySelectorAll('item')[1];
+  if(!item) throw new Error('Second podcast item not found');
+
+  const title=item.querySelector('title')?.textContent||'';
+  let description=item.querySelector('description')?.textContent||'';
+  const hostedIndex=description.indexOf('Hosted by Simplecast');
+  if(hostedIndex>-1) description=description.substring(0,hostedIndex).trim();
+
+  const audioUrl=item.querySelector('enclosure')?.getAttribute('url')||'';
+  let episodeImage='';
+  const all=item.getElementsByTagName('*');
+  for(let i=0;i<all.length;i++){
+    const t=all[i].tagName.toLowerCase();
+    if(t.indexOf('image')>-1){
+      const h=all[i].getAttribute('href');
+      if(h){episodeImage=h;break;}
+    }
+  }
+
+  container.innerHTML=`<div style="padding:15px;font-family:Arial,sans-serif;overflow:hidden;">
+  ${episodeImage ? `<div class="podcast-image" style="width:100%;margin-bottom:15px;"><img decoding="async" src="${episodeImage}" alt="${title}" style="width:100%;height:auto;border-radius:6px;display:block;"></div>` : ''}
+  <div><div style="font-size:24px;font-weight:bold;line-height:1.3;margin-bottom:8px;">${title}</div>
+  <div style="line-height:1.5;color:#333;">${description}</div></div>
+  <div style="margin-top:15px;width:100%;"><audio controls preload="none" style="width:100%;"><source src="${audioUrl}" type="audio/mpeg"></audio></div></div>`;
+ } catch(err){
+  container.innerHTML='<div style="color:red;padding:10px;">Error loading podcast: '+err.message+'</div>';
+ }
+}
+</script>
+
+<div id="podcast-container-2"><div style="text-align:center;padding:20px;">Loading latest episode...</div></div>
+<div id="podcast-container-3"><div style="text-align:center;padding:20px;">Loading latest episode...</div></div>
+<div id="podcast-container-4"><div style="text-align:center;padding:20px;">Loading latest episode...</div></div>
+<div id="podcast-container-5"><div style="text-align:center;padding:20px;">Loading latest episode...</div></div>
+
+<script>
+loadPodcast('podcast-container-2','https://feeds.simplecast.com/bSssMnrV',2);
+loadPodcast('podcast-container-3','https://feeds.simplecast.com/KkMBn19v',3);
+loadPodcast('podcast-container-4','https://feeds.simplecast.com/mj_qRiQa',4);
+loadPodcast('podcast-container-5','https://feeds.simplecast.com/dVlH9Jgl',5);
+</script>
+
+<style>
+@media only screen and (max-width:700px){
+.podcast-image,.podcast-image img{
+width:100% !important;
+max-width:100% !important;
+height:auto !important;
+}
+}
+</style>
+		</div>
+	</div>
+
+	<div class="wpb_raw_code wpb_raw_html wpb_content_element" >
+		<div class="wpb_wrapper">
+			<!-- BEGIN Sidebar 2 300x250/300x600 -->
+<div class="sc-ad-block"><div id="div-gpt-ad-sidebar2" class="gpt-slot" align="center">
+	<script>
+		(function(window, undefined) {
+			var div = document.currentScript.parentElement;
+			googletag.cmd.push(function() {
+				window.GPT_SITE_SLOTS = window.GPT_SITE_SLOTS || {};
+
+				// Do not call if slot is hidden
+				if (!div || !div.offsetParent) return;
+
+				// Randomize ID for slot reuse
+				div.id = div.id + '-' + ((Date.now()*Math.random()).toString(36).replace('.', ''));
+
+				var sizeMap = googletag.sizeMapping()
+					.addSize([780,0], [[300, 250], [300, 600]])
+					.addSize([0,0], [[300, 250], [320, 50], [300, 50], [300, 100], [250, 250], [200, 200]])
+					.build();
+
+				window.GPT_SITE_SLOTS[div.id] = googletag.defineSlot(
+					GPT_SITE_ID,
+					[[300, 250], [300, 600]],
+					div.id
+				)
+					.addService(googletag.pubads())
+					.defineSizeMapping(sizeMap)
+					.setCollapseEmptyDiv(true, false)
+					.setTargeting("pos", "mid2")
+				;
+
+				googletag.display(div.id);
+			});
+		})(window.self);
+	</script>
+</div></div>
+<!-- END Sidebar 2 300x250/300x600 -->
+		</div>
+	</div>
+</div></div></div></div><div class="vc_row wpb_row vc_row-fluid sc-gridless"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner "><div class="wpb_wrapper"><div class="vc_separator wpb_content_element vc_separator_align_center vc_sep_width_100 vc_sep_pos_align_center vc_sep_color_grey wpb_content_element vc_separator-has-text" ><span class="vc_sep_holder vc_sep_holder_l"><span class="vc_sep_line"></span></span><h4>GET THE WJR APP</h4><span class="vc_sep_holder vc_sep_holder_r"><span class="vc_sep_line"></span></span>
+</div>
+	<div class="wpb_raw_code wpb_raw_html wpb_content_element" >
+		<div class="wpb_wrapper">
+			<div align="center">
+<a href="https://apps.apple.com/us/app/wjr-am/id341296986" target="_blank"><img decoding="async" src="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3372/files/2025/11/appstore.png" border="0"></a>&nbsp;<a href="https://play.google.com/store/apps/details?id=com.airkast.WJRAM" target="_blank"><img decoding="async" src="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3372/files/2025/11/googleplay.png" border="0"></a>&nbsp;<a href="https://www.amazon.com/AirKast-Inc-WJR-AM/dp/B00FDZ7EAQ" target="_blank"><img decoding="async" src="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3372/files/2025/11/amazon.png" border="0"></a>
+</div>
+		</div>
+	</div>
+<div class="vc_empty_space"   style="height: 35px"><span class="vc_empty_space_inner"></span></div><div class="vc_separator wpb_content_element vc_separator_align_center vc_sep_width_100 vc_sep_pos_align_center vc_sep_color_grey wpb_content_element vc_separator-has-text" ><span class="vc_sep_holder vc_sep_holder_l"><span class="vc_sep_line"></span></span><h4>FOLLOW US ON SOCIAL MEDIA</h4><span class="vc_sep_holder vc_sep_holder_r"><span class="vc_sep_line"></span></span>
+</div><div class='scWidgetContainer scSocialIconsWidget align-center icons-small'><div class='social-links'><a href='https://www.facebook.com/wjrradio' target='_blank' class='socialIconLink facebook'><img src='https://media-cdn.socastsrm.com/wordpress/wp-content/themes/common_images/social/facebook.png' alt='facebook' /></a><a href='https://twitter.com/wjrradio' target='_blank' class='socialIconLink twitter'><img src='https://media-cdn.socastsrm.com/wordpress/wp-content/themes/common_images/social/twitter.png' alt='twitter' /></a><a href='https://www.linkedin.com/company/wjr' target='_blank' class='socialIconLink linkedin'><img src='https://media-cdn.socastsrm.com/wordpress/wp-content/themes/common_images/social/linkedin.png' alt='linkedin' /></a><a href='https://www.instagram.com/wjrradio/?hl=en' target='_blank' class='socialIconLink instagram'><img src='https://media-cdn.socastsrm.com/wordpress/wp-content/themes/common_images/social/instagram.png' alt='instagram' /></a></div><script>
+		$(document).ready(function() {
+			var base_url = '/wordpress/wp-content/themes/';
+			var theme_images_dir = 'common_images/';
+		loadSvg('.scSocialIconsWidget .socialIconLink.facebook', base_url+theme_images_dir+'social/facebook', '', 'facebook');
+loadSvg('.scSocialIconsWidget .socialIconLink.twitter', base_url+theme_images_dir+'social/xitter', '', 'xitter');
+loadSvg('.scSocialIconsWidget .socialIconLink.linkedin', base_url+theme_images_dir+'social/linkedin', '', 'linkedin');
+loadSvg('.scSocialIconsWidget .socialIconLink.instagram', base_url+theme_images_dir+'social/instagram', '', 'instagram');
+});
+		</script></div></div></div></div></div><div class="vc_row wpb_row vc_row-fluid sc-gridless"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner "><div class="wpb_wrapper">
+	<div  class="wpb_single_image wpb_content_element vc_align_center">
+		
+		<figure class="wpb_wrapper vc_figure">
+			<a href="https://www.michiganautolaw.com/" target="_blank" class="vc_single_image-wrapper   vc_box_border_grey"><img loading="lazy" decoding="async" width="300" height="188" src="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3567/files/2025/11/autolawphoesponsorship.png" class="vc_single_image-img attachment-full" alt="" title="AutoLawPhoeSponsorship" /></a>
+		</figure>
+	</div>
+<div class="vc_empty_space"   style="height: 20px"><span class="vc_empty_space_inner"></span></div></div></div></div></div><div class="vc_row wpb_row vc_row-fluid sc-gridless"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner "><div class="wpb_wrapper">
+	<div class="wpb_raw_code wpb_raw_html wpb_content_element" >
+		<div class="wpb_wrapper">
+			<div class="newsletter_title"><h2>Subscribe to our Newsletter</h2></div>
+<div id="icontactSignupFormWrapper700"><script type="text/javascript" async src="https://app.icontact.com/icp/core/mycontacts/signup/designer/form/automatic?id=700&cid=1918228&lid=1803&divid=icontactSignupFormWrapper700"></script></div>
+<style>
+#icontactSignupFormWrapper700 img { display:none; }
+#icontactSignupFormWrapper700 { padding-bottom:20px; }
+#ic_signupform .elcontainer { padding:0px 10px 10px 10px !important; }
+#ic_signupform .elcontainer.generous .formEl:not(.hidden-field) { margin-bottom: 0 !important; }
+#ic_signupform .elcontainer.generous .submit-container { padding-top: 10px !important; }
+.newsletter_title { text-align:center; background-color:#184e78; color:#ffffff !important; padding:15px; }
+.newsletter_title h2 { font-size:14px; color:#ffffff !important;  }
+.newsletter_title h2 span { display:block; font-size:20px; font-weight:600; color:#ffffff !important;  }
+</style>
+		</div>
+	</div>
+</div></div></div></div><div class="vc_row wpb_row vc_row-fluid sc-gridless"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner "><div class="wpb_wrapper">
+	<div class="wpb_raw_code wpb_raw_html wpb_content_element" >
+		<div class="wpb_wrapper">
+			<!-- BEGIN Sidebar 3 300x100 -->
+<div class="sc-ad-block"><div id="div-gpt-ad-sidebar2" class="gpt-slot" align="center">
+	<script>
+		(function(window, undefined) {
+			var div = document.currentScript.parentElement;
+			googletag.cmd.push(function() {
+				window.GPT_SITE_SLOTS = window.GPT_SITE_SLOTS || {};
+
+				// Do not call if slot is hidden
+				if (!div || !div.offsetParent) return;
+
+				// Randomize ID for slot reuse
+				div.id = div.id + '-' + ((Date.now()*Math.random()).toString(36).replace('.', ''));
+
+				window.GPT_SITE_SLOTS[div.id] = googletag.defineSlot(
+					GPT_SITE_ID,
+					[[300, 100]],
+					div.id
+				)
+					.addService(googletag.pubads())
+					.setCollapseEmptyDiv(true, false)
+					.setTargeting("pos", "contest1")
+				;
+
+				googletag.display(div.id);
+			});
+		})(window.self);
+	</script>
+</div></div>
+<!-- END Sidebar 3 300x100 -->
+
+		</div>
+	</div>
+
+	<div class="wpb_raw_code wpb_raw_html wpb_content_element" >
+		<div class="wpb_wrapper">
+			<!-- BEGIN Sidebar 3 300x100 -->
+<div class="sc-ad-block"><div id="div-gpt-ad-sidebar2" class="gpt-slot" align="center">
+	<script>
+		(function(window, undefined) {
+			var div = document.currentScript.parentElement;
+			googletag.cmd.push(function() {
+				window.GPT_SITE_SLOTS = window.GPT_SITE_SLOTS || {};
+
+				// Do not call if slot is hidden
+				if (!div || !div.offsetParent) return;
+
+				// Randomize ID for slot reuse
+				div.id = div.id + '-' + ((Date.now()*Math.random()).toString(36).replace('.', ''));
+
+				window.GPT_SITE_SLOTS[div.id] = googletag.defineSlot(
+					GPT_SITE_ID,
+					[[300, 100]],
+					div.id
+				)
+					.addService(googletag.pubads())
+					.setCollapseEmptyDiv(true, false)
+					.setTargeting("pos", "contest1")
+				;
+
+				googletag.display(div.id);
+			});
+		})(window.self);
+	</script>
+</div></div>
+<!-- END Sidebar 3 300x100 -->
+
+		</div>
+	</div>
+</div></div></div></div>
+</div></div></div>
+	</div>
+</div>
+</main>
+<div class='sc-ad-block slot-mobile_footer'><!-- BEGIN "Mobile" 320x50 -->
+<div id="div-gpt-ad-mobile" class="gpt-slot" align="center">
+  <script>
+  (function(window, undefined) {
+    var div = document.currentScript.parentElement;
+
+    // Randomize ID for slot reuse
+    div.id = div.id + '-' + ((Date.now()*Math.random()).toString(36).replace('.', ''));
+
+    googletag.cmd.push(function() {
+      window.GPT_SITE_SLOTS = window.GPT_SITE_SLOTS || {};
+
+      // Do not call if slot is hidden
+      if (!div || !div.offsetParent) return;
+
+      var sizeMap = googletag.sizeMapping()
+        .addSize([770, 0], [])
+        .addSize([0, 0], [[320, 50], [300, 50]])
+        .build();
+
+      window.GPT_SITE_SLOTS[div.id] = googletag.defineSlot(
+        GPT_SITE_ID,
+        [320, 50],
+        div.id
+      )
+        .addService(googletag.pubads())
+        .defineSizeMapping(sizeMap)
+        .setCollapseEmptyDiv(true, false)
+        .setTargeting("pos", "adhesion-bot")
+      ;
+
+      googletag.display(div.id);
+    });
+  })(window.self);
+  </script>
+</div>
+<!-- END "Mobile" 320x50 --></div><div class='sc-ad-block slot-footer'><!-- BEGIN Leaderboard Bottom 728x90/970x90/970x250/320x50 -->
+<div id="div-gpt-ad-leaderboard-bottom" class="gpt-slot" align="center">
+  <script>
+  (function(window, undefined) {
+    var div = document.currentScript.parentElement;
+
+    // Randomize ID for slot reuse
+    div.id = div.id + '-' + ((Date.now()*Math.random()).toString(36).replace('.', ''));
+
+    googletag.cmd.push(function() {
+      window.GPT_SITE_SLOTS = window.GPT_SITE_SLOTS || {};
+
+      // Do not call if slot is hidden
+      if (!div || !div.offsetParent) return;
+
+      var sizeMap = googletag.sizeMapping()
+        .addSize([1010,0], [[728, 90], [970, 90], [970, 250]])
+        .addSize([780,0], [[728, 90], [320, 50]])
+        .addSize([0,0], [])
+        .build();
+
+      window.GPT_SITE_SLOTS[div.id] = googletag.defineSlot(
+        GPT_SITE_ID,
+        [[728, 90], [970, 90], [970, 250]],
+        div.id
+      )
+        .addService(googletag.pubads())
+        .defineSizeMapping(sizeMap)
+        .setCollapseEmptyDiv(true, false)
+        .setTargeting("pos", "bot")
+      ;
+
+      googletag.display(div.id);
+    });
+  })(window.self);
+  </script>
+</div>
+<!-- END Leaderboard Bottom 728x90/970x90/970x250/320x50 --></div><footer id='theFooter' class='footerAlign-left footerWidth-full_content'><div class='site_width'><div class='footer-section footer-social'><ul class='nav social social-badge'>
+		<li><a href='https://www.facebook.com/wjrradio' title='Facebook' target='_blank' class='sc-center-box'><img alt='facebook' class='icon svg-loader' data-icon="facebook"  /></a></li>
+				<li><a href='https://twitter.com/wjrradio' title='X' target='_blank' class='sc-center-box'><img alt='twitter' class='icon svg-loader' data-icon="xitter" /></a></li>
+						<li><a href='https://www.instagram.com/wjrradio/?hl=en' title='Instagram' target='_blank' class='sc-center-box'><img alt='instagram' class='icon svg-loader' data-icon="instagram"  /></a></li>
+													</ul></div>
+<div class='footer-section footer-nav'>
+	<ul class="nav nav-expanded ">
+	<li>
+		<a href='https://www.wjr.com/advertising' target="_self" class="nav-item-parent hover-effect"><span class="hover-effect">Advertising</span></a></li>
+	<li>
+		<a href='https://www.wjr.com/cumulus-general-contest-rules' target="_self" class="nav-item-parent hover-effect"><span class="hover-effect">General Contest Rules</span></a></li>
+	<li>
+		<a href='https://jobs.cumulusmedia.com/careers' target="_blank" class="nav-item-parent hover-effect"><span class="hover-effect">Employment Opportunities</span></a></li>
+	<li>
+		<a href='https://publicfiles.fcc.gov/am-profile/wjr' target="_blank" class="nav-item-parent hover-effect"><span class="hover-effect">FCC Public File</span></a></li>
+	<li>
+		<a href='https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3520/files/2026/05/cumulus-detroit-2026-eeo-public-file-report.pdf' target="_blank" class="nav-item-parent hover-effect"><span class="hover-effect">EEO Report</span></a></li>
+	<li>
+		<a href='/category/fcc-applications' target="_self" class="nav-item-parent hover-effect"><span class="hover-effect">FCC Applications</span></a></li>
+	<li>
+		<a href='/privacy' target="_self" class="nav-item-parent hover-effect"><span class="hover-effect">Privacy Policy</span></a></li>
+	<li>
+		<a href='/terms' target="_self" class="nav-item-parent hover-effect"><span class="hover-effect">Terms Of Service</span></a></li>
+</ul>
+</div>
+<div class='footer-section company '><a href='https://www.cumulusmedia.com/' target='_blank' class=''><img src='https://media-cdn.socastsrm.com/uploads/company/580/67180cfda0209.png' class='company-logo' alt='Cumulus Media' /></a></div>
+<div class="footer-section copyright">Copyright &copy; 2026. All Rights Reserved.</div>
+<div class='footer-section'>
+	<div id='socastTagline'>
+		<a id='poweredBySocastLink' href='https://www.socastdigital.com' target='_blank' rel='noopener noreferrer' >
+			<img src='https://media-cdn.socastsrm.com/wordpress/wp-content/themes/common_images/PoweredBySoCastTagline-White.png' alt='Powered by SoCast' />
+		</a>
+		<script>
+		$(document).ready(function() {
+			var image_type = '-White';
+			if (typeof footer_luminance != 'undefined' && footer_luminance < 127.5) image_type = '-Black';
+			loadSvg('#poweredBySocastLink', '/wordpress/wp-content/themes/common_images/PoweredBySoCastTagline', image_type, 'Powered by SoCast');
+		});
+		</script>
+	</div></div></div></footer><script type="text/javascript">
+function openLogin() {
+	window.location = "/login";
+}
+</script><script>
+	grecaptcha.ready(function(){
+		grecaptcha.execute("6LchdXMgAAAAAP4dU47UWMAhU0Tc8Uf0ldZrstqZ", {action: 'page_load'})
+		.then(_ => {
+			
+		});
+	});
+</script><script>
+(function () {
+	var NAME = 'sc_form_token';
+
+	function readCookie() {
+		var match = document.cookie.match(/(?:^|;\s*)sc_form_token=([^;]*)/);
+		return match ? decodeURIComponent(match[1]) : '';
+	}
+
+	function mintToken() {
+		var hex = '';
+		if (window.crypto && window.crypto.getRandomValues) {
+			var bytes = new Uint8Array(32);
+			window.crypto.getRandomValues(bytes);
+			for (var i = 0; i < bytes.length; i++) hex += ('0' + bytes[i].toString(16)).slice(-2);
+			return hex;
+		}
+		while (hex.length < 64) hex += Math.floor(Math.random() * 16).toString(16);
+		return hex;
+	}
+
+	/* The token the cookie holds, minting and storing one when it holds none. Returns
+	   '' when the cookie can't be written - a browser refusing cookies, or an older
+	   httponly sc_form_token still in place, which document.cookie may not overwrite.
+	   Either way the server-rendered field value is left exactly as it is. */
+	function currentToken() {
+		var token = readCookie();
+		if (token) return token;
+
+		token = mintToken();
+		var cookie = NAME + '=' + token + ';path=/;max-age=3600;samesite=Strict';
+		if (location.protocol === 'https:') cookie += ';secure';
+		document.cookie = cookie;
+
+		return readCookie() === token ? token : '';
+	}
+
+	function syncFields(scope) {
+		var fields = (scope || document).querySelectorAll('input[name="sc_form_token"]');
+		// No gated form in scope, so no reason to hand this visitor a cookie.
+		if (!fields.length) return;
+
+		var token = currentToken();
+		if (!token) return;
+		for (var i = 0; i < fields.length; i++) fields[i].value = token;
+	}
+
+	/* Capture phase, so the value is in place before the handlers that read the form
+	   back out - the comment and activity-stream forms serialize themselves and post
+	   over AJAX from their own submit handlers. */
+	document.addEventListener('submit', function (e) { syncFields(e.target); }, true);
+
+	if (document.readyState === 'loading') {
+		document.addEventListener('DOMContentLoaded', function () { syncFields(); });
+	} else {
+		syncFields();
+	}
+})();
+</script><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wordpress\/wp-content\/blogs.dir\/3567\/files\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/socast-3\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script type="text/html" id="wpb-modifications"> window.wpbCustomElement = 1; </script><script type="text/javascript" src="https://maps.googleapis.com/maps/api/js?libraries=places,marker&amp;key=REDACTED_GOOGLE_API_KEY" id="socastcms_widgets_google_maps-js"></script>
+<script type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/js/css-var-polyfill.js" id="css-polyfill-js"></script>
+<script data-category-consent="optanon-category-C0001" data-ot-ignore type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/wordpress/wp-content/plugins/js_composer/assets/js/dist/js_composer_front.min.js?ver=8.7.2" id="wpb_composer_front_js-js"></script>
+<script type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/wordpress/wp-content/plugins/socast-widgets/js/widgets/blogNews.js?ver=6.8.2" id="socastcms_blogNews_script-js"></script>
+<script type="text/javascript" src="https://cdn-js.socastsrm.com/cdn_v19.0.2c/wordpress/wp-content/plugins/socast-widgets/js/widgets/featureRotator.js?ver=6.8.2" id="socast_featureRotator_script-js"></script>
+<script></script><style>
+.sc-sidebar .blogNewsWidget .text-sm.sc-item-detail { display:none !important; }
+#minimalMenu { transition: all 300ms !important; }
+</style><div id="fb-root"></div>
+<script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v23.0"></script>	</body>
+</html>

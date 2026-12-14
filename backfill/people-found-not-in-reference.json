@@ -349,6 +349,118 @@
       "department": "Food Science and Human Nutrition",
       "evidence_url": "https://doi.org/10.1016/j.ajcnut.2024.02.022",
       "date": "2024-02-29"
+    },
+    {
+      "name": "Hatem A Elshabrawy",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.3389/fvets.2024.1407833",
+      "date": "2024-03-27"
+    },
+    {
+      "name": "Khaleel I Al-Obaidy",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1177/10668969241235314",
+      "date": "2024-03-21"
+    },
+    {
+      "name": "Teck Mun Soo",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3171/2024.1.spine23842",
+      "date": "2024-03-01"
+    },
+    {
+      "name": "Doris W. Tong",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3171/2024.1.spine23842",
+      "date": "2024-03-01"
+    },
+    {
+      "name": "Yalei Chen",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1002/cam4.7118",
+      "date": "2024-03-01"
+    },
+    {
+      "name": "Ryan Y. Sanii",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1002/cam4.7118",
+      "date": "2024-03-01"
+    },
+    {
+      "name": "John Mitchell",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jclinane.2024.111429",
+      "date": "2024-03-08"
+    },
+    {
+      "name": "Natalie H. Matthews",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.jaad.2024.03.003",
+      "date": "2024-03-09"
+    },
+    {
+      "name": "Ayman Alhadheri",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1186/s13643-024-02500-9",
+      "date": "2024-03-12"
+    },
+    {
+      "name": "Maji Hailemariam",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "evidence_url": "https://doi.org/10.1186/s12888-024-05612-7",
+      "date": "2024-03-12"
+    },
+    {
+      "name": "Garrett Brown",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "evidence_url": "https://doi.org/10.1186/s12888-024-05612-7",
+      "date": "2024-03-12"
+    },
+    {
+      "name": "Rosemary Adaji",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1186/s12888-024-05612-7",
+      "date": "2024-03-12"
+    },
+    {
+      "name": "Brandon Taylor",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "evidence_url": "https://doi.org/10.1186/s12888-024-05612-7",
+      "date": "2024-03-12"
+    },
+    {
+      "name": "Hiywote Eshetu",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "evidence_url": "https://doi.org/10.1186/s12888-024-05612-7",
+      "date": "2024-03-12"
+    },
+    {
+      "name": "Marcus Zervos",
+      "college": "Human Medicine",
+      "department": "Infectious Diseases",
+      "evidence_url": "https://doi.org/10.1007/s40121-024-00937-y",
+      "date": "2024-03-14"
+    },
+    {
+      "name": "Sudhaker D. Rao",
+      "college": "Human Medicine",
+      "department": "Endocrinology",
+      "evidence_url": "https://doi.org/10.1007/s00198-024-07062-z",
+      "date": "2024-03-20"
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "date": "2024-03-20",
+  "items": [
+    {
+      "id": "20240320-001",
+      "college": "Human Medicine",
+      "department": "Endocrinology",
+      "people": [
+        "Sudhaker D. Rao"
+      ],
+      "type": "publication",
+      "headline": "Bone mineral density, turnover, and microarchitecture assessed by second-generation high-resolution peripheral quantitative computed tomography in patients with Sheehan's syndrome.",
+      "summary": "Sudhaker D. Rao in Endocrinology at the College of Human Medicine published a paper in Osteoporosis International.",
+      "sources": [
+        {
+          "name": "Osteoporosis International",
+          "url": "https://doi.org/10.1007/s00198-024-07062-z",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

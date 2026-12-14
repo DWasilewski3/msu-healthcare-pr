@@ -1,0 +1,27 @@
+{
+  "date": "2024-03-27",
+  "items": [
+    {
+      "id": "20240327-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [
+        "Hatem A Elshabrawy"
+      ],
+      "type": "risk",
+      "headline": "Corrigendum: In silico and in vivo evaluation of the anti-cryptosporidial activity of eugenol.",
+      "summary": "A correction notice was published for work involving Hatem A Elshabrawy at the College of Osteopathic Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Frontiers in veterinary science",
+          "url": "https://doi.org/10.3389/fvets.2024.1407833",
+          "tier": 3
+        }
+      ],
+      "score": 27,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "high"
+    }
+  ]
+}

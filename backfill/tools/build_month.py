@@ -177,9 +177,8 @@ def discover_news(month: str, notes: list[str]) -> list[dict]:
                 continue
             if path.rstrip("/").endswith(("/news", "/deans-update", "/memoriam", "/news_overview/news")):
                 continue
-            if any(token in path for token in ("/2020", "/2021", "/2022", "/2023", "2020-", "2021-", "2022-", "2023-")):
-                if "2024" not in path and "2025" not in path and "2026" not in path:
-                    continue
+            if re.search(r"(19\d{2}|200\d|201\d|202[0-3])", path) and not re.search(r"202[4-6]", path):
+                continue
             if original in seen:
                 continue
             if path.count("/") < 2:

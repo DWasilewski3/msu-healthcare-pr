@@ -1,0 +1,30 @@
+{
+  "date": "2024-03-08",
+  "items": [
+    {
+      "id": "20240308-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "John Mitchell"
+      ],
+      "type": "publication",
+      "headline": "Unprofessionalism in anesthesiology: A qualitative study on classifying unprofessional behavior in anesthesiology residency education.",
+      "summary": "John Mitchell at the College of Human Medicine published a paper in Journal of Clinical Anesthesia.",
+      "sources": [
+        {
+          "name": "Journal of Clinical Anesthesia",
+          "url": "https://doi.org/10.1016/j.jclinane.2024.111429",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}
