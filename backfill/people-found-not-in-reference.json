@@ -713,6 +713,27 @@
       "department": "Internal Medicine",
       "evidence_url": "https://doi.org/10.1080/0886022x.2024.2384590",
       "date": "2024-08-01"
+    },
+    {
+      "name": "Lara Zador",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1080/17581869.2024.2400951",
+      "date": "2024-09-26"
+    },
+    {
+      "name": "Dianzheng Zhang",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.3389/fonc.2024.1498329",
+      "date": "2024-09-18"
+    },
+    {
+      "name": "Indra Adrianto",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.21203/rs.3.rs-4791069/v1",
+      "date": "2024-09-23"
     }
   ]
 }

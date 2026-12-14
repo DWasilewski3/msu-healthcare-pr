@@ -1,0 +1,30 @@
+{
+  "date": "2024-09-02",
+  "items": [
+    {
+      "id": "20240902-001",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Herbert Aronow"
+      ],
+      "type": "publication",
+      "headline": "Restrictive or Liberal Transfusion Strategy in Patients With Acute Myocardial Infarction and Anemia: 6-Month Mortality in the MINT Trial.",
+      "summary": "Herbert Aronow in Internal Medicine at the College of Human Medicine published a paper in Circulation.",
+      "sources": [
+        {
+          "name": "Circulation",
+          "url": "https://doi.org/10.1161/circulationaha.124.069917",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

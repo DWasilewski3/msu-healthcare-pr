@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<!-- Sorry IE7 bros -->
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+
+<head>
+  <!--
+
+     @@. @@  @@@@@@#   ,@@@@@@@    ;@@@@    '@@@@@@@#  @@@@   @@@@   @@@    ;@@@@@  @@@    @@@  @@@    '@@@@@@       @@@@:    @@@@    @@@;
+    `@@ +@@  @@#@@@@@  ,@#@@@@@    @@+#@    '@@@#@@@@  @@@@   @@@@   @@@   @@@#@@@  @@@    @@@  @@@   @@#@@@@@@      @@@+@    @@@@;   @@@'
+    #@# @@`  @@@++#@@+ .@@+@@@#    @@#+@'   '@@'#+@@@  @'@@` `@@+@   @'#  #@@@@@@@  ##@    @@@  @'#  +#@@@#@@@@+    '@@#@@    @#'#@   @@@;
+  @@@##@@@@@ @@@  :@@# .@@@       '@#,@@@      @;@     @+:@+ +@';@   @@@  @@@#   '` @@@    @@@` @@@  @@#'   ,#      @@@,@@:   @@+@#@  @@@;
+ +@@@#@@#@@@ @@@::@@@  .@##,::    @@@ @@@      @@@.   `@+,@@ @@ +@:  @@@ ,@@@       @@+#@#@##@` @@@ .@@@   `  ``    @@@ @@@   @+#@@@+ #@@:
+   '#: ##    @@#@@@@+  .@##@@@'   @@@ :@@;     @@@.   ;@';@# @+'@@+  @@@ +@@@       @@#@@@@#+@` @@@ :@@@  @@@@@@'  +@@: @@@   @@+:@@@`#@@;
+ +'##'''@;;  @@@@@@@@@ :@@#@@@'  +@';  @@@     @@@`   #@@ @@@++.@@@  @@@ '@@@       @@#@@@@@@@` @@@ :@@@  @@@@@@:  @@@  :@@'  @@@: @@@#@@;
+'@@@@'@@#@@  @@@   #@@ ,@@@      @@;@@@#@@     @@@.   @@# @'+@@ @@@  @@@ .@@@       @@@    @@@  @@@  @@@   ,`@@@`  @@@@@@+@@  @@@: :@@+'@'
+'#@@@;@@+'   @#@   @@@ ,@##      @#@@@@@@@+    @@#.   @@@ :@@@: @@@  @#@  @@@@, .@. @@@    @#@  @#@  @@@@   ,@@@  @@+@@@@@@@  @#@;  @@+#@;
+  @@  @@     @@@@@+@@@ :@@+@@@@ @@@@+;''@@@    @@@.   @@@  @@@  @@@  @@@  :@@@#@@@` @@@    @@@  @@@  `@@@@@@@@@,  @@@++;'@@@' @@@:   @@@@;
+ ;@@ @@:     @@@@@@@@. :@@@@@@@ @@@,    @@@`   @@@`   @@@  @@@  @@@. @@@   ;@@@@@@` @@@    @@@  @@@   `@@@@@@@'  .@@@    ,@@@ @@@,   `@@@:
+ ;#` ''      ::;+';,    ###;;;: ##+     ;'+    :';    ,:.  :;.  .;+  '::     +@@@:  :,,    ;':  '::     ,#@@'    ,+';     +;+ :::     `,:
+
+-->
+  <script data-pagespeed-no-defer>(function(){function d(b){var a=window;if(a.addEventListener)a.addEventListener("load",b,!1);else if(a.attachEvent)a.attachEvent("onload",b);else{var c=a.onload;a.onload=function(){b.call(this);c&&c.call(this)}}}var p=Date.now||function(){return+new Date};window.pagespeed=window.pagespeed||{};var q=window.pagespeed;function r(){this.a=!0}r.prototype.c=function(b){b=parseInt(b.substring(0,b.indexOf(" ")),10);return!isNaN(b)&&b<=p()};r.prototype.hasExpired=r.prototype.c;r.prototype.b=function(b){return b.substring(b.indexOf(" ",b.indexOf(" ")+1)+1)};r.prototype.getData=r.prototype.b;r.prototype.f=function(b){var a=document.getElementsByTagName("script"),a=a[a.length-1];a.parentNode.replaceChild(b,a)};r.prototype.replaceLastScript=r.prototype.f;
+r.prototype.g=function(b){var a=window.localStorage.getItem("pagespeed_lsc_url:"+b),c=document.createElement(a?"style":"link");a&&!this.c(a)?(c.type="text/css",c.appendChild(document.createTextNode(this.b(a)))):(c.rel="stylesheet",c.href=b,this.a=!0);this.f(c)};r.prototype.inlineCss=r.prototype.g;
+r.prototype.h=function(b,a){var c=window.localStorage.getItem("pagespeed_lsc_url:"+b+" pagespeed_lsc_hash:"+a),f=document.createElement("img");c&&!this.c(c)?f.src=this.b(c):(f.src=b,this.a=!0);for(var c=2,k=arguments.length;c<k;++c){var g=arguments[c].indexOf("=");f.setAttribute(arguments[c].substring(0,g),arguments[c].substring(g+1))}this.f(f)};r.prototype.inlineImg=r.prototype.h;
+function t(b,a,c,f){a=document.getElementsByTagName(a);for(var k=0,g=a.length;k<g;++k){var e=a[k],m=e.getAttribute("data-pagespeed-lsc-hash"),h=e.getAttribute("data-pagespeed-lsc-url");if(m&&h){h="pagespeed_lsc_url:"+h;c&&(h+=" pagespeed_lsc_hash:"+m);var l=e.getAttribute("data-pagespeed-lsc-expiry"),l=l?(new Date(l)).getTime():"",e=f(e);if(!e){var n=window.localStorage.getItem(h);n&&(e=b.b(n))}e&&(window.localStorage.setItem(h,l+" "+m+" "+e),b.a=!0)}}}
+function u(b){t(b,"img",!0,function(a){return a.src});t(b,"style",!1,function(a){return a.firstChild?a.firstChild.nodeValue:null})}
+q.i=function(){if(window.localStorage){var b=new r;q.localStorageCache=b;d(function(){u(b)});d(function(){if(b.a){for(var a=[],c=[],f=0,k=p(),g=0,e=window.localStorage.length;g<e;++g){var m=window.localStorage.key(g);if(!m.indexOf("pagespeed_lsc_url:")){var h=window.localStorage.getItem(m),l=h.indexOf(" "),n=parseInt(h.substring(0,l),10);if(!isNaN(n))if(n<=k){a.push(m);continue}else if(n<f||!f)f=n;c.push(h.substring(l+1,h.indexOf(" ",l+1)))}}k="";f&&(k="; expires="+(new Date(f)).toUTCString());document.cookie=
+"_GPSLSC="+c.join("!")+k;g=0;for(e=a.length;g<e;++g)window.localStorage.removeItem(a[g]);b.a=!1}})}};q.localStorageCacheInit=q.i;})();
+pagespeed.localStorageCacheInit();</script><link href='//fonts.googleapis.com/css?family=Heebo:700|Roboto:400,700,400italic|Roboto+Condensed:300italic,400italic,400,300,600,700' rel='stylesheet' type='text/css' data-pagespeed-lsc-url="https://fonts.googleapis.com/css?family=Heebo:700|Roboto:400,700,400italic|Roboto+Condensed:300italic,400italic,400,300,600,700">
+  <title>Skull Session: Ryan Day Doesn’t “Feel Good About Anything” at Ohio State and Michigan State Coach Jonathan Smith Has “A Bunch of Respect” for the Buckeyes | Eleven Warriors</title>
+  <meta charset="utf-8"/>
+<link rel="shortcut icon" href="https://www.elevenwarriors.com/sites/all/themes/elevenwarriors/favicon.ico"/>
+<link rel="apple-touch-icon" href="/sites/all/themes/elevenwarriors/apple-touch-icon.png"/>
+<link rel="apple-touch-icon" href="/sites/all/themes/elevenwarriors/apple-touch-icon-72x72.png" sizes="72x72"/>
+<link rel="apple-touch-icon" href="/sites/all/themes/elevenwarriors/apple-touch-icon-144x144.png" sizes="114x114"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes"/>
+<meta http-equiv="ImageToolbar" content="false"/>
+<meta name="description" content="Ryan Day doesn&#039;t “feel good about anything” at Ohio State and Michigan State coach Jonathan Smith says he has “a bunch of respect” for the Buckeyes."/>
+<meta name="robots" content="follow, index"/>
+<meta name="generator" content="Tatum 1.3.6"/>
+<link rel="image_src" href="https://www.elevenwarriors.com//sites/all/themes/elevenwarriors/images/defaults/tw-card-1.png"/>
+<meta name="rights" content="Eleven Warriors, LLC"/>
+<link rel="canonical" href="https://www.elevenwarriors.com/skull-sessions/2024/09/149328/skull-session-ryan-day-doesn-t-feel-good-about-anything-at-ohio-state-and-michigan-state-coach-jonathan-smith-says-the"/>
+<meta property="fb:app_id" content="102863929753"/>
+<meta property="og:site_name" content="Eleven Warriors"/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://www.elevenwarriors.com/skull-sessions/2024/09/149328/skull-session-ryan-day-doesn-t-feel-good-about-anything-at-ohio-state-and-michigan-state-coach-jonathan-smith-says-the"/>
+<meta property="og:title" content="Skull Session: Ryan Day Doesn’t “Feel Good About Anything” at Ohio State and Michigan State Coach Jonathan Smith Has “A Bunch of Respect” for the Buckeyes"/>
+<meta property="og:description" content="Ryan Day doesn&#039;t “feel good about anything” at Ohio State and Michigan State coach Jonathan Smith says he has “a bunch of respect” for the Buckeyes."/>
+<meta property="og:updated_time" content="2024-09-26T05:00:01-04:00"/>
+<meta property="og:image" content="https://www.elevenwarriors.com/sites/default/files/styles/904x490/public/c/2024/09/149328_h.jpg?itok=0kQUfkGW"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@11W"/>
+<meta name="twitter:creator" content="@chaseabrown__"/>
+<meta name="twitter:site:id" content="18864575"/>
+<meta name="twitter:url" content="https://www.elevenwarriors.com/skull-sessions/2024/09/149328/skull-session-ryan-day-doesn-t-feel-good-about-anything-at-ohio-state-and-michigan-state-coach-jonathan-smith-says-the"/>
+<meta name="twitter:title" content="Skull Session: Ryan Day Doesn’t “Feel Good About Anything” at Ohio State and Michigan State Coach Jonathan Smith Has “A Bunch of Respect” for the Buckeyes"/>
+<meta name="twitter:description" content="Ryan Day doesn&#039;t “feel good about anything” at Ohio State and Michigan State coach Jonathan Smith says he has “a bunch of respect” for the Buckeyes."/>
+<meta name="twitter:image" content="https://www.elevenwarriors.com/sites/default/files/c/2024/09/149328_h.jpg"/>
+<meta property="article:published_time" content="2024-09-26T05:00:00-04:00"/>
+<meta property="article:modified_time" content="2024-09-26T05:00:01-04:00"/>
+  <meta name="twitter:widgets:csp" content="on">
+  <link rel="stylesheet" href="https://www.elevenwarriors.com/sites/default/files/css/css_kShW4RPmRstZ3SpIC-ZvVGNFVAi0WEMuCnI0ZkYIaFw.css"/>
+<link rel="stylesheet" href="https://www.elevenwarriors.com/sites/default/files/css/css_8MWVQmzJalU71HYyfW-f9rq9s81s3DLpNm1ZLSrPFow.css"/>
+<link rel="stylesheet" href="https://www.elevenwarriors.com/sites/default/files/css/css_Ilglro55aGMMKw0KXyflYf4hf8Cjm6eUEH2MD1Tzg_Y.css"/>
+<link rel="stylesheet" href="https://www.elevenwarriors.com/sites/default/files/css/css_rpHDJMXujSuggq05mpcuIwlJMqEY5fTGeZEEEG3BJBQ.css"/>
+<link rel="stylesheet" href="https://www.elevenwarriors.com/sites/default/files/css/css_b88qRPiHT0KqR1pTpn3jhrrweqAOSF72wU6uqUKs0do.css" media="print"/>
+<link rel="stylesheet" href="https://www.elevenwarriors.com/sites/default/files/css/css_GlHvQJnq7ph5VzNj_kwbFlWZeyBt0-IEQZ6IMcPCX34.css"/>
+  <script src="https://www.elevenwarriors.com/sites/all/libraries/modernizr/modernizr.custom.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/modules/jquery_update/replace/jquery/1.7/jquery.min.js?v=1.7.2"></script>
+<script src="https://www.elevenwarriors.com/misc/jquery-extend-3.4.0.js?v=1.7.2"></script>
+<script src="https://www.elevenwarriors.com/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.7.2"></script>
+<script src="https://www.elevenwarriors.com/misc/jquery.once.js?v=1.2"></script>
+<script src="https://www.elevenwarriors.com/misc/drupal.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/modules/antoine_winfield/ads/sidebar-mobile-ads.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/misc/ajax.js?v=7.97"></script>
+<script src="https://www.elevenwarriors.com/sites/all/modules/jquery_update/js/jquery_update.js?v=0.0.1"></script>
+<script src="https://www.elevenwarriors.com/sites/all/modules/antoine_winfield/user_jail/antoine_winfield_user_jail.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/misc/progress.js?v=7.97"></script>
+<script src="https://www.elevenwarriors.com/sites/all/modules/antoine_winfield/antoine_winfield_ajax_comments/ajax_comments.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/modules/ctools/js/ajax-responder.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/modules/antoine_winfield/ads/comments-ads.js?tpwldg"></script>
+<script>
+            window._taboola = window._taboola || [];
+            _taboola.push({article:"auto"});
+            !function (e, f, u) {
+              e.async = 1;
+              e.src = u;
+              f.parentNode.insertBefore(e, f);
+            }(document.createElement("script"),
+            document.getElementsByTagName("script")[0],
+            "//cdn.taboola.com/libtrc/elevenwarriors/loader.js");
+            </script>
+<script src="https://www.elevenwarriors.com/sites/all/themes/elevenwarriors/js/prebid.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/themes/elevenwarriors/js/ad-auction.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/modules/antoine_winfield/ads/in-content-ads.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/themes/zurb-foundation/js/vendor/custom.modernizr.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/themes/elevenwarriors/js/foundation/foundation.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/themes/elevenwarriors/js/foundation/foundation.alerts.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/themes/elevenwarriors/js/foundation/foundation.dropdown.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/themes/elevenwarriors/js/jquery.hoverIntent.minified.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/themes/elevenwarriors/js/jquery.sticky-kit.min.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/themes/elevenwarriors/js/elevenwarriors.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/themes/elevenwarriors/js/dry-goods-footer.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/themes/elevenwarriors/js/superfish.js?tpwldg"></script>
+<script>jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","setHasJsCookie":0,"ajaxPageState":{"theme":"elevenwarriors","theme_token":"AbLw5VjQYmysZIma8wAEj1Wedjd0qssSc9vP7HAY4rA","jquery_version":"1.7","js":{"0":1,"1":1,"sites\/all\/modules\/antoine_winfield\/navigation\/navigation.js":1,"sites\/all\/modules\/antoine_winfield\/poll-ui\/poll-ui.js":1,"sites\/all\/libraries\/modernizr\/modernizr.custom.js":1,"sites\/all\/modules\/jquery_update\/replace\/jquery\/1.7\/jquery.min.js":1,"misc\/jquery-extend-3.4.0.js":1,"misc\/jquery-html-prefilter-3.5.0-backport.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"sites\/all\/modules\/antoine_winfield\/ads\/sidebar-mobile-ads.js":1,"misc\/ajax.js":1,"sites\/all\/modules\/jquery_update\/js\/jquery_update.js":1,"sites\/all\/modules\/antoine_winfield\/user_jail\/antoine_winfield_user_jail.js":1,"misc\/progress.js":1,"sites\/all\/modules\/antoine_winfield\/antoine_winfield_ajax_comments\/ajax_comments.js":1,"sites\/all\/modules\/ctools\/js\/ajax-responder.js":1,"sites\/all\/modules\/antoine_winfield\/ads\/comments-ads.js":1,"2":1,"sites\/all\/themes\/elevenwarriors\/js\/prebid.js":1,"sites\/all\/themes\/elevenwarriors\/js\/ad-auction.js":1,"sites\/all\/modules\/antoine_winfield\/ads\/in-content-ads.js":1,"sites\/all\/themes\/zurb-foundation\/js\/vendor\/custom.modernizr.js":1,"sites\/all\/themes\/elevenwarriors\/js\/foundation\/foundation.js":1,"sites\/all\/themes\/elevenwarriors\/js\/foundation\/foundation.alerts.js":1,"sites\/all\/themes\/elevenwarriors\/js\/foundation\/foundation.dropdown.js":1,"sites\/all\/themes\/elevenwarriors\/js\/jquery.hoverIntent.minified.js":1,"sites\/all\/themes\/elevenwarriors\/js\/jquery.sticky-kit.min.js":1,"sites\/all\/themes\/elevenwarriors\/js\/elevenwarriors.js":1,"sites\/all\/themes\/elevenwarriors\/js\/dry-goods-footer.js":1,"sites\/all\/themes\/elevenwarriors\/js\/superfish.js":1},"css":{"modules\/system\/system.base.css":1,"modules\/system\/system.messages.css":1,"modules\/system\/system.theme.css":1,"modules\/comment\/comment.css":1,"sites\/all\/modules\/date\/date_api\/date.css":1,"sites\/all\/modules\/date\/date_popup\/themes\/datepicker.1.7.css":1,"modules\/field\/theme\/field.css":1,"modules\/node\/node.css":1,"modules\/poll\/poll.css":1,"modules\/user\/user.css":1,"modules\/forum\/forum.css":1,"sites\/all\/modules\/views\/css\/views.css":1,"sites\/all\/modules\/ckeditor\/css\/ckeditor.css":1,"sites\/all\/modules\/ctools\/css\/ctools.css":1,"sites\/all\/modules\/antoine_winfield\/ads\/sidebar-mobile-ads.css":1,"sites\/all\/modules\/vote_up_down\/vud_comment\/vud_comment.css":1,"sites\/all\/modules\/vote_up_down\/widgets\/helmetstickers\/helmetstickers.css":1,"sites\/all\/modules\/antoine_winfield\/ads\/comments-ads.css":1,"sites\/all\/modules\/antoine_winfield\/ads\/in-content-ads.css":1,"sites\/all\/themes\/zurb-foundation\/css\/normalize.css":1,"sites\/all\/themes\/elevenwarriors\/css\/elevenwarriors.css":1,"sites\/all\/themes\/elevenwarriors\/css\/print.css":1,"sites\/all\/modules\/antoine_winfield\/navigation\/navigation.css":1,"sites\/all\/modules\/antoine_winfield\/poll-ui\/poll-sidebar.css":1,"sites\/all\/modules\/antoine_winfield\/mobile-share-bars.css":1,"sites\/all\/modules\/antoine_winfield\/comment-badges.css":1,"sites\/all\/modules\/antoine_winfield\/account\/comment-prompt.css":1,"sites\/all\/modules\/antoine_winfield\/byline.css":1}},"tatumDataSync":{"dryGoodsTopShirtsUrl":"https:\/\/www.elevenwarriors.com\/sites\/default\/files\/dry-goods-data\/top-shirts.json"},"urlIsAjaxTrusted":{"\/comments_load\/149328\/anon\/0\/ajax":true,"\/skull-sessions\/2024\/09\/149328\/skull-session-ryan-day-doesn-t-feel-good-about-anything-at-ohio-state-and-michigan-state-coach-jonathan-smith-says-the?destination=node\/149328":true,"\/skull-sessions\/2024\/09\/149328\/skull-session-ryan-day-doesn-t-feel-good-about-anything-at-ohio-state-and-michigan-state-coach-jonathan-smith-says-the":true},"loader_img":"sites\/all\/modules\/antoine_winfield\/antoine_winfield_ajax_comments\/comment-loader.gif"});</script>
+  <!--[if lt IE 9]>
+    <link href="/sites/all/themes/elevenwarriors/css/ielt9.css" rel="stylesheet" type="text/css" />
+    <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <script src="/sites/all/themes/elevenwarriors/js/respond.min.js"></script>
+  <![endif]-->
+    <script>
+      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+        (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+          m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+      ga('create', 'UA-68098-6', 'elevenwarriors.com');
+      ga('send', 'pageview');
+    </script>
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPQ0DRXJK8"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    window.ewAudienceStatus = "guest";
+    gtag('config', 'G-KPQ0DRXJK8', {"audience_status":"guest"});
+    </script>
+    <script>
+      var _comscore = _comscore || [];
+      _comscore.push({ c1: "2", c2: "21745147" });
+      (function() {
+        var s = document.createElement("script"), el = document.getElementsByTagName("script")[0]; s.async = true;
+        s.src = (document.location.protocol == "https:" ? "https://sb" : "http://b") + ".scorecardresearch.com/beacon.js";
+        el.parentNode.insertBefore(s, el);
+      })();
+    </script>
+    <noscript>
+        <img src="http://b.scorecardresearch.com/p?c1=2&c2=21745147&cv=2.0&cj=1"/>
+    </noscript>
+
+    
+      <script>
+      window.googletag = window.googletag || {cmd: []};
+    </script>
+    <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
+    <script>
+      window.ElevenWarriorsAds.init({
+        isLoggedIn: false      });
+    </script>
+
+      <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+    <script>
+      (adsbygoogle = window.adsbygoogle || []).push({
+        google_ad_client: "ca-pub-9641048840216459",
+        enable_page_level_ads: true
+      });
+    </script>
+  
+
+  </head>
+<body class="html not-front not-logged-in one-sidebar sidebar-first page-node page-node- page-node-149328 node-type-article section-skull-sessions role-anonymous-user production"><a href="https://www.elevenwarriors.com/cdn-cgi/content?id=nO61Q5qkd1w3n_QRb7PNJdrvjN_z3UT_bAkATIaUZcs-1797287906.182912-1.2.1.1-yMlnc35q6irYFIoMrbxb7orW8DHDxCxTCcw9SP.0e9dznWb4oSg408euNc6M3ZHf" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>
+  <div class="skip-link">
+    <a href="#main-content" class="element-invisible element-focusable">Skip to main content</a>
+  </div>
+    
+<!--.page -->
+<div role="document" id="container" class="page">
+  <!--.l-header region -->
+  <header id="header" role="banner" class="l-header contain-to-grid">
+    <nav class="nav-bar">
+        <div class="toggle-topbar menu-icon"><a href="#"><span></span></a></div>
+        <div class="name"><a href="/"><h1 id="site-name"><span>Eleven Warriors</span></h1></a></div>
+                  <div class="header-region">
+                <section id="block-system-main-menu" class="block block-system block-menu block-system-main-menu header">
+
+      <header class="block-header">
+    <h1 class="block-title element-invisible">Main menu</h1>
+  </header>
+    
+    <div class="article-content">
+    <ul class="menu"><li class="first expanded"><a href="/ohio-state-football" title="">Football</a><ul class="menu"><li class="first last leaf menu-views"><div class="view view-football-mega-menu view-id-football_mega_menu view-display-id-block view-dom-id-58f69a819182f5c013faf47acafce5f3">
+        
+  
+  
+      <div class="view-content">
+        <div class="views-row views-row-1 views-row-odd views-row-first">
+      
+  <h2>        <a href="https://www.elevenwarriors.com/ohio-state-football/2026/12/166285/ohio-state-lb-garrett-stover-will-enter-transfer-portal-after-earning-iron-buckeye-honors-in-winter-workouts">Stover Entering Portal</a>  </h2>  
+  <div class="cover-image">        <a href="/ohio-state-football/2026/12/166285/ohio-state-lb-garrett-stover-will-enter-transfer-portal-after-earning-iron-buckeye-honors-in-winter-workouts"><img src="https://www.elevenwarriors.com/sites/default/files/styles/489x275/public/c/2026/12/166285_h_98892.jpg?itok=ax5whBIa" width="489" height="275" alt="Garrett Stover"/></a>  </div>  </div>
+  <div class="views-row views-row-2 views-row-even">
+      
+  <h2>        <a href="https://www.elevenwarriors.com/ohio-state-football/2026/12/166143/ohio-state-transfer-portal-tracker">Ohio State Transfer Portal Tracker</a>  </h2>  
+  <div class="cover-image">        <a href="/ohio-state-football/2026/12/166143/ohio-state-transfer-portal-tracker"><img src="https://www.elevenwarriors.com/sites/default/files/styles/489x275/public/c/2026/12/166143_h_98832.jpg?itok=c2ziinJi" width="489" height="275" alt="Tavien St. Clair"/></a>  </div>  </div>
+  <div class="views-row views-row-3 views-row-odd views-row-last">
+      
+  <h2>        <a href="https://www.elevenwarriors.com/ohio-state-football/2026/12/166244/jeremiah-smith-unanimous-all-american-tracker">Smith, Montgomery Named AP All-Americans</a>  </h2>  
+  <div class="cover-image">        <a href="/ohio-state-football/2026/12/166244/jeremiah-smith-unanimous-all-american-tracker"><img src="https://www.elevenwarriors.com/sites/default/files/styles/489x275/public/c/2026/12/166244_h_98864.jpg?itok=XQDgkK4L" width="489" height="275" alt="Jeremiah Smith"/></a>  </div>  </div>
+    </div>
+  
+  
+  
+  
+      <div class="view-footer">
+      <ul><li><a href="/ohio-state-football/schedule">Football Schedule</a></li>
+<li><a href="/ohio-state-football/roster">Football Roster</a></li>
+<li><a href="/ohio-state-football-recruiting">Football Recruiting</a></li>
+<li><a href="/ohio-state-football/scholarship-grid">Football Scholarship Grid</a></li>
+<li><a href="/forum/ohio-state-football">Football Forum</a></li>
+</ul>    </div>
+  
+  
+</div></li>
+</ul></li>
+<li class="expanded"><a href="/ohio-state-basketball" title="">Basketball</a><ul class="menu"><li class="first last leaf menu-views"><div class="view view-basketball-mega-menu view-id-basketball_mega_menu view-display-id-block view-dom-id-e3c12741e12d4d94a3ca6422f5ce5cdf">
+        
+  
+  
+      <div class="view-content">
+        <div class="views-row views-row-1 views-row-odd views-row-first">
+      
+  <h2>        <a href="https://www.elevenwarriors.com/ohio-state-basketball/2026/12/166254/ohio-state-blows-11-point-second-half-lead-against-notre-dame-for-second-straight-loss">Buckeyes Can’t Close Against Notre Dame</a>  </h2>  
+  <div class="cover-image">        <a href="/ohio-state-basketball/2026/12/166254/ohio-state-blows-11-point-second-half-lead-against-notre-dame-for-second-straight-loss"><img src="https://www.elevenwarriors.com/sites/default/files/styles/489x275/public/c/2026/12/166254_h_98867.JPG?itok=Svk6tzp9" width="489" height="275" alt="Braeden Shrewsberry shooting"/></a>  </div>  </div>
+  <div class="views-row views-row-2 views-row-even">
+      
+  <h2>        <a href="https://www.elevenwarriors.com/ohio-state-basketball/2026/12/166148/john-mobley-jr-named-big-ten-player-of-the-week-after-consecutive-scoring-barrages">Mobley Named Big Ten POTW</a>  </h2>  
+  <div class="cover-image">        <a href="/ohio-state-basketball/2026/12/166148/john-mobley-jr-named-big-ten-player-of-the-week-after-consecutive-scoring-barrages"><img src="https://www.elevenwarriors.com/sites/default/files/styles/489x275/public/c/2026/12/166148_h_98794.jpg?itok=G3u0-FEl" width="489" height="275" alt="John Mobley Jr."/></a>  </div>  </div>
+  <div class="views-row views-row-3 views-row-odd views-row-last">
+      
+  <h2>        <a href="https://www.elevenwarriors.com/ohio-state-basketball/2026/12/166127/ohio-state-loses-to-maryland-66-65-despite-second-straight-scoring-outburst-from-john-mobley-jr">OSU Falls Flat Late vs. UMD</a>  </h2>  
+  <div class="cover-image">        <a href="/ohio-state-basketball/2026/12/166127/ohio-state-loses-to-maryland-66-65-despite-second-straight-scoring-outburst-from-john-mobley-jr"><img src="https://www.elevenwarriors.com/sites/default/files/styles/489x275/public/c/2026/12/166127_h_98773.jpg?itok=hFJ6s_ZV" width="489" height="275" alt="John Mobley Jr."/></a>  </div>  </div>
+    </div>
+  
+  
+  
+  
+      <div class="view-footer">
+      <ul><li><a href="/ohio-state-basketball/schedule">Basketball Schedule</a></li>
+<li><a href="/ohio-state-basketball/roster">Basketball Roster</a></li>
+<li><a href="/ohio-state-basketball-recruiting">Basketball Recruiting</a></li>
+<li><a href="/ohio-state-basketball/scholarship-grid">Scholarship Grid</a></li>
+<li><a href="/forum/ohio-state-basketball">Basketball Forum</a></li>
+</ul>    </div>
+  
+  
+</div></li>
+</ul></li>
+<li class="expanded"><a href="/ohio-state-football-recruiting" title="">Recruiting</a><ul class="menu"><li class="first last leaf menu-views"><div class="view view-recruiting-mega-menu view-id-recruiting_mega_menu view-display-id-block view-dom-id-65587094794b365d78845340a8a48b76">
+        
+  
+  
+      <div class="view-content">
+        <div class="views-row views-row-1 views-row-odd views-row-first">
+      
+  <h2>        <a href="https://www.elevenwarriors.com/ohio-state-football-recruiting/2026/12/166069/ohio-state-five-star-wr-signee-jamier-brown-five-star-2028-qb-commit-christopher-vargas-named-gatorade">Brown, Vargas Best in Their State</a>  </h2>  
+  <div class="cover-image">        <a href="/ohio-state-football-recruiting/2026/12/166069/ohio-state-five-star-wr-signee-jamier-brown-five-star-2028-qb-commit-christopher-vargas-named-gatorade"><img src="https://www.elevenwarriors.com/sites/default/files/styles/489x275/public/c/2026/12/166069_h_98744.jpg?itok=Cu7Y8Voo" width="489" height="275" alt="Jamier Brown and Christopher Vargas"/></a>  </div>  </div>
+  <div class="views-row views-row-2 views-row-even">
+      
+  <h2>        <a href="https://www.elevenwarriors.com/ohio-state-football-recruiting/2026/12/166053/ohio-states-win-over-michigan-set-the-precedent-of-what-embracing-the-rivalry-looks-like-and-it-sold">OSU&#039;s Win over UM Sells Recruits</a>  </h2>  
+  <div class="cover-image">        <a href="/ohio-state-football-recruiting/2026/12/166053/ohio-states-win-over-michigan-set-the-precedent-of-what-embracing-the-rivalry-looks-like-and-it-sold"><img src="https://www.elevenwarriors.com/sites/default/files/styles/489x275/public/c/2026/12/166053_h_98723.jpg?itok=BMTw1a76" width="489" height="275" alt="Field storm"/></a>  </div>  </div>
+  <div class="views-row views-row-3 views-row-odd views-row-last">
+      
+  <h2>        <a href="https://www.elevenwarriors.com/ohio-state-football-recruiting/2026/12/166050/drama-free-signing-day-is-testament-to-ohio-state-s-strong-culture-amid-disappointing-season">Signing Day A Testament to OSU’s Culture</a>  </h2>  
+  <div class="cover-image">        <a href="/ohio-state-football-recruiting/2026/12/166050/drama-free-signing-day-is-testament-to-ohio-state-s-strong-culture-amid-disappointing-season"><img src="https://www.elevenwarriors.com/sites/default/files/styles/489x275/public/c/2026/12/166050_h_98721.JPG?itok=e0Dpu7Up" width="489" height="275" alt="Ryan Day and the Ohio State Buckeyes after Ohio State’s 45-0 win over Michigan"/></a>  </div>  </div>
+    </div>
+  
+  
+  
+  
+      <div class="view-footer">
+      <ul><li><a href="/ohio-state-football-recruiting">FB Recruiting</a></li>
+<li><a href="/ohio-state-football/scholarship-grid">FB Scholarship Grid</a></li>
+<li><a href="/ohio-state-basketball-recruiting">BB Recruiting</a></li>
+<li><a href="/ohio-state-basketball/scholarship-grid">BB Scholarship Grid</a></li>
+<li><a href="/forum/ohio-state-recruiting">Recruiting Forum</a></li>
+</ul>    </div>
+  
+  
+</div></li>
+</ul></li>
+<li class="leaf"><a href="/forum" title="Join the Discussion in the Eleven Warriors Forum">Forum</a></li>
+<li class="leaf"><a href="/shows">Shows</a></li>
+<li class="leaf"><a href="/play">Play</a></li>
+<li class="leaf"><a href="/12th-warrior">12th Warrior</a></li>
+<li class="last leaf"><a href="http://drygoods.elevenwarriors.com" title="Shop Eleven Warriors Dry Goods">Shop</a></li>
+</ul>  </div>
+  
+</section>  <section id="block-antoine-winfield-user-mega-menu" class="block block-antoine-winfield block-antoine-winfield-user-mega-menu header">
+
+      
+    <div class="article-content">
+    <ul class="login"><li class="account"><a href="#">Log in / Sign up</a></li></ul>  </div>
+  
+</section>  <section id="block-block-4" class="block block-block block-block-4 header">
+
+      <header class="block-header">
+    <h1 class="block-title element-invisible">Mega Menu Search Box</h1>
+  </header>
+    
+    <div class="article-content">
+    <div class="search-block"><label class="element-invisible" for="edit-search-block-form--2">Search</label> <input class="text-input" id="q-search-txt" name="q-search-txt" title="Enter the terms you wish to search for." type="text"/><button class="button form-submit" id="q-search-btn" name="q-search-btn" type="button" value="Search">Search</button></div>
+  </div>
+  
+</section>  <section id="block-user-login" class="block block-user block-user-login header">
+
+      <header class="block-header">
+    <h1 class="block-title element-invisible">User login</h1>
+  </header>
+    
+    <div class="article-content">
+    <form action="/skull-sessions/2024/09/149328/skull-session-ryan-day-doesn-t-feel-good-about-anything-at-ohio-state-and-michigan-state-coach-jonathan-smith-says-the?destination=node/149328" method="post" id="user-login-form" accept-charset="UTF-8"><div><div class="form-item form-type-textfield form-item-name">
+  <label for="edit-name">Username <span class="form-required" title="This field is required.">*</span></label>
+ <input type="text" id="edit-name" name="name" value="" size="15" maxlength="60" class="form-text required"/>
+</div>
+<div class="form-item form-type-password form-item-pass">
+  <label for="edit-pass">Password <span class="form-required" title="This field is required.">*</span></label>
+ <input type="password" id="edit-pass" name="pass" size="15" maxlength="128" class="form-text required"/>
+</div>
+<div class="item-list"><ul><li class="first"><a href="/user/register" title="Create a new user account.">Create new account</a></li>
+<li class="last"><a href="/user/password" title="Request new password via e-mail.">Request new password</a></li>
+</ul></div><input type="hidden" name="form_build_id" value="form-DYf7VPHcTVy6Q5XiU5S4opodZ4njHeeaRldQwFy0LA8"/>
+<input type="hidden" name="form_id" value="user_login_block"/>
+<button class="primary button radius form-submit" id="edit-submit" name="op" value="Log in" type="submit">Log in</button>
+</div></form>  </div>
+  
+</section>            
+        </div>
+            </nav>
+
+
+  </header>
+  <!--/.l-header -->
+
+  
+  <div id="main" role="main" class="row l-main">
+          <div class="columns">
+            <section id="block-block-13" class="block block-block block-block-13">
+
+      
+    <div class="article-content">
+    <!-- /61999011/ELW_Leaderboard_ATF -->
+<div id='div-gpt-ad-1464222390571-0'>
+<script type='text/javascript'>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1464222390571-0'); });
+</script>
+</div>  </div>
+  
+</section>      </div>
+      
+    
+    
+      <div class="columns">
+                            
+      
+              <header>
+            <h1 class="title">
+                                    <span class="title-prefix">Skull Session: </span><span class="title-suffix">Ryan Day Doesn’t “Feel Good About Anything” at Ohio State and Michigan State Coach Jonathan Smith Has “A Bunch of Respect” for the Buckeyes</span>
+                            </h1>
+                    </header>
+                </div>
+
+    <div id="main-content" class="large-9 small-12 medium-12  columns">
+
+      
+      <a id="main-content"></a>
+
+   
+
+        
+
+
+
+        
+    <div id="node-149328" class="node node-article node-promoted view-mode-full">
+        <div class="meta aw-byline">
+                            <span class="author">By <a href="/users/chase-brown" title="View user profile." class="username">Chase Brown</a></span>
+                <span class="publish-date">on <time datetime="2024-09-26T05:00:00-04:00"><span class="aw-byline-date-long">September 26, 2024 at 5:00 am</span><span class="aw-byline-date-short">9/26/24 at 5:00 am</span></time></span>
+                                    <a href="https://x.com/chaseabrown__" class="aw-byline-social" target="_blank" rel="noopener noreferrer" title="Chase Brown on X"><span class="aw-byline-social-icon" aria-hidden="true"></span>@chaseabrown__</a>                                    </div><!-- .meta -->
+
+                                <div class="image main-image">
+                <div class="image"><img src="https://www.elevenwarriors.com/sites/default/files/styles/904x490/public/c/2024/09/149328_h.jpg?itok=0kQUfkGW" width="904" height="490" alt="Ryan Day"/></div>                <div class="field field-name-field-image-caption field-type-text field-label-hidden field-wrapper">Adam Cairns / USA TODAY Sports</div>            </div><!-- .main-image -->
+                    
+        
+        <div class="article-tools">
+                            <div class="share-tools share-tools-primary column small-9 medium-9 large-9">
+                        <div class="tags">
+                            <div class="field field-name-field-section field-type-taxonomy-term-reference field-label-hidden field-wrapper clearfix"><ul class="links"><li class="taxonomy-term-reference-0" class="field-item even"><a href="/skull-sessions">Skull Sessions</a></li></ul></div>            </div><!-- .tags -->
+            <div class="share-buttons">
+              <span class="share-button twitter-button">
+                <a class="share-link" href="https://twitter.com/intent/tweet?text=Skull%20Session%3A%20Ryan%20Day%20Doesn%E2%80%99t%20%E2%80%9CFeel%20Good%20About%20Anything%E2%80%9D%20at%20Ohio%20State%20and%20Michigan%20State%20Coach%20Jonathan%20Smith%20Has%20%E2%80%9CA%20Bunch%20of%20Respect%E2%80%9D%20for%20the%20Buckeyes&url=https%3A%2F%2Fwww.elevenwarriors.com%2Fskull-sessions%2F2024%2F09%2F149328%2Fskull-session-ryan-day-doesn-t-feel-good-about-anything-at-ohio-state-and-michigan-state-coach-jonathan-smith-says-the&via=11W" title="Share on X" aria-label="Share on X">
+                  <span class="share-icon" aria-hidden="true"></span><span class="share-label">Share on X</span>
+                </a>
+              </span>
+              <span class="share-button facebook-button">
+                <a class="share-link" href="http://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.elevenwarriors.com%2Fskull-sessions%2F2024%2F09%2F149328%2Fskull-session-ryan-day-doesn-t-feel-good-about-anything-at-ohio-state-and-michigan-state-coach-jonathan-smith-says-the" title="Share on Facebook" aria-label="Share on Facebook">
+                  <span class="share-icon" aria-hidden="true"></span><span class="share-label">Share on Facebook</span>
+                </a>
+              </span>
+              <span class="share-button reddit-button">
+                <a class="share-link" href="http://www.reddit.com/submit?url=https%3A%2F%2Fwww.elevenwarriors.com%2Fskull-sessions%2F2024%2F09%2F149328%2Fskull-session-ryan-day-doesn-t-feel-good-about-anything-at-ohio-state-and-michigan-state-coach-jonathan-smith-says-the&title=Skull+Session%3A+Ryan+Day+Doesn%E2%80%99t+%E2%80%9CFeel+Good+About+Anything%E2%80%9D+at+Ohio+State+and+Michigan+State+Coach+Jonathan+Smith+Has+%E2%80%9CA+Bunch+of+Respect%E2%80%9D+for+the+Buckeyes" title="Share on Reddit" aria-label="Share on Reddit">
+                  <span class="share-icon" aria-hidden="true"></span><span class="share-label">Share on Reddit</span>
+                </a>
+              </span>
+              <span class="share-button mail-button">
+                <a class="share-link" href="mailto:?subject=Skull%20Session%3A%20Ryan%20Day%20Doesn%E2%80%99t%20%E2%80%9CFeel%20Good%20About%20Anything%E2%80%9D%20at%20Ohio%20State%20and%20Michigan%20State%20Coach%20Jonathan%20Smith%20Has%20%E2%80%9CA%20Bunch%20of%20Respect%E2%80%9D%20for%20the%20Buckeyes&amp;body=Ryan%20Day%20doesn%27t%20%E2%80%9Cfeel%20good%20about%20anything%E2%80%9D%20at%20Ohio%20State%20and%20Michigan%20State%20coach%20Jonathan%20Smith%20says%20he%20has%20%E2%80%9Ca%20bunch%20of%20respect%E2%80%9D%20for%20the%20Buckeyes.%0D%0A%0D%0Ahttps%3A%2F%2Fwww.elevenwarriors.com%2Fskull-sessions%2F2024%2F09%2F149328%2Fskull-session-ryan-day-doesn-t-feel-good-about-anything-at-ohio-state-and-michigan-state-coach-jonathan-smith-says-the%3Fsource%3Demail" target="_blank" rel="noopener" title="Share by email" aria-label="Share by email">
+                  <span class="share-icon" aria-hidden="true"></span><span class="share-label">Share by email</span>
+                </a>
+              </span>
+            </div><!-- .share-buttons -->
+          </div><!-- .share-tools -->
+                        <a href="#comments" class="comments comment-tools column small-3 medium-3 large-3">
+                 <span class="comment-count">63 <em>Comments</em></span>
+              </a>
+                  </div><!-- .article-tools -->
+
+        <article class="article-content">
+                            <p class="intro">
+                   Welcome to the Skull Session.                </p>
+                      <div class="body field"><p>
+	A Big Ten matchup is around the corner.
+</p>
+
+<blockquote class="twitter-tweet">
+	<p dir="ltr" lang="en" xml:lang="en">
+		Conference play starts now <a href="https://t.co/B6GvohJXQp">pic.twitter.com/B6GvohJXQp</a>
+	</p>
+	— Ohio State Football (@OhioStateFB) <a href="https://twitter.com/OhioStateFB/status/1838972096853983576?ref_src=twsrc%5Etfw">September 25, 2024</a>
+</blockquote>
+
+<p>
+	Have a good Thursday.
+</p>
+
+<p>
+	<span class="icon-ohio"> </span><strong>MAMBA MENTALITY.</strong> Ryan Day reminded me of Kobe Bryant on Tuesday.
+</p>
+
+<p>
+	In the 2009 NBA Finals, Bryant and the Los Angeles Lakers took a 2-0 lead over Dwight Howard and the Orlando Magic. The Black Mamba scored 40 points with eight rebounds and eight assists (yes, the old video game controller memes, Kobe passed the ball… sometimes) in Game 1. He scored 29 points with four rebounds and eight assists in Game 2.
+</p>
+
+<p>
+	After witnessing Bryant’s dominance over the outmatched and overpowered Magic, a reporter asked the All-NBA guard to smile during his postgame press conference.
+</p>
+
+<p>
+	“You’re up 2-0. What’s the story? Are you not happy? Are you only half-happy?” the reporter asked.
+</p>
+
+<p>
+	“What’s there to be happy about?” Bryant answered.
+</p>
+
+<p>
+	“You’re up 2-0.”
+</p>
+
+<p>
+	“Job’s not finished. Job finished? I don’t think so.”
+</p>
+
+<div class="video-embed">
+	<iframe allowfullscreen="true" frameborder="0" src="//www.youtube.com/embed/FBka7fv5PS4"></iframe>
+</div>
+
+<p>
+	On Tuesday, <a href="https://x.com/TIM_MAYsports">Tim May of Lettermen Row</a> used one of his two quickies to ask Day if he feels good about Ohio State’s run game following back-to-back standout performances from both Quinshon Judkins and TreVeyon Henderson.
+</p><aside class="ew-incontent-ad" aria-label="Advertisement" data-ad-site="ELW" data-ad-position="1"><span class="ew-incontent-ad__label">ADVERTISEMENT</span><div class="ew-incontent-ad__creative" id="ew-incontent-elw-1"></div></aside>
+
+<p>
+	“I don’t feel good about anything. That’s just my mindset,” Day said. “I mean, I don’t. That has to be everybody’s mindset. You start to feel good about something, and complacency can sneak up on you fast. So, no, nobody feels good about anything.”
+</p>
+
+<p>
+	Job’s not finished.
+</p>
+
+<p>
+	Day’s response aligns with the “leave no doubt” mentality Ohio State adopted in the preseason (and has continued into the regular season). Wins over Akron, Western Michigan and Marshall? People don’t remember those. But they’ll remember wins over Oregon and Penn State. Even more, they’ll remember wins over Michigan (!!) and victories in the Big Ten Championship Game and College Football Playoff.
+</p>
+
+<div class="video-embed">
+	<iframe allowfullscreen="true" frameborder="0" src="//www.youtube.com/embed/By2WowVvThU"></iframe>
+</div>
+
+<p>
+	How can Ohio State make sure it finishes the job?
+</p>
+
+<p>
+	Continue building confidence – in the run game and elsewhere.
+</p>
+
+<p>
+	“We are building confidence,” Day said. “We can get after some people now. They’re starting to have a little bit of fun and say, like, ‘I’m gonna line up against you and get after you.’ I think, to me, the way the running backs are running, you can feel that. That’s palatable when you’re out there. We have to keep building on that. There are bigger challenges ahead.”
+</p>
+
+<p>
+	<span class="icon-ohio"> </span><strong>“THEY’RE WELL-COACHED.”</strong> One of those challenges will be Ohio State’s trip to Michigan State on Saturday. According to Day, Jonathan Smith – not Degenerate T-Bone Jonathan Smith but former Oregon State head coach Jonathan Smith – has done “a really good job already of establishing an identity” in his first year as leader of the Spartans. Day also sees some other strengths that the Buckeyes must be aware of before the 7:30 p.m. kickoff on Peacock.
+</p>
+
+<p>
+	“They have a really good quarterback (Aidan Chiles). A good young quarterback who can do a lot of different things. He can beat you with his feet,” Day said. “He’s made some really nice throws in some big games, (including) a game on the road at Maryland. For a young quarterback, that should give him a lot of confidence. On defense, they’re playing really, really hard. You can tell they’re well-coached. (Smith) is doing a really good job. This is a Big Ten road game for us, and we have to bring it.”
+</p>
+
+<p>
+	This week, Smith also discussed the challenge his team faces on Saturday. In a 16-minute press conference on Monday, the 45-year-old mentioned the Buckeyes a handful of times. Here is a video of that media session and his Ohio State-related quotes:
+</p>
+
+<div class="video-embed">
+	<iframe allowfullscreen="true" frameborder="0" src="//www.youtube.com/embed/fz9Sri4PUgs"></iframe>
+</div>
+
+<h4>
+	On his respect for Ohio State
+</h4>
+
+<blockquote>
+	<p>
+		“Good opponent coming in, looking forward to a Saturday night against Ohio State in our place. I’ve got a bunch of respect for that program, those coaches, those players. It will be a real, real challenge that we are gonna put a lot of work in to take on.”
+	</p>
+</blockquote>
+
+<h4>
+	On “belonging on the field” with Ohio State
+</h4>
+
+<blockquote>
+	<p>
+		“I don’t know if we’re gonna talk about it like belonging. We’re excited about our opportunity on Saturday. We get 12 of them guaranteed. I want our approach to be pretty consistent. We respect everybody we play. Obviously, these guys demand some respect. We’ll give them that with our work and preparation. I think, hopefully, we’ll get to a point on Saturday where they’re gonna be excited to play in this game. There’s some good players on the other side. The atmosphere in our place, we’re counting on it being packed and full of energy. They’re gonna be excited to play.”
+	</p>
+</blockquote>
+
+<h4>
+	On Chip Kelly at UCLA vs. Chip Kelly at Ohio State
+</h4>
+
+<blockquote>
+	<p>
+		“You see some similarities. Innovative. They can run the ball. They’ve got some pace to them tempo-wise. The quarterback has answers, whether it’s in the run game or the pass game. Really effective and challenging to defend.”
+	</p>
+</blockquote>
+
+<h4>
+	On the history between Ohio State vs. Michigan State
+</h4>
+
+<blockquote>
+	<p>
+		“I know it means a ton. I just think about the recruiting side. We want to be in that state recruiting. Playing the flagship program in the state, that means something. I haven’t been in the league, but you know this logo, this brand of football — it’s a big-time opponent.”
+	</p>
+</blockquote>
+
+<p>
+	I like Jonathan Smith. I think Ohio State beats his team by three scores this weekend, but I like him!
+</p><aside class="ew-incontent-ad" aria-label="Advertisement" data-ad-site="ELW" data-ad-position="2"><span class="ew-incontent-ad__label">ADVERTISEMENT</span><div class="ew-incontent-ad__creative" id="ew-incontent-elw-2"></div></aside>
+
+<p>
+	<span class="icon-ohio"> </span><strong>WILD, WILD WEST.</strong> So this Matthew Sluka stuff…
+</p>
+
+<p>
+	ICYMI: UNLV quarterback Matthew Sluka, who helped make the Rebels one of the Group of Five’s College Football Playoff contenders with wins over Houston, Utah Tech and Kansas in the first four weeks, <a href="https://www.elevenwarriors.com/college-football/2024/09/149321/quarterback-matthew-sluka-leaves-unlv-states-program-did-not-uphold-certain-representations">announced his departure from UNLV</a> on Wednesday because of a NIL dispute with the program.
+</p>
+
+<blockquote>
+	<p>
+		In a <a href="http://twitter.com/MatthewSluka/status/1838799758577799607?ref_src=twsrc%5Etfw">post on X</a>, Sluka explained that the program did not uphold "certain representations" made to him before he transferred to UNLV from Holy Cross. Sluka plans to utilize his redshirt year and transfer to another school for the 2025 season.
+	</p>
+
+	<p>
+		"I committed to UNLV based on certain representations that were made to me, which were not upheld after I enrolled," Sluka stated. "Despite discussions, it became clear that these commitments would not be fulfilled in the future. I wish my teammates the best of luck this season and hope for the continued success of the program."
+	</p>
+
+	<p>
+		Sluka’s agent, <a href="https://equity-sports.com/index.php/leadership">Marcus Cromartie of Equity Sports</a>, told <a href="http://x.com/PeteThamel/status/1838949768787096036">ESPN’s Pete Thamel</a> that Sluka was verbally promised a minimum of $100,000 from a UNLV assistant coach to transfer there, but Sluka has not received any payments. While a report from <a href="http://x.com/palomafox5news/status/1838802285423718419?s=46&amp;t=T7tbcvB_KiR0EOZ9dazHTg">Paloma Villicana of FOX5</a>, who hosts the RebZone Sports Show with UNLV coach Barry Odom, indicated that Sluka was offered more money to preserve his final year of eligibility and transfer elsewhere next season, Sluka’s father told <a href="https://x.com/ESPNRittenberg/status/1838948515113767100">Adam Rittenberg of ESPN</a> that Sluka never asked for any adjustments to his original deal with UNLV.
+	</p>
+
+	<p>
+		"We have no idea what the hell happened," Bob Sluka told Rittenberg of his son not being paid.
+	</p>
+
+	<p>
+		Cromartie told <a href="https://x.com/RossDellenger/status/1838987906653765990">Yahoo Sports’ Ross Dellenger</a> that Sluka was promised $100,000 during his recruitment from UNLV offensive coordinator Brennan Marion, but there was no signed contract between Sluka and UNLV’s collective, FriendsOfUNILV. Blueprint Sports, which operates the collective, <a href="https://x.com/RossDellenger/status/1838975453262233881">told Dellenger</a> that it did not have a contract with Sluka but offered to pay him $3,000 a month, which Sluka and his camp did not view as fair compensation.
+	</p>
+
+	<p>
+		<a href="http://twitter.com/ESPNRittenberg/status/1839010895915073761?ref_src=twsrc%5Etfw">UNLV said in a statement</a> on Wednesday that “Sluka’s representative made financial demands upon the University and its NIL collective in order to continue playing,” which UNLV interpreted “as a violation of the NCAA pay-for-play rules, as well as Nevada state law.” <a href="http://twitter.com/PeteThamel/status/1839011544153149774?ref_src=twsrc%5Etfw">The collective said</a> “there were no formal NIL offers made during Mr. Sluka’s recruitment process” and that it has “not defaulted on any agreements with Mr. Sluka.”
+	</p>
+</blockquote>
+
+<p>
+	I have several questions.
+</p>
+
+<p>
+	Only one bears mentioning here.
+</p>
+
+<p>
+	What if this happened at Ohio State?
+</p>
+
+<p>
+	To be clear, I don’t think it will. Ohio State has excellent name, image and likeness infrastructure, and its collectives have its players sign contracts for any NIL deals to ensure that both sides are in agreement on how much each player will be paid.
+</p><aside class="ew-incontent-ad" aria-label="Advertisement" data-ad-site="ELW" data-ad-position="3"><span class="ew-incontent-ad__label">ADVERTISEMENT</span><div class="ew-incontent-ad__creative" id="ew-incontent-elw-3"></div></aside>
+
+<p>
+	But still, I wonder… what if it did?
+</p>
+
+<p>
+	After Sluka announced his departure from the UNLV program, claiming the Rebels didn’t uphold “certain representations” made before he transferred to the school this offseason, UNLV insisted that it didn’t make any promises it didn’t keep and that Sluka demanded more money to continue playing.
+</p>
+
+<p>
+	Regardless of who’s telling the truth or if the truth lies somewhere in between, it made me think: What would happen if an Ohio State player demanded more money for his play on the field?
+</p>
+
+<p>
+	For example, what if – and I won’t use names so as not to disparage the fine young men inside the Woody Hayes Athletic Center – a valuable backup quarterback, wide receiver or cornerback entered Day’s office in December and said, “Give me $500,000 or I will transfer before the playoff starts.” How does Day respond? Does he meet the demands? “Yes, of course, here’s the half-a-million dollars you asked for.” Or does he express <a href="https://www.youtube.com/watch?v=xkJd5oQXt4g&amp;pp=ygUOdW50ZXRoZXJkIHJhZ2U%3D"><em>untethered rage that knows no bounds</em></a>? “Be gone, vile man! Be gone from me!”
+</p>
+
+<p>
+	I have no idea.
+</p>
+
+<p>
+	I really don’t.
+</p>
+
+<p>
+	No matter how the situation between Sluka and UNLV ends, I fear both parties made decisions with consequences that extend far beyond Sin City's borders. Or, in other words, <em>what happened in Vegas may not stay in Vegas</em>.
+</p>
+
+<p>
+	<span class="icon-ohio"> </span><strong>ON THE RISE. </strong>Ohio State climbed the ranks in the U.S. News &amp; World Report’s latest release of <a href="https://news.osu.edu/ohio-state-on-the-rise-in-new-ranking-of-public-universities/">the top public and national universities</a> in America, improving to No. 15 among public universities and No. 41 in the nation in the new “Best Colleges” list for 2025.
+</p>
+
+<p>
+	“Ohio State is one of the best public universities in the nation with outstanding students, faculty and staff who are passionate about solving the world's most pressing challenges," president Ted Carter Jr. said in a school press release. "The university just enrolled a record-setting first-year class, we have a world-class academic medical center that continues to excel at patient care and life-changing research, and a worldwide network of nearly 620,000 alumni." 
+</p>
+
+<p>
+	In addition to Ohio State’s overall ranks, the school’s College of Nursing ranked No. 1 among public universities and No. 4 nationally. At the same time, the Fisher College of Business ranked No. 7 and No. 14, while the College of Engineering came in at No. 12 and No. 20. 
+</p>
+
+<p>
+	For the first time, Ohio State appeared in the top 50 for “first-year experience,” which the U.S. News &amp; World Report describes as a school’s “efforts to make new students feel connected to their campus community.”
+</p>
+
+<p>
+	I looked and I looked for where the U.S. News &amp; World Report ranked Ohio State’s College of Arts and Sciences – and, more accurately, its School of Communication and journalism program – among public and national universities. 
+</p>
+
+<p>
+	Alas, I could not find it.
+</p>
+
+<p>
+	Therefore, here and now, I declare Ohio State has the No. 1 journalism school in America.
+</p>
+
+<p>
+	(Don’t look that up. It’s true.)
+</p>
+
+<p>
+	<span class="icon-ohio"> </span><strong>SONG OF THE DAY. </strong>"S P E Y S I D E" - Bon Iver.
+</p>
+
+<div class="video-embed">
+	<iframe allowfullscreen="true" frameborder="0" src="//www.youtube.com/embed/th4u1yrpuRE"></iframe>
+</div>
+
+<p>
+	<span class="icon-ohio"> </span><strong>CUT TO THE CHASE.</strong> The benefits of a four-day workweek according <a href="https://apnews.com/article/fourday-workweek-companies-stress-9ab1fa9371636cdbeaeaed32ac8c18dd">to a champion of the trend</a>... In Ohio, drought and shifting weather patterns <a href="https://apnews.com/article/climate-change-pawpaw-ohio-midwest-harvest-drought-spring-freeze-c060f2ca0ff9a110db922342a7c81ed3">affect North America’s largest native fruit</a>... First glow-in-the-dark animals may have <a href="https://apnews.com/0daefd013b0041aba82fa2b16cb8fa84">been ancient corals deep in the ocean</a>... These kids wished for a Star Wars experience. <a href="https://www.usatoday.com/story/travel/experience/theme-parks/2024/09/15/disneyland-star-wars-make-a-wish-event/75212147007/#:~:text=Disneyland%20hosted%20its%20first%2Dever,requested%20a%20Star%20Wars%20experience.">They got so much more at Disneyland</a>.
+</p>
+</div>        </article>
+
+                <div class="article-tools">
+                      <div class="share-tools share-tools-primary column small-9 medium-9 large-9">
+                      <div class="tags">
+                            <div class="field field-name-field-section field-type-taxonomy-term-reference field-label-hidden field-wrapper clearfix"><ul class="links"><li class="taxonomy-term-reference-0" class="field-item even"><a href="/skull-sessions">Skull Sessions</a></li></ul></div>            </div><!-- .tags -->
+            <div class="share-buttons">
+              <span class="share-button twitter-button">
+                <a class="share-link" href="https://twitter.com/intent/tweet?text=Skull%20Session%3A%20Ryan%20Day%20Doesn%E2%80%99t%20%E2%80%9CFeel%20Good%20About%20Anything%E2%80%9D%20at%20Ohio%20State%20and%20Michigan%20State%20Coach%20Jonathan%20Smith%20Has%20%E2%80%9CA%20Bunch%20of%20Respect%E2%80%9D%20for%20the%20Buckeyes&url=https%3A%2F%2Fwww.elevenwarriors.com%2Fskull-sessions%2F2024%2F09%2F149328%2Fskull-session-ryan-day-doesn-t-feel-good-about-anything-at-ohio-state-and-michigan-state-coach-jonathan-smith-says-the&via=11W" title="Share on X" aria-label="Share on X">
+                  <span class="share-icon" aria-hidden="true"></span><span class="share-label">Share on X</span>
+                </a>
+              </span>
+              <span class="share-button facebook-button">
+                <a class="share-link" href="http://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.elevenwarriors.com%2Fskull-sessions%2F2024%2F09%2F149328%2Fskull-session-ryan-day-doesn-t-feel-good-about-anything-at-ohio-state-and-michigan-state-coach-jonathan-smith-says-the" title="Share on Facebook" aria-label="Share on Facebook">
+                  <span class="share-icon" aria-hidden="true"></span><span class="share-label">Share on Facebook</span>
+                </a>
+              </span>
+              <span class="share-button reddit-button">
+                <a class="share-link" href="http://www.reddit.com/submit?url=https%3A%2F%2Fwww.elevenwarriors.com%2Fskull-sessions%2F2024%2F09%2F149328%2Fskull-session-ryan-day-doesn-t-feel-good-about-anything-at-ohio-state-and-michigan-state-coach-jonathan-smith-says-the&title=Skull+Session%3A+Ryan+Day+Doesn%E2%80%99t+%E2%80%9CFeel+Good+About+Anything%E2%80%9D+at+Ohio+State+and+Michigan+State+Coach+Jonathan+Smith+Has+%E2%80%9CA+Bunch+of+Respect%E2%80%9D+for+the+Buckeyes" title="Share on Reddit" aria-label="Share on Reddit">
+                  <span class="share-icon" aria-hidden="true"></span><span class="share-label">Share on Reddit</span>
+                </a>
+              </span>
+              <span class="share-button mail-button">
+                <a class="share-link" href="mailto:?subject=Skull%20Session%3A%20Ryan%20Day%20Doesn%E2%80%99t%20%E2%80%9CFeel%20Good%20About%20Anything%E2%80%9D%20at%20Ohio%20State%20and%20Michigan%20State%20Coach%20Jonathan%20Smith%20Has%20%E2%80%9CA%20Bunch%20of%20Respect%E2%80%9D%20for%20the%20Buckeyes&amp;body=Ryan%20Day%20doesn%27t%20%E2%80%9Cfeel%20good%20about%20anything%E2%80%9D%20at%20Ohio%20State%20and%20Michigan%20State%20coach%20Jonathan%20Smith%20says%20he%20has%20%E2%80%9Ca%20bunch%20of%20respect%E2%80%9D%20for%20the%20Buckeyes.%0D%0A%0D%0Ahttps%3A%2F%2Fwww.elevenwarriors.com%2Fskull-sessions%2F2024%2F09%2F149328%2Fskull-session-ryan-day-doesn-t-feel-good-about-anything-at-ohio-state-and-michigan-state-coach-jonathan-smith-says-the%3Fsource%3Demail" target="_blank" rel="noopener" title="Share by email" aria-label="Share by email">
+                  <span class="share-icon" aria-hidden="true"></span><span class="share-label">Share by email</span>
+                </a>
+              </span>
+            </div><!-- .share-buttons -->
+          </div><!-- .share-tools -->
+                        <a href="#comments" class="comments comment-tools column small-3 medium-3 large-3">
+                 <span class="comment-count">63 <em>Comments</em></span>
+              </a>
+                  </div><!-- .article-tools -->
+        
+        
+        <div class="view view-related-articles view-id-related_articles view-display-id-block view-front-page-cover view-dom-id-1ecb8a95954ac85b4dca048a1c1db7c2">
+        
+  
+  
+      <div class="view-content">
+        <div class="views-row views-row-1 views-row-odd views-row-first">
+      
+  <h2>        <a href="https://www.elevenwarriors.com/ohio-state-football/2026/12/166268/julian-sayin-will-return-to-ohio-state-in-2027-for-his-senior-season">Julian Sayin Will Return to Ohio State in 2027 for His Senior Season</a>  </h2>  
+  <div class="cover-image">        <a href="/ohio-state-football/2026/12/166268/julian-sayin-will-return-to-ohio-state-in-2027-for-his-senior-season"><img src="https://www.elevenwarriors.com/sites/default/files/styles/489x275/public/c/2026/12/166268_h_98880.jpg?itok=aYgIqihH" width="489" height="275" alt="Julian Sayin"/></a>  </div>  </div>
+  <div class="views-row views-row-2 views-row-even views-row-last">
+      
+  <h2>        <a href="https://www.elevenwarriors.com/ohio-state-football/2026/12/166143/ohio-state-transfer-portal-tracker">Transfer Portal Tracker: Tavien St. Clair, John Walker, Garrett Stover Among Seven Portal-Bound Buckeyes</a>  </h2>  
+  <div class="cover-image">        <a href="/ohio-state-football/2026/12/166143/ohio-state-transfer-portal-tracker"><img src="https://www.elevenwarriors.com/sites/default/files/styles/489x275/public/c/2026/12/166143_h_98832.jpg?itok=c2ziinJi" width="489" height="275" alt="Tavien St. Clair"/></a>  </div>  </div>
+    </div>
+  
+  
+  
+  
+  
+  
+</div>                <div id="taboola-below-article-thumbnails"></div>
+        <script type="text/javascript">
+            window._taboola = window._taboola || [];
+            _taboola.push({
+                mode: 'thumbnails-a',
+                container: 'taboola-below-article-thumbnails',
+                placement: 'Below Article Thumbnails',
+                target_type: 'mix'
+            });
+        </script>
+            </div><!-- /node-article -->
+        <div class="ad-wrapper">
+    <div id="div-gpt-ad-1464790906667-0">
+        <script type="text/javascript">
+            googletag.cmd.push(function() { googletag.display("div-gpt-ad-1464790906667-0"); });
+        </script>
+    </div>
+</div><a href="/comments_load/149328/anon/0/nojs" id="load-comments" class="button load-comments-link" style="width:100%;font-size:1.3rem;" rel="nofollow">View 63 Comments</a><div id="comments-wrapper"><span id="comments"></span></div>
+      
+    </div>
+    <!--/.main region -->
+
+          <aside role="complementary" id="main-sidebar" class="small-12 medium-12 large-3 columns">
+            <section id="block-block-8" class="block block-block block-block-8 clearfix">
+
+      
+    <div class="article-content">
+    <!-- /61999011/ELW_Sidebar_ATF -->
+<div id='div-gpt-ad-1464222390571-3'>
+<script type='text/javascript'>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1464222390571-3'); });
+</script>
+</div>  </div>
+  
+</section>  <section id="block-poll-recent" class="block block-poll block-poll-recent clearfix">
+
+      
+    <div class="article-content">
+    <form action="/skull-sessions/2024/09/149328/skull-session-ryan-day-doesn-t-feel-good-about-anything-at-ohio-state-and-michigan-state-coach-jonathan-smith-says-the" method="post" id="poll-view-voting" accept-charset="UTF-8"><div>
+<div class="poll">
+  <h1><a href="/polls/2026/12/julian-sayin-is-back-for-2027-how-do-you-view-the-move">Julian Sayin is back for 2027 — how do you view the move?</a></h1>
+  <div class="vote-form">
+    <div class="choices">
+      <div class="form-item form-type-radios form-item-choice">
+  <label class="element-invisible" for="edit-choice">Choices </label>
+ <div id="edit-choice" class="form-radios"><div class="form-item form-type-radio form-item-choice">
+ <input type="radio" id="edit-choice-22255" name="choice" value="22255" class="form-radio"/>  <label class="option" for="edit-choice-22255">Positive </label>
+
+</div>
+<div class="form-item form-type-radio form-item-choice">
+ <input type="radio" id="edit-choice-22256" name="choice" value="22256" class="form-radio"/>  <label class="option" for="edit-choice-22256">Negative </label>
+
+</div>
+<div class="form-item form-type-radio form-item-choice">
+ <input type="radio" id="edit-choice-22257" name="choice" value="22257" class="form-radio"/>  <label class="option" for="edit-choice-22257">Too early to judge </label>
+
+</div>
+</div>
+</div>
+    </div>
+    <div class="aw-poll-actions">
+      <button id="edit-vote" name="op" value="Vote" type="submit" class="form-submit">Vote</button>
+      <div class="meta">
+        <div class="comment-box"><a href='/polls/2026/12/julian-sayin-is-back-for-2027-how-do-you-view-the-move#comments' class='comments with-new-comments'>
+      <span class='comment-count'>
+        54
+        <em>Comments</em>
+      </span>
+    </a></div>
+      </div>
+    </div>
+  </div>
+    <input type="hidden" name="form_build_id" value="form-Frhns3orQGt3tJD8lKuuPgOdD9WNcUYwO0js88hogzQ"/>
+<input type="hidden" name="form_id" value="poll_view_voting"/>
+</div>
+</div></form>  </div>
+  
+</section>  <section id="block-views-most-commented-block" class="block block-views block-views-most-commented-block clearfix">
+
+      <header class="block-header">
+    <h1 class="block-title">Trending</h1>
+  </header>
+    
+    <div class="article-content">
+    <div class="view view-most-commented view-id-most_commented view-display-id-block view-dom-id-2b81e875a5fa2e60ef1a53a94158be3b">
+        
+  
+  
+      <div class="view-content">
+        <div class="views-row views-row-1">
+      
+  <div class="thumbnail large-2 small-1 columns">        <a href="/ohio-state-football/2026/12/166143/ohio-state-transfer-portal-tracker"><img src="https://www.elevenwarriors.com/sites/default/files/styles/45x45/public/c/2026/12/166143_h_98832.jpg?itok=XwIY4ppR" width="45" height="45" alt="Tavien St. Clair"/></a>  </div>  
+          <div class="large-7 small-7 columns">
+    <h4><a href="/ohio-state-football/2026/12/166143/ohio-state-transfer-portal-tracker">Transfer Portal Tracker: Tavien St....</a></h4>
+    <span class="content-type">Article</span>
+</div>    
+          <a href="/ohio-state-football/2026/12/166143/ohio-state-transfer-portal-tracker#comments" class="comments large-2 small-2 columns"><span class="comment-count">171</span></a>
+    </div>
+  <div class="views-row views-row-2">
+      
+  <div class="thumbnail large-2 small-1 columns">        <a href="/skull-sessions/2026/12/166276/skull-session-jeremiah-smith-is-the-greatest-buckeye-of-all-time"><img src="https://www.elevenwarriors.com/sites/default/files/styles/45x45/public/c/2026/12/166276_h_98886.jpg?itok=UPYQ45Fs" width="45" height="45" alt="Jeremiah Smith"/></a>  </div>  
+          <div class="large-7 small-7 columns">
+    <h4><a href="/skull-sessions/2026/12/166276/skull-session-jeremiah-smith-is-the-greatest-buckeye-of-all-time">Skull Session: Jeremiah Smith Is the...</a></h4>
+    <span class="content-type">Article</span>
+</div>    
+          <a href="/skull-sessions/2026/12/166276/skull-session-jeremiah-smith-is-the-greatest-buckeye-of-all-time#comments" class="comments large-2 small-2 columns"><span class="comment-count">108</span></a>
+    </div>
+  <div class="views-row views-row-3">
+      
+  <div class="thumbnail large-2 small-1 columns">        <a href="/the-big-ten/2026/12/166281/jake-dickert-expected-to-bring-nearly-all-of-his-wake-forest-assistants-including-broyles-award-finalist-rob-ezell-to-michigan"><img src="https://www.elevenwarriors.com/sites/default/files/styles/45x45/public/c/2026/12/166281_h_98891.JPG?itok=rp2D1xSy" width="45" height="45" alt="Jake Dickert during a 2026 game at Wake Forest"/></a>  </div>  
+          <div class="large-7 small-7 columns">
+    <h4><a href="/the-big-ten/2026/12/166281/jake-dickert-expected-to-bring-nearly-all-of-his-wake-forest-assistants-including-broyles-award-finalist-rob-ezell-to-michigan">Jake Dickert Expected to Bring Nearly...</a></h4>
+    <span class="content-type">Buckshot</span>
+</div>    
+          <a href="/the-big-ten/2026/12/166281/jake-dickert-expected-to-bring-nearly-all-of-his-wake-forest-assistants-including-broyles-award-finalist-rob-ezell-to-michigan#comments" class="comments large-2 small-2 columns"><span class="comment-count">31</span></a>
+    </div>
+  <div class="views-row views-row-4">
+      
+  <div class="thumbnail large-2 small-1 columns">        <a href="/ohio-state-football/2026/12/166244/jeremiah-smith-unanimous-all-american-tracker"><img src="https://www.elevenwarriors.com/sites/default/files/styles/45x45/public/c/2026/12/166244_h_98864.jpg?itok=8kyl50qi" width="45" height="45" alt="Jeremiah Smith"/></a>  </div>  
+          <div class="large-7 small-7 columns">
+    <h4><a href="/ohio-state-football/2026/12/166244/jeremiah-smith-unanimous-all-american-tracker">Unanimous All-American Tracker:...</a></h4>
+    <span class="content-type">Article</span>
+</div>    
+          <a href="/ohio-state-football/2026/12/166244/jeremiah-smith-unanimous-all-american-tracker#comments" class="comments large-2 small-2 columns"><span class="comment-count">26</span></a>
+    </div>
+  <div class="views-row views-row-5">
+      
+  <div class="thumbnail large-2 small-1 columns">        <a href="/ohio-state-football/2026/12/166285/ohio-state-lb-garrett-stover-will-enter-transfer-portal-after-earning-iron-buckeye-honors-in-winter-workouts"><img src="https://www.elevenwarriors.com/sites/default/files/styles/45x45/public/c/2026/12/166285_h_98892.jpg?itok=1HyhuYDz" width="45" height="45" alt="Garrett Stover"/></a>  </div>  
+          <div class="large-7 small-7 columns">
+    <h4><a href="/ohio-state-football/2026/12/166285/ohio-state-lb-garrett-stover-will-enter-transfer-portal-after-earning-iron-buckeye-honors-in-winter-workouts">Ohio State LB Garrett Stover Will Enter...</a></h4>
+    <span class="content-type">Article</span>
+</div>    
+          <a href="/ohio-state-football/2026/12/166285/ohio-state-lb-garrett-stover-will-enter-transfer-portal-after-earning-iron-buckeye-honors-in-winter-workouts#comments" class="comments large-2 small-2 columns"><span class="comment-count">23</span></a>
+    </div>
+    </div>
+  
+  
+  
+  
+  
+  
+</div>  </div>
+  
+</section>  <section id="block-views-recent-posts-block" class="block block-views block-views-recent-posts-block clearfix">
+
+      <header class="block-header">
+    <h1 class="block-title">Latest in the Forum</h1>
+  </header>
+    
+    <div class="article-content">
+    <div class="view view-recent-posts view-id-recent_posts view-display-id-block view-dom-id-3283d928d8d76ad6a35575f5233c0925">
+        
+  
+  
+      <div class="view-content">
+        <div class="views-row views-row-1">
+      
+  <div class="thumbnail large-2 small-1 columns">        <img src="https://www.elevenwarriors.com/sites/default/files/styles/45x45/public/user-avatars/picture-10919.jpg?itok=V5Ur734L" width="45" height="45" alt="ATLBuckeye09&#039;s picture"/>  </div>  
+          <div class="large-7 small-7 columns">
+    <h4><a href="/forum/ohio-state-football/2026/12/166288/lsu-odyssey-reporting-blake-baker-has-accepted-an-offer-to-be-dc-for-ohio-state">LSU Odyssey Reporting Blake Baker Has...</a></h4>
+    <span class="content-type">Forum topic</span>
+</div>    
+          <a href="/forum/ohio-state-football/2026/12/166288/lsu-odyssey-reporting-blake-baker-has-accepted-an-offer-to-be-dc-for-ohio-state#comments" class="comments large-2 small-2 columns"><span class="comment-count">2</span></a>
+    </div>
+  <div class="views-row views-row-2">
+      
+  <div class="thumbnail large-2 small-1 columns">        <img src="https://www.elevenwarriors.com/sites/default/files/styles/45x45/public/user-avatars/picture-42982-1697824269.png?itok=E5Br3eg6" width="45" height="45" alt="Orca&#039;s picture"/>  </div>  
+          <div class="large-7 small-7 columns">
+    <h4><a href="/forum/ohio-state-basketball/2026/12/166287/mens-basketball-preview-buckeyes-face-stony-brook-after-two-game-losing-streak">Men&#039;s Basketball Preview: Buckeyes...</a></h4>
+    <span class="content-type">Forum topic</span>
+</div>    
+          <a href="/forum/ohio-state-basketball/2026/12/166287/mens-basketball-preview-buckeyes-face-stony-brook-after-two-game-losing-streak#comments" class="comments large-2 small-2 columns"><span class="comment-count">0</span></a>
+    </div>
+  <div class="views-row views-row-3">
+      
+  <div class="thumbnail large-2 small-1 columns">        <img src="https://www.elevenwarriors.com/sites/default/files/styles/45x45/public/user-avatars/picture-56935-1764381878.jpg?itok=t0vf1G7R" width="45" height="45" alt="SkullySzn&#039;s picture"/>  </div>  
+          <div class="large-7 small-7 columns">
+    <h4><a href="/forum/ohio-state-football/2026/12/166283/dc-targets-pt-2">DC Targets Pt. 2</a></h4>
+    <span class="content-type">Forum topic</span>
+</div>    
+          <a href="/forum/ohio-state-football/2026/12/166283/dc-targets-pt-2#comments" class="comments large-2 small-2 columns"><span class="comment-count">40</span></a>
+    </div>
+  <div class="views-row views-row-4">
+      
+  <div class="thumbnail large-2 small-1 columns">        <img src="https://www.elevenwarriors.com/sites/default/files/styles/45x45/public/user-avatars/picture-4758-1610819867.jpg?itok=3BK8lxwL" width="45" height="45" alt="ziplock007&#039;s picture"/>  </div>  
+          <div class="large-7 small-7 columns">
+    <h4><a href="/forum/ohio-state-football/2026/12/166282/tickets-as-low-as-47-bowls">Tickets as Low as: 47 BOWLS!</a></h4>
+    <span class="content-type">Forum topic</span>
+</div>    
+          <a href="/forum/ohio-state-football/2026/12/166282/tickets-as-low-as-47-bowls#comments" class="comments large-2 small-2 columns"><span class="comment-count">9</span></a>
+    </div>
+  <div class="views-row views-row-5">
+      
+  <div class="thumbnail large-2 small-1 columns">        <img src="https://www.elevenwarriors.com/sites/default/files/styles/45x45/public/user-avatars/picture-34309-1595197109.png?itok=kASRLPvm" width="45" height="45" alt="Dan Hope&#039;s picture"/>  </div>  
+          <div class="large-7 small-7 columns">
+    <h4><a href="/forum/ohio-state-football/2026/12/166272/nc-state-hires-ohio-state-senior-analyst-josh-boyer-as-defensive-backs-coach">N.C. State Hires Ohio State’s Josh...</a></h4>
+    <span class="content-type">Forum topic</span>
+</div>    
+          <a href="/forum/ohio-state-football/2026/12/166272/nc-state-hires-ohio-state-senior-analyst-josh-boyer-as-defensive-backs-coach#comments" class="comments large-2 small-2 columns"><span class="comment-count">10</span></a>
+    </div>
+    </div>
+  
+  
+  
+  
+  
+  
+</div>  </div>
+  
+</section>  <section id="block-block-23" class="block block-block block-block-23 clearfix">
+
+      
+    <div class="article-content">
+    <!-- /61999011/ELW_Sidebar_BTF1 -->
+<div id="div-gpt-ad-1464222390571-4">
+	<script type='text/javascript'>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1464222390571-4'); });
+</script>
+</div>  </div>
+  
+</section>  <section id="block-block-24" class="block block-block block-block-24 clearfix">
+
+      
+    <div class="article-content">
+    <!-- /61999011/ELW_Sidebar_BTF2 -->
+<div id="div-gpt-ad-1464222390571-5">
+	<script type="text/javascript">
+<!--//--><![CDATA[// ><!--
+
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1464222390571-5'); });
+
+//--><!]]>
+</script></div>
+  </div>
+  
+</section>              </aside>
+    
+      </div>
+  <!--/.main-->
+
+  
+  
+  <footer id="footer" role="contentinfo">
+        <div class="row">
+          <div class="footer large-12 columns">
+                              <section id="block-block-9" class="block block-block block-block-9">
+
+      
+    <div class="article-content">
+    <p>
+	<a class="button" href="#" id="scrolltotop">Scroll To Top <i></i></a>
+</p>
+  </div>
+  
+</section>                      </div>
+        </div>
+      
+        <!--.footer-columns -->
+        <div class="footer-columns-wrap">
+          <section class="row l-footer-columns">
+                          <div class="footer-first large-4 columns">
+                    <section id="block-block-5" class="block block-block block-block-5">
+
+      
+    <div class="article-content">
+    <ul class="inline-list"><li>
+		<a href="http://drygoods.elevenwarriors.com/products/85-yards-through-the-heart-of-the-south-tee" title="85 Yards Through the Heart of the South Tee"><img alt="85 Yards Through the Heart of the South Tee" src="//www.elevenwarriors.com/sites/default/files/ads/85-yards-tee.jpg"/><span class="price">$30.00</span></a>
+	</li>
+	<li>
+		<a href="http://drygoods.elevenwarriors.com/products/seven-yards-and-a-cloud-of-dust-tee" title="Seven Yards and a Clout of Dust Tee"><img alt="Seven Yards and a Clout of Dust Tee" src="//www.elevenwarriors.com/sites/default/files/ads/seven-yards-tee.jpg"/><span class="price">$30.00</span></a>
+	</li>
+	<li>
+		<a href="http://drygoods.elevenwarriors.com/products/eleven-warriors-track-tee" title="The Eleven Warriors Seal on an American Apparel track tee"><img alt="The Eleven Warriors Seal on an American Apparel track tee" src="//www.elevenwarriors.com/sites/default/files/ads/seal-track-tee.jpg"/><span class="price">$30.00</span></a>
+	</li>
+</ul><p>
+	Fresh cotton and other wares at <a href="https://drygoods.elevenwarriors.com" title="Eleven Warriors Dry Goods">Eleven Warriors Dry Goods</a>.
+</p>
+  </div>
+  
+</section>              </div>
+                                      <div class="footer-second large-5 columns">
+                    <section id="block-block-2" class="block block-block block-block-2">
+
+      
+    <div class="article-content">
+    <h3>
+	<em>“Make the Great State of Ohio Proud”</em>
+</h3>
+
+<p>
+	Eleven Warriors is where Ohio State fans gather. As an independent site, we're committed to delivering Buckeye fans the news and analysis they deserve, all while remaining free.
+</p>
+
+<p>
+	If supporting an indie site is your thing, please consider <a href="http://www.elevenwarriors.com/12th-warrior">becoming a 12th Warrior</a>, <a href="http://drygoods.elevenwarriors.com/">buying our merch</a>, or <a href="/support-eleven-warriors" title="Support Eleven Warriors">contributing in other ways</a>.
+</p>
+
+<p>
+	Forged in Columbus, OH–IO.
+</p>
+
+<p>
+	All systems <a href="http://status.elevenwarriors.com">operational</a>.
+</p>
+  </div>
+  
+</section>              </div>
+                                      <div class="footer-third large-3 columns">
+                    <section id="block-block-3" class="block block-block block-block-3">
+
+      
+    <div class="article-content">
+    <ul><li>
+		<a href="/about" title="The Eleven Warriors Story">About</a><span class="separator"> | <a href="/masthead">Masthead</a></span>
+	</li>
+	<li>
+		<a href="/contact" title="Contact Eleven Warriors">Contact Us</a>
+	</li>
+	<li>
+		<a href="http://drygoods.elevenwarriors.com" title="Eleven Warriors Dry Good">11W Dry Goods</a>
+	</li>
+	<li>
+		<a href="https://www.elevenwarriors.com/12th-warrior">Become a 12th Warrior</a>
+	</li>
+	<li>
+		<a href="https://www.elevenwarriors.com/our-partners">Our Partners</a>
+	</li>
+	<li>
+		<a href="https://advertising.elevenwarriors.com/" title="Advertise with Eleven Warriors">Advertise</a>
+	</li>
+	<li>
+		<a href="/support-eleven-warriors" title="Support Eleven Warriors">Support Eleven Warriors</a>
+	</li>
+	<li>
+		<a href="/help/faq" title="Frequently Asked Questions">FAQ</a> <span class="separator">/</span> <a href="/help/commenting-policy" title="The Eleven Warriors Commenting Policy">Commenting Policy</a>
+	</li>
+	<li>
+		<a href="/privacy-policy" title="The Eleven Warriors Privacy Policy">Privacy Policy</a>
+	</li>
+	<li>
+		<a href="/dmca-notice">DMCA Notice</a>
+	</li>
+	<li>
+		<a href="https://elevenwarriors.com/play/stacker">Stacker</a>
+	</li>
+	<li>
+		<a href="https://www.elevenwarriors.com/ohio-state-football-game-posters">Game Posters</a>
+	</li>
+	<li>
+		<a href="https://www.elevenwarriors.com/ohio-state-football/scorigami">OSU Football Scorigami</a>
+	</li>
+	<li>
+		<a href="http://mgo.fail" target="_blank">MGo.Fail</a>
+	</li>
+</ul><ul class="footer-social-links"><li>
+		<a aria-label="X" href="https://x.com/11w" rel="noopener noreferrer" target="_blank"><img alt="X" height="26" src="/sites/all/libraries/footer-social/twitter-x.svg" width="26"/></a>
+	</li>
+	<li>
+		<a aria-label="YouTube" href="https://www.youtube.com/elevenwarriors" rel="noopener noreferrer" target="_blank"><img alt="YouTube" height="26" src="/sites/all/libraries/footer-social/youtube.svg" width="26"/></a>
+	</li>
+	<li>
+		<a aria-label="Instagram" href="https://www.instagram.com/elevenwarriors/" rel="noopener noreferrer" target="_blank"><img alt="Instagram" height="26" src="/sites/all/libraries/footer-social/instagram.svg" width="26"/></a>
+	</li>
+	<li>
+		<a aria-label="TikTok" href="https://www.tiktok.com/@elevenwarriors" rel="noopener noreferrer" target="_blank"><img alt="TikTok" height="26" src="/sites/all/libraries/footer-social/tiktok.svg" width="26"/></a>
+	</li>
+	<li>
+		<a aria-label="Facebook" href="https://www.facebook.com/elevenwarriors" rel="noopener noreferrer" target="_blank"><img alt="Facebook" height="26" src="/sites/all/libraries/footer-social/facebook.svg" width="26"/></a>
+	</li>
+</ul><div class="footer-publisher">
+	<img alt="Basement Mediaworks" src="/sites/all/themes/elevenwarriors/images/bmw-logo.png"/></div>
+  </div>
+  
+</section>              </div>
+                      </section>
+        </div>
+        <!--/.footer-columns-->
+      
+      <div class="row">
+        <div class="copyright large-12 columns text-center">
+          <span class="tagline">Where Ohio State fans gather</span>&nbsp;&nbsp;&nbsp;&copy; 2006&ndash;2026 Eleven Warriors LLC
+        </div>
+      </div>
+  </footer><!--/#footer-->
+
+</div>
+<!--/.page -->
+
+  <script>
+          window._taboola = window._taboola || [];
+          _taboola.push({flush: true});
+          </script>
+<script>
+      jQuery(".node .article-content a").each(function() {
+        if (jQuery(this).attr("href").substring(0,4) == "http" && jQuery(this).attr("href").indexOf("elevenwarriors.com") == -1) {
+          jQuery(this).attr("target", "_blank");
+          jQuery(this).attr("rel", "noopener");
+        }
+      });
+      jQuery(".comment .comment-body a").each(function() {
+        if (jQuery(this).attr("href").substring(0,4) == "http" && jQuery(this).attr("href").indexOf("elevenwarriors.com") == -1) {
+          jQuery(this).attr("target", "_blank");
+          jQuery(this).attr("rel", "noopener");
+        }
+      });
+      jQuery(".facebook-button a").click(function(e) {
+        e.preventDefault();
+        var winFeatures = "status=no,height=280,width=580,resizable=yes,toolbar=no,menubar=no,scrollbars=no,location=no,directories=no";
+        var shareUrl = jQuery(this).attr("href");
+        window.open(shareUrl, "sharer", winFeatures);
+      });
+      if (jQuery(".twitter-button").length) {
+        jQuery(".twitter-button a").click(function(e) {
+          e.preventDefault();
+          var winFeatures = "status=no,height=400,width=500,resizable=yes,toolbar=no,menubar=no,scrollbars=no,location=no,directories=no";
+          var shareUrl = jQuery(this).attr("href");
+          window.open(shareUrl, "twitterwindow", winFeatures);
+        });
+      }
+
+      if (jQuery(".reddit-button").length) {
+        jQuery(".reddit-button a").click(function(e) {
+          e.preventDefault();
+          var shareUrl = jQuery(this).attr("href");
+           window.open(shareUrl,"_blank");
+        });
+      }
+      if (jQuery(".google-plus-button").length) {
+        jQuery(".google-plus-button a").click(function(e) {
+          e.preventDefault();
+          var winFeatures = "status=no,height=400,width=500,resizable=yes,toolbar=no,menubar=no,scrollbars=no,location=no,directories=no";
+          var shareUrl = jQuery(this).attr("href");
+          window.open(shareUrl, "gpluswindow", winFeatures);
+        });
+      }</script>
+<script src="https://www.elevenwarriors.com/sites/all/modules/antoine_winfield/navigation/navigation.js?tpwldg"></script>
+<script src="https://www.elevenwarriors.com/sites/all/modules/antoine_winfield/poll-ui/poll-ui.js?tpwldg"></script>
+
+
+  <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+    <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+    <script>
+    (function ($, Drupal, window, document, undefined) {
+      $(document).foundation();
+    })(jQuery, Drupal, this, this.document);
+    function execSiteSearch(query) {
+      window.location.href = '/search/' + encodeURIComponent(query);
+    }
+  jQuery('#q-search-txt').live('keypress', function(e) {
+    if (e.keyCode == 13) {
+      execSiteSearch(jQuery('#q-search-txt').val());
+    }
+  });
+  jQuery('#q-search-btn').click(function() {
+    if (jQuery('#q-search-txt').val().length > 0) {
+      execSiteSearch(jQuery('#q-search-txt').val());
+    }
+  });
+  </script>
+  <script type="text/javascript">
+    _qoptions={
+    qacct:"p-femAJiPXnnJyg"
+    };
+  </script>
+  <script type="text/javascript" src="//edge.quantserve.com/quant.js"></script>
+  <noscript>
+    <img src="//pixel.quantserve.com/pixel/p-femAJiPXnnJyg.gif" style="display: none;" border="0" height="1" width="1" alt="Quantcast"/>
+  </noscript>
+</body>
+</html>
