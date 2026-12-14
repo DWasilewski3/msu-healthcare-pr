@@ -1,0 +1,27 @@
+{
+  "date": "2024-12-23",
+  "items": [
+    {
+      "id": "20241223-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [
+        "Srivikram Margam S"
+      ],
+      "type": "risk",
+      "headline": "Corrigendum: Case Report: A rare presentation of rapidly progressive moyamoya disease refractory to unilateral surgical revascularization.",
+      "summary": "A correction notice was published for work involving Srivikram Margam S at the College of Osteopathic Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Frontiers in surgery",
+          "url": "https://doi.org/10.3389/fsurg.2024.1550675",
+          "tier": 3
+        }
+      ],
+      "score": 27,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "high"
+    }
+  ]
+}

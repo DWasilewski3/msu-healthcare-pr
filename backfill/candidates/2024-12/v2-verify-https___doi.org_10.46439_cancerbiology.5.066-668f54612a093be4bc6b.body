@@ -1,0 +1,1767 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta http-equiv="X-UA-Compatible" content="ie=edge" />
+		<meta name="description" content="A century after Otto Warburg’s seminal discovery of aerobic glycolysis in cancer cells, a phenomenon dubbed the “Warburg effect”, the mechanistic links between this metabolic rewiring and tumorigenesis remain elusive.">
+		<meta name="keywords" content="Warburg effect, G-protein-coupled receptors, GPCRs, tumor microenvironment, aerobic glycolysis, cancer, GPR68, GPR4, GPR65">
+		<link href="https://www.probiologists.com/public/assets/images/favicon/favicon.png" rel="icon">
+		<title>Proton sensing GPCR’s: The missing link to Warburg’s oncogenic legacy?</title>
+				<link rel="canonical" href="https://www.probiologists.com/article/proton-sensing-gpcr-s-the-missing-link-to-warburg-s-oncogenic-legacy" />
+					<meta name="dc.title" content="Proton sensing GPCR&rsquo;s: The missing link to Warburg&rsquo;s oncogenic legacy?">
+			<meta name="dc.source" content="Journal of Cancer Biology,; Volume 5(Issue 2):65-75">
+			<meta name="dc.format" content="text/html">
+			<meta name="dc.publisher" content="ProBiologists">
+			<meta name="dc.date" content="28 October, 2024">
+			<meta name="dc.type" content="Review Article">
+			<meta name="dc.language" content="En">
+			<meta name="dc.copyright" content="2024 The Author(s)">
+			<meta name="dc.rights" content="2024 The Author(s)">
+			<meta name="dc.rightsAgent" content="contact@probiologists.com">
+			<meta name="dc.description" content="A century after Otto Warburg’s seminal discovery of aerobic glycolysis in cancer cells, a phenomenon dubbed the “Warburg effect”, the mechanistic links between this metabolic rewiring and tumorigenesis remain elusive.">
+			<meta name="dc.identifier" content="doi:10.46439/cancerbiology.5.066">
+								<meta name="dc.creator" content="Jessica Cornell">
+										<meta name="dc.creator" content="Samantha Rea">
+										<meta name="dc.creator" content="Leif R Neitzel">
+										<meta name="dc.creator" content="Charles H. Williams">
+										<meta name="dc.creator" content="Charles C. Hong">
+								<meta name="dc.subject" content="">
+
+			<meta name="prism.issn" content="2692-7896">
+			<meta name="prism.publicationName" content="Journal of Cancer Biology">
+			<meta name="prism.publicationDate" content="28 October, 2024">
+			<meta name="prism.volume" content=" Volume 5">
+			<meta name="prism.number" content="Issue 2">
+			<meta name="prism.section" content="Review Article">
+			<meta name="prism.startingPage" content="65">
+			<meta name="prism.endingPage" content="75">
+			<meta name="prism.copyright" content="2024 The Author(s)">
+			<meta name="prism.rightsAgent" content="contact@probiologists.com">
+			<meta name="prism.url" content="https://www.probiologists.com/article/proton-sensing-gpcr-s-the-missing-link-to-warburg-s-oncogenic-legacy">
+			<meta name="prism.doi" content="doi:10.46439/cancerbiology.5.066">
+
+			<meta name="citation_pdf_url" content="https://www.probiologists.com/public/assets/articles/article-pdf-1735637178-702.pdf">
+			<meta name="citation_fulltext_html_url" content="https://www.probiologists.com/article/proton-sensing-gpcr-s-the-missing-link-to-warburg-s-oncogenic-legacy">
+			<meta name="citation_journal_title" content="Journal of Cancer Biology">
+			<meta name="citation_journal_abbrev" content="J Cancer Biol">
+			<meta name="citation_publisher" content="ProBiologists">
+			<meta name="citation_issn" content="2692-7896">
+			<meta name="citation_title" content="Proton sensing GPCR&rsquo;s: The missing link to Warburg&rsquo;s oncogenic legacy?">
+			<meta name="citation_volume" content=" Volume 5">
+			<meta name="citation_issue" content="Issue 2">
+			<meta name="citation_publication_date" content="28 October, 2024">
+			<meta name="citation_online_date" content="28 October, 2024">
+			<meta name="citation_firstpage" content="65">
+			<meta name="citation_lastpage" content="75">
+			<meta name="citation_article_type" content="Review Article">
+			<meta name="citation_fulltext_world_readable" content="">
+			<meta name="citation_language" content="en">
+			<meta name="citation_doi" content="10.46439/cancerbiology.5.066">
+								<meta name="citation_author" content="Jessica Cornell" />
+										<meta name="citation_author" content="Samantha Rea" />
+										<meta name="citation_author" content="Leif R Neitzel" />
+										<meta name="citation_author" content="Charles H. Williams" />
+										<meta name="citation_author" content="Charles C. Hong" />
+							<link rel="stylesheet"
+		href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Roboto:wght@400;700&display=swap">
+		<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.3/css/all.css">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+		<link rel="stylesheet" href="https://www.probiologists.com/public/assets/css/libraries.css">
+		<link rel="stylesheet" href="https://www.probiologists.com/public/assets/css/style.css">
+		<link rel="stylesheet" href="https://www.probiologists.com/public/assets/css/custom-styles.css">
+		<style>
+		.form-control:focus {
+			border-color: #1b3051;
+			background-color: #ffffff;
+		}
+		::selection {
+			background-color: #f8bf00 !important;
+    		color: #000000;
+		}
+		.topnav1 a, .topnav1 a:hover{
+			padding: 14px 5px;
+		}
+		.slide__title{
+			color: #005274 !important;
+		}
+		.slider-pha {
+			color: #005274 !important;
+			font-weight: bold;
+		}
+		.stat-box {
+			background: #005274;
+		}
+		.stat-box h3 {
+			color: #f6bd0b;
+		}
+		.stat-box p {
+			color: #ffffff;
+		}
+		.footer-address {
+			color: #fff;
+		}
+		.page-title-layout5{
+            margin-top: unset;
+        }
+		</style>
+		<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NCHR1ELM30"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NCHR1ELM30');
+</script>
+
+			
+		<script src="https://www.probiologists.com/public/assets/js/jquery-3.5.1.min.js"></script>
+	</head>
+	<body>
+		<div class="wrapper">
+			<div id="preloader">
+				<div class="tb-cell">
+					<div id="page-loading">
+						<div></div>
+						<p>Loading</p>
+					</div>
+				</div>
+			</div>
+			<input type="hidden" id="base_url" name="base_url" value="https://www.probiologists.com" />
+			<!-- =========================
+			Header
+			=========================== -->
+									<header class="header header-layout1">
+				<div class="header-topbar">
+					<div class="container-fluid">
+						<div class="row align-items-center">
+							<div class="col-12">
+								<div class="d-flex align-items-center justify-content-between">
+									<ul class="contact__list d-flex flex-wrap align-items-center list-unstyled mb-0 ml--15">
+										<li>
+											<a class="navbar-brand" href="https://www.probiologists.com/">
+												<img src="https://www.probiologists.com/public/assets/images/logo/probiolosits-logo.png" class="logo-dark" alt="logo" />
+											</a>
+										</li>
+										<li><a href="https://www.probiologists.com/journals">Journals</a></li>
+										<li><a href="https://www.probiologists.com/policies">Policies</a></li>
+										<li><a href="https://www.probiologists.com/register"> Register</a></li>
+										<li><a href="https://www.probiologists.com/contactus"> Contact Us</a></li>
+									</ul>
+									<!-- /.contact__list -->
+									<div class="d-flex">
+										<ul class="topright mb-0">
+											<li><a href="https://www.probiologists.com/universal-search"><i class="fas fa-search"></i></a></li>
+										</ul>
+										<ul class="topright mb-0">
+											<!-- <li><a href="https://www.probiologists.com/special-collections">Special Collections</a></li> -->
+											<li><a href="#">Special Collections</a></li>
+										</ul>
+										<!-- /.social-icons -->
+									</div>
+								</div>
+							</div>
+							<!-- /.col-12 -->
+						</div>
+						<!-- /.row -->
+					</div>
+					<!-- /.container -->
+				</div>
+			</header>
+			<!-- /.Header -->
+
+			<!-- ========================
+				page title 
+				=========================== -->
+			<section class="menubg text-center sticky-navbar">
+				<div class="bg-img"></div>
+				<div class="container-fluid">
+					<div class="row">
+						<div class="col-lg-1 col-md-1 col-sm-12">
+							<a class="" href="https://www.probiologists.com/journal/Journal-of-Cancer-Biology">
+																<img src="https://www.probiologists.com/public/assets/journals/icons/journal-white-icon-1738139445-43.png" class="logo-dark journal-flyer" alt="logo" />
+															</a>
+						</div>
+						<div class="col-lg-5 col-md-5 col-sm-12">
+							<div class="pagetitle__heading3">
+								<h1><p>Journal of Cancer Biology</p></h1>
+								<p>ISSN: 2692-7896</p>							</div>
+						</div>
+						<div class="col-lg-6 col-md-6 col-sm-12">
+							<div class="topnav1" id="myTopnav1">
+								<a href="https://www.probiologists.com/journal/Journal-of-Cancer-Biology" class="
+								active1"><i class="fas fa-home"></i></a>
+								<a href="https://www.probiologists.com/journal/Journal-of-Cancer-Biology-editors" class="
+								">Editors</a>
+								<!--<div class="dropdown1">
+									<button class="dropbtn1">
+										Articles
+										<i class="fa fa-caret-down"></i>
+									</button>
+									<div class="dropdown-content1">
+										<a href="#">Link 1</a>
+										<a href="#">Link 2</a>
+										<a href="#">Link 3</a>
+									</div>
+								</div>-->
+								<div class="dropdown1 ">
+									<button class="dropbtn1">
+										For Author
+										<i class="fa fa-caret-down"></i>
+									</button>
+									<div class="dropdown-content1">
+										<a href="https://www.probiologists.com/journal/Journal-of-Cancer-Biology-author-guidelines">Author Guidelines</a>
+										<a href="https://www.probiologists.com/journal/Journal-of-Cancer-Biology-submit-manuscript">Submit Manuscript</a>
+									</div>
+								</div>
+								<div class="dropdown1 ">
+									<button class="dropbtn1">
+										Articles
+										<i class="fa fa-caret-down"></i>
+									</button>
+									<div class="dropdown-content1">
+										<a href="https://www.probiologists.com/journal/Journal-of-Cancer-Biology-articles">All Articles</a>
+										<a href="https://www.probiologists.com/journal/Journal-of-Cancer-Biology-in-press">Latest Content</a>
+										<a href="https://www.probiologists.com/journal/Journal-of-Cancer-Biology-current-issues">Current Issues</a>
+										<a href="https://www.probiologists.com/journal/Journal-of-Cancer-Biology-archiveList">Archives</a>
+									</div>
+								</div>
+								<div class="dropdown1 ">
+									<button class="dropbtn1">
+										Special Issues
+										<i class="fa fa-caret-down"></i>
+									</button>
+									<div class="dropdown-content1">
+										<a href="https://www.probiologists.com/journal/Journal-of-Cancer-Biology-openspecialIssues">Open Special Issues</a>
+										<a href="https://www.probiologists.com/journal/Journal-of-Cancer-Biology-publishedspecialIssues">Published Special Issues</a>
+										<a href="https://www.probiologists.com/journal/Journal-of-Cancer-Biology-aboutspecialIssues">About Special Issues</a>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<!-- /.col-xl-6 -->
+					</div>
+					<!-- /.row -->
+				</div>
+				<!-- /.container -->
+			</section>
+			<!-- /.page-title -->
+			
+			<style>
+.article-image {
+    text-align: center;
+}
+
+.figure-img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.box-se {
+    width: 500px;
+    background: #fff;
+    border: 3px solid #0e3437;
+}
+.a-basic-info .a-info-cont{
+	min-height: 150px;
+}
+.right-sidebar.sticky-top {
+    top: 100px;
+}
+.rifgtside-text {
+    height: 400px;
+    overflow-y: scroll;
+}
+.legend{
+    background: #def8f6;
+    padding: 10px;
+}
+.dropdown-content1 {
+	z-index: 999 !important;
+}
+.widget__title p{
+    line-height: unset;
+    margin-bottom: unset;
+}
+table {
+    width: 100% !important;
+}
+.list-unstyled p{
+    margin-bottom: 0px;
+	line-height: unset;
+}
+.content p {
+    text-align: unset;
+}
+.articletable{
+	overflow: auto;
+    clear: both;
+    max-height: 80vh;
+    max-width: 99%;
+}
+.full-text img{
+    border: 2px solid #cfcfcf;
+}
+
+.custom-modal {
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.custom-header {
+    background: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+    padding: 18px 25px;
+}
+
+.view-link {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.toolbar {
+    gap: 18px;
+}
+
+.tool-btn {
+    border: none;
+    background: transparent;
+    font-size: 22px;
+    color: #555;
+}
+
+.tool-btn:hover {
+    color: #000;
+}
+
+#zoomRange {
+    width: 220px;
+}
+
+.image-section {
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-y: scroll;
+    height: 80vh;
+}
+
+.modal-image {
+    max-width: 100%;
+    transition: transform 0.3s ease;
+    transform: scale(1);
+}
+
+.description-section {
+    background: #fff;
+    border-left: 1px solid #ddd;
+    padding: 25px;
+    height: 520px;
+    overflow-y: auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+#tableModal .modal-content{
+	overflow-y: scroll;
+}
+
+.article-image {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.figure-img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.figure-block {
+    background: #f5f5f5;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+.figure-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.figure-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.download-btn,
+.expand-btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.download-btn {
+    background: green;
+    color: #fff;
+    text-decoration: none;
+}
+
+.expand-btn {
+    background: #1e88e5;
+    color: white;
+}
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0,0,0,0.9);
+}
+.close-modal {
+	position: absolute;
+    top: 10%;
+    right: 35px;
+    color: black;
+    font-size: 35px;
+    cursor: pointer;
+}
+.modal-dialog .modal-content {
+    height: 90vh;
+}
+/* #imageModalContent{
+	background: #fff;
+	padding: 3%;
+} */
+/* #imageModal img{
+	top: 0px;
+    position: absolute;
+} */
+
+.image-wrapper {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.figure-img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+/* TOP RIGHT ICONS */
+.image-actions {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    gap: 8px;
+}
+
+.icon-btn {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.65);
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-btn:hover {
+    background: rgba(0,0,0,0.85);
+}
+
+.icon-btn i {
+    font-size: 16px;
+}
+
+.image-container {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.article-image {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+/* TOP RIGHT ICONS */
+.image-icons {
+    position: absolute;
+    top: 25px;
+    right: 10px;
+    display: flex;
+    gap: 8px;
+}
+
+.icon-btn {
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.7);
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-btn:hover {
+    background: rgba(0,0,0,0.9);
+}
+
+.icon-btn i {
+    font-size: 15px;
+}
+#figureDescription{
+    height: 70vh;
+    overflow-y: scroll;
+}
+
+.table-wrapper {
+    position: relative;
+    margin: 25px 0;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.table-tools {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8f8f8;
+    padding: 12px 18px;
+    border-bottom: 1px solid #ddd;
+}
+
+.caption-title {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.expand-table-btn {
+    border: none;
+    background: rgba(0,0,0,0.7);
+    color: #fff;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.table-container {
+    overflow-x: auto;
+    padding: 15px;
+}
+.toolbar {
+    gap: 18px;
+}
+.tool-btn {
+    border: none;
+    background: transparent;
+    font-size: 22px;
+    color: #555;
+}
+.custom-table-wrapper {
+    position: relative;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin: 20px 0;
+    overflow: hidden;
+}
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f7f7f7;
+    padding: 12px 16px;
+    border-bottom: 1px solid #ddd;
+}
+
+.table-title {
+    font-weight: 600;
+}
+
+.table-expand-btn {
+    border: none;
+    background: rgba(0,0,0,0.75);
+    color: #fff;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    cursor: pointer;
+    position: absolute;
+    right: 5px;
+    top: 5px;
+}
+
+.table-body {
+    overflow-x: auto;
+    padding: 12px;
+}
+.custom-figure{
+    background: #f7f7f7;
+    padding: 5px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.alert-warning {
+    background-color: unset;
+    border-color: unset;
+    border: unset;
+    margin-bottom: unset;
+}
+</style>
+<style>
+/* .plan__items{
+	padding: 15px !important;
+	margin-bottom: 15px;
+}
+.plan__items p{
+	margin-bottom: unset;
+} */
+a{
+	cursor: pointer;
+}
+.department-list{
+	padding: 10px;
+    margin-left: 5px;
+}
+.department-list li{
+    list-style: none;
+}
+.short-note{
+	margin-top: 15px;
+}
+
+.box-se {
+    width: 500px;
+    background: #fff;
+    border: 3px solid #0e3437;
+}
+.a-basic-info .a-info-cont{
+	min-height: 150px;
+}
+.right-sidebar.sticky-top {
+    top: 100px;
+}
+.rifgtside-text {
+    height: 400px;
+    overflow-y: scroll;
+}
+.legend{
+    background: #def8f6;
+    padding: 10px;
+}
+.dropdown-content1 {
+	z-index: 999 !important;
+}
+.widget__title p{
+    line-height: unset;
+    margin-bottom: unset;
+}
+table {
+    width: 100% !important;
+}
+.list-unstyled p{
+    margin-bottom: 0px;
+	line-height: unset;
+}
+.content p {
+    text-align: unset;
+}
+.articletable{
+	overflow: auto;
+    clear: both;
+    max-height: 80vh;
+    max-width: 99%;
+}
+.full-text img{
+    border: 2px solid #cfcfcf;
+}
+
+.custom-modal {
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.custom-header {
+    background: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+    padding: 18px 25px;
+}
+
+.view-link {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.toolbar {
+    gap: 18px;
+}
+
+.tool-btn {
+    border: none;
+    background: transparent;
+    font-size: 22px;
+    color: #555;
+}
+
+.tool-btn:hover {
+    color: #000;
+}
+
+#zoomRange {
+    width: 220px;
+}
+
+.image-section {
+    background: #fff;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    overflow-y: scroll;
+    height: 75vh;
+}
+
+.modal-image {
+    max-width: 100%;
+    transition: transform 0.3s ease;
+    transform: scale(1);
+}
+
+.description-section {
+    background: #fff;
+    border-left: 1px solid #ddd;
+    padding: 25px;
+    height: 520px;
+    overflow-y: auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+#tableModal .modal-content{
+	overflow-y: scroll;
+}
+.alert-warning {
+    background-color: unset;
+    border-color: unset;
+    border: unset;
+    margin-bottom: unset;
+}
+tr.primary-row{
+    background: #1b3051;
+    color: #fff;
+}
+tr.primary-row td,
+tr.primary-row th{
+    text-align: center;
+    vertical-align: middle;
+}
+</style>
+<input type="hidden" id="article_id" value="702" />
+<input type="hidden" id="image_id" value="1" />
+<section id="content" class=" pb-80">
+	<div class="container-fluid jo96">
+		<div class="row">
+			<div class="col-sm-12 col-md-3 col-lg-3">
+				<aside class="sidebar has-marign-left sticky-top">
+					<div class="widget widget-services">
+						<div class="widget-content scrollright">
+							<ul class="list-unstyled mb-0">
+								<li><a href="#1">Home</a></li>
+																<li><a href="#a">Abstract</a></li>
+																									<li><a href="#2"><p>Introduction</p>
+</a></li>
+																		<li><a href="#3"><p>The Warburg Paradox: Why Forgo Efficient ATP Production?</p>
+</a></li>
+																		<li><a href="#4"><p>Lactic Acidosis: The Purposeful Cost of the Warburg Effect?</p>
+</a></li>
+																		<li><a href="#5"><p>Proton-Sensing GPCRs: Warburg&#39;s Metabolic Signal Transducers</p>
+</a></li>
+																		<li><a href="#6"><p>Small Molecule Modulators of Proton Sensing GPCRs</p>
+</a></li>
+																		<li><a href="#7"><p>Challenges and Considerations in Using Small Molecule Modulators of Proton Sensing GPCRs</p>
+</a></li>
+																		<li><a href="#8"><p>Conclusion</p>
+</a></li>
+																		<li><a href="#9"><p>Competing Interests</p>
+</a></li>
+																		<li><a href="#10"><p>Funding</p>
+</a></li>
+																									<li><a href="#r">References</a></li>
+															</ul>
+						</div><!-- /.widget-content -->
+					</div><!-- /.widget-services -->
+					<!-- /.widget-schedule -->
+					<div>
+												<a href="#" class="">
+						<!--	<img src="/public/assets/images/about/add.jpg"> -->
+						</a>
+											</div>
+				</aside><!-- /.sidebar -->
+			</div>
+
+			<div class="col-sm-12 col-md-6 col-lg-6">
+				<div class="row">
+					<div class="col-sm-12 col-md-12 col-lg-12">
+						<div class="widget-plan mb-30" id="1">
+							<div class="widget__body">
+								<h6><a href="#X" class="jdeh1">Review Article</a>  <a href="#X" class="jdeh2">Open Access</a></h6>
+								<h6> Volume 5 | Issue 2   | DOI: <a href="https://doi.org/10.46439/cancerbiology.5.066" class="doilink">https://doi.org/10.46439/cancerbiology.5.066</a></h6>
+								<h4 class="widget__title"><p>Proton sensing GPCR&rsquo;s: The missing link to Warburg&rsquo;s oncogenic legacy?</p></h4>
+								<h6>
+																				<a id="702-2024" onclick="getAuthorInfo(this.id);" class="ttm-meta-line byline"><i class="fas fa-user"></i> Jessica Cornell<sup>1</sup>, 											</a>
+																						<a id="702-2025" onclick="getAuthorInfo(this.id);" class="ttm-meta-line byline"><i class="fas fa-user"></i> Samantha Rea<sup>1</sup>, 											</a>
+																						<a id="702-2026" onclick="getAuthorInfo(this.id);" class="ttm-meta-line byline"><i class="fas fa-user"></i> Leif R Neitzel<sup>2,3</sup>, 											</a>
+																						<a id="702-2028" onclick="getAuthorInfo(this.id);" class="ttm-meta-line byline"><i class="fas fa-user"></i> Charles H. Williams<sup>2,3,*</sup>, 											</a>
+																						<a id="702-2029" onclick="getAuthorInfo(this.id);" class="ttm-meta-line byline"><i class="fas fa-user"></i> Charles C. Hong<sup>2,3,*</sup>											</a>
+																			</h6>
+																<div id="more-info-block">
+									<ul class="department-list">
+																		<li><sup>1</sup>Department of Medicine, University of Maryland School of Medicine, Baltimore, MD, USA</li>
+																		<li><sup>2</sup>Department of Medicine, Michigan State University College of Human Medicine, East Lansing, MI, USA</li>
+																		<li><sup>3</sup>Henry Ford Health + Michigan State Health Sciences, Detroit, MI, USA</li>
+																		<ul>
+								</div>
+								<a class="pointer" id="viewMoreBtn" onclick="openMoreInfo();"> + Affiliations</a>
+								<a class="pointer" id="hideMoreBtn" onclick="closeMoreInfo();"> - Affiliations</a>
+																<div class="short-note"></div>
+																<div class="row">
+									<div class="col-sm-12 col-md-6">
+										<div class="plan__items">
+											<p><strong>*Corresponding Author</strong></p>
+											<p>Charles H. Williams, will4277@msu.edu ; Charles C. Hong, hongchar@msu.edu</p>										</div>
+									</div><!-- /.col-md-6 -->
+									<div class="col-sm-12 col-md-6">
+										<div class="plan__items">
+											<p><strong>Received Date:</strong> July 26, 2024</p>
+											<p><strong>Accepted Date:</strong> October 21, 2024</p>
+											<!--<p><strong>Published Date:</strong> October 28, 2024</p>-->
+										</div>
+									</div><!-- /.col-md-6 -->
+								</div><!-- /.row -->
+							</div><!-- /.widget__body -->
+														<div class="widget__footer d-flex flex-wrap justify-content-between align-items-center">
+																<div class="w-100"><strong>Citation</strong> <p>Cornell J, Rea S, Neitzel LR, Williams CH, Hong CC. Proton sensing GPCR&rsquo;s: The missing link to Warburg&rsquo;s oncogenic legacy? J Cancer Biol.&nbsp;2024;5(2):65-75.</p></div>
+																<div class="w-100"> <br /><strong>Copyright</strong> </br>© 2024 Cornell J, et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</div>
+															</div><!-- /.widget__footer -->
+													</div>
+						
+												<div class="content" id="a">
+							<h1>Abstract </h1>
+							<div><p>A century after Otto Warburg's seminal discovery of aerobic glycolysis in cancer cells, a phenomenon dubbed the "Warburg effect", the mechanistic links between this metabolic rewiring and tumorigenesis remain elusive. Warburg postulated that this enhanced glucose fermentation to lactate, even in the presence of oxygen, stemmed from an "irreversible respiratory injury" intrinsic to cancer cells. While oxidative phosphorylation yields higher ATP, the Warburg effect paradoxically persists, suggesting that the excess lactate and acid production are worth the deficit. Since Warburg's discovery, it has been demonstrated that the acidic tumor microenvironment activates a myriad of pro-oncogenic phenotypes ranging from therapeutic resistance to immune escape. Here we propose that proton-sensing G-protein-coupled receptors (GPCRs) act as crucial heirs to Warburg's findings by transducing the acid signal from elevated glycolytic lactate into pro-oncogenic signals.</p>
+<p>The increased lactate production characteristic of the Warburg effect causes extracellular acidification. This acidic tumor microenvironment can activate proton-sensing GPCRs like GPR68, a proton-sensing receptor shown to stimulate proliferation, migration, and survival pathways in cancer cells. Such pH sensing is accomplished through protonation of key residues such as histidine, which causes a conformational change to activate various downstream signaling cascades including the MAPK, PI3K/Akt, Rho, and &beta;-arrestin pathways implicated in tumor progression and therapeutic resistance. By coupling Warburg's "respiratory injury" to potent mitogenic signaling, proton-sensing GPCRs like GPR68 may unveil a longstanding mystery &ndash; why forgo efficient ATP generation? As heirs to Warburg's iconic metabolic observations, these proton sensors could represent novel therapeutic targets to disrupt the synergy between the Warburg effect and oncogenic signaling.</p></div>
+						</div>
+																									<div class="content full-text" id="2">
+								<h1><p>Introduction</p>
+</h1>
+								<div>
+									<p>A hundred years have passed since Otto Warburg first described aerobic glycolysis which came to be known as the Warburg effect, a phenomenon in which cancer cells preferentially use glycolysis to generate energy, even in the presence of oxygen [1]. This process, earning Warburg the Nobel Prize in 1931, contrasted with non-cancerous cells which primarily use oxidative phosphorylation to generate energy. Warburg observed that cancer cells had significantly higher levels of lactate production and lower levels of oxygen consumption compared to normal cells [2]. Based on his findings, Warburg proposed that the increased glucose uptake and lactate production in cancer cells was due to a defect in their ability to perform oxidative phosphorylation; thus, aerobic glycolysis was a compensatory mechanism to maintain ATP production. However, this interpretation of the data has been challenged since the early 1950s [3]. Notably many studies have shown that oxidative phosphorylation occurs in cells with normal mitochondrial ability and intact cytochromes [4-8]. The Warburg effect as it is now understood is the conversion of glucose to lactate in the presence of oxygen and functioning mitochondria, typically due to changes in regulation of metabolism as opposed to damage to respiration.</p>
+
+<p>Despite the numerous studies into the Warburg effect, there is still a lack of clarity about why proliferating tumor cells engage in aerobic glycolysis when its counterpart, oxidative phosphorylation, produces a higher yield of ATP. With the inefficient production of ATP production by aerobic glycolysis that many cancers favor, this begs the question "Why do cancer cells prefer to run an energy deficit to metabolize glucose?" An emerging hypothesis considers the Warburg effect in the opposite direction: instead of primarily viewing lactate as a byproduct of metabolism to fuel proliferation, lactate and protons are viewed as the primary product, while ATP and energy is a byproduct. The acidification of the tumor microenvironment (TME) due to the increased production of lactate and protons has shown to promote chemoresistance, drive cancer progression, and increase poor patient outcomes [9,10]. In turn, this allows for the stimulation of cytoprotective signaling pathways through acid-sensing G-protein coupled receptors (GPRC) like GPR68. Here, we discuss proton-sensing GPCRs as an answer to cancer's preference in altering their metabolism towards the Warburg effect.</p>
+								</div>
+							</div> 
+														<div class="content full-text" id="3">
+								<h1><p>The Warburg Paradox: Why Forgo Efficient ATP Production?</p>
+</h1>
+								<div>
+									<p>Understanding the contrast between oxidative phosphorylation and aerobic glycolysis is crucial to appreciate the paradoxical nature of the Warburg effect. Oxidative phosphorylation, the primary ATP generator in normal cells, is an extremely efficient process occurring in the mitochondria. It couples electron transfer through the respiratory chain complexes to pumping of protons across the inner mitochondrial membrane, establishing an electrochemical gradient that powers ATP synthase to produce approximately 36 ATP molecules per glucose molecule [1-3].</p>
+
+<p>In stark contrast, aerobic glycolysis, the hallmark of the Warburg effect, is a cytosolic process that rapidly metabolizes glucose to lactate while netting only 2 ATP molecules per glucose. This dramatic difference in ATP yield makes the prevalence of aerobic glycolysis in proliferating cancer cells paradoxical from a bioenergetic perspective. Despite this inefficiency, the Warburg effect persists, suggesting it confers other advantages beyond maximizing ATP production.</p>
+
+<p>The glycolytic switch is facilitated by upregulation of key enzymes like pyruvate kinase M2 (PKM2) [3-6] which catalyzes the final ATP-generating step, and hexokinase 2 (HK2) [3-7] which phosphorylates glucose for entry into the pathway. Moreover, transcription factors like HIF-1α<sup> </sup>[8-10] induce expression of other glycolytic enzymes and glucose transporters like GLUT1<sup> </sup>[11-19], further amplifying this metabolic rewiring. While portrayed as a desperate attempt to sustain growth, the Warburg effect is an active process driven by complex regulatory mechanisms.</p>
+
+<p>Although aerobic glycolysis is remarkably inefficient compared to oxidative phosphorylation in ATP yield per glucose, cancer cells are not universally glycolytic [20]. A fraction of their metabolism can flux through the TCA cycle, suggesting oxidative phosphorylation remains active to a limited degree. Nonetheless, a profound question lingers – if not solely for ATP production, what advantage does the "inefficient" Warburg effect provide proliferating tumor cells to persist as such a widespread phenomenon? Lactate and acid which are often portrayed as bystanders of aerobic glycolysis, contribute to cancer progression by fostering malignant clonal selection, metastasis, and immune escape [21-28]. Proton-sensing GPCRs may unveil this paradox by coupling lactate acidification to oncogenic signaling pathways.</p>
+								</div>
+							</div> 
+														<div class="content full-text" id="4">
+								<h1><p>Lactic Acidosis: The Purposeful Cost of the Warburg Effect?</p>
+</h1>
+								<div>
+									<p>The Warburg effect's bioenergetic inefficiency, trading 36 potential ATP molecules from oxidative phosphorylation for a mere 2 from glycolysis per glucose, has long perplexed researchers. If ATP generation is not the principal aim, what selective advantage could justify cancer cells willingly operating at an energy deficit? An emerging hypothesis reframes the Warburg paradox by proposing that lactate and protons, rather than ATP, are the primary intended products, with energy being a fortuitous secondary gain.</p>
+
+<p>Supporting this idea, studies suggest ATP levels may not be limiting for cancer cell proliferation [29].<sup> </sup>In fact, excess ATP could impair mitochondrial function, while "futile cycles" that consume ATP paradoxically promote tumor growth [30]. PTEN-deficient cancer cells upregulate ATP-wasting enzymes, and elevated ATP correlates with impaired tumor progression [31]. Notably, insufficient ATP synthase activity can limit NAD+ regeneration, a crucial cofactor [29]. Thus, pathways that consume ATP may indirectly boost proliferation by maintaining NAD+ pools.</p>
+
+<p>Furthermore, with the production of lactate and protons from aerobic metabolism, tumor cells can be selected towards higher proton transport channels to reduce intracellular toxicity [32,33]. Lactate and H+ cotransporters like monocarboxylate transporters MCT1 and MCT4, show increased expression levels in tumor cells [34]. Additionally, the transmembrane protein induced by hypoxia inducible factor 1 subunit alpha (HIF1α), carbonic anhydrase isoform 9 (CA9) and 12 (CA12), are overexpressed in tumor cells and are responsible for catalyzing the reversible hydration of carbon dioxide, producing H+ [35,36]. CA9 has been shown to enhance MCT1 and MCT4, and lactate has been shown to stabilize HIF1a expression, further acidifying the extracellular TME [37]. Proton exchangers like vacuolar H<sup>+</sup>-ATPase (V-ATPase) and Na<sup>+</sup>/H<sup>+</sup> antiporter 1 (NHE1) can also contribute to extracellular acidification when activated [38-40] <strong>(Figure 1)</strong>. The Acidic TME has been shown to drive tumor malignancy including proliferation, invasion, metastasis, immune evasion, and cell death avoidance [21,23-25,27].</p>
+
+
+<div class="custom-figure">
+
+                <div class="image-container">
+
+                    <img src="https://www.probiologists.com/public/assets/images/uploads/image-1735638778-1.png" class="article-image" id="image-4-1">
+
+                    <div class="image-icons">
+
+                        <a href="https://www.probiologists.com/public/assets/images/uploads/image-1735638778-1.png" class="icon-btn download-btn" data-url="https://www.probiologists.com/public/assets/images/uploads/image-1735638778-1.png" download>
+
+                            <i class="fas fa-download"></i>
+
+                        </a>
+
+                        <button class="icon-btn expand-btn" id="4-1">
+
+                            <i class="fas fa-expand"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="warning-box" id="image-legend-4-1">
+
+                    <div class="alert alert-warning" role="alert">
+<p><strong>Figure 1. Proton-sensing GPCRs in the Tumor Microenvironment and Cancer Progression (Top)</strong> The metabolic and molecular processes leading to extracellular acidification in cancer cells. These processes include glucose metabolism through aerobic glycolysis (the Warburg effect), lactate production and export via MCT transporters, CO<sub>2</sub> hydration facilitated by carbonic anhydrases (CA9/12), proton extrusion through transporters such as V-ATPase and NHE1, and the activation of proton-sensing GPCRs (psGPCRs) by extracellular H<sup>+</sup>. The activation of HIF-1α induces the expression of CA9/12. <strong>(Bottom left)</strong> The functions of four proton-sensing GPCRs (GPR4, GPR65, GPR68, and GPR132) within TME cells. <strong>(Bottom Right) </strong>The functions of four proton-sensing GPCRs (GPR4, GPR65, GPR68, and GPR132) within cancer cells responding to the autocrine acidification caused by the Warburg effect.</p>
+</div>
+
+                </div>
+
+            </div>
+<p>From this perspective, the Warburg effect represents not simply an upregulation of glycolysis at oxidative phosphorylation's expense. Instead, it reflects a metabolic reprogramming where pyruvate is diverted away from the TCA cycle and channeled towards lactate fermentation. While counterintuitive from an energetic view, this metabolic shift may serve a distinct purpose – generating and exporting lactate and its associated acidity as intended products to produce a proton-rich tumor microenvironment.</p>
+								</div>
+							</div> 
+														<div class="content full-text" id="5">
+								<h1><p>Proton-Sensing GPCRs: Warburg&#39;s Metabolic Signal Transducers</p>
+</h1>
+								<div>
+									<p>The vertebrate repertoire to detect the acidity characteristic of the tumor microenvironment is surprisingly limited. Standing out as promising candidates are the proton-sensing G-protein-coupled receptors (GPCRs), a specialized family exquisitely tuned to transduce extracellular acidification into intracellular signals. Broadly, GPCRs are the largest membrane protein family, consisting of seven transmembrane α-helices, an extracellular N-terminus, and an intracellular C-terminus. GPCRs mediate cellular responses to various stimuli including neurotransmitters and hormones [41].</p>
+
+<p>Upon proton activation, proton-sensing GPCRs initiate downstream signaling cascades like MAPK/ERK, PIP/PLC, and Rho – pathways intimately linked to driving hallmarks of malignancy including proliferative signaling, resisting cell death, activating invasion and metastasis [42,43]. GPR68 which is the prototypical proton sensing GPCR is inactive at physiologic pH 7.4 but becomes fully activated as the surrounding milieu acidifies to pH 6.4 – conditions often found in the glycolytic microenvironments of solid tumors [44]. Proton-sensing GPCRs' ability to directly couple the acidic byproduct of aerobic glycolysis to potent oncogenic signaling implicates proton-sensing GPCRs as crucial signal transducers underlying Warburg's metabolic observations <strong>(Figure 2)</strong>.</p>
+
+
+<div class="custom-figure">
+
+                <div class="image-container">
+
+                    <img src="https://www.probiologists.com/public/assets/images/uploads/image-1735638812-1.png" class="article-image" id="image-5-1">
+
+                    <div class="image-icons">
+
+                        <a href="https://www.probiologists.com/public/assets/images/uploads/image-1735638812-1.png" class="icon-btn download-btn" data-url="https://www.probiologists.com/public/assets/images/uploads/image-1735638812-1.png" download>
+
+                            <i class="fas fa-download"></i>
+
+                        </a>
+
+                        <button class="icon-btn expand-btn" id="5-1">
+
+                            <i class="fas fa-expand"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="warning-box" id="image-legend-5-1">
+
+                    <div class="alert alert-warning" role="alert">
+<p><strong>Figure 2. Multiple Proton-sensing GPCR Signal through G proteins in Response to the Tumor Microenvironment. </strong>The metabolic and molecular processes leading to extracellular acidification in cancer cells. These processes include glucose metabolism through aerobic glycolysis (the Warburg effect), lactate production and export via MCT transporters, and the activation of proton-sensing GPCRs (psGPCRs) by extracellular H<sup>+</sup>. The functions of four proton-sensing GPCRs (GPR4, GPR65, GPR68, and GPR132) within cancer cells are mediated through a diversity of Ga proteins.</p>
+</div>
+
+                </div>
+
+            </div>
+
+<p>Representing nearly a third of all pharmaceutical targets, GPCRs are an established and attractive class for therapeutic development [45,46]. Arora, <em>et al</em>. combined transcriptomic datasets with patient-survival data to further understand the vast network of GPCR signaling pathway in tumor cells and give insight into additional therapeutic targets [47]. Notably, there are a small handful of the GPCR targeting therapeutics for cancer indications <strong>(Table 1)</strong>. Targeting specific proton-sensors could disrupt the synergy between Warburg's metabolic derangement and downstream oncogenic signaling. Below, we will highlight the numerous studies demonstrating the multifaceted roles of proton sensing GPCRs in promoting both cancer cell-autonomous and non-autonomous mechanisms of tumor progression.</p>
+
+<div class="custom-table-wrapper">
+
+                <div class="table-header">
+
+                    <div class="table-title">
+                        Table 1:  Table of GPCRs with clinically verified effects on cancer.
+                    </div>
+
+                    <button class="table-expand-btn" data-table-id="table-5-1">
+
+                        <i class="fas fa-expand"></i>
+
+                    </button>
+
+                </div>
+
+                <div class="table-body" id="table-5-1">
+
+                    <table class="table table-bordered">
+	
+	<tbody>
+		<tr class="primary-row">
+			<td>
+			<p><strong>GPCR</strong></p>
+			</td>
+			<td>
+			<p><strong>Approved Indication</strong></p>
+			</td>
+			<td>
+			<p><strong>Function</strong></p>
+			</td>
+			<td>
+			<p><strong>Agonist</strong></p>
+			</td>
+			<td>
+			<p><strong>Antagonist</strong></p>
+			</td>
+			<td>
+			<p><strong>Citations</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>CXCR4</p>
+			</td>
+			<td>
+			<p>Multiple myeloma,</p>
+
+			<p>Non-Hodgkin lymphoma,</p>
+
+			<p>T-cell Leukemia</p>
+			</td>
+			<td>
+			<p>Promotes cell migration, invasion, and metastasis</p>
+			</td>
+			<td>
+			<p>ATI-2341</p>
+			</td>
+			<td>
+			<p>BKT140</p>
+
+			<p>Balixafortide</p>
+
+			<p>Mavorixafor</p>
+
+			<p><strong>Plerixafor</strong></p>
+			</td>
+			<td>
+			<p>[114-116]</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>D1R</p>
+			</td>
+			<td>
+			<p>Prolactinoma*</p>
+			</td>
+			<td>
+			<p>Regulates cell proliferation, growth, and apoptosis</p>
+			</td>
+			<td>
+			<p>SKF 81297</p>
+
+			<p>Fenoldopam</p>
+			</td>
+			<td>
+			<p>SCH23390</p>
+
+			<p>SCH39166</p>
+			</td>
+			<td>
+			<p>[117]</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>GnRHR</p>
+			</td>
+			<td>
+			<p>Prostate cancer,</p>
+
+			<p>Breast cancer</p>
+			</td>
+			<td>
+			<p>Regulates secretion of LH and FSH hormones</p>
+			</td>
+			<td>
+			<p>Buserelin</p>
+
+			<p><strong>Goserelin</strong></p>
+
+			<p>Leuprorelin</p>
+
+			<p><strong>Triptorelin</strong></p>
+			</td>
+			<td>
+			<p><strong>Degarelix</strong></p>
+
+			<p>Linzagolix</p>
+
+			<p><strong>Relugolix</strong></p>
+			</td>
+			<td>
+			<p>[118]</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>SMO</p>
+			</td>
+			<td>
+			<p>Basal cell carcinoma</p>
+			</td>
+			<td>
+			<p>Regulate cell differentiation, growth, and invasion</p>
+			</td>
+			<td>
+			<p>Clobetasol</p>
+
+			<p>Halcinonide</p>
+			</td>
+			<td>
+			<p><strong>Sonidegib</strong></p>
+
+			<p><strong>Vismodegib</strong></p>
+			</td>
+			<td>
+			<p> </p>
+
+			<p>[119,120]</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>SSTR</p>
+			</td>
+			<td>
+			<p>Gastroenteropancreatic neuroendocrine tumors,</p>
+
+			<p>Carcinoid tumors</p>
+			</td>
+			<td>
+			<p>Regulate hormonal secretion, cell proliferation and apoptosis</p>
+			</td>
+			<td>
+			<p>Lanreotide</p>
+
+			<p><strong>Lutathera</strong></p>
+
+			<p>Octreotide</p>
+			</td>
+			<td>
+			<p>Pasireotide</p>
+			</td>
+			<td>
+			<p>[121-123]</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+                </div>
+
+            </div>
+
+<p> </p>
+
+<p><strong>GPR4 and cancer</strong></p>
+
+<p>GPR4 is expressed in a variety of tissues and cell types, ranging from neurons and immune cells to vascular cells. In skin cancers, GPR4 is expressed in compound nevus cell nevi, squamous cell carcinoma, basal cell carcinoma and malignant melanoma, with malignant melanoma expression being highest among skin cancers [48]. GPR4 expression promotes progression in colorectal cancer cells and ovarian cancer and causes oncogenic transformation when expressed in 3T3 cells [49-51]. In colon cancer cells, GPR4 expression drives Hippo pathway activation with loss of GPR4 decreasing both HIPPO responsive genes, phosphorylation, and cell survival [51].</p>
+
+<p>Besides its role in cell survival and proliferation, GPR4 has been implicated in regulating tumor cell motility with conflicting roles. In both melanoma cells and prostate cancer cells, over-expressing GPR4 strongly inhibited migration and invasion <em>in vitro</em> and reduced pulmonary metastasis [52]. However, GPR4 over-expressing SK-Mel-28 cells showed increased migration in impedance-based electrical wounding and migration assay. Yet, in the same publication, the same cells only showed increased migration at pH 7.5 in Boyden chamber experiments, but not at pH 6.5 [53]. While these potentially conflicting findings could result from contextual differences in assays, multiple studies provide strong evidence of GPR4 promoting activation Rho. RhoA activation leads to the formation of stress fibers and focal adhesions, which are essential for cell adhesion and migration. Stress fibers are composed of thick bundles of actin filaments that provide structural support for the cell. Focal adhesions are complex protein structures that anchor the cell to the extracellular matrix and provide a mechanical link between the actin cytoskeleton and the extracellular environment [54,55]. Similarly, RhoA activation also promotes the formation of actomyosin contractile forces, which are important for cell movement. Actomyosin contractile forces are generated by the interaction between actin filaments and myosin motor proteins. Notably, melanoma cells also have polarized distribution of extracellular pH, and even more acidic domains created by NHE1 at focal adhesions [56,57].</p>
+
+<p>Beyond cell autonomous roles, GPR4 activation has also been implicated in cancer progression by influencing non cancer cells as well. In two separate orthotopic models, angiogenesis and tumor proliferation were both decreased in mice lacking GPR4 [58]. Consistent with this finding, GPR4 was found to promote angiogenesis in head and neck cancer, and high levels of GPR4 expression are correlated with increased microvascular density in epithelial Ovarian carcinoma [59,60]. This ability to modulate tumor vasculature is thought to be through modulating VEGFR2 receptor expression in the local endothelial cells [58].<sup> </sup>Notably, the role of GPR4 in endothelial cells also extends to the formation of the paracellular gap [61]. Taken together, GPR4 regulates migration, however, further study is needed to fully understand how and where endogenous GPR4 is activated in cells, how that influences tumor cell behavior, and how these findings translate to a tumor <em>in vivo</em>.</p>
+
+<p><strong>GPR65 (TDAG8) and cancer</strong></p>
+
+<p>GPR65, also known as TDAG8, is a proton-sensing G-protein-coupled receptor that plays a crucial role in various cellular processes. Its expression has been detected in immune cells, including T and B lymphocytes, as well as in lymphoid tissues, lungs, and small intestines [62]. In cancer, GPR65 is overexpressed in several tumor types, including squamous cell carcinoma, epidermal malignant melanoma, and dermal portions of nevus cell nevi [51]. GPR65 has also been detected in kidney, ovarian, breast, and colon cancers [48,63-65]. Overexpression of GPR65 in Lewis lung carcinoma (LLC) cells has been shown to promote tumor growth in animal models [66]. Similarly, knock down of GPR65 in NCI-H460 human non-small cell lung cancer cells reduced cell survival <em>in vitro</em> and decreased tumor development <em>in vivo</em> [67]. These findings suggest GPR65 may contribute to tumor progression by enhancing cell survival and proliferation [66]. However, acidic activation of the GPR65 receptor decreases the expression of c-Myc in human lymphoma cells, which reduces proliferation and tumorigenesis [67]. This indicates a complex, context-dependent role of GPR65 in different cancer types and cellular environments.</p>
+
+<p>In addition to its role in tumor cells, GPR65 significantly impacts the tumor microenvironment (TME). The TME, which consists of various cell types, including immune cells, fibroblasts, and endothelial cells, is crucial for tumor progression and metastasis. GPR65 is known to modulate immune cell function within the TME. Its expression in immune cells, such as T and B lymphocytes, and its regulation of the immune microenvironment are critical for cancer progression [67,68]. The receptor's activity has been linked to both the activation and inhibition of apoptosis in different cellular contexts, suggesting that it might help create an immune-suppressive environment that favors tumor growth [69]. Moreover, GPR65 has been identified as a potential immune checkpoint, regulating the immune response within the TME [67]. By influencing the immune cells' behavior and potentially promoting an acidic TME, GPR65 contributes to a milieu that supports tumor survival and growth. Thus, GPR65's dual role in both tumor cells and the TME highlights its importance as a target for cancer therapy, with the potential to disrupt tumor-promoting signals and enhance anti-tumor immunity [70,71]. Therefore, it is thought that GPR65 might have context dependent effects in cancer progression.</p>
+
+<p><strong>GPR68 and cancer</strong></p>
+
+<p>GPR68, also known as OGR1, is expressed in a variety of tissues and cell types, including the spleen, testis, small intestine, peripheral blood leukocytes (PBL), placenta, kidney, brain, lung, vasculature, heart, and pancreas [72-76]. In a survey of skin cancers, GPR68 was rarely seen in squamous cell carcinoma but like GPR4, and GPR65 was found in Nevus cell nevi and malignant melanoma [35]. GPR68 expression is expressed in a number of cancers including pancreatic ductal adenocarcinoma [77,78], lung cancer, osteosarcoma MG-63 cells [79], medulloblastoma [80,81], Merkel cell carcinoma (MCC) [82] and glioblastoma (GBM). Notably, GPR68 is upregulated in both breast cancer and head and neck cancer when compared to control tissue [83,84]. Furthermore, in both these cancers increased GPR68 was found to correlate to worse outcomes [83,84].</p>
+
+<p>In cell autonomous roles, GPR68 is required for pH-dependent regulation of proliferation and apoptosis through the G protein α subunit 12/13 (G12/13) in -Rho GTPases-YAP pathway [85]. Consistent with an increased proliferation in response to acidic media SKOV-3 (ovarian) and ECC1 (endometrium), both lines express GPR68. Despite the high degree of molecular heterogeneity, a wide array of glioblastoma cell lines have demonstrated sensitivity to GPR68 inhibition. Williams <em>et al.</em> demonstrated <em>in vitro</em> and Neitzel <em>et al.</em> demonstrated <em>in vivo</em> that GPR68 proteins in glioblastoma sense acid produced in an autocrine manner. They found that inhibiting GPR68 with specific small molecule inhibitors blocked this sensing mechanism, which in turn induced ferroptosis—a regulated, iron-dependent form of cell death—in GBM cells. This process involved the upregulation of ATF4 and its target CHAC1, leading to glutathione depletion and subsequent lipid peroxidation. Notably, the inhibition of GPR68 selectively triggered ferroptosis in GBM cells while leaving non-cancerous cells unaffected [86,87].</p>
+
+<p>GPR68 has also been shown to play a role in cancer progression by modulating the tumor microenvironment. For example, GPR68 has been shown to promote angiogenesis in tumors [88,89], which is essential for tumor growth and metastasis GPR68 has also been shown to regulate the production of pro-inflammatory cytokines and chemokines, which can recruit immune cells to the tumor and promote inflammation. In summary, GPR68 plays both cell autonomous and non-cell autonomous roles in cancer progression, including regulating cell proliferation, migration, and invasion, as well as modulating the tumor microenvironment and promoting angiogenesis and inflammation.</p>
+
+<p><strong>GPR132 and cancer</strong></p>
+
+<p>Due to its stabilizing effects on HIF-1α and ability to influence macrophage signaling, lactate may also be proposed as a primary product of the Warburg effect. Lactate is known to activate a G-coupled protein receptor called GPR132, also known as G2A, in macrophages. GPR132 deletion in a mouse model of breast cancer has been shown to inhibit tumor growth, suggesting that GPR132 may play a role in promoting breast cancer cell proliferation and survival [65]. In human colon cancer cells, silencing GPR132 affects cell proliferation and epithelial-to-mesenchymal transition (EMT), indicating GPR132 might be involved in maintaining the cancerous characteristics of colon cancer cells [90].</p>
+
+<p>In acute myeloid leukemia (AML) cells, GPR132 activation can lead to cell differentiation. The activation of GPR132 in AML has therapeutic potential, as evidenced by the use of specific agonists to probe its role in treating the disease [91]. GPR132 also plays a role in the interaction between cancer cells and tumor-associated macrophages. Cancer cell-derived lactate activates macrophage GPR132, which in turn promotes cancer metastasis, indicating GPR132 facilitates a pro-tumoral environment [92]. Deletion of GPR132 in macrophages has been shown to decrease metastasis of breast cancer. In addition, GPR132 expression in breast cancers is noted to be correlated with poor prognosis. Furthermore, HIF-1α can further stimulate lactate production, by signaling through genes like mucin MUC1, thus potentially providing positive feedback for lactate production/to continually activate HIF-1α.</p>
+								</div>
+							</div> 
+														<div class="content full-text" id="6">
+								<h1><p>Small Molecule Modulators of Proton Sensing GPCRs</p>
+</h1>
+								<div>
+									<p>G protein-coupled receptors (GPCRs) represent a large proportion of pharmacological drug targets [45,93]. In the case of proton-sensing GPCRs, various small molecule modulators have been developed, offering opportunities for therapeutic intervention [94,95].</p>
+
+<p>For GPR4, while no agonists are currently known, two antagonists have been identified: NE 52-QQ57 [96] and GPR4 Antagonist C39c [97], demonstrating the receptor's amenability to chemical modulation.</p>
+
+<p>In contrast, GPR65 has several characterized pharmacological tools. BTB09089 [98] and ZINC13684400 [94] function as allosteric agonists, while ZINC62678696 acts as an allosteric inhibitor of BTB09089 activation [94]. Although these molecules have primarily been used to study GPR65's role in inflammation, Pathios Therapeutics recently presented findings at AACR highlighting a GPR65 antagonist that characterized the receptor's critical role in mediating immunosuppressive signaling in tumor-associated macrophages [99].</p>
+
+<p>For GPR68, numerous agonists have emerged, including a family of 3-5 disubstituted isoxazoles initially described [73], followed by the positive allosteric modulator ogerin and MS48107 [100]. Notably, the use of lorazepam, a benzodiazepine with off-target GPR68 agonist activity, correlated with worse outcomes in pancreatic cancer patients [101]. Regarding antagonists, ogremorphin is commercially available [86], while Takeda has distributed its GPR68 inhibitor GPR68-I, and Certa Therapeutics is investigating FT011, a GPR68 antagonist, for renal fibrosis [102].</p>
+
+<p>Finally, for GPR132, NOX-6-7 and ONC212 (a fluorinated analog of ONC201) function as agonists [103,104], while NOX-6-18 acts as an antagonist [103]. This target is being developed for treatment of diabetes and attenuation of weight gain. The anti-cancer compound ONC212 has been shown to activate GPR132 in tumor cells, and silencing GPR132 affects the cytotoxicity of ONC212, suggesting GPR132 is a critical target for this compound's anti-cancer effects [104].</p>
+
+<p>This growing arsenal of small molecule modulators targeting proton-sensing GPCRs holds promise for therapeutic applications by modulating the signaling pathways downstream of these pH-sensing receptors.</p>
+								</div>
+							</div> 
+														<div class="content full-text" id="7">
+								<h1><p>Challenges and Considerations in Using Small Molecule Modulators of Proton Sensing GPCRs</p>
+</h1>
+								<div>
+									<p>While small molecule modulators of proton-sensing GPCRs offer promising therapeutic avenues, there are notable challenges associated with their specificity and potential toxicities. First off target effects must be considered, many GPCR modulators have off target effects on other GPCRs, leading to unintended activation or inhibition of signaling pathways that are crucial for normal physiological functions. Clozapine, an antipsychotic drug is primarily a serotonin 5-HT2A receptor antagonist but also binds to dopamine receptors, adrenergic receptors, and muscarinic acetylcholine receptors, spanning multiple GPCR families. Similarly, Propranolol is primarily a β-adrenergic receptor antagonist, but it also interacts with 5-HT1A receptors, affecting serotonin pathways, demonstrating its activity beyond adrenergic GPCRs.</p>
+
+<p>Off-target effects are a significant concern in drug development, particularly when targeting receptors within the same family. The cannabinoid receptors, specifically CB1 and CB2, exemplify this issue. Nabilone, a synthetic cannabinoid approved by the FDA, exhibits a modestly higher affinity for the CB1 receptor compared to CB2, with a ratio of approximately 2:1 [105]. This slight difference in affinity can lead to unintended interactions, potentially resulting in off-target effects that complicate therapeutic outcomes [106,107].</p>
+
+<p>In the context of receptor antagonism, the knockout phenotypes of the proton sensing G protein-coupled receptors GPR4, GPR65, GPR68, and GPR132 provide critical insights into the physiological roles of these receptors and their associated side effects. For instance, the knockout of GPR4 in mice has been linked to severe vascular abnormalities, including spontaneous hemorrhages and defective vascular smooth muscle cell coverage, indicating a crucial role in vascular development and permeability [61]. This suggests that antagonism of GPR4 could lead to significant vascular instability and hemorrhagic events. Similarly, GPR65 knockout mice exhibit defects in immune system development, which raises concerns that small molecule antagonists targeting this receptor could disrupt normal immune function, despite these mice showing resistance to various immune disorders [108-110].</p>
+
+<p>The GPR68 receptor has been implicated in tooth enamel formation and osteoclastogenesis, with its knockout in mice revealing no severe health concerns in adults, although it does play a role in dental health [111]. In contrast, GPR132 knockout mice appear phenotypically normal but develop late-onset lymphoproliferative autoimmune syndrome, suggesting that prolonged antagonism of this receptor may have deleterious effects [112]. These findings underscore the necessity for drug development projects to carefully consider the potential liabilities associated with receptor antagonism, as addressing these limitations could enhance therapeutic efficacy while minimizing adverse effects. Notably allosteric modulators are an important tool in this respect as they might mitigate some of the known on-target toxicities that may exist [113].</p>
+
+<p>In summary, the intricate dynamics of small molecule and receptors, particularly within the GPCR families, necessitate a thorough understanding of the physiological roles of these receptors to mitigate undesirable effects during drug development. Future research should focus on refining drug design to optimize therapeutic outcomes while minimizing risks associated with off-target effects, or negative on target effects.</p>
+								</div>
+							</div> 
+														<div class="content full-text" id="8">
+								<h1><p>Conclusion</p>
+</h1>
+								<div>
+									<p>A century after Otto Warburg's groundbreaking observations, we are still uncovering deeper significance behind the Warburg effect and aerobic glycolysis in cancer cells. While initially perplexing in its bioenergetic inefficiency, this metabolic rewiring may represent an adaptive strategy to purposefully generate lactate and protonic acid as key drivers of malignancy.</p>
+
+<p>As the heirs to Warburg's metabolic findings, proton-sensing GPCRs like GPR68, GPR4, GPR65, and GPR132 transduce the acidic signal from elevated glycolytic lactate into potent oncogenic signaling cascades. Through activation of proliferative, migratory, and pro-survival pathways like MAPK, PI3K/Akt, Rho, and β-arrestin, these pH sensors can couple Warburg's "respiratory injury" to tangible hallmarks of cancer progression.</p>
+
+<p>Moreover, acid-sensing GPCRs exert influence beyond cancer cell-autonomous effects. Their activation modulates the tumor microenvironment, promoting angiogenesis, inflammation, and immune escape – processes crucial for continued tumor growth and metastasis. The impacts of lactate and acidosis on vascular permeability, immune suppression, and therapy resistance underscore the relevance of proton sensing in cancer's pathogenesis.</p>
+
+<p>As our understanding of these key pH transducers advances, proton-sensing GPCRs emerge as intriguing therapeutic targets with the potential to disrupt the synergistic relationship between Warburg's archetypal metabolic derangement and core oncogenic mechanisms. Targeting this family could blunt cancer's ability to exploit acidosis for its proliferative advantage. In this light, acid-sensing GPCRs represent an underexplored frontier – the long-awaited molecular heirs poised to elucidate and antagonize Warburg's paradoxical metabolic legacy.</p>
+								</div>
+							</div> 
+														<div class="content full-text" id="9">
+								<h1><p>Competing Interests</p>
+</h1>
+								<div>
+									<p>CHW and CCH are inventors on an issued patent related to this manuscript. JC, SR, CHW, and CCH are inventors on a patent application related to this manuscript.</p>
+								</div>
+							</div> 
+														<div class="content full-text" id="10">
+								<h1><p>Funding</p>
+</h1>
+								<div>
+									<p>This work was funded by NIGMS R01GM118557 and NIH NHLBI R01HL167192A1 to CCH, LRN was supported by T32 AR007592-26.</p>
+								</div>
+							</div> 
+																			<div class="content" id="r"><h1>References</h1> 
+						<div>
+							1. Lipmann F. Metabolic generation and utilization of phosphate bond energy. In: Source Book in Chemistry, 1900–1950. Harvard University Press; 1968 Dec 31. pp. 381-3.<br /> <br />2. Kalckar HM. Origins of the concept oxidative phosphorylation. Mol Cell Biochem. 1974 Nov 15;5(1-2):55-63.<br /> <br />3. Suh DH, Kim MA, Kim H, Kim MK, Kim HS, Chung HH, et al. Association of overexpression of hexokinase II with chemoresistance in epithelial ovarian cancer. Clin Exp Med. 2014 Aug;14(3):345-53.<br /> <br />4. Lee HG, Kim H, Son T, Jeong Y, Kim SU, Dong SM, et al. Regulation of HK2 expression through alterations in CpG methylation of the HK2 promoter during progression of hepatocellular carcinoma. Oncotarget. 2016 Jul 5;7(27):41798-41810.<br /> <br />5. Li Z, Li X, Wu S, Xue M, Chen W. Long non-coding RNA UCA1 promotes glycolysis by upregulating hexokinase 2 through the mTOR-STAT3/microRNA143 pathway. Cancer Sci. 2014 Aug;105(8):951-5.<br /> <br />6. Wang Y, Yun Y, Wu B, Wen L, Wen M, Yang H, et al. FOXM1 promotes reprogramming of glucose metabolism in epithelial ovarian cancer cells via activation of GLUT1 and HK2 transcription. Oncotarget. 2016 Jul 26;7(30):47985-47997.<br /> <br />7. Wolf A, Agnihotri S, Micallef J, Mukherjee J, Sabha N, Cairns R, et al. Hexokinase 2 is a key mediator of aerobic glycolysis and promotes tumor growth in human glioblastoma multiforme. J Exp Med. 2011 Feb 14;208(2):313-26.<br /> <br />8. Yeung SJ, Pan J, Lee MH. Roles of p53, MYC and HIF-1 in regulating glycolysis - the seventh hallmark of cancer. Cell Mol Life Sci. 2008 Dec;65(24):3981-99.<br /> <br />9. Höckel M, Vaupel P. Tumor hypoxia: definitions and current clinical, biologic, and molecular aspects. J Natl Cancer Inst. 2001 Feb 21;93(4):266-76.<br /> <br />10. Lu H, Forbes RA, Verma A. Hypoxia-inducible factor 1 activation by aerobic glycolysis implicates the Warburg effect in carcinogenesis. J Biol Chem. 2002 Jun 28;277(26):23111-5.<br /> <br />11. Koch A, Ebert EV, Seitz T, Dietrich P, Berneburg M, Bosserhoff A, et al. Characterization of glycolysis-related gene expression in malignant melanoma. Pathol Res Pract. 2020 Jan;216(1):152752.<br /> <br />12. Reyna-Hernández MA, Alarcón-Romero LDC, Ortiz-Ortiz J, Illades-Aguiar B, Jiménez-López MA, Ocampo-Bárcenas A, et al. GLUT1, LDHA, and MCT4 Expression Is Deregulated in Cervical Cancer and Precursor Lesions. J Histochem Cytochem. 2022 Jun;70(6):437-46.<br /> <br />13. Graziano F, Ruzzo A, Giacomini E, Ricciardi T, Aprile G, Loupakis F, et al. Glycolysis gene expression analysis and selective metabolic advantage in the clinical progression of colorectal cancer. Pharmacogenomics J. 2017 Jun;17(3):258-64.<br /> <br />14. An J, Zhang Y, He J, Zang Z, Zhou Z, Pei X, et al. Lactate dehydrogenase A promotes the invasion and proliferation of pituitary adenoma. Sci Rep. 2017 Jul 5;7(1):4734.<br /> <br />15. Xintaropoulou C, Ward C, Wise A, Queckborner S, Turnbull A, Michie CO, et al. Expression of glycolytic enzymes in ovarian cancers and evaluation of the glycolytic pathway as a strategy for ovarian cancer treatment. BMC Cancer. 2018 Jun 5;18(1):636.<br /> <br />16. Singer K, Kastenberger M, Gottfried E, Hammerschmied CG, Büttner M, Aigner M, et al. Warburg phenotype in renal cell carcinoma: high expression of glucose-transporter 1 (GLUT-1) correlates with low CD8(+) T-cell infiltration in the tumor. Int J Cancer. 2011 May 1;128(9):2085-95.<br /> <br />17. Azuma M, Shi M, Danenberg KD, Gardner H, Barrett C, Jacques CJ, et al. Serum lactate dehydrogenase levels and glycolysis significantly correlate with tumor VEGFA and VEGFR expression in metastatic CRC patients. Pharmacogenomics. 2007 Dec;8(12):1705-13.<br /> <br />18. Hartmann S, Agostinelli C, Diener J, Döring C, Fanti S, Zinzani PL, et al. GLUT1 expression patterns in different Hodgkin lymphoma subtypes and progressively transformed germinal centers. BMC Cancer. 2012 Dec 10;12:586.<br /> <br />19. Zhou X, Chen R, Xie W, Ni Y, Liu J, Huang G. Relationship between 18F-FDG accumulation and lactate dehydrogenase A expression in lung adenocarcinomas. J Nucl Med. 2014 Nov;55(11):1766-71.<br /> <br />20. Zu XL, Guppy M. Cancer metabolism: facts, fantasy, and fiction. Biochem Biophys Res Commun. 2004 Jan 16;313(3):459-65.<br /> <br />21. Boedtkjer E, Pedersen SF. The Acidic Tumor Microenvironment as a Driver of Cancer. Annu Rev Physiol. 2020 Feb 10;82:103-26.<br /> <br />22. Justus CR, Dong L, Yang LV. Acidic tumor microenvironment and pH-sensing G protein-coupled receptors. Front Physiol. 2013 Dec 5;4:354. <br /> <br />23. Sutoo S, Maeda T, Suzuki A, Kato Y. Adaptation to chronic acidic extracellular pH elicits a sustained increase in lung cancer cell invasion and metastasis. Clin Exp Metastasis. 2020 Feb;37(1):133-44.<br /> <br />24. Kato Y, Ozawa S, Miyamoto C, Maehata Y, Suzuki A, Maeda T, Baba Y. Acidic extracellular microenvironment and cancer. Cancer Cell Int. 2013 Sep 3;13(1):89.<br /> <br />25. Worsley CM, Veale RB, Mayne ES. The acidic tumour microenvironment: Manipulating the immune response to elicit escape. Hum Immunol. 2022 May;83(5):399-408.<br /> <br />26. Bailey KM, Wojtkowiak JW, Hashim AI, Gillies RJ. Targeting the metabolic microenvironment of tumors. Adv Pharmacol. 2012;65:63-107.<br /> <br />27. Hunter A, Hendrikse A, Renan M, Abratt R. Does the tumor microenvironment influence radiation-induced apoptosis? Apoptosis. 2006 Oct;11(10):1727-35. <br /> <br />28. Roma-Rodrigues C, Mendes R, Baptista PV, Fernandes AR. Targeting tumor microenvironment for cancer therapy. International journal of molecular sciences. 2019 Feb 15;20(4):840.<br /> <br />29. Luengo A, Li Z, Gui DY, Sullivan LB, Zagorulya M, Do BT, et al. Increased demand for NAD+ relative to ATP drives aerobic glycolysis. Mol Cell. 2021 Feb 18;81(4):691-707.e6.<br /> <br />30. Fang M, Shen Z, Huang S, Zhao L, Chen S, Mak TW, et al. The ER UDPase ENTPD5 promotes protein N-glycosylation, the Warburg effect, and proliferation in the PTEN pathway. Cell. 2010 Nov 24;143(5):711-24.<br /> <br />31. Naguib A, Mathew G, Reczek CR, Watrud K, Ambrico A, Herzka T, et al. Mitochondrial Complex I Inhibitors Expose a Vulnerability for Selective Killing of Pten-Null Cells. Cell Rep. 2018 Apr 3;23(1):58-67.<br /> <br />32. Izumi H, Torigoe T, Ishiguchi H, Uramoto H, Yoshida Y, Tanabe M, et al. Cellular pH regulators: potentially promising molecular targets for cancer chemotherapy. Cancer Treat Rev. 2003 Dec;29(6):541-9.<br /> <br />33. Spugnini EP, Sonveaux P, Stock C, Perez-Sayans M, De Milito A, Avnet S, et al. Proton channels and exchangers in cancer. Biochim Biophys Acta. 2015 Oct;1848(10 Pt B):2715-26.<br /> <br />34. Pinheiro C, Garcia EA, Morais-Santos F, Scapulatempo-Neto C, Mafra A, Steenbergen RD, et al. Lactate transporters and vascular factors in HPV-induced squamous cell carcinoma of the uterine cervix. BMC Cancer. 2014 Oct 8;14:751. <br /> <br />35. Yamagata M, Hasuda K, Stamato T, Tannock IF. The contribution of lactic acid to acidification of tumours: studies of variant cells lacking lactate dehydrogenase. Br J Cancer. 1998 Jun;77(11):1726-31.<br /> <br />36. Newell K, Franchi A, Pouysségur J, Tannock I. Studies with glycolysis-deficient cells suggest that production of lactic acid is not the only cause of tumor acidity. Proc Natl Acad Sci U S A. 1993 Feb 1;90(3):1127-31.<br /> <br />37. Panisova E, Kery M, Sedlakova O, Brisson L, Debreova M, Sboarina M, et al. Lactate stimulates CA IX expression in normoxic cancer cells. Oncotarget. 2017 Sep 12;8(44):77819-35.<br /> <br />38. De Milito A, Canese R, Marino ML, Borghi M, Iero M, Villa A, et al. pH-dependent antitumor activity of proton pump inhibitors against human melanoma is mediated by inhibition of tumor acidity. Int J Cancer. 2010 Jul 1;127(1):207-19.<br /> <br />39. Ohta T, Numata M, Yagishita H, Futagami F, Tsukioka Y, Kitagawa H, et al. Expression of 16 kDa proteolipid of vacuolar-type H(+)-ATPase in human pancreatic cancer. Br J Cancer. 1996 Jun;73(12):1511-7.<br /> <br />40. Daniel C, Bell C, Burton C, Harguindey S, Reshkin SJ, Rauch C. The role of proton dynamics in the development and maintenance of multidrug resistance in cancer. Biochim Biophys Acta. 2013 May;1832(5):606-17.<br /> <br />41. Chaudhary PK, Kim S. An Insight into GPCR and G-Proteins as Cancer Drivers. Cells. 2021 Nov 24;10(12):3288.<br /> <br />42. Burotto M, Chiou VL, Lee JM, Kohn EC. The MAPK pathway across different malignancies: a new perspective. Cancer. 2014 Nov 15;120(22):3446-56.<br /> <br />43. Uribe ML, Marrocco I, Yarden Y. EGFR in Cancer: Signaling Mechanisms, Drugs, and Acquired Resistance. Cancers (Basel). 2021 Jun 1;13(11):2748.<br /> <br />44. Sriram K, Insel PA. G Protein-Coupled Receptors as Targets for Approved Drugs: How Many Targets and How Many Drugs? Mol Pharmacol. 2018 Apr;93(4):251-8.<br /> <br />45. Hauser AS, Attwood MM, Rask-Andersen M, Schiöth HB, Gloriam DE. Trends in GPCR drug discovery: new agents, targets and indications. Nat Rev Drug Discov. 2017 Dec;16(12):829-42.<br /> <br />46. Arora C, Matic M, Bisceglia L, Di Chiaro P, De Oliveira Rosa N, Carli F, et al. The landscape of cancer-rewired GPCR signaling axes. Cell Genom. 2024 May 8;4(5):100557.<br /> <br />47. Ludwig MG, Vanek M, Guerini D, Gasser JA, Jones CE, Junker U, et al. Proton-sensing G-protein-coupled receptors. Nature. 2003 Sep 4;425(6953):93-8.<br /> <br />48. Klatt W, Wallner S, Brochhausen C, Stolwijk JA, Schreml S. Expression profiles of proton-sensing G-protein coupled receptors in common skin tumors. Sci Rep. 2020 Sep 18;10(1):15327.<br /> <br />49. Sin WC, Zhang Y, Zhong W, Adhikarakunnathu S, Powers S, Hoey T, et al. G protein-coupled receptors GPR4 and TDAG8 are oncogenic and overexpressed in human cancers. Oncogene. 2004 Aug 19;23(37):6299-303.<br /> <br />50. Bai Z, Wu Y, Yan Y, Bai S, Kang H, Ma W, et al. Downregulation of GPR4 and TCF7 Promotes Apoptosis and Inhibits Growth and Invasion of Ovarian Cancer Cells. Anticancer Agents Med Chem. 2021;21(12):1544-50. <br /> <br />51. Yu M, Cui R, Huang Y, Luo Y, Qin S, Zhong M. Increased proton-sensing receptor GPR4 signalling promotes colorectal cancer progression by activating the hippo pathway. EBioMedicine. 2019 Oct;48:264-76. <br /> <br />52. Castellone RD, Leffler NR, Dong L, Yang LV. Inhibition of tumor cell migration and metastasis by the proton-sensing GPR4 receptor. Cancer Lett. 2011 Dec 22;312(2):197-208.<br /> <br />53. Stolwijk JA, Wallner S, Heider J, Kurz B, Pütz L, Michaelis S, et al. GPR4 in the pH-dependent migration of melanoma cells in the tumor microenvironment. Exp Dermatol. 2023 Apr;32(4):479-90.<br /> <br />54. Donnelly SK, Miskolci V, Garrastegui AM, Cox D, Hodgson L. Characterization of Genetically Encoded FRET Biosensors for Rho-Family GTPases. Methods Mol Biol. 2018;1821:87-106. <br /> <br />55. Mahlandt EK, Arts JJG, van der Meer WJ, van der Linden FH, Tol S, van Buul JD, et al. Visualizing endogenous Rho activity with an improved localization-based, genetically encoded biosensor. J Cell Sci. 2021 Sep 1;134(17):jcs258823. <br /> <br />56. Stock C, Mueller M, Kraehling H, Mally S, Noël J, Eder C, et al. pH nanoenvironment at the surface of single melanoma cells. Cell Physiol Biochem. 2007;20(5):679-86.<br /> <br />57. Ludwig FT, Schwab A, Stock C. The Na+ /H+ -exchanger (NHE1) generates pH nanodomains at focal adhesions. J Cell Physiol. 2013 Jun;228(6):1351-8. <br /> <br />58. Wyder L, Suply T, Ricoux B, Billy E, Schnell C, Baumgarten BU, et al. Reduced pathological angiogenesis and tumor growth in mice lacking GPR4, a proton sensing receptor. Angiogenesis. 2011 Dec;14(4):533-44. <br /> <br />59. Jing Z, Xu H, Chen X, Zhong Q, Huang J, Zhang Y, et al. The Proton-Sensing G-Protein Coupled Receptor GPR4 Promotes Angiogenesis in Head and Neck Cancer. PLoS One. 2016 Apr 14;11(4):e0152789.<br /> <br />60. Ren J, Jin W, Gao YE, Zhang Y, Zhang X, Zhao D, et al. Relations between GPR4 expression, microvascular density (MVD) and clinical pathological characteristics of patients with epithelial ovarian carcinoma (EOC). Curr Pharm Des. 2014;20(11):1904-16.<br /> <br />61. Krewson EA, Sanderlin EJ, Marie MA, Akhtar SN, Velcicky J, Loetscher P, et al. The Proton-Sensing GPR4 Receptor Regulates Paracellular Gap Formation and Permeability of Vascular Endothelial Cells. iScience. 2020 Feb 21;23(2):100848. <br /> <br />62. Justus CR, Sanderlin EJ, Dong L, Sun T, Chi JT, Lertpiriyapong K, et al. Contextual tumor suppressor function of T cell death-associated gene 8 (TDAG8) in hematological malignancies. J Transl Med. 2017 Oct 10;15(1):204.<br /> <br />63. Alexander SPH, Battey J, Benson HE, Benya R V., Bonner TI, Davenport AP, et al. Class A Orphans in GtoPdb v.2023.1. IUPHAR/BPS Guide to Pharmacology CITE 2023;2023. <br /> <br />64. Cosín-Roger J, Ortiz-Masia D, Barrachina MD, Calatayud S. Metabolite Sensing GPCRs: Promising Therapeutic Targets for Cancer Treatment? Cells. 2020 Oct 23;9(11):2345.<br /> <br />65. Ward C, Meehan J, Gray ME, Murray AF, Argyle DJ, Kunkler IH, et al. The impact of tumour pH on cancer progression: strategies for clinical intervention. Explor Target Antitumor Ther. 2020;1(2):71-100.<br /> <br />66. Ihara Y, Kihara Y, Hamano F, Yanagida K, Morishita Y, Kunita A, et al. The G protein-coupled receptor T-cell death-associated gene 8 (TDAG8) facilitates tumor development by serving as an extracellular pH sensor. Proc Natl Acad Sci U S A. 2010 Oct 5;107(40):17309-14. <br /> <br />67. Wang L, Sun L, Sun H, Xing Y, Zhou S, An G, et al. GPR65 as a potential immune checkpoint regulates the immune microenvironment according to pan-cancer analysis. Heliyon. 2023 Feb 10;9(2):e13617.<br /> <br />68. Li Z, Dong L, Dean E, Yang LV. Acidosis decreases c-Myc oncogene expression in human lymphoma cells: a role for the proton-sensing G protein-coupled receptor TDAG8. Int J Mol Sci. 2013 Oct 11;14(10):20236-55.<br /> <br />69. Insel PA, Sriram K, Salmerón C, Wiley SZ. Proton-sensing G protein-coupled receptors: detectors of tumor acidosis and candidate drug targets. Future Med Chem. 2020 Mar;12(6):523-32.<br /> <br />70. Ryder C, McColl K, Zhong F, Distelhorst CW. Acidosis promotes Bcl-2 family-mediated evasion of apoptosis: involvement of acid-sensing G protein-coupled receptor Gpr65 signaling to Mek/Erk. J Biol Chem. 2012 Aug 10;287(33):27863-75.<br /> <br />71. Malone MH, Wang Z, Distelhorst CW. The glucocorticoid-induced gene tdag8 encodes a pro-apoptotic G protein-coupled receptor whose activation promotes glucocorticoid-induced apoptosis. J Biol Chem. 2004 Dec 17;279(51):52850-9.<br /> <br />72. Nakakura T, Mogi C, Tobo M, Tomura H, Sato K, Kobayashi M, et al. Deficiency of proton-sensing ovarian cancer G protein-coupled receptor 1 attenuates glucose-stimulated insulin secretion. Endocrinology. 2012 Sep;153(9):4171-80.<br /> <br />73. Russell JL, Goetsch SC, Aguilar HR, Coe H, Luo X, Liu N, et al. Regulated expression of pH sensing G Protein-coupled receptor-68 identified through chemical biology defines a new drug target for ischemic heart disease. ACS Chem Biol. 2012 Jun 15;7(6):1077-83.<br /> <br />74. Wang T, Zhou G, He M, Xu Y, Rusyniak WG, Xu Y, et al. GPR68 Is a Neuroprotective Proton Receptor in Brain Ischemia. Stroke. 2020 Dec;51(12):3690-3700.<br /> <br />75. Xu J, Mathur J, Vessières E, Hammack S, Nonomura K, Favre J, et al. GPR68 Senses Flow and Is Essential for Vascular Physiology. Cell. 2018 Apr 19;173(3):762-775.e16.<br /> <br />76. Xu Y, Casey G. Identification of human OGR1, a novel G protein-coupled receptor that maps to chromosome 14. Genomics. 1996 Jul 15;35(2):397-402.<br /> <br />77. Wiley SZ, Sriram K, Liang W, Chang SE, French R, McCann T, et al. GPR68, a proton-sensing GPCR, mediates interaction of cancer-associated fibroblasts and cancer cells. FASEB J. 2018 Mar;32(3):1170-1183.<br /> <br />78. Insel PA, Sriram K, Wiley SZ, Wilderman A, Katakia T, McCann T, et al. GPCRomics: GPCR Expression in Cancer Cells and Tumors Identifies New, Potential Biomarkers and Therapeutic Targets. Front Pharmacol. 2018 May 22;9:431.<br /> <br />79. Wang J, Sun Y, Tomura H, Okajima F. Ovarian cancer G-protein-coupled receptor 1 induces the expression of the pain mediator prostaglandin E2 in response to an acidic extracellular environment in human osteoblast-like cells. Int J Biochem Cell Biol. 2012 Nov;44(11):1937-41. <br /> <br />80. Wei WC, Huang WC, Lin YP, Becker EBE, Ansorge O, Flockerzi V, et al. Functional expression of calcium-permeable canonical transient receptor potential 4-containing channels promotes migration of medulloblastoma cells. J Physiol. 2017 Aug 15;595(16):5525-44. <br /> <br />81. Huang WC, Swietach P, Vaughan-Jones RD, Ansorge O, Glitsch MD. Extracellular acidification elicits spatially and temporally distinct Ca2+ signals. Curr Biol. 2008 May 20;18(10):781-5.<br /> <br />82. Nassios A, Wallner S, Haferkamp S, Klingelhöffer C, Brochhausen C, Schreml S. Expression of proton-sensing G-protein-coupled receptors in selected skin tumors. Exp Dermatol. 2019 Jan;28(1):66-71.<br /> <br />83. Elemam NM, Youness RA, Hussein A, Shihab I, Yakout NM, Elwany YN, et al. Expression of GPR68, an Acid-Sensing Orphan G Protein-Coupled Receptor, in Breast Cancer. Front Oncol. 2022 Mar 4;12:847543.<br /> <br />84. Zhang W, Han Y, Li W, Cao L, Yan L, Qin C, et al. Clinical data analysis reveals the role of OGR1 (GPR68) in head and neck squamous cancer. Animal Model Exp Med. 2020 Mar 18;3(1):55-61.<br /> <br />85. Zhu H, Guo S, Zhang Y, Yin J, Yin W, Tao S, et al. Proton-sensing GPCR-YAP Signalling Promotes Cancer-associated Fibroblast Activation of Mesenchymal Stem Cells. Int J Biol Sci. 2016 Feb 5;12(4):389-96.<br /> <br />86. Williams CH, Neitzel LR, Cornell J, Rea S, Mills I, Silver MS, et al. GPR68-ATF4 signaling is a novel prosurvival pathway in glioblastoma activated by acidic extracellular microenvironment. Exp Hematol Oncol. 2024 Jan 31;13(1):13.<br /> <br />87. Neitzel LR, Fuller DT, Williams CH, Hong CC. Inhibition of GPR68 kills glioblastoma in zebrafish xenograft models. BMC Res Notes. 2024;17:235.<br /> <br />88. Yan L, Singh LS, Zhang L, Xu Y. Role of OGR1 in myeloid-derived cells in prostate cancer. Oncogene. 2014 Jan 9;33(2):157-64.<br /> <br />89. Singh LS, Berk M, Oates R, Zhao Z, Tan H, Jiang Y, et al. Ovarian cancer G protein-coupled receptor 1, a new metastasis suppressor gene in prostate cancer. J Natl Cancer Inst. 2007 Sep 5;99(17):1313-27.<br /> <br />90. Shen S, Guo Q, Zhan S. MicroRNA-612 regulates the proliferation and epithelial-to-mesenchymal transition of human colon cancer cells via G protein-coupled receptor 132 (GPR132). Tropical Journal of Pharmaceutical Research. 2021;20(7):1345-50.<br /> <br />91. Yi C, He J, Huang D, Zhao Y, Zhang C, Ye X, et al. Activation of orphan receptor GPR132 induces cell differentiation in acute myeloid leukemia. Cell Death Dis. 2022 Nov 27;13(11):1004.<br /> <br />92. Chen P, Zuo H, Xiong H, Kolar MJ, Chu Q, Saghatelian A, et al. Gpr132 sensing of lactate mediates tumor-macrophage interplay to promote breast cancer metastasis. Proc Natl Acad Sci U S A. 2017 Jan 17;114(3):580-5.<br /> <br />93. Yang D, Zhou Q, Labroska V, Qin S, Darbalaei S, Wu Y, et al. G protein-coupled receptors: structure- and function-based drug discovery. Signal Transduct Target Ther. 2021 Jan 8;6(1):7.<br /> <br />94. Huang XP, Karpiak J, Kroeze WK, Zhu H, Chen X, Moy SS, et al. Allosteric ligands for the pharmacologically dark receptors GPR68 and GPR65. Nature. 2015 Nov 26;527(7579):477-83.<br /> <br />95. Tobo A, Tobo M, Nakakura T, Ebara M, Tomura H, Mogi C, et al. Characterization of Imidazopyridine Compounds as Negative Allosteric Modulators of Proton-Sensing GPR4 in Extracellular Acidification-Induced Responses. PLoS One. 2015 Jun 12;10(6):e0129334.<br /> <br />96. Velcicky J, Miltz W, Oberhauser B, Orain D, Vaupel A, Weigand K, et al. Development of Selective, Orally Active GPR4 Antagonists with Modulatory Effects on Nociception, Inflammation, and Angiogenesis. J Med Chem. 2017 May 11;60(9):3672-83. <br /> <br />97. Miltz W, Velcicky J, Dawson J, Littlewood-Evans A, Ludwig MG, Seuwen K, et al. Design and synthesis of potent and orally active GPR4 antagonists with modulatory effects on nociception, inflammation, and angiogenesis. Bioorg Med Chem. 2017 Aug 15;25(16):4512-25. <br /> <br />98. Onozawa Y, Fujita Y, Kuwabara H, Nagasaki M, Komai T, Oda T. Activation of T cell death-associated gene 8 regulates the cytokine production of T cells and macrophages in vitro. Eur J Pharmacol. 2012 May 15;683(1-3):325-31.<br /> <br />99. Cipriani B, Miller D, Naylor A, Milne G, Young B, Satchell R, et al. Inhibition of GPR65 counteracts low pH induced immunosuppressive polarization of macrophages: In vitro and in vivo characterization of potent, selective and orally bioavailable small molecule GPR65 antagonists. Cancer Research. 2022 Jun 15;82(12_Supplement):2162.<br /> <br />100. Yu X, Huang XP, Kenakin TP, Slocum ST, Chen X, Martini ML, et al. Design, Synthesis, and Characterization of Ogerin-Based Positive Allosteric Modulators for G Protein-Coupled Receptor 68 (GPR68). J Med Chem. 2019 Aug 22;62(16):7557-74.<br /> <br />101. Cornwell AC, Tisdale AA, Venkat S, Maraszek KE, Alahmari AA, George A, et al. Lorazepam Stimulates IL6 Production and Is Associated with Poor Survival Outcomes in Pancreatic Cancer. Clin Cancer Res. 2023 Sep 15;29(18):3793-812.<br /> <br />102. American Society of Nephrology | Kidney Week - Abstract Details (2022) n.d. https://www.asn-online.org/education/kidneyweek/2022/program-abstract.aspx?controlId=3767783 (accessed June 24, 2024).<br /> <br />103. Wang JL, Dou XD, Cheng J, Gao MX, Xu GF, Ding W, et al. Functional screening and rational design of compounds targeting GPR132 to treat diabetes. Nat Metab. 2023 Oct;5(10):1726-46.<br /> <br />104. Nii T, Prabhu VV, Ruvolo V, Madhukar N, Zhao R, Mu H, et al. Imipridone ONC212 activates orphan G protein-coupled receptor GPR132 and integrated stress response in acute myeloid leukemia. Leukemia. 2019 Dec;33(12):2805-16.<br /> <br />105. Ashton JC, Wright JL, McPartland JM, Tyndall JD. Cannabinoid CB1 and CB2 receptor ligand specificity and the development of CB2-selective agonists. Curr Med Chem. 2008;15(14):1428-43.<br /> <br />106. Liu C, Yuan C, Wu P, Zhu C, Fang H, Wang L, et al. Computational investigation on the binding modes of Rimonabant analogs with CB1 and CB2. Chem Biol Drug Des. 2018 Sep;92(3):1699-707. <br /> <br />107. Chen W, Xu C, Liu HY, Long L, Zhang W, Zheng ZB, et al. Novel selective cannabinoid CB(1) receptor antagonist MJ08 with potent in vivo bioactivity and inverse agonistic effects. Acta Pharmacol Sin. 2011 Sep;32(9):1148-58.<br /> <br />108. Radu CG, Cheng D, Nijagal A, Riedinger M, McLaughlin J, Yang LV, et al. Normal immune development and glucocorticoid-induced thymocyte apoptosis in mice deficient for the T-cell death-associated gene 8 receptor. Mol Cell Biol. 2006 Jan;26(2):668-77.<br /> <br />109. Cipriani B, Naylor A, Milne G, Young B, Satchell R, Sarkar S, et al. GPR65 is a critical mediator of low pH induced immunosuppressive signalling in tumor associated macrophages: Human target validation of GPR65 as a novel innate immune checkpoint and discovery of potent, selective GPR65 antagonists. Cancer Research. 2021 Jul 1;81(13_Supplement):1631.<br /> <br />110. Wirasinha RC, Vijayan D, Smith NJ, Parnell GP, Swarbrick A, Brink R, et al. GPR65 inhibits experimental autoimmune encephalomyelitis through CD4+ T cell independent mechanisms that include effects on iNKT cells. Immunol Cell Biol. 2018 Feb;96(2):128-36.<br /> <br />111. Parry DA, Smith CE, El-Sayed W, Poulter JA, Shore RC, Logan CV, et al. Mutations in the pH-Sensing G-protein-Coupled Receptor GPR68 Cause Amelogenesis Imperfecta. Am J Hum Genet. 2016 Oct 6;99(4):984-90.<br /> <br />112. Gpr132 MGI Mouse Gene Detail - MGI:1890220 - G protein-coupled receptor 132 n.d. https://www.informatics.jax.org/marker/MGI:1890220 (accessed October 15, 2024).<br /> <br />113. Lindsley CW, Emmitte KA, Hopkins CR, Bridges TM, Gregory KJ, Niswender CM, et al. Practical Strategies and Concepts in GPCR Allosteric Modulator Discovery: Recent Advances with Metabotropic Glutamate Receptors. Chem Rev. 2016 Jun 8;116(11):6707-41. <br /> <br />114. Negro S, Zanetti G, Mattarei A, Valentini A, Megighian A, Tombesi G, et al. An Agonist of the CXCR4 Receptor Strongly Promotes Regeneration of Degenerated Motor Axon Terminals. Cells. 2019 Sep 30;8(10):1183.<br /> <br />115. Tchernychev B, Ren Y, Sachdev P, Janz JM, Haggis L, O'Shea A, et al. Discovery of a CXCR4 agonist pepducin that mobilizes bone marrow hematopoietic cells. Proc Natl Acad Sci U S A. 2010 Dec 21;107(51):22255-9. <br /> <br />116. Chatterjee S, Behnam Azad B, Nimmagadda S. The intricate role of CXCR4 in cancer. Adv Cancer Res. 2014;124:31-82.<br /> <br />117. Borcherding DC, Tong W, Hugo ER, Barnard DF, Fox S, LaSance K, et al. Expression and therapeutic targeting of dopamine receptor-1 (D1R) in breast cancer. Oncogene. 2016 Jun 16;35(24):3103-13. <br /> <br />118. Fanis P, Neocleous V, Papapetrou I, Phylactou LA, Skordis N. Gonadotropin-Releasing Hormone Receptor (GnRHR) and Hypogonadotropic Hypogonadism. Int J Mol Sci. 2023 Nov 4;24(21):15965.<br /> <br />119. Nicheperovich A, Townsend-Nicholson A. Towards Precision Oncology: The Role of Smoothened and Its Variants in Cancer. J Pers Med. 2022 Oct 5;12(10):1648.<br /> <br />120. Arensdorf AM, Marada S, Ogden SK. Smoothened Regulation: A Tale of Two Signals. Trends Pharmacol Sci. 2016 Jan;37(1):62-72.<br /> <br />121. Priyadarshini S, Allison DB, Chauhan A. Comprehensive Assessment of Somatostatin Receptors in Various Neoplasms: A Systematic Review. Pharmaceutics. 2022 Jul 1;14(7):1394. <br /> <br />122. Zhang B, Xue L, Wu ZB. Structure and Function of Somatostatin and its Receptors in Endocrinology. Endocr Rev. 2024 Aug 8:bnae022.<br /> <br />123. FDA approves lutetium Lu 177 dotatate for pediatric patients 12 years and older with GEP-NETS | FDA n.d. https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-lutetium-lu-177-dotatate-pediatric-patients-12-years-and-older-gep-nets (accessed October 14, 2024).<br /> <br />	
+						</div>
+						</div>
+											</div>
+				</div>
+			</div>
+			<div class="col-sm-12 col-md-3 col-lg-3">
+				<div class="right-sidebar sticky-top">
+					<div class="right-buttons">
+						<ul>
+							<li><a href="https://www.probiologists.com/public/assets/articles/article-pdf-1735637178-702.pdf" target="_blank"><i class="icon-pdf-file"></i> Download PDF</a></li>							<li><a href="https://www.probiologists.com/register"><i class="icon-user"></i> Join as Reviewer</a></li>
+							<li><a href="https://www.probiologists.com/propose-a-special-issue"><i class="icon-health-report"></i> Propose a Special Issue</a></li>
+							<li><a href="https://pubmed.ncbi.nlm.nih.gov/39641117/" target="_blank"><i class="icon-eye"></i> Read in PubMed</a></li>						</ul>
+					</div>
+
+					<div class="rifgtside-text">
+						<h4>Recommended Articles</h4>
+												<div class="right-box">
+							<h5><a href="https://www.probiologists.com/article/harnessing-innovation-for-the-future-of-breast-cancer-management"><p>Harnessing innovation for the future of breast&nbsp;cancer management</p></a></h5>
+							<div class="featured-article-desc"><p><strong>Background:</strong> Breast cancer remains a major global health burden despite therapeutic advances, necessitating further innovations to address persistent challenges like therapeutic resistance, adverse effects, and mortality in subgroups. Emerging technologies offer promising opportunities in this regard through data-driven, precise, and personalized approaches.</p></div>
+							<h6><a href="#"></a></h6>
+						</div>
+												<div class="right-box">
+							<h5><a href="https://www.probiologists.com/article/a-scoping-review-of-outcome-measures-in-ovarian-cancer-clinical-trials"><p>A scoping review of outcome measures in ovarian cancer clinical trials</p></a></h5>
+							<div class="featured-article-desc"><p>The incorporation of patient-reported outcomes (PROs) is essential for assessing whether a cancer treatment enhances overall patient well-being, beyond merely extending survival. This scoping review aimed to identify and analyze the use of PROs in ovarian cancer clinical trials.</p></div>
+							<h6><a href="#"></a></h6>
+						</div>
+												<div class="right-box">
+							<h5><a href="https://www.probiologists.com/article/significance-of-brca-genetic-testing-for-preoperative-breast-cancer-patients"><p>Significance of BRCA genetic testing for preoperative breast cancer patients</p></a></h5>
+							<div class="featured-article-desc"><p>Examining BRCA mutations in preoperative breast cancer patients is very important when selecting a surgical procedure. Although there are advantages and disadvantages associated with knowing about the presence of genetic mutations, including for the patient&rsquo;s family, there are many benefits for the patient. BRCA genetic testing should be recommended for patients who are strongly suspected of being positive for a BRCA mutation.&nbsp;</p></div>
+							<h6><a href="#"></a></h6>
+						</div>
+												<div class="right-box">
+							<h5><a href="https://www.probiologists.com/article/molecular-signatures-of-aggressive-pediatric-liver-cancer"><p>Molecular signatures of aggressive pediatric&nbsp;liver cancer</p></a></h5>
+							<div class="featured-article-desc"><p>Liver masses account for 5 to 6% of pediatric cancer, which includes hepatoblastoma (HBL) along with rare cases of hepatocellular carcinoma (HCC). The most dangerous form of pediatric liver cancer is aggressive HBL, which can be characterized by chemo-resistance and multiple nodules or metastases at diagnosis, all correlating with worse clinical prognosis. Despite intensive studies and a significant improvement in overall outcomes, very little is known about the key molecular pathways which determine the aggressiveness of pediatric liver cancer.</p></div>
+							<h6><a href="#"></a></h6>
+						</div>
+												<div class="right-box">
+							<h5><a href="https://www.probiologists.com/article/deregulation-of-slug-snail2-and-tgf-crosstalk-in-airway-epithelial-stem-progenitor-cells-a-key-link-between-copd-and-lung-cancer"><p>Deregulation of Slug/Snail2 and TGF-&beta;&nbsp;crosstalk in airway epithelial stem/progenitor&nbsp;cells: A key link between COPD and lung&nbsp;cancer?</p></a></h5>
+							<div class="featured-article-desc"><p>This commentary focuses on two recent publications showing deregulation of the transcription factor Slug/Snail2 and TGF-&beta; function in primary bronchial basal/progenitor cells of patients with Chronic Obstructive Pulmonary Disease (COPD) and the impact on proliferation and the expression of genes involved in stem cell maintenance. We discuss the molecular mechanisms related to the exhaustion of airway basal stem/progenitor cells in tobacco smoke-induced COPD, as well as putative links between COPD and lung cancer at the molecular level.</p></div>
+							<h6><a href="#"></a></h6>
+						</div>
+											</div>
+				</div>
+			</div>
+		<!-- /.col-lg-4 -->
+		</div><!-- /.row -->
+	</div><!-- /.container -->
+</section>
+
+<div class="box-se" id="box-se">
+    <div class="box-head">
+        <strong>Author Information</strong>
+        <span class="other-popup-close">X</span>
+    </div>
+    <div class="a-box-body" id="author-info">
+        
+    </div>
+</div>
+
+<!-- The Modal -->
+<div class="modal" id="referenceModal">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h4 class="modal-title">References Information</h4>
+        <button type="button" class="btn-close" id="referenceModalClose">X</button>
+      </div>
+      <!-- Modal body -->
+      <div class="modal-body" id="reference-info">
+		
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="imageModal" class="modal">
+	<div id="imageModalContent">
+		
+	</div>
+</div>
+
+<div class="modal fade"
+     id="tableModal">
+
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 id="tableTitle"></h5>
+
+                <button
+                    class="btn-close"
+                    data-bs-dismiss="modal">
+                </button>
+
+				<button
+                class="close-table-btn"
+                title="Close" onclick="closeTableModal();">
+
+					<i class="fa fa-times"></i>
+
+				</button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <div id="expandedTable">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+$(function(e) {
+	var moveLeft = 20;
+	var moveDown = 10;
+
+	$('.ttm-meta-line').click(function(e) {
+		// alert('Clicked');
+		e.preventDefault();
+		$("div#box-se").css({'top': e.pageY-100 ,'left':e.pageX-100});
+	});
+	$('.ttm-meta-line').click(function(e) {
+		e.preventDefault();
+		$('div#box-se').show(50)
+		.css('top', e.pageY + moveDown)
+		.css('left', e.pageX + moveLeft)
+		.appendTo('body');
+	});
+	$(".other-popup-close").click(function(){
+		$(this).parent().parent().hide(50)
+	});
+});
+function getAuthorInfo(aval)
+{
+	var base_url = $("#base_url").val();
+	var avalArr = aval.split('-');
+    var article_id = avalArr[0];
+    var author_id = avalArr[1];
+    $.ajax
+    ({
+        type: "POST",
+        url: base_url+"/Journals/getAuthorInfo",
+        data: {article_id:article_id,author_id:author_id},
+        success: function(retval)
+        { 
+            // alert(retval);
+            $("#author-info").html(retval);
+        }
+    });
+	return false;
+}
+$( "a[href^='reference-']" ).click(
+	function(event)
+	{
+		var base_url = $("#base_url").val();
+		var article_id = $("#article_id").val();
+		var referenceVal = $(this).attr('href');
+		$(this).addClass("reference-line");
+		$.ajax
+		({
+			type: "POST",
+			url: base_url+"/Journals/getReferenceInfo",
+			data: {article_id:article_id,referenceVal:referenceVal},
+			success: function(retval)
+			{ 
+				// alert(retval);//return false;
+				$("#reference-info").html(retval);
+				$('#referenceModal').modal('show');
+			}
+		});
+		event.preventDefault();
+		return false;
+	}
+);
+$("#referenceModalClose").click(function()
+{
+	$('#referenceModal').modal('hide');
+});
+$("#more-info-block").hide();
+$("#viewMoreBtn").show();
+$("#hideMoreBtn").hide();
+function openMoreInfo()
+{
+	$("#more-info-block").show(1000);
+	$("#viewMoreBtn").hide();
+	$("#hideMoreBtn").show();
+}
+function closeMoreInfo()
+{
+	$("#more-info-block").hide(1000);
+	$("#viewMoreBtn").show();
+	$("#hideMoreBtn").hide();
+}
+
+$(document).on(
+    "click",
+    ".expand-btn",
+    function () {
+		let id = this.id;
+		// alert(id);
+		let src = $("#image-"+id).attr('src');
+		let imageLegent = $("#image-legend-"+id).html();
+		// alert(imageLegent);return false;
+        // $("#expandedImage")
+        //     .attr("src", src);
+		// $("#imageLegent").html(imageLegent);
+        // $("#imageModal")
+        //     .fadeIn();
+		var base_url = $("#base_url").val();
+		$.ajax
+		({
+			type: "POST",
+			url: base_url+"/Articles/prepareArticleImageInformation",
+			data: {id:id,src:src,imageLegent:imageLegent},
+			success: function(retval)
+			{
+				$("#imageModalContent").html(retval);
+				$("#imageModal").fadeIn();
+			}
+		});
+    }
+);
+function closeModal()
+{
+	$("#imageModal").hide();
+}
+$(document).on(
+    "click",
+    ".table-expand-btn",
+    function () {
+
+        let tableId =
+            $(this)
+            .data("table-id");
+
+        let tableHtml =
+            $("#" + tableId)
+            .html();
+
+        $("#expandedTable")
+            .html(tableHtml);
+
+        $("#tableModal")
+            .modal("show");
+    }
+);
+function closeTableModal()
+{
+	$("#tableModal").modal('hide');
+}
+</script>
+
+			<!-- ========================
+			gallery
+			=========================== -->
+			<!-- <section class="gallery1 pt-0 pb-50 pt-50">
+				<div class="container">
+					<div class="row">
+						<div class="col-sm-12 col-md-1 col-lg-1"></div>
+						<div class="col-sm-12 col-md-10 col-lg-10">
+							<div class="contentfooterabt">
+								<h2>About Scientific Archives</h2>
+								<p>Scientific Archives is a global publisher initiated with the mission of ensuring equal opportunity for accessing science to research community all over the world. Spreading research findings with great relevance to all channels without any barrier is our goal. We want to overcome the challenges of  Open Access with ensured quality and transparency.</p>
+								<div class="buttonhome1">
+									<a href="https://www.probiologists.com/about-us">Read More</a>
+								</div>
+							</div>
+						</div>
+						<div class="col-sm-12 col-md-1 col-lg-1"></div>
+					</div>
+				</div>
+			</section> -->
+			<!-- ========================
+			Footer
+			========================== -->
+			<footer class="footer">
+				<div class="footer-primary">
+					<div class="container">
+						<div class="row">
+							<div class="col-sm-12 col-md-12 col-lg-3 bor-rig">
+								<div class="footer-widget-about">
+									<img src="https://www.probiologists.com/public/assets/images/logo/probiolosits-logo.png" alt="logo" class="mb-30">
+									<!-- <p class="color-gray">Scientific Archives is a global publisher aiming to make the future science accessible for all. Open access publishers have always tried to break the restrictions in sharing research. Open access publishing is an influential change leading to wider and easier accessibility to ...
+									</p>
+									<a href="about-us.html" class="btn btn__primary btn__primary-style2 btn__link">
+									<span>Read More</span> <i class="icon-arrow-right"></i>
+									</a>-->
+									<div class="footer-address">
+										<h6>ProBiologists </h6>
+										<div><p>600N Broad Street 5 - 276,<br>Middletown, DE 19709<br>United States</p></div>
+										<div><p>167-169, Great Portland Street,<br>Fifth Floor, London,<br>England, W1W 5PF</p></div>
+										<ul>
+											<li>
+											<i class="icon-email"></i> <a href="mailto:contact@probiologists.com">contact@probiologists.com</a><br />
+											<i class="icon-phone"></i> +44 74 41905560</li>
+										</ul>
+									</div>
+								</div><!-- /.footer-widget__content -->
+							</div><!-- /.col-xl-2 -->
+
+							<div class="col-sm-6 col-md-6 col-lg-3 bor-rig">
+								<div class="footer-widget-nav">
+									<h6 class="footer-widget__title">Links</h6>
+									<nav>
+										<ul class="list-unstyled">
+											<li><a href="https://www.probiologists.com/"  alt="Home" title="Home">Home</a></li>
+											<li><a href="https://www.probiologists.com/about-us" alt="About Us" title="About Us">About Us</a></li>
+											<li><a href="https://www.probiologists.com/journals" alt="Journals" title="Journals">Journals</a></li>
+											<li><a href="https://www.probiologists.com/articles" alt="Articles" title="Articles">Articles</a></li>
+											<li><a href="https://www.probiologists.com/author-guidelines" alt="Author Guidelines" title="Author Guidelines">Information For Author</a></li>
+											<li><a href="https://www.probiologists.com/editor-guidelines" alt="Editor Guidelines" title="Editor Guidelines">Information For Editors</a></li>
+											<li><a href="https://www.probiologists.com/reviewer-guidelines" alt="Reviewers Guidelines" title="Reviewers Guidelines">Information For Reviewers</a></li>
+											<li><a href="https://www.probiologists.com/register" alt="Register" title="Register">Register</a></li>
+											<li><a href="https://www.probiologists.com/contactus" alt="Contact us" title="Contact us">Contact us</a></li>
+										</ul>
+									</nav>
+								</div><!-- /.footer-widget__content -->
+							</div><!-- /.col-lg-2 -->
+														<div class="col-sm-6 col-md-6 col-lg-3 bor-rig">
+								<div class="footer-widget-nav">
+									<h6 class="footer-widget__title">Journals</h6>
+									<nav>
+										<ul class="list-unstyled">
+																					<li><a href="https://www.probiologists.com/journal/Cell-Signaling"><p>Cell Signaling</p></a></li>
+																						<li><a href="https://www.probiologists.com/journal/Journal-of-Cancer-Biology"><p>Journal of Cancer Biology</p></a></li>
+																						<li><a href="https://www.probiologists.com/journal/Journal-of-Biomed-Research"><p>Journal of Biomed Research</p></a></li>
+																						<li><a href="https://www.probiologists.com/journal/Archives-of-Clinical-Toxicology"><p>Archives of Clinical Toxicology</p></a></li>
+																						<li><a href="https://www.probiologists.com/journal/Journal-of-Allergy-and-Infectious-Diseases"><p>Journal of Allergy and Infectious Diseases</p></a></li>
+																						<li><a href="https://www.probiologists.com/journal/Journal-of-Neurobiology-and-Physiology"><p>Journal of Neurobiology and Physiology</p></a></li>
+																					</ul>
+									</nav>
+									<!-- <a href="https://www.probiologists.com/journals" class="btn btn__primary btn__primary-style2 btn__link">
+										 <span>View All Journals</span> <i class="icon-arrow-right"></i> 
+									</a> -->
+																		
+								</div><!-- /.footer-widget__content -->
+							</div><!-- /.col-lg-2 -->
+
+							<div class="col-sm-12 col-md-6 col-lg-3">
+								<div class="footer-widget-about">
+									<h6 class="footer-widget__title">Follow Us</h6>
+									<div class="d-flex align-items-center border-bottom-1px">
+										<ul class="social-icons list-unstyled">
+											<li><a href="https://www.facebook.com/profile.php?id=61572232125021/" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+											
+											<li><a href="https://x.com/ProBiologist/" target="_blank"><i class="fab fa-twitter"></i></a></li>
+											<li><a href="https://www.linkedin.com/company/probiologists/" target="_blank"><i class="fab fa-linkedin"></i></a></li>
+										</ul><!-- /.social-icons -->
+									</div>
+									<hr/>
+									<p class="color-gray">ProBiologists is an emerging academic publisher in the fields of Medicine, Science, and Technology. Our mission is to serve the community by providing open access publications. The future is open access, and we are dedicated to supporting you every step of the way.</p>
+								</div><!-- /.footer-widget__content -->
+							</div><!-- /.col-lg-2 -->
+						</div><!-- /.row -->
+					</div><!-- /.container -->
+				</div><!-- /.footer-primary -->
+				<div class="footer-secondary">
+					<div class="container">
+						<div class="row align-items-center">
+							<div class="col-sm-12 col-md-6 col-lg-6">
+								<span class="fz-14">&copy; 2026 ProBiologists, All Rights Reserved.<span>
+							</div><!-- /.col-lg-6 -->
+							<div class="col-sm-12 col-md-6 col-lg-6">
+								<nav>
+									<ul class="list-unstyled footer__copyright-links d-flex flex-wrap justify-content-end mb-0">
+										<li><a href="https://www.probiologists.com/terms-and-conditions">Terms & Conditions</a></li>
+										<li><a href="https://www.probiologists.com/privacy-policy">Privacy Policy</a></li>
+									</ul>
+								</nav>
+							</div><!-- /.col-lg-6 -->
+						</div><!-- /.row -->
+					</div><!-- /.container -->
+				</div><!-- /.footer-secondary -->
+			</footer><!-- /.Footer -->
+			<button id="scrollTopBtn"><i class="fas fa-long-arrow-alt-up"></i></button>
+		</div><!-- /.wrapper -->
+
+		<div id="articleCiteInfoModal" class="modal" tabindex="-1" role="dialog">
+			<div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+				<div class="modal-content" id="article-cite-info">
+					
+				</div>
+			</div>
+		</div>
+
+		<script src="https://www.probiologists.com/public/assets/js/plugins.js"></script>
+		<script src="https://www.probiologists.com/public/assets/js/main.js"></script>
+		<script>
+		/*
+		$(document).ready(function(e){
+			$('.search-panel .dropdown-menu').find('a').click(function(e) {
+				e.preventDefault();
+				var param = $(this).attr("href").replace("#","");
+				var concept = $(this).text();
+				$('.search-panel span#search_concept').text(concept);
+				$('.input-group #search_param').val(param);
+			});
+			$(".dropdown-toggle").click(function(){
+				$(".drpmenu").toggle();
+			});
+			$(document).click(function(){
+				$(".drpmenu").hide();
+			});
+			$(".drpmenu").click(function(e){
+				e.stopPropagation();
+			});
+			var btnposition = $(".input-group-btn").offset();
+			var btntop = btnposition.top;
+			var btnleft = btnposition.left;
+			var btnheight = $(".input-group-btn").height();
+			var drpmenutop = btntop+btnheight;
+			var new12 = $(".new12").offset();
+			var dmtpmht = new12.top;
+			//alert(dmtpmht);
+			console.log(dmtpmht);
+			$(".drpmenu").css({"top":dmtpmht+78,"left":btnleft});
+
+		});
+
+		$(window).on('scroll', function () {
+			var btnposition = $(".input-group-btn").offset();
+			var btntop = btnposition.top;
+			var btnleft = btnposition.left;
+			var btnheight = $(".input-group-btn").height();
+			var drpmenutop = btntop+btnheight;
+			var new12 = $(".new12").offset();
+			var dmtpmht = new12.top;
+			//alert(dmtpmht);
+			console.log(dmtpmht);
+			$(".drpmenu").css({"top":dmtpmht+78,"left":btnleft});
+		});
+
+		$(window).resize(function(){
+			var btnposition = $(".input-group-btn").offset();
+			var btntop = btnposition.top;
+			var btnleft = btnposition.left;
+			var btnheight = $(".input-group-btn").height();
+			var drpmenutop = btntop+btnheight;
+			$(".drpmenu").css({"top":drpmenutop,"left":btnleft});
+		});
+		*/
+		function getArticleCiteInfo(article_id)
+		{
+			// $("#articleCiteInfoModal").modal('show');return false;
+			// alert(article_id);
+			var base_url = $("#base_url").val();
+			$("#preloader").show();
+			$.ajax
+			({
+				url: base_url+"/Journals/getArticleCiteInfo",
+				type: "POST",             
+				data: {article_id:article_id},  
+				success: function(retval)
+				{
+					// alert(retval);$("#preloader").hide();return false;
+					$("#article-cite-info").html(retval);
+					$("#articleCiteInfoModal").modal('show');
+					$("#preloader").hide();
+				}
+			});
+		}
+		</script>
+	
+<script type="text/javascript">
+// var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+// (function(){
+// var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+// s1.async=true;
+// s1.src='https://embed.tawk.to/63748d19b0d6371309cf43d4/1ghvkeblm';
+// s1.charset='UTF-8';
+// s1.setAttribute('crossorigin','*');
+// s0.parentNode.insertBefore(s1,s0);
+// })();
+</script>
+<!--End of Tawk.to Script-->
+		
+<script  type="text/javascript">
+  var config = {
+    phone :"13022613245",
+    call :"Message Us",
+    position :"ww-left",
+    size : "ww-normal",
+    text : "",
+    type: "ww-standard",
+    brand: "",
+    subtitle: "",
+    welcome: ""
+  };
+  var proto = document.location.protocol, host = "cloudfront.net", url = proto + "//d3kzab8jj16n2f." + host;
+    var s = document.createElement("script"); s.type = "text/javascript"; s.async = true; s.src = url + "/v2/main.js";
+
+    s.onload = function () { tmWidgetInit(config) };
+    var x = document.getElementsByTagName("script")[0]; x.parentNode.insertBefore(s, x);
+</script>
+	</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpbh-mt'},{'server':'p3plmcpnl508552'},{'dcenter':'p3'},{'cp_id':'10168267'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
