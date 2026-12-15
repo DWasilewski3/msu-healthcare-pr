@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" 
+  xmlns="http://www.w3.org/1999/xhtml"
+  xmlns:mml="http://www.w3.org/1998/Math/MathML">
+  <head prefix="og: http://ogp.me/ns# article: http://ogp.me/ns/article# book: http://ogp.me/ns/book#" >
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="alternate" type="application/pdf" title="Full Text (PDF)" href="/content/10.64898/2026.01.26.701794v3.full.pdf" />
+<link rel="alternate" type="text/plain" title="Full Text (Plain)" href="/content/10.64898/2026.01.26.701794v3.full.txt" />
+<link rel="alternate" type="application/vnd.ms-powerpoint" title="Powerpoint" href="/content/10.64898/2026.01.26.701794v3.ppt" />
+<meta name="citation_funding_source" content="citation_funder_id=https://ror.org/0447fe631;citation_grant_number=W81XWH-22-1-0564;" />
+<meta name="citation_funding_source" content="citation_funder_id=https://ror.org/01cwqze88;citation_grant_number=K25HD097288;citation_grant_number=R21HD112663;" />
+<meta name="article_thumbnail" content="https://www.biorxiv.org/content/biorxiv/early/2026/03/09/2026.01.26.701794/embed/graphic-1.gif" />
+<meta name="type" content="article" />
+<meta name="category" content="article" />
+<meta name="HW.identifier" content="/biorxiv/early/2026/03/09/2026.01.26.701794.atom" />
+<meta name="HW.pisa" content="biorxiv;2026.01.26.701794v3" />
+<meta name="DC.Format" content="text/html" />
+<meta name="DC.Language" content="en" />
+<meta name="DC.Title" content="Mechanical Stiffening Promotes Growth, Invasion, and Mitogen-Activated Protein Kinase Kinase (MEK) Inhibitor Resistance in 3D Plexiform Neurofibroma Cultures" />
+<meta name="DC.Identifier" content="10.64898/2026.01.26.701794" />
+<meta name="DC.Date" content="2026-03-09" />
+<meta name="DC.Publisher" content="Cold Spring Harbor Laboratory" />
+<meta name="DC.Rights" content="© 2026, Posted by openRxiv. This pre-print is available under a Creative Commons License (Attribution-NonCommercial-NoDerivs 4.0 International), CC BY-NC-ND 4.0, as described at http://creativecommons.org/licenses/by-nc-nd/4.0/" />
+<meta name="DC.AccessRights" content="restricted" />
+<meta name="DC.Description" content="Plexiform neurofibromas with neurofibromatosis type I (pNF1s) are benign peripheral nerve sheath tumors caused by NF1 loss, leading to dysregulated RAS/mitogen-activated protein kinase (MAPK) signaling. While mitogen-activated protein kinase kinase (MEK) inhibitors, selumetinib and mirdametinib, can reduce tumor volume, surgical resection remains the primary treatment for immediate debulking and symptom relief. Complete removal is often limited by tumor infiltration along nerve plexuses, and residual tumors may undergo postsurgical tissue remodeling, producing localized regions of stiffened extracellular matrix (ECM). The impact of ECM stiffness on pNF1 progression and drug response is unknown. Using patient-derived pNF1 tumor cells cultured in 3D hydrogels with defined stiffness (1.5 kPa soft, 7 kPa stiff), we found that stiff ECM promoted spread morphology, increased growth, and progressive intracellular softening. Stiff ECM reduced lysyl oxidase (LOX) expression, reflecting mechanoadaptive ECM remodeling, and upregulated P-glycoprotein, leading to decreased sensitivity to selumetinib. These results provide the first evidence that ECM stiffening, such as that arising from postsurgical remodeling, directly drives pNF1 progression and therapeutic resistance. Our findings highlight mechanobiology as a key regulator of tumor behavior and support targeting ECM mechanics to improve clinical outcomes in NF1 patients.
+
+### Competing Interest Statement
+
+The authors have declared no competing interest.
+
+United States Department of Defense, https://ror.org/0447fe631, W81XWH-22-1-0564
+
+National Institutes of Health, https://ror.org/01cwqze88, K25HD097288, R21HD112663" />
+<meta name="DC.Contributor" content="Kyungmin Ji" />
+<meta name="DC.Contributor" content="Chenjun Shi" />
+<meta name="DC.Contributor" content="Jitao Zhang" />
+<meta name="article:published_time" content="2026-03-09" />
+<meta name="article:section" content="New Results" />
+<meta name="citation_title" content="Mechanical Stiffening Promotes Growth, Invasion, and Mitogen-Activated Protein Kinase Kinase (MEK) Inhibitor Resistance in 3D Plexiform Neurofibroma Cultures" />
+<meta name="citation_abstract" lang="en" content="&lt;h3&gt;Abstract&lt;/h3&gt;
+&lt;p&gt;Plexiform neurofibromas with neurofibromatosis type I (pNF1s) are benign peripheral nerve sheath tumors caused by &lt;i&gt;NF1&lt;/i&gt; loss, leading to dysregulated RAS/mitogen-activated protein kinase (MAPK) signaling. While mitogen-activated protein kinase kinase (MEK) inhibitors, selumetinib and mirdametinib, can reduce tumor volume, surgical resection remains the primary treatment for immediate debulking and symptom relief. Complete removal is often limited by tumor infiltration along nerve plexuses, and residual tumors may undergo postsurgical tissue remodeling, producing localized regions of stiffened extracellular matrix (ECM). The impact of ECM stiffness on pNF1 progression and drug response is unknown. Using patient-derived pNF1 tumor cells cultured in 3D hydrogels with defined stiffness (1.5 kPa soft, 7 kPa stiff), we found that stiff ECM promoted spread morphology, increased growth, and progressive intracellular softening. Stiff ECM reduced lysyl oxidase (LOX) expression, reflecting mechanoadaptive ECM remodeling, and upregulated P-glycoprotein, leading to decreased sensitivity to selumetinib. These results provide the first evidence that ECM stiffening, such as that arising from postsurgical remodeling, directly drives pNF1 progression and therapeutic resistance. Our findings highlight mechanobiology as a key regulator of tumor behavior and support targeting ECM mechanics to improve clinical outcomes in NF1 patients.&lt;/p&gt;" />
+<meta name="citation_journal_title" content="bioRxiv" />
+<meta name="citation_publisher" content="Cold Spring Harbor Laboratory" />
+<meta name="citation_publication_date" content="2026/01/01" />
+<meta name="citation_mjid" content="biorxiv;2026.01.26.701794v3" />
+<meta name="citation_id" content="2026.01.26.701794v3" />
+<meta name="citation_public_url" content="https://www.biorxiv.org/content/10.64898/2026.01.26.701794v3" />
+<meta name="citation_abstract_html_url" content="https://www.biorxiv.org/content/10.64898/2026.01.26.701794v3.abstract" />
+<meta name="citation_full_html_url" content="https://www.biorxiv.org/content/10.64898/2026.01.26.701794v3.full" />
+<meta name="citation_pdf_url" content="https://www.biorxiv.org/content/biorxiv/early/2026/03/09/2026.01.26.701794.full.pdf" />
+<meta name="citation_issn" content="2692-8205" />
+<meta name="citation_doi" content="10.64898/2026.01.26.701794" />
+<meta name="citation_num_pages" content="25" />
+<meta name="citation_article_type" content="Article" />
+<meta name="citation_section" content="New Results" />
+<meta name="citation_firstpage" content="2026.01.26.701794" />
+<meta name="citation_author" content="Kyungmin Ji" />
+<meta name="citation_author_institution" content="Department of Neurology, Henry Ford Health" />
+<meta name="citation_author_institution" content="Department of Pharmacology, Wayne State University" />
+<meta name="citation_author_institution" content="Department of Physiology, Michigan State University" />
+<meta name="citation_author_email" content="kji1{at}hfhs.org" />
+<meta name="citation_author_orcid" content="http://orcid.org/0000-0001-7336-265X" />
+<meta name="citation_author" content="Chenjun Shi" />
+<meta name="citation_author_institution" content="Department of Biomedical Engineering, Michigan State University" />
+<meta name="citation_author" content="Jitao Zhang" />
+<meta name="citation_author_institution" content="Department of Biomedical Engineering, Michigan State University" />
+<meta name="citation_author_orcid" content="http://orcid.org/0000-0002-6240-0371" />
+<meta name="citation_reference" content="Korf, B.R. Plexiform neurofibromas. Am J Med Genet 1999, 89, 31–37, doi:10.1002/(sici)1096-8628(19990326)89:1&lt;31::aid-ajmg7&gt;3.0.co;2-w." />
+<meta name="citation_reference" content="Lakkis, M.M.; Tennekoon, G.I. Neurofibromatosis type 1. I. General overview. J Neurosci Res 2000, 62, 755–763, doi:10.1002/1097-4547(20001215)62:6&lt;755::AID-JNR1&gt;3.0.CO;2-W." />
+<meta name="citation_reference" content="Carroll, S.L.; Ratner, N. How does the Schwann cell lineage form tumors in NF1? Glia 2008, 56, 1590–1605, doi:10.1002/glia.20776." />
+<meta name="citation_reference" content="Gutmann, D.H.; Ferner, R.E.; Listernick, R.H.; Korf, B.R.; Wolters, P.L.; Johnson, K.J. Neurofibromatosis type 1. Nat Rev Dis Primers 2017, 3, 17004, doi:10.1038/nrdp.2017.4." />
+<meta name="citation_reference" content="Cimino, P.J.; Gutmann, D.H. Neurofibromatosis type 1. Handb Clin Neurol 2018, 148, 799–811, doi:10.1016/B978-0-444-64076-5.00051-X." />
+<meta name="citation_reference" content="Bui, A.; Jiang, C.; McKay, R.M.; Klesse, L.J.; Le, L.Q. Insights into the Pathogenesis of NF1-Associated Neoplasms. JID Innov 2021, 1, doi:10.1016/j.xjidi.2021.100044." />
+<meta name="citation_reference" content="Katz, D.; Lazar, A.; Lev, D. Malignant peripheral nerve sheath tumour (MPNST): the clinical implications of cellular signalling pathways. Expert Rev Mol Med 2009, 11, e30, doi:10.1017/S1462399409001227." />
+<meta name="citation_reference" content="ADMINISTRATION, U.S.F.D. FDA approves selumetinib for neurofibromatosis type 1 with symptomatic, inoperable plexiform neurofibromas. Available online: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-selumetinib-neurofibromatosis-type-1-symptomatic-inoperable-plexiform-neurofibromas (accessed on 04/13/2020)." />
+<meta name="citation_reference" content="ADMINISTRATION, U.S.F.D. Drugs{at}FDA: FDA-Approved Drugs_KOSELUGO (selumetinib). Available online: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=BasicSearch.process (accessed on" />
+<meta name="citation_reference" content="ADMINISTRATION, U.S.F.D. FDA approves mirdametinib for adult and pediatric patients with neurofibromatosis type 1 who have symptomatic plexiform neurofibromas not amenable to complete resection. Available online: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-mirdametinib-adult-and-pediatric-patients-neurofibromatosis-type-1-who-have-symptomatic#:~:text=On%20February%2011%2C%202025%2C%20the,not%20amenable%20to%20complete%20resection. (accessed on 02/11/2025)." />
+<meta name="citation_reference" content="ADMINISTRATION, U.S.F.D. Drugs{at}FDA: FDA-Approved Drugs_GOMEKLI (mirdametinib). Available online: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&amp;ApplNo=219379 (accessed on" />
+<meta name="citation_reference" content="Hoy, S.M. Mirdametinib: First Approval. Drugs 2025, 85, 977–984, doi:10.1007/s40265-025-02190-0." />
+<meta name="citation_reference" content="Gross, A.M.; Wolters, P.L.; Dombi, E.; Baldwin, A.; Whitcomb, P.; Fisher, M.J.; Weiss, B.; Kim, A.; Bornhorst, M.; Shah, A.C.; et al. Selumetinib in Children with Inoperable Plexiform Neurofibromas. N Engl J Med 2020, 382, 1430–1442, doi:10.1056/NEJMoa1912735." />
+<meta name="citation_reference" content="Moertel, C.L.; Hirbe, A.C.; Shuhaiber, H.H.; Bielamowicz, K.; Sidhu, A.; Viskochil, D.; Weber, M.D.; Lokku, A.; Smith, L.M.; Foreman, N.K.; et al. ReNeu: A Pivotal, Phase IIb Trial of Mirdametinib in Adults and Children With Symptomatic Neurofibromatosis Type 1-Associated Plexiform Neurofibroma. J Clin Oncol 2025, 43, 716–729, doi:10.1200/JCO.24.01034." />
+<meta name="citation_reference" content="Friedrich, R.E.; Schmelzle, R.; Hartmann, M.; Funsterer, C.; Mautner, V.F. Resection of small plexiform neurofibromas in neurofibromatosis type 1 children. World J Surg Oncol 2005, 3, 6, doi:10.1186/1477-7819-3-6." />
+<meta name="citation_reference" content="Hwang, J.K.; Kim, S.H.; Kim, D.S. Treatment of Plexiform Neurofibromas : Current Perspectives on Surgery and Medical Treatment. J Korean Neurosurg Soc 2025, 68, 252–260, doi:10.3340/jkns.2025.0041." />
+<meta name="citation_reference" content="Nguyen, R.; Ibrahim, C.; Friedrich, R.E.; Westphal, M.; Schuhmann, M.; Mautner, V.F. Growth behavior of plexiform neurofibromas after surgery. Genet Med 2013, 15, 691–697, doi:10.1038/gim.2013.30." />
+<meta name="citation_reference" content="Iheanacho, I.; Yoo, H.K.; Yang, X.; Dodman, S.; Hughes, R.; Amin, S. Epidemiological and clinical burden associated with plexiform neurofibromas in pediatric neurofibromatosis type-1 (NF-1): a systematic literature review. Neurol Sci 2022, 43, 1281–1293, doi:10.1007/s10072-021-05361-5." />
+<meta name="citation_reference" content="Lam, H.Y.; Harun Nor Rashid, S.A.B. A Case Series of Plexiform Neurofibroma: The Unusual Presentations and Surgical Challenges. Cureus 2022, 14, e23141, doi:10.7759/cureus.23141." />
+<meta name="citation_reference" content="Ishihara, S.; Haga, H. Matrix Stiffness Contributes to Cancer Progression by Regulating Transcription Factors. Cancers (Basel) 2022, 14, doi:10.3390/cancers14041049." />
+<meta name="citation_reference" content="Jiang, Y.; Zhang, H.; Wang, J.; Liu, Y.; Luo, T.; Hua, H. Targeting extracellular matrix stiffness and mechanotransducers to improve cancer therapy. J Hematol Oncol 2022, 15, 34, doi:10.1186/s13045-022-01252-0." />
+<meta name="citation_reference" content="Zhang, M.; Zhang, B. Extracellular matrix stiffness: mechanisms in tumor progression and therapeutic potential in cancer. Exp Hematol Oncol 2025, 14, 54, doi:10.1186/s40164-025-00647-2." />
+<meta name="citation_reference" content="Levental, K.R.; Yu, H.; Kass, L.; Lakins, J.N.; Egeblad, M.; Erler, J.T.; Fong, S.F.; Csiszar, K.; Giaccia, A.; Weninger, W.; et al. Matrix crosslinking forces tumor progression by enhancing integrin signaling. Cell 2009, 139, 891–906, doi:10.1016/j.cell.2009.10.027." />
+<meta name="citation_reference" content="Xiao, Q.; Ge, G. Lysyl oxidase, extracellular matrix remodeling and cancer metastasis. Cancer Microenviron 2012, 5, 261–273, doi:10.1007/s12307-012-0105-z." />
+<meta name="citation_reference" content="Tracy, L.E.; Minasian, R.A.; Caterson, E.J. Extracellular Matrix and Dermal Fibroblast Function in the Healing Wound. Adv Wound Care (New Rochelle) 2016, 5, 119–136, doi:10.1089/wound.2014.0561." />
+<meta name="citation_reference" content="Foster, D.S.; Jones, R.E.; Ransom, R.C.; Longaker, M.T.; Norton, J.A. The evolving relationship of wound healing and tumor stroma. JCI Insight 2018, 3, doi:10.1172/jci.insight.99911." />
+<meta name="citation_reference" content="Hu, Q.; Xia, X.; Kang, X.; Song, P.; Liu, Z.; Wang, M.; Lu, X.; Guan, W.; Liu, S. A review of physiological and cellular mechanisms underlying fibrotic postoperative adhesion. Int J Biol Sci 2021, 17, 298–306, doi:10.7150/ijbs.54403." />
+<meta name="citation_reference" content="Diller, R.B.; Tabor, A.J. The Role of the Extracellular Matrix (ECM) in Wound Healing: A Review. Biomimetics (Basel) 2022, 7, doi:10.3390/biomimetics7030087." />
+<meta name="citation_reference" content="Wang, K.; Wen, D.; Xu, X.; Zhao, R.; Jiang, F.; Yuan, S.; Zhang, Y.; Gao, Y.; Li, Q. Extracellular matrix stiffness-The central cue for skin fibrosis. Front Mol Biosci 2023, 10, 1132353, doi:10.3389/fmolb.2023.1132353." />
+<meta name="citation_reference" content="Paszek, M.J.; Zahir, N.; Johnson, K.R.; Lakins, J.N.; Rozenberg, G.I.; Gefen, A.; Reinhart-King, C.A.; Margulies, S.S.; Dembo, M.; Boettiger, D.; et al. Tensional homeostasis and the malignant phenotype. Cancer Cell 2005, 8, 241–254, doi:10.1016/j.ccr.2005.08.010." />
+<meta name="citation_reference" content="Discher, D.E.; Janmey, P.; Wang, Y.L. Tissue cells feel and respond to the stiffness of their substrate. Science 2005, 310, 1139–1143, doi:10.1126/science.1116995." />
+<meta name="citation_reference" content="Jaalouk, D.E.; Lammerding, J. Mechanotransduction gone awry. Nat Rev Mol Cell Biol 2009, 10, 63–73, doi:10.1038/nrm2597." />
+<meta name="citation_reference" content="Peng, H.; Chao, Z.; Wang, Z.; Hao, X.; Xi, Z.; Ma, S.; Guo, X.; Zhang, J.; Zhou, Q.; Qu, G.; et al. Biomechanics in the tumor microenvironment: from biological functions to potential clinical applications. Exp Hematol Oncol 2025, 14, 4, doi:10.1186/s40164-024-00591-7." />
+<meta name="citation_reference" content="Kraniak, J.M.; Chalasani, A.; Wallace, M.R.; Mattingly, R.R. Development of 3D culture models of plexiform neurofibroma and initial application for phenotypic characterization and drug screening. Exp Neurol 2018, 299, 289–298, doi:10.1016/j.expneurol.2017.10.012." />
+<meta name="citation_reference" content="Ji, K.; Schwenkel, G.J.; Mattingly, R.R.; Sundararaghavan, H.G.; Zhang, Z.G.; Chopp, M. A Fibroblast-Derived Secretome Stimulates the Growth and Invasiveness of 3D Plexiform Neurofibroma Spheroids. Cancers 2024, 16, doi:10.3390/cancers16142498." />
+<meta name="citation_reference" content="Ji, K.; Schwenkel, G.J. Fibroblasts Attenuate Anti-Tumor Drug Efficacy in Tumor Cells via Paracrine Interactions with Tumor Cells in 3D Plexiform Neurofibroma Cultures. Cells 2025, 14, 1276." />
+<meta name="citation_reference" content="Ji, K.; Zhao, Z.; Sameni, M.; Moin, K.; Xu, Y.; Gillies, R.J.; Sloane, B.F.; Mattingly, R.R. Modeling Tumor: Lymphatic Interactions in Lymphatic Metastasis of Triple Negative Breast Cancer. Cancers (Basel) 2021, 13, doi:10.3390/cancers13236044." />
+<meta name="citation_reference" content="Rain, A.Z.; Sundararaghavan, H.G.; Ji, K. Context-Dependent Effects of Midkine on Plexiform Neurofibroma Growth and Drug Response in 3D Coculture Models. bioRxiv 2025, 2025.2010.2020.683475, doi:10.1101/2025.10.20.683475." />
+<meta name="citation_reference" content="Chalasani, A.; Ji, K.; Sameni, M.; Mazumder, S.H.; Xu, Y.; Moin, K.; Sloane, B.F. Live-Cell Imaging of Protease Activity: Assays to Screen Therapeutic Approaches. Methods Mol Biol 2017, 1574, 215–225, doi:10.1007/978-1-4939-6850-3_16." />
+<meta name="citation_reference" content="Davern, J.W.; Hipwood, L.; Bray, L.J.; Meinert, C.; Klein, T.J. Addition of Laponite to gelatin methacryloyl bioinks improves the rheological properties and printability to create mechanically tailorable cell culture matrices. APL Bioeng 2024, 8, 016101, doi:10.1063/5.0166206." />
+<meta name="citation_reference" content="Egger, D.; Baier, L.; Moldaschl, J.; Taschner, M.; Lorber, V.; Kasper, C. Development of a novel high-throughput culture system for hypoxic 3D hydrogel cell culture. Sci Rep 2024, 14, 9904, doi:10.1038/s41598-024-60822-z." />
+<meta name="citation_reference" content="Zhang, J.; Scarcelli, G. Mapping mechanical properties of biological materials via an add-on Brillouin module to confocal microscopes. Nat Protoc 2021, 16, 1251–1275, doi:10.1038/s41596-020-00457-2." />
+<meta name="citation_reference" content="Zhang, J.; Alisafaei, F.; Nikolic, M.; Nou, X.A.; Kim, H.; Shenoy, V.B.; Scarcelli, G. Nuclear Mechanics within Intact Cells Is Regulated by Cytoskeletal Network and Internal Nanostructures. Small 2020, 16, e1907688, doi:10.1002/smll.201907688." />
+<meta name="citation_reference" content="Osuala, K.O.; Heyza, J.; Zhao, Z.; Xu, Y.; Moin, K.; Ji, K.; Mattingly, R.R. Carcinoma-Associated Fibroblasts Accelerate Growth and Invasiveness of Breast Cancer Cells in 3D Long-Term Breast Cancer Models. Cancers (Basel) 2024, 16, doi:10.3390/cancers16223840." />
+<meta name="citation_reference" content="Kim, T.H.; Gill, N.K.; Nyberg, K.D.; Nguyen, A.V.; Hohlbauch, S.V.; Geisse, N.A.; Nowell, C.J.; Sloan, E.K.; Rowat, A.C. Cancer cells become less deformable and more invasive with activation of beta-adrenergic signaling. J Cell Sci 2016, 129, 4563–4575, doi:10.1242/jcs.194803." />
+<meta name="citation_reference" content="Wullkopf, L.; West, A.V.; Leijnse, N.; Cox, T.R.; Madsen, C.D.; Oddershede, L.B.; Erler, J.T. Cancer cells’ ability to mechanically adjust to extracellular matrix stiffness correlates with their invasive potential. Mol Biol Cell 2018, 29, 2378–2385, doi:10.1091/mbc.E18-05-0319." />
+<meta name="citation_reference" content="Gensbittel, V.; Krater, M.; Harlepp, S.; Busnelli, I.; Guck, J.; Goetz, J.G. Mechanical Adaptability of Tumor Cells in Metastasis. Dev Cell 2021, 56, 164–179, doi:10.1016/j.devcel.2020.10.011." />
+<meta name="citation_reference" content="Massey, A.; Stewart, J.; Smith, C.; Parvini, C.; McCormick, M.; Do, K.; Cartagena-Rivera, A.X. Mechanical properties of human tumour tissues and their implications for cancer development. Nat Rev Phys 2024, 6, 269–282, doi:10.1038/s42254-024-00707-2." />
+<meta name="citation_reference" content="Cheburkanov, V.; Yakovlev, V.V. Brillouin microscopy analysis of the fibroblast mechanical response to substrate’s stiffness. Soft Matter 2025, 21, 4710–4718, doi:10.1039/d5sm00315f." />
+<meta name="citation_reference" content="Falkner, N.; Duman, M.N.; Zabolizadeh, Z.; Mahmodi, H.; Shi, C.; Zhang, J.; Cox, T.R.; Kabakova, A. Brillouin microscopy in cancer research: a review. J Biomed Opt 2025, 30, 124509, doi:10.1117/1.JBO.30.12.124509." />
+<meta name="citation_reference" content="Amendola, P.G.; Reuten, R.; Erler, J.T. Interplay Between LOX Enzymes and Integrins in the Tumor Microenvironment. Cancers (Basel) 2019, 11, doi:10.3390/cancers11050729." />
+<meta name="citation_reference" content="Nguyen, C.D.K.; Yi, C. YAP/TAZ Signaling and Resistance to Cancer Therapy. Trends Cancer 2019, 5, 283–296, doi:10.1016/j.trecan.2019.02.010." />
+<meta name="citation_reference" content="Qin, X.; Lv, X.; Li, P.; Yang, R.; Xia, Q.; Chen, Y.; Peng, Y.; Li, L.; Li, S.; Li, T.; et al. Matrix stiffness modulates ILK-mediated YAP activation to control the drug resistance of breast cancer cells. Biochim Biophys Acta Mol Basis Dis 2020, 1866, 165625, doi:10.1016/j.bbadis.2019.165625." />
+<meta name="citation_reference" content="Kalli, M.; Poskus, M.D.; Stylianopoulos, T.; Zervantonakis, I.K. Beyond matrix stiffness: targeting force-induced cancer drug resistance. Trends Cancer 2023, 9, 937–954, doi:10.1016/j.trecan.2023.07.006." />
+<meta name="citation_reference" content="Aydin, H.B.; Ozcelikkale, A.; Acar, A. Exploiting Matrix Stiffness to Overcome Drug Resistance. ACS Biomater Sci Eng 2024, 10, 4682–4700, doi:10.1021/acsbiomaterials.4c00445." />
+<meta name="citation_reference" content="Killaars, A.R.; Grim, J.C.; Walker, C.J.; Hushka, E.A.; Brown, T.E.; Anseth, K.S. Extended Exposure to Stiff Microenvironments Leads to Persistent Chromatin Remodeling in Human Mesenchymal Stem Cells. Adv Sci (Weinh) 2019, 6, 1801483, doi:10.1002/advs.201801483." />
+<meta name="citation_reference" content="Fuhs, T.; Wetzel, F.; Fritsch, A.W.; Li, X.; Stange, R.; Pawlizak, S.; Kießling, T.R.; Morawetz, E.; Grosser, S.; Sauer, F.; et al. Rigid tumours contain soft cancer cells. Nature Physics 2022, 18, 1510–1519, doi:10.1038/s41567-022-01755-0." />
+<meta name="citation_reference" content="Roberts, A.B.; Zhang, J.; Raj Singh, V.; Nikolic, M.; Moeendarbary, E.; Kamm, R.D.; So, P.T.C.; Scarcelli, G. Tumor cell nuclei soften during transendothelial migration. J Biomech 2021, 121, 110400, doi:10.1016/j.jbiomech.2021.110400." />
+<meta name="citation_reference" content="Wang, W.N.; Koguchi-Yoshioka, H.; Nimura, K.; Watanabe, R.; Tanemura, A.; Fujimoto, M.; Wataya-Kaneda, M. Distinct Transcriptional Profiles in the Different Phenotypes of Neurofibroma from the Same Subject with Neurofibromatosis 1. J Invest Dermatol 2024, 144, 133–141 e134, doi:10.1016/j.jid.2023.03.1688." />
+<meta name="twitter:title" content="Mechanical Stiffening Promotes Growth, Invasion, and Mitogen-Activated Protein Kinase Kinase (MEK) Inhibitor Resistance in 3D Plexiform Neurofibroma Cultures" />
+<meta name="twitter:site" content="{at}biorxivpreprint" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="https://www.biorxiv.org/sites/default/files/images/biorxiv_logo_homepage7-5-small.png" />
+<meta name="twitter:description" content="Plexiform neurofibromas with neurofibromatosis type I (pNF1s) are benign peripheral nerve sheath tumors caused by NF1 loss, leading to dysregulated RAS/mitogen-activated protein kinase (MAPK) signaling. While mitogen-activated protein kinase kinase (MEK) inhibitors, selumetinib and mirdametinib, can reduce tumor volume, surgical resection remains the primary treatment for immediate debulking and symptom relief. Complete removal is often limited by tumor infiltration along nerve plexuses, and residual tumors may undergo postsurgical tissue remodeling, producing localized regions of stiffened extracellular matrix (ECM). The impact of ECM stiffness on pNF1 progression and drug response is unknown. Using patient-derived pNF1 tumor cells cultured in 3D hydrogels with defined stiffness (1.5 kPa soft, 7 kPa stiff), we found that stiff ECM promoted spread morphology, increased growth, and progressive intracellular softening. Stiff ECM reduced lysyl oxidase (LOX) expression, reflecting mechanoadaptive ECM remodeling, and upregulated P-glycoprotein, leading to decreased sensitivity to selumetinib. These results provide the first evidence that ECM stiffening, such as that arising from postsurgical remodeling, directly drives pNF1 progression and therapeutic resistance. Our findings highlight mechanobiology as a key regulator of tumor behavior and support targeting ECM mechanics to improve clinical outcomes in NF1 patients.
+
+### Competing Interest Statement
+
+The authors have declared no competing interest.
+
+United States Department of Defense, https://ror.org/0447fe631, W81XWH-22-1-0564
+
+National Institutes of Health, https://ror.org/01cwqze88, K25HD097288, R21HD112663" />
+<meta name="og-title" property="og:title" content="Mechanical Stiffening Promotes Growth, Invasion, and Mitogen-Activated Protein Kinase Kinase (MEK) Inhibitor Resistance in 3D Plexiform Neurofibroma Cultures" />
+<meta name="og-url" property="og:url" content="https://www.biorxiv.org/content/10.64898/2026.01.26.701794v3" />
+<meta name="og-site-name" property="og:site_name" content="bioRxiv" />
+<meta name="og-description" property="og:description" content="Plexiform neurofibromas with neurofibromatosis type I (pNF1s) are benign peripheral nerve sheath tumors caused by NF1 loss, leading to dysregulated RAS/mitogen-activated protein kinase (MAPK) signaling. While mitogen-activated protein kinase kinase (MEK) inhibitors, selumetinib and mirdametinib, can reduce tumor volume, surgical resection remains the primary treatment for immediate debulking and symptom relief. Complete removal is often limited by tumor infiltration along nerve plexuses, and residual tumors may undergo postsurgical tissue remodeling, producing localized regions of stiffened extracellular matrix (ECM). The impact of ECM stiffness on pNF1 progression and drug response is unknown. Using patient-derived pNF1 tumor cells cultured in 3D hydrogels with defined stiffness (1.5 kPa soft, 7 kPa stiff), we found that stiff ECM promoted spread morphology, increased growth, and progressive intracellular softening. Stiff ECM reduced lysyl oxidase (LOX) expression, reflecting mechanoadaptive ECM remodeling, and upregulated P-glycoprotein, leading to decreased sensitivity to selumetinib. These results provide the first evidence that ECM stiffening, such as that arising from postsurgical remodeling, directly drives pNF1 progression and therapeutic resistance. Our findings highlight mechanobiology as a key regulator of tumor behavior and support targeting ECM mechanics to improve clinical outcomes in NF1 patients.
+
+### Competing Interest Statement
+
+The authors have declared no competing interest.
+
+United States Department of Defense, https://ror.org/0447fe631, W81XWH-22-1-0564
+
+National Institutes of Health, https://ror.org/01cwqze88, K25HD097288, R21HD112663" />
+<meta name="og-type" property="og:type" content="article" />
+<meta name="og-image" property="og:image" content="https://www.biorxiv.org/sites/default/files/images/biorxiv_logo_homepage7-5-small.png" />
+<meta name="citation_date" content="2026-03-09" />
+<meta name="citation_submitter_name" content="Kyungmin Ji" />
+<meta name="citation_submitter_email" content="kji1{at}hfhs.org" />
+<meta name="citation_submitter_id" content="453849" />
+<meta name="citation_submitter_institution" content="Henry Ford Health System; Wayne State University School of Medicine; Michigan State University" />
+<meta name="citation_submitter_orcid" content="0000-0001-7336-265X" />
+<link rel="shortcut icon" href="https://www.biorxiv.org/sites/default/files/images/favicon.ico" type="image/vnd.microsoft.icon" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="google-site-verification" content="lH38pX61A6XH6RNu01u4WWWT9UnF9WhcST6isHEJv-I" />
+<meta name="description" content="bioRxiv - the preprint server for biology, operated by openRxiv, a nonprofit organization dedicated to advancing scientific communication" />
+<meta name="generator" content="Drupal 7 (http://drupal.org)" />
+<link rel="canonical" href="https://www.biorxiv.org/content/10.64898/2026.01.26.701794v3" />
+<link rel="shortlink" href="https://www.biorxiv.org/node/5296546" />
+    <title>Mechanical Stiffening Promotes Growth, Invasion, and Mitogen-Activated Protein Kinase Kinase (MEK) Inhibitor Resistance in 3D Plexiform Neurofibroma Cultures | bioRxiv</title>  
+    <link type="text/css" rel="stylesheet" href="https://www.biorxiv.org/sites/default/files/css/css_xE-rWrJf-fncB6ztZfd2huxqgxu4WO-qwma6Xer30m4.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://www.biorxiv.org/sites/default/files/css/css_6khU6H18S5e7OUDFpDgXcCE-LgOpIvhpqaj2iIdc4RI.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://www.biorxiv.org/sites/default/files/css/css_IkLyK6v4kajhoPSNF-AGjx5-8hWuSjFxUuyQ5l8ldS0.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://www.biorxiv.org/sites/default/files/css/css_BTbypzlNYVbptuza8qzKwXCnB4TjuEzUY43Cz2FsXVA.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://www.biorxiv.org/sites/all/modules/highwire/highwire/highwire.style.highwire.css?tq0nh6" media="all" />
+<link type="text/css" rel="stylesheet" href="https://www.biorxiv.org/sites/default/files/css/css_6sCIxErTlEBx5LELt4jz3drvnyNPKGOElkRtbzPsDzI.css" media="all" />
+<link type="text/css" rel="stylesheet" href="//cdn.jsdelivr.net/qtip2/2.2.1/jquery.qtip.min.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://www.biorxiv.org/sites/default/files/css/css_WlQSJCoobh281bFPRj8oYo6DITitbbkOwUoy20yt0ZA.css" media="all" />
+<style type="text/css" media="all">
+<!--/*--><![CDATA[/*><!--*/
+.panels-flexible-new .panels-flexible-region {
+  padding: 0;
+}
+
+.panels-flexible-new .panels-flexible-region-inside {
+  padding-right: 0.5em;
+  padding-left: 0.5em;
+}
+
+.panels-flexible-new .panels-flexible-region-inside-first {
+  padding-left: 0;
+}
+
+.panels-flexible-new .panels-flexible-region-inside-last {
+  padding-right: 0;
+}
+
+.panels-flexible-new .panels-flexible-column {
+  padding: 0;
+}
+
+.panels-flexible-new .panels-flexible-column-inside {
+  padding-right: 0.5em;
+  padding-left: 0.5em;
+}
+
+.panels-flexible-new .panels-flexible-column-inside-first {
+  padding-left: 0;
+}
+
+.panels-flexible-new .panels-flexible-column-inside-last {
+  padding-right: 0;
+}
+
+.panels-flexible-new .panels-flexible-row {
+  padding: 0 0 0.5em 0;
+  margin: 0;
+}
+
+.panels-flexible-new .panels-flexible-row-last {
+  padding-bottom: 0;
+}
+
+.panels-flexible-column-new-main {
+  float: left;
+  width: 99.0000%;
+}
+
+.panels-flexible-new-inside {
+  padding-right: 0px;
+}
+
+.panels-flexible-new {
+  width: auto;
+}
+
+.panels-flexible-region-new-center {
+  float: left;
+  width: 99.0000%;
+}
+
+.panels-flexible-row-new-main-row-inside {
+  padding-right: 0px;
+}
+
+
+/*]]>*/-->
+</style>
+<link type="text/css" rel="stylesheet" href="https://www.biorxiv.org/sites/default/files/css/css_T39Su5PGJ5h7t-Tfc1z3rY8cT2Wsbe4Ak27_6G8Jx68.css" media="all" />
+<style type="text/css" media="all">
+<!--/*--><![CDATA[/*><!--*/
+#sliding-popup.sliding-popup-bottom,#sliding-popup.sliding-popup-bottom .eu-cookie-withdraw-banner,.eu-cookie-withdraw-tab{background:#808080;}#sliding-popup.sliding-popup-bottom.eu-cookie-withdraw-wrapper{background:transparent}#sliding-popup .popup-content #popup-text h1,#sliding-popup .popup-content #popup-text h2,#sliding-popup .popup-content #popup-text h3,#sliding-popup .popup-content #popup-text p,.eu-cookie-compliance-secondary-button,.eu-cookie-withdraw-tab{color:#ffffff !important;}.eu-cookie-withdraw-tab{border-color:#ffffff;}.eu-cookie-compliance-more-button{color:#ffffff !important;}
+
+/*]]>*/-->
+</style>
+<link type="text/css" rel="stylesheet" href="https://www.biorxiv.org/sites/default/files/css/css_47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU.css" media="all" />
+
+<!--[if lte IE 7]>
+<link type="text/css" rel="stylesheet" href="https://www.biorxiv.org/sites/default/files/css/css_h6bj8_X8cU-XjbPX4TNPt0JYXFqUsObkSpuQOJVofyI.css" media="all" />
+<![endif]-->
+<link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://www.biorxiv.org/sites/default/files/css/css_OxxLoSQtoyStFEarxlrou4IG5l1j1rdXXWScqYZKOT8.css" media="all" />
+
+<!--[if (lt IE 9)&(!IEMobile)]>
+<link type="text/css" rel="stylesheet" href="https://www.biorxiv.org/sites/default/files/css/css_LdF_SYvm0FycHY0P363UyWp6s2vXizxl8GefnDtBwAE.css" media="all" />
+<![endif]-->
+
+<!--[if gte IE 9]><!-->
+<link type="text/css" rel="stylesheet" href="https://www.biorxiv.org/sites/default/files/css/css_07yLOeqkJbzQPnnZy3S6AtH0zedduC9PB6sHotCN2vw.css" media="all" />
+<!--<![endif]-->
+<link type="text/css" rel="stylesheet" href="https://www.biorxiv.org/sites/default/files/css/css_o5YVvaf-E1I7RJlIY4wiPLdck_5wrBCjHrtuVXmEXbA.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://d33xdlntwy0kbs.cloudfront.net/cshl_custom.css" media="all" />
+    <script type="text/javascript">
+<!--//--><![CDATA[//><!--
+/*!
+ * yepnope1.5.4
+ * (c) WTFPL, GPLv2
+ */
+(function(a,b,c){function d(a){return"[object Function]"==o.call(a)}function e(a){return"string"==typeof a}function f(){}function g(a){return!a||"loaded"==a||"complete"==a||"uninitialized"==a}function h(){var a=p.shift();q=1,a?a.t?m(function(){("c"==a.t?B.injectCss:B.injectJs)(a.s,0,a.a,a.x,a.e,1)},0):(a(),h()):q=0}function i(a,c,d,e,f,i,j){function k(b){if(!o&&g(l.readyState)&&(u.r=o=1,!q&&h(),l.onload=l.onreadystatechange=null,b)){"img"!=a&&m(function(){t.removeChild(l)},50);for(var d in y[c])y[c].hasOwnProperty(d)&&y[c][d].onload()}}var j=j||B.errorTimeout,l=b.createElement(a),o=0,r=0,u={t:d,s:c,e:f,a:i,x:j};1===y[c]&&(r=1,y[c]=[]),"object"==a?l.data=c:(l.src=c,l.type=a),l.width=l.height="0",l.onerror=l.onload=l.onreadystatechange=function(){k.call(this,r)},p.splice(e,0,u),"img"!=a&&(r||2===y[c]?(t.insertBefore(l,s?null:n),m(k,j)):y[c].push(l))}function j(a,b,c,d,f){return q=0,b=b||"j",e(a)?i("c"==b?v:u,a,b,this.i++,c,d,f):(p.splice(this.i++,0,a),1==p.length&&h()),this}function k(){var a=B;return a.loader={load:j,i:0},a}var l=b.documentElement,m=a.setTimeout,n=b.getElementsByTagName("script")[0],o={}.toString,p=[],q=0,r="MozAppearance"in l.style,s=r&&!!b.createRange().compareNode,t=s?l:n.parentNode,l=a.opera&&"[object Opera]"==o.call(a.opera),l=!!b.attachEvent&&!l,u=r?"object":l?"script":"img",v=l?"script":u,w=Array.isArray||function(a){return"[object Array]"==o.call(a)},x=[],y={},z={timeout:function(a,b){return b.length&&(a.timeout=b[0]),a}},A,B;B=function(a){function b(a){var a=a.split("!"),b=x.length,c=a.pop(),d=a.length,c={url:c,origUrl:c,prefixes:a},e,f,g;for(f=0;f<d;f++)g=a[f].split("="),(e=z[g.shift()])&&(c=e(c,g));for(f=0;f<b;f++)c=x[f](c);return c}function g(a,e,f,g,h){var i=b(a),j=i.autoCallback;i.url.split(".").pop().split("?").shift(),i.bypass||(e&&(e=d(e)?e:e[a]||e[g]||e[a.split("/").pop().split("?")[0]]),i.instead?i.instead(a,e,f,g,h):(y[i.url]?i.noexec=!0:y[i.url]=1,f.load(i.url,i.forceCSS||!i.forceJS&&"css"==i.url.split(".").pop().split("?").shift()?"c":c,i.noexec,i.attrs,i.timeout),(d(e)||d(j))&&f.load(function(){k(),e&&e(i.origUrl,h,g),j&&j(i.origUrl,h,g),y[i.url]=2})))}function h(a,b){function c(a,c){if(a){if(e(a))c||(j=function(){var a=[].slice.call(arguments);k.apply(this,a),l()}),g(a,j,b,0,h);else if(Object(a)===a)for(n in m=function(){var b=0,c;for(c in a)a.hasOwnProperty(c)&&b++;return b}(),a)a.hasOwnProperty(n)&&(!c&&!--m&&(d(j)?j=function(){var a=[].slice.call(arguments);k.apply(this,a),l()}:j[n]=function(a){return function(){var b=[].slice.call(arguments);a&&a.apply(this,b),l()}}(k[n])),g(a[n],j,b,n,h))}else!c&&l()}var h=!!a.test,i=a.load||a.both,j=a.callback||f,k=j,l=a.complete||f,m,n;c(h?a.yep:a.nope,!!i),i&&c(i)}var i,j,l=this.yepnope.loader;if(e(a))g(a,0,l,0);else if(w(a))for(i=0;i<a.length;i++)j=a[i],e(j)?g(j,0,l,0):w(j)?B(j):Object(j)===j&&h(j,l);else Object(a)===a&&h(a,l)},B.addPrefix=function(a,b){z[a]=b},B.addFilter=function(a){x.push(a)},B.errorTimeout=1e4,null==b.readyState&&b.addEventListener&&(b.readyState="loading",b.addEventListener("DOMContentLoaded",A=function(){b.removeEventListener("DOMContentLoaded",A,0),b.readyState="complete"},0)),a.yepnope=k(),a.yepnope.executeStack=h,a.yepnope.injectJs=function(a,c,d,e,i,j){var k=b.createElement("script"),l,o,e=e||B.errorTimeout;k.src=a;for(o in d)k.setAttribute(o,d[o]);c=j?h:c||f,k.onreadystatechange=k.onload=function(){!l&&g(k.readyState)&&(l=1,c(),k.onload=k.onreadystatechange=null)},m(function(){l||(l=1,c(1))},e),i?k.onload():n.parentNode.insertBefore(k,n)},a.yepnope.injectCss=function(a,c,d,e,g,i){var e=b.createElement("link"),j,c=i?h:c||f;e.href=a,e.rel="stylesheet",e.type="text/css";for(j in d)e.setAttribute(j,d[j]);g||(n.parentNode.insertBefore(e,n),m(c,0))}})(this,document);
+
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://www.biorxiv.org/sites/all/libraries/modernizr/modernizr.min.js?tq0nh6"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+yepnope({
+  test: Modernizr.matchmedia,
+  nope: '/sites/all/libraries/media-match/media.match.min.js'
+});
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://www.biorxiv.org/sites/default/files/js/js_zGKjZ-O2vXo9JDp7xdHgCtFsgTHaDKNQe5t9dAwmB0c.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var _prum=[['id', '612e3d94173350001100005d'], ['mark', 'firstbyte',
+      (new Date()).getTime()]]; (function() {
+      var s=document.getElementsByTagName('script')[0],
+      p=document.createElement('script');
+      p.async='async'; p.src='//rum-static.pingdom.net/prum.min.js';s.parentNode.insertBefore(p,s);})();
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://www.biorxiv.org/sites/default/files/js/js_kDq7rHnU5nexyXM0Pum2UCz9RajMJbH8rXq_ytSRYbs.js"></script>
+<script type="text/javascript" src="https://www.biorxiv.org/sites/default/files/js/js_BX0ulZUmdIL7T26qOQaxEnbYjdVXv4bAMhhtyJ1qDNE.js"></script>
+<script type="text/javascript" src="https://www.biorxiv.org/sites/default/files/js/js_UmRrB-UFXjB2M0TNTJX1OHPY4ihdRnHXrGuavXlhuNI.js"></script>
+<script type="text/javascript" src="https://scholar.google.com/scholar_js/casa.js"></script>
+<script type="text/javascript" src="https://www.biorxiv.org/sites/default/files/js/js_D-eO96EHlBdAMfX70iF7rRmRokKJRvhXr1DUJbwJbW8.js"></script>
+<script type="text/javascript" src="//cdn.jsdelivr.net/qtip2/2.2.1/jquery.qtip.min.js"></script>
+<script type="text/javascript" src="https://www.biorxiv.org/sites/default/files/js/js_zsXNrZQCJB363epoGdzbQRET60K8jw76G8HZpkxOOvM.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+if(typeof window.MathJax === "undefined") window.MathJax = { menuSettings: { zoom: "Click" } };
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://www.biorxiv.org/sites/default/files/js/js_hkuECaNUSDFlkmB-xLUQN6jT3KWKuigaamtoslB1D78.js"></script>
+<script type="text/javascript" src="https://www.google.com/recaptcha/api.js?hl=en&amp;render=explicit&amp;onload=drupalRecaptchaOnload"></script>
+<script type="text/javascript" src="https://www.biorxiv.org/sites/default/files/js/js_YHjsaEqc9JnGWDwQ4cf9mKhfKjxwlgwSQSpFjCkk4r8.js"></script>
+<script type="text/javascript" src="https://www.googletagmanager.com/gtag/js?id=G-RZD586MC3Q"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag("js", new Date());gtag("set", "developer_id.dMDhkMT", true);gtag("config", "G-RZD586MC3Q", {"groups":"default","anonymize_ip":true});
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://www.biorxiv.org/sites/default/files/js/js_JiWR4UoYrTJY8nHsIcL-J1r1Hd9omRHjriRMbjM-3ms.js"></script>
+<script type="text/javascript" src="https://www.biorxiv.org/sites/default/files/js/js_tVJbC-nIY95Gw3J-__nHSayB8tJCXnB9DXlBbggauB8.js"></script>
+<script type="text/javascript" src="https://www.biorxiv.org/sites/default/files/js/js_S1NLdHdtelRpbvp4r0uAmyOOJTDwZJ8jOECdvLqSxlg.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","setHasJsCookie":0,"ajaxPageState":{"theme":"jcore_1","theme_token":"c6-pnPuDtdVetXhD89K6Ml4JM-ZjJiTfYqASU3wAkrE","js":{"sites\/all\/libraries\/enquire.js\/enquire.min.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/js\/highwire_panels_ajax_tab.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/highwire_markup_process\/js\/highwire_openurl.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/highwire_markup_process\/js\/highwire_google_scholar_sprinkle.js":1,"0":1,"1":1,"https:\/\/d33xdlntwy0kbs.cloudfront.net\/cshl_custom.js":1,"sites\/all\/modules\/contrib\/eu_cookie_compliance\/js\/eu_cookie_compliance.js":1,"sites\/default\/modules\/jnl_biorxiv_styles\/js\/adv-search-collection-toggle.js":1,"2":1,"sites\/all\/libraries\/modernizr\/modernizr.min.js":1,"3":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/jquery\/1.8\/jquery.min.js":1,"misc\/jquery-extend-3.4.0.js":1,"misc\/jquery-html-prefilter-3.5.0-backport.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"4":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.core.min.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.widget.min.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.button.min.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.mouse.min.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.draggable.min.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.position.min.js":1,"misc\/ui\/jquery.ui.position-1.13.0-backport.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.resizable.min.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.dialog.min.js":1,"misc\/ui\/jquery.ui.dialog-1.13.0-backport.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.tooltip.min.js":1,"sites\/all\/modules\/contrib\/eu_cookie_compliance\/js\/jquery.cookie-1.4.1.min.js":1,"misc\/form-single-submit.js":1,"sites\/all\/modules\/highwire\/highwire\/js\/highwire.equal-heights.js":1,"sites\/all\/modules\/highwire\/highwire\/js\/highwire.panels-ajax-tab.js":1,"sites\/default\/modules\/jnl_biorxiv_styles\/js\/biorxiv-scripts.js":1,"sites\/all\/libraries\/colorbox\/jquery.colorbox-min.js":1,"sites\/all\/modules\/contrib\/colorbox\/js\/colorbox.js":1,"sites\/all\/modules\/contrib\/colorbox\/styles\/default\/colorbox_style.js":1,"https:\/\/scholar.google.com\/scholar_js\/casa.js":1,"sites\/all\/modules\/highwire\/highwire\/highwire_log\/highwire_log.js":1,"sites\/all\/modules\/highwire\/highwire\/highwire_nps_survey\/js\/nps_survey.js":1,"\/\/cdn.jsdelivr.net\/qtip2\/2.2.1\/jquery.qtip.min.js":1,"sites\/all\/modules\/highwire\/highwire\/js\/highwire.article-citation-author-tooltip.js":1,"sites\/all\/modules\/contrib\/panels_ajax_tab\/js\/panels_ajax_tab.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/highwire_markup_process\/js\/highwire_article_reference_popup.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/highwire_markup_process\/js\/highwire_at_symbol.js":1,"5":1,"sites\/all\/modules\/contrib\/captcha\/captcha.js":1,"misc\/textarea.js":1,"sites\/all\/modules\/contrib\/recaptcha\/js\/recaptcha.js":1,"https:\/\/www.google.com\/recaptcha\/api.js?hl=en\u0026render=explicit\u0026onload=drupalRecaptchaOnload":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/js\/highwire_share_dialog.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/js\/clipboard.min.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/js\/highwire_clipboard.js":1,"sites\/all\/modules\/highwire\/highwire\/highwire_citation\/plugins\/content_types\/js\/highwire_citation_export.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/js\/minipanel_dialog_link.js":1,"sites\/all\/modules\/contrib\/service_links\/js\/twitter_button.js":1,"sites\/all\/modules\/contrib\/service_links\/js\/facebook_like.js":1,"sites\/all\/modules\/contrib\/service_links\/js\/google_plus_one.js":1,"sites\/all\/modules\/highwire\/highwire\/js\/highwire.highwire-list-expand.js":1,"sites\/all\/modules\/contrib\/google_analytics\/googleanalytics.js":1,"https:\/\/www.googletagmanager.com\/gtag\/js?id=G-RZD586MC3Q":1,"6":1,"sites\/all\/modules\/highwire\/highwire\/js\/highwire.gtranslate.js":1,"sites\/all\/themes\/highwire\/jcore_1\/js\/hw_at_email_symbol.js":1,"sites\/all\/themes\/highwire\/jcore_1\/js\/theme-scripts.js":1,"sites\/all\/themes\/contrib\/omega\/omega\/js\/jquery.formalize.js":1,"sites\/all\/themes\/contrib\/omega\/omega\/js\/omega-mediaqueries.js":1,"sites\/all\/themes\/contrib\/omega\/omega\/js\/omega-equalheights.js":1,"sites\/all\/modules\/highwire\/highwire\/highwire_responsive\/js\/highwire-mediaqueries.js":1},"css":{"modules\/system\/system.base.css":1,"modules\/system\/system.menus.css":1,"modules\/system\/system.messages.css":1,"modules\/system\/system.theme.css":1,"misc\/ui\/jquery.ui.core.css":1,"misc\/ui\/jquery.ui.theme.css":1,"misc\/ui\/jquery.ui.button.css":1,"misc\/ui\/jquery.ui.resizable.css":1,"misc\/ui\/jquery.ui.dialog.css":1,"misc\/ui\/jquery.ui.tooltip.css":1,"modules\/comment\/comment.css":1,"sites\/all\/modules\/contrib\/date\/date_api\/date.css":1,"sites\/all\/modules\/contrib\/date\/date_popup\/themes\/datepicker.1.7.css":1,"modules\/field\/theme\/field.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_draw\/css\/highwire-draw.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_folders\/highwire_folders.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_responsive\/css\/highwire-responsive.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_saved_searches\/highwire_saved_searches.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_user\/highwire_user.css":1,"modules\/node\/node.css":1,"modules\/search\/search.css":1,"modules\/user\/user.css":1,"modules\/forum\/forum.css":1,"sites\/all\/modules\/contrib\/views\/css\/views.css":1,"sites\/all\/modules\/contrib\/ckeditor\/css\/ckeditor.css":1,"sites\/all\/modules\/contrib\/colorbox\/styles\/default\/colorbox_style.css":1,"sites\/all\/modules\/contrib\/ctools\/css\/ctools.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire.style.highwire.css":1,"sites\/all\/modules\/highwire\/highwire\/css\/nlm-elements.css":1,"sites\/all\/modules\/contrib\/panels\/css\/panels.css":1,"sites\/default\/modules\/biorxiv\/css\/biorxiv.css":1,"public:\/\/ctools\/css\/263bfdb18936424f0ade19d6bd885f37.css":1,"\/\/cdn.jsdelivr.net\/qtip2\/2.2.1\/jquery.qtip.min.css":1,"sites\/all\/modules\/contrib\/panels_ajax_tab\/css\/panels_ajax_tab.css":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/css\/highwire_corrections.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire.style.markup.css":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/layouts\/highwire_2col_stacked\/highwire-2col-stacked.css":1,"sites\/all\/modules\/contrib\/forward\/forward.css":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/css\/highwire_share_link.css":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/css\/highwire_copy_permalink.css":1,"sites\/all\/modules\/contrib\/panels\/plugins\/layouts\/flexible\/flexible.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_collection\/css\/highwire_subject_collection.css":1,"sites\/all\/modules\/highwire\/highwire\/css\/highwire.highwire-list-expand.css":1,"0":1,"sites\/all\/modules\/contrib\/panels\/plugins\/layouts\/onecol\/onecol.css":1,"sites\/all\/modules\/contrib\/eu_cookie_compliance\/css\/eu_cookie_compliance.css":1,"sites\/all\/modules\/highwire\/highwire\/css\/highwire.gtranslate.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_theme_tools\/css\/font-hwicons.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_theme_tools\/css\/font-hwicons-glyphs.css":1,"1":1,"sites\/all\/themes\/highwire\/jcore_1\/eu_cookie_compliance.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/font-awesome-ie7.css":1,"https:\/\/cdn.jsdelivr.net\/npm\/@fortawesome\/fontawesome-free@6.7.2\/css\/all.min.css":1,"sites\/all\/themes\/contrib\/omega\/alpha\/css\/alpha-reset.css":1,"sites\/all\/themes\/contrib\/omega\/alpha\/css\/alpha-mobile.css":1,"sites\/all\/themes\/contrib\/omega\/alpha\/css\/alpha-alpha.css":1,"sites\/all\/themes\/contrib\/omega\/omega\/css\/formalize.css":1,"sites\/all\/themes\/contrib\/omega\/omega\/css\/omega-text.css":1,"sites\/all\/themes\/contrib\/omega\/omega\/css\/omega-branding.css":1,"sites\/all\/themes\/contrib\/omega\/omega\/css\/omega-menu.css":1,"sites\/all\/themes\/contrib\/omega\/omega\/css\/omega-forms.css":1,"sites\/all\/modules\/highwire\/highwire\/css\/highwire-forms.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/mobile-reset.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/font-awesome.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/forms.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/global.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/jquery-ui-elements.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/text.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/colors.css.less":1,"ie::normal::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default.css":1,"ie::normal::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default-normal.css":1,"ie::normal::sites\/all\/themes\/highwire\/jcore_1\/css\/grid\/jcore_default\/normal\/jcore-default-normal-30.css":1,"narrow::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default.css":1,"narrow::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default-narrow.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/grid\/jcore_default\/narrow\/jcore-default-narrow-30.css":1,"normal::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default.css":1,"normal::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default-normal.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/grid\/jcore_default\/normal\/jcore-default-normal-30.css":1,"wide::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default.css":1,"wide::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default-wide.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/grid\/jcore_default\/wide\/jcore-default-wide-30.css":1,"sites\/default\/modules\/jnl_biorxiv_styles\/css\/biorxiv-styles.css.less":1,"https:\/\/d33xdlntwy0kbs.cloudfront.net\/cshl_custom.css":1}},"colorbox":{"opacity":"0.85","current":"{current} of {total}","previous":"\u00ab Prev","next":"Next \u00bb","close":"Close","maxWidth":"98%","maxHeight":"98%","fixed":true,"mobiledetect":true,"mobiledevicewidth":"480px"},"highwire":{"markup":[{"requested":"short-text","variant":"abstract","view":"abstract","pisa":"biorxiv;2026.01.26.701794v3"},{"requested":"short-text","variant":"abstract","view":"abstract","pisa":"biorxiv;2026.01.26.701794v3"},{"requested":"abstract","variant":"abstract","view":"abstract","pisa":"biorxiv;2026.01.26.701794v3"}],"nid":"5296546","apath":"\/biorxiv\/early\/2026\/03\/09\/2026.01.26.701794.atom","pisa":"biorxiv;2026.01.26.701794v3","ac":{"\/biorxiv\/early\/2026\/03\/09\/2026.01.26.701794.atom":{"access":{"full":true},"pisa_id":"","apath":"\/biorxiv\/early\/2026\/03\/09\/2026.01.26.701794.atom","jcode":"biorxiv"},"biorxiv;2026.01.26.701794v3":{"access":{"full":true},"pisa_id":"biorxiv;2026.01.26.701794v3","apath":"","jcode":"biorxiv"}},"processed":["highwire_math"],"modal_window_width":"560","share_modal_width":"560","share_modal_title":"Share this Article"},"jcarousel":{"ajaxPath":"\/jcarousel\/ajax\/views"},"instances":"{\u0022highwire_abstract_tooltip\u0022:{\u0022content\u0022:{\u0022text\u0022:\u0022\u0022},\u0022style\u0022:{\u0022tip\u0022:{\u0022width\u0022:20,\u0022height\u0022:20,\u0022border\u0022:1,\u0022offset\u0022:0,\u0022corner\u0022:true},\u0022classes\u0022:\u0022qtip-custom hw-tooltip hw-abstract-tooltip qtip-shadow qtip-rounded\u0022,\u0022classes_custom\u0022:\u0022hw-tooltip hw-abstract-tooltip\u0022},\u0022position\u0022:{\u0022at\u0022:\u0022right center\u0022,\u0022my\u0022:\u0022left center\u0022,\u0022viewport\u0022:true,\u0022adjust\u0022:{\u0022method\u0022:\u0022shift\u0022}},\u0022show\u0022:{\u0022event\u0022:\u0022mouseenter click \u0022,\u0022solo\u0022:true},\u0022hide\u0022:{\u0022event\u0022:\u0022mouseleave \u0022,\u0022fixed\u0022:1,\u0022delay\u0022:\u0022100\u0022}},\u0022highwire_author_tooltip\u0022:{\u0022content\u0022:{\u0022text\u0022:\u0022\u0022},\u0022style\u0022:{\u0022tip\u0022:{\u0022width\u0022:15,\u0022height\u0022:15,\u0022border\u0022:1,\u0022offset\u0022:0,\u0022corner\u0022:true},\u0022classes\u0022:\u0022qtip-custom hw-tooltip hw-author-tooltip qtip-shadow qtip-rounded\u0022,\u0022classes_custom\u0022:\u0022hw-tooltip hw-author-tooltip\u0022},\u0022position\u0022:{\u0022at\u0022:\u0022top center\u0022,\u0022my\u0022:\u0022bottom center\u0022,\u0022viewport\u0022:true,\u0022adjust\u0022:{\u0022method\u0022:\u0022\u0022}},\u0022show\u0022:{\u0022event\u0022:\u0022mouseenter \u0022,\u0022solo\u0022:true},\u0022hide\u0022:{\u0022event\u0022:\u0022mouseleave \u0022,\u0022fixed\u0022:1,\u0022delay\u0022:\u0022100\u0022}},\u0022highwire_reflinks_tooltip\u0022:{\u0022content\u0022:{\u0022text\u0022:\u0022\u0022},\u0022style\u0022:{\u0022tip\u0022:{\u0022width\u0022:15,\u0022height\u0022:15,\u0022border\u0022:1,\u0022mimic\u0022:\u0022top center\u0022,\u0022offset\u0022:0,\u0022corner\u0022:true},\u0022classes\u0022:\u0022qtip-custom hw-tooltip hw-ref-link-tooltip qtip-shadow qtip-rounded\u0022,\u0022classes_custom\u0022:\u0022hw-tooltip hw-ref-link-tooltip\u0022},\u0022position\u0022:{\u0022at\u0022:\u0022bottom left\u0022,\u0022my\u0022:\u0022top left\u0022,\u0022viewport\u0022:true,\u0022adjust\u0022:{\u0022method\u0022:\u0022flip\u0022}},\u0022show\u0022:{\u0022event\u0022:\u0022mouseenter \u0022,\u0022solo\u0022:true},\u0022hide\u0022:{\u0022event\u0022:\u0022mouseleave \u0022,\u0022fixed\u0022:1,\u0022delay\u0022:\u0022100\u0022}}}","qtipDebug":"{\u0022leaveElement\u0022:0}","panel_ajax_tab":{"path":"sites\/all\/modules\/contrib\/panels_ajax_tab"},"panels_ajax_pane":{"new-28877068-b9cb-4641-830b-b6b4638c98bb":"{\u0022encrypted\u0022:\u0022{\\\u0022encrypted\\\u0022:\\\u0022JIaY6Lh9\\\\\\\/1363RSk+b8BvuvBODROOb+qBOy8+IM8dZchJqjEJrFIARtm69767G0EZa3fMWHD+KZT0d2F6H+nOcBeuBilH7xsudAs0QKZn5UvqhOZst0d52WrdL0dW2S1SmNrQHwyABBLhDgurkkEc0Wgijyuui4ODEvigR1pY\\\\\\\/Qu0UT\\\\\\\/7cO0zKOCcQCzFyJkZhC05FlQ6DskFS3+JT57hCVbQbW6AVSuvXoEgTmxi4kima0dmg3RAoKgHjQH989mtDhsX8W0kIbDJ5rxXzTTkVjQ\\\\\\\/d+RZUM8fTyS6TWoWBq\\\\\\\/JWUC6mUoAXyjkfs1WtEleZ1eADsVC1MfHWcm3s5l+PYFAKKHWmE8J6e185Tx3EDL8jrXOR4AyP1YGkk68Gs0lPuajL2g18pwwUaUKZDWkWu1Wm6kaDwzBRCz4xDrZ\\\\\\\/QPH0yNGBvjien55oTPncfJXW59eYaftiVfSEZeHMwc9V+D7enVS7pT0wN9iS6xDzW4YlfttVrecdHo3nZUVs1N9VQJjVmjsYmrSRKIkdbnExYBhca+0ZrTidlbM8yiNvSQsLOMZZ4TA0zxZ5skZhQTg5TFegBPwF92c55vJjYoDZqKvV0zNogAp4gOqVw9mbCrQbSRZ8QO0bcyjJ2OoZhqA9FLcVV0Msj\\\\\\\/hQ\\\\\\\/Uh6PRYw9mtSb9FAhmQ+j13q6ZIK\\\\\\\/8nUqVM\\\\\\\/p\\\\\\\/v4sbVnMmZ5WTGBiSlu8APkHRKuGptgOn+5Vt6EoGsiiGjolBLcY2t5GGb8OO1yroM8+QnB\\\\\\\/RhTIIpgz6HHpPXMaeAbPsDz5kwk8cbaLWaMuphzhiUpu40eeSATdHA3I90qzIXSFlaf5EEmxWWSMsUC1zYLYD65OGW1hZ\\\\\\\/MqxwnJc3OUCtUHdQuw63GFH6YQW5BxDSb4pQIfr6i51BVTf5TJ\\\\\\\/\\\\\\\/uApZGQ6stFINKDXCvu1R9lcRUa2y1V4P+M+aX7rFcBg34RO0XdBfTSaQMqRLPgEJKlIwfHBWjeFJ4DwtLxryIlZfucLXKqI5okyscxvhZ74b5jMaHNNB\\\\\\\/O+9L8RsLxtYW1G7SgSu08FDNjKjRTtM8d44wIwn6gyldBiD1gXCUZgRC0GjaKIkGlc0zuAqKcZ3xj55RKcN4BUgyqFFGFN70A\\\\\\\/k6XneBaNYpVkwXbeSfoKNUvjh3BuyIfFNohB0yx220xTBbQkOGAbexHnhnDtGjO7jp5M1Q\\\\\\\/W+\\\\\\\/30W3j9AcCNQ\\\\\\\/vd0JCFiu0FsLA9y5xxAmlXdZ+bgtsA3+jXm9cqCqgO3MsGELFWYhSccNlfi60Nbap\\\\\\\/fYNv2yKdMPd8WwcD\\\\\\\/eUS4kTAK0iJTbQthAsNWWIV\\\\\\\/O6ESS+QZPgaPWEzzHzUZ5vGdEU6\\\u0022,\\\u0022iv\\\u0022:\\\u0022eW5+DDJq5qzLxE5puKUMFg==\\\u0022,\\\u0022salt\\\u0022:\\\u0022f9d8845712f72c9fee5db7d9ff111eab\\\u0022}\u0022,\u0022hmac\u0022:\u00225b9260eb981e2dc61e3dfd381c238aede07214352aa42ef7cfa99f6df608535e\u0022}"},"urlIsAjaxTrusted":{"\/content\/10.64898\/2026.01.26.701794v3":true},"ws_fl":{"width":100,"height":21},"ws_gpo":{"size":"","annotation":"","lang":"","callback":"","width":300},"color":{"logo":"https:\/\/www.biorxiv.org\/sites\/default\/files\/biorxiv_article_logo.jpg"},"highwire_list_expand":{"is_collapsed":"1"},"highwireResponsive":{"enquire_enabled":1,"breakpoints_configured":1,"breakpoints":{"zero":"all and (min-width: 0px)","xsmall":"all and (min-width: 380px)","narrow":"all and (min-width: 768px) and (min-device-width: 768px), (max-device-width: 800px) and (min-width: 768px) and (orientation:landscape)","normal":"all and (min-width: 980px) and (min-device-width: 980px), all and (max-device-width: 1024px) and (min-width: 1024px) and (orientation:landscape)","wide":"all and (min-width: 1220px)"}},"eu_cookie_compliance":{"popup_enabled":1,"popup_agreed_enabled":0,"popup_hide_agreed":0,"popup_clicking_confirmation":1,"popup_scrolling_confirmation":false,"popup_html_info":"\u003Cdiv\u003E\n  \u003Cdiv class=\u0022popup-content info\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022\u003E\n      \u003Cp\u003EWe use cookies on this site to enhance your user experience. By clicking any link on this page you are giving your consent for us to set cookies.\u003C\/p\u003E\n    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 role=\u0022dialog\u0022 aria-labelledby=\u0022Continue\u0022\n        class=\u0022agree-button eu-cookie-compliance-default-button\u0022\u003EContinue\u003C\/button\u003E\n                  \u003Cbutton type=\u0022button\u0022 role=\u0022dialog\u0022 aria-labelledby=\u0022Find out more\u0022\n        class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EFind out more\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","use_mobile_message":false,"mobile_popup_html_info":"\u003Cdiv\u003E\n  \u003Cdiv class=\u0022popup-content info\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022\u003E\n          \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 role=\u0022dialog\u0022 aria-labelledby=\u0022Continue\u0022\n        class=\u0022agree-button eu-cookie-compliance-default-button\u0022\u003EContinue\u003C\/button\u003E\n                  \u003Cbutton type=\u0022button\u0022 role=\u0022dialog\u0022 aria-labelledby=\u0022Find out more\u0022\n        class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EFind out more\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","mobile_breakpoint":"768","popup_html_agreed":"\u003Cdiv\u003E\n  \u003Cdiv class=\u0022popup-content agreed\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022\u003E\n      \u003Ch2\u003EThank you for accepting cookies\u003C\/h2\u003E\u003Cp\u003EYou can now hide this message or find out more about cookies.\u003C\/p\u003E    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022hide-popup-button eu-cookie-compliance-hide-button\u0022\u003EHide\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button-thank-you\u0022 \u003EMore info\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","popup_use_bare_css":false,"popup_height":"auto","popup_width":"100%","popup_delay":1000,"popup_link":"\/help\/cookie-policy","popup_link_new_window":1,"popup_position":null,"popup_language":"en","store_consent":false,"better_support_for_screen_readers":0,"reload_page":0,"domain":"","popup_eu_only_js":0,"cookie_lifetime":"365","cookie_session":false,"disagree_do_not_show_popup":0,"method":"default","whitelisted_cookies":"","withdraw_markup":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab\u0022\u003EPrivacy settings\u003C\/button\u003E\n\u003Cdiv class=\u0022eu-cookie-withdraw-banner\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022\u003E\n      \u003Cp\u003E\u0026lt;h2\u0026gt;We use cookies on this site to enhance your user experience\u0026lt;\/h2\u0026gt;\u0026lt;p\u0026gt;You have given your consent for us to set cookies.\u0026lt;\/p\u0026gt;\u003C\/p\u003E\n    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button\u0022\u003EWithdraw consent\u003C\/button\u003E\n    \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E\n","withdraw_enabled":false},"googleanalytics":{"account":["G-RZD586MC3Q"],"trackOutbound":1,"trackMailto":1,"trackDownload":1,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip","trackColorbox":1},"jnl_biorxiv_styles":{"defaultJCode":"biorxiv"},"omega":{"layouts":{"primary":"normal","order":["narrow","normal","wide"],"queries":{"narrow":"all and (min-width: 768px) and (min-device-width: 768px), (max-device-width: 800px) and (min-width: 768px) and (orientation:landscape)","normal":"all and (min-width: 980px) and (min-device-width: 980px), all and (max-device-width: 1024px) and (min-width: 1024px) and (orientation:landscape)","wide":"all and (min-width: 1220px)"}}}});
+//--><!]]>
+</script>
+    <!--[if lt IE 9]><script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+  </head>
+  <body class="html not-front not-logged-in page-node page-node- page-node-5296546 node-type-highwire-article context-content hw-default-jcode-biorxiv hw-article-type-article hw-article-category-new-results"><a href="https://www.biorxiv.org/cdn-cgi/content?id=us3lPT22evknT7o_5Tdw5G.gPO1iQ8nH30jy8XuMo5w-1797308952.6857293-1.2.1.1-eGDLisAoOaUl_ywrKZE2qaqgjLECja7hQqGP4sU8nHfv66LehrPHxIgF6suYRHtI" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>
+<!-- Google Tag Manager -->
+<noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-M677548" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<script type="text/javascript">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0];var j=d.createElement(s);var dl=l!='dataLayer'?'&l='+l:'';j.src='//www.googletagmanager.com/gtm.js?id='+i+dl;j.type='text/javascript';j.async=true;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M677548');</script>
+<!-- End Google Tag Manager -->
+    <div id="skip-link">
+      <a href="#main-content" class="element-invisible element-focusable">Skip to main content</a>
+    </div>
+        <div class="page clearfix page-box-shadows footer-borders panels-page panels-layout-jcore_2col" id="page">
+      <header id="section-header" class="section section-header">
+    
+  <div id="zone-branding" class="zone zone-branding clearfix print-display-block container-30">
+    <div class="grid-15 prefix-1 region region-branding print-display-block" id="region-branding">
+  <div class="region-inner region-branding-inner">
+        <div class="branding-data clearfix">
+            <div class="logo-img">
+        <a href="/" rel="home" class="" data-icon-position="" data-hide-link-title="0"><img alt="bioRxiv" src="https://www.biorxiv.org/sites/default/files/biorxiv_article_logo.jpg" /></a>      </div>
+                </div>
+          </div>
+</div><div class="grid-11 suffix-1 region region-branding-second print-hidden" id="region-branding-second">
+  <div class="region-inner region-branding-second-inner">
+    <div class="block block-system block-menu block-main-menu block-system-main-menu odd block-without-title" id="block-system-main-menu">
+  <div class="block-inner clearfix">
+                
+    <div class="content clearfix">
+      <nav class="menubar-nav"><ul class="menu" role="menu"><li class="first leaf" role="menuitem"><a href="/" title="" class="" data-icon-position="" data-hide-link-title="0">Home</a></li>
+<li class="leaf" role="menuitem"><a href="/about-biorxiv" class="" data-icon-position="" data-hide-link-title="0">About</a></li>
+<li class="leaf" role="menuitem"><a href="/submit-a-manuscript" class="" data-icon-position="" data-hide-link-title="0">Submit</a></li>
+<li class="last leaf" role="menuitem"><a href="/alertsrss" title="" class="" data-icon-position="" data-hide-link-title="0">ALERTS / RSS</a></li>
+</ul></nav>    </div>
+  </div>
+</div><div class="block block-panels-mini block-biorxiv-search-box block-panels-mini-biorxiv-search-box even block-without-title" id="block-panels-mini-biorxiv-search-box">
+  <div class="block-inner clearfix">
+                
+    <div class="content clearfix">
+      <div class="panel-display panel-1col clearfix" id="mini-panel-biorxiv_search_box">
+  <div class="panel-panel panel-col">
+    <div><div class="panel-pane pane-highwire-seach-quicksearch" >
+  
+      
+  
+  <div class="pane-content">
+    <form class="highwire-quicksearch button-style-mini button-style-mini" action="/content/10.64898/2026.01.26.701794v3" method="post" id="highwire-search-quicksearch-form-0" accept-charset="UTF-8"><div><div class="form-item form-item-label-invisible form-type-textfield form-item-keywords">
+  <label class="element-invisible" for="search_rightsidebar_keywords_2133761909">Search for this keyword </label>
+ <input placeholder="Search" type="text" id="search_rightsidebar_keywords_2133761909" name="keywords" value="" size="60" maxlength="128" class="form-text" />
+</div>
+<div class="button-wrapper button-mini"><span class="icon-search"></span><input data-icon-only="1" data-font-icon="icon-search" data-icon-position="after" type="submit" id="search_rightsidebar_submit_1454278404" name="op" value="Search" class="form-submit" /></div><input type="hidden" name="form_build_id" value="form-yl_poR0Ged9VgVUKHHTJel50gAA0bo3EdG5IIZGd9Zw" />
+<input type="hidden" name="form_id" value="highwire_search_quicksearch_form_0" />
+</div></form>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-custom pane-2 advanced-search-link" >
+  
+      
+  
+  <div class="pane-content">
+    <a href="/search">Advanced Search</a>  </div>
+
+  
+  </div>
+</div>
+  </div>
+</div>
+    </div>
+  </div>
+</div>  </div>
+</div>  </div>
+  
+  <div id="zone-header" class="zone zone-header clearfix container-30">
+  	      </div>
+</header>    
+      <section id="section-content" class="section section-content">
+    
+  <div id="zone-content" class="zone zone-content clearfix container-30">    
+        
+    <div class="grid-28 suffix-1 prefix-1 region region-content" id="region-content">
+  <div class="region-inner region-content-inner">
+    <a id="main-content"></a>
+                        <div class="block block-system block-main block-system-main odd block-without-title" id="block-system-main">
+  <div class="block-inner clearfix">
+                
+    <div class="content clearfix">
+      <div class="panel-display panels-960-layout jcore-2col-layout" >
+	  
+  <div class="panel-row-wrapper clearfix">
+		
+		<div class="main-content-wrapper grid-17 suffix-1 alpha">
+			<div class="panel-panel panel-region-content">
+			  <div class="inside"><div class="panel-pane pane-highwire-article-citation" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="highwire-article-citation highwire-citation-type-highwire-article node5296546" data-node-nid="5296546" id="node-5296546--21184895853" data-pisa="biorxiv;2026.01.26.701794v3" data-pisa-master="biorxiv;2026.01.26.701794" data-apath="/biorxiv/early/2026/03/09/2026.01.26.701794.atom" data-hw-author-tooltip-instance="highwire_author_tooltip"><div  class="highwire-cite highwire-cite-highwire-article highwire-citation-biorxiv-article-top clearfix has-author-tooltip" >
+
+      <span class="biorxiv-article-type">
+        New Results    </span>
+  
+        <h1 class="highwire-cite-title" id="page-title">Mechanical Stiffening Promotes Growth, Invasion, and Mitogen-Activated Protein Kinase Kinase (MEK) Inhibitor Resistance in 3D Plexiform Neurofibroma Cultures</h1>  
+      <div  class="highwire-cite-authors" ><span  class="highwire-citation-authors"><span class="highwire-citation-author first hw-author-orcid-logo-wrapper" data-delta="0"><a href="http://orcid.org/0000-0001-7336-265X" target="_blank" class="hw-author-orcid-logo link-icon-only link-icon"><span class="hw-icon-orcid hw-icon-color-orcid"></span> <span class="title element-invisible">View ORCID Profile</span></a><span class="nlm-given-names">Kyungmin</span> <span class="nlm-surname">Ji</span></span>, <span class="highwire-citation-author" data-delta="1"><span class="nlm-given-names">Chenjun</span> <span class="nlm-surname">Shi</span></span>, <span class="highwire-citation-author hw-author-orcid-logo-wrapper" data-delta="2"><a href="http://orcid.org/0000-0002-6240-0371" target="_blank" class="hw-author-orcid-logo link-icon-only link-icon"><span class="hw-icon-orcid hw-icon-color-orcid"></span> <span class="title element-invisible">View ORCID Profile</span></a><span class="nlm-given-names">Jitao</span> <span class="nlm-surname">Zhang</span></span></span></div>
+  
+      <div  class="highwire-cite-metadata" ><span  class="highwire-cite-metadata-doi highwire-cite-metadata"><span class="label">doi:</span> https://doi.org/10.64898/2026.01.26.701794 </span></div>
+  
+  
+  </div>
+<div id="hw-article-author-popups-node-5296546--21184895853" style="display: none;"><div class="author-tooltip-0"><div class="author-tooltip-name">Kyungmin Ji </div><div class="author-tooltip-affiliation"><span class="author-tooltip-text"><div class='author-affiliation'><span class='nlm-sup'>1</span><span class='nlm-institution'>Department of Neurology, Henry Ford Health</span>, Detroit, MI, <span class='nlm-country'>USA</span></div><div class='author-affiliation'><span class='nlm-sup'>2</span><span class='nlm-institution'>Department of Pharmacology, Wayne State University</span>, Detroit, MI, <span class='nlm-country'>USA</span></div><div class='author-affiliation'><span class='nlm-sup'>3</span><span class='nlm-institution'>Department of Physiology, Michigan State University</span>, East Lansing, MI, <span class='nlm-country'>USA</span></div></span></div><ul class="author-tooltip-find-more"><li class="author-tooltip-gs-link first"><a href="/lookup/google-scholar?link_type=googlescholar&amp;gs_type=author&amp;author%5B0%5D=Kyungmin%2BJi%2B" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on Google Scholar</a></li><li class="author-tooltip-pubmed-link"><a href="/lookup/external-ref?access_num=Ji%20K&amp;link_type=AUTHORSEARCH" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on PubMed</a></li><li class="author-site-search-link"><a href="/search/author1%3AKyungmin%2BJi%2B" rel="nofollow" class="" data-icon-position="" data-hide-link-title="0">Search for this author on this site</a></li><li class="author-orcid-link"><a href="http://orcid.org/0000-0001-7336-265X" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">ORCID record for Kyungmin Ji</a></li><li class="author-corresp-email-link last"><span>For correspondence: 
+<a href="/cdn-cgi/l/email-protection#fa919093cb819b8e87929c9289d495889d" class="" data-icon-position="" data-hide-link-title="0">kji1{at}hfhs.org</a></span></li></ul></div><div class="author-tooltip-1"><div class="author-tooltip-name">Chenjun Shi </div><div class="author-tooltip-affiliation"><span class="author-tooltip-text"><div class='author-affiliation'><span class='nlm-sup'>4</span><span class='nlm-institution'>Department of Biomedical Engineering, Michigan State University</span>, East Lansing, MI, <span class='nlm-country'>USA</span></div></span></div><ul class="author-tooltip-find-more"><li class="author-tooltip-gs-link first"><a href="/lookup/google-scholar?link_type=googlescholar&amp;gs_type=author&amp;author%5B0%5D=Chenjun%2BShi%2B" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on Google Scholar</a></li><li class="author-tooltip-pubmed-link"><a href="/lookup/external-ref?access_num=Shi%20C&amp;link_type=AUTHORSEARCH" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on PubMed</a></li><li class="author-site-search-link last"><a href="/search/author1%3AChenjun%2BShi%2B" rel="nofollow" class="" data-icon-position="" data-hide-link-title="0">Search for this author on this site</a></li></ul></div><div class="author-tooltip-2"><div class="author-tooltip-name">Jitao Zhang </div><div class="author-tooltip-affiliation"><span class="author-tooltip-text"><div class='author-affiliation'><span class='nlm-sup'>4</span><span class='nlm-institution'>Department of Biomedical Engineering, Michigan State University</span>, East Lansing, MI, <span class='nlm-country'>USA</span></div></span></div><ul class="author-tooltip-find-more"><li class="author-tooltip-gs-link first"><a href="/lookup/google-scholar?link_type=googlescholar&amp;gs_type=author&amp;author%5B0%5D=Jitao%2BZhang%2B" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on Google Scholar</a></li><li class="author-tooltip-pubmed-link"><a href="/lookup/external-ref?access_num=Zhang%20J&amp;link_type=AUTHORSEARCH" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on PubMed</a></li><li class="author-site-search-link"><a href="/search/author1%3AJitao%2BZhang%2B" rel="nofollow" class="" data-icon-position="" data-hide-link-title="0">Search for this author on this site</a></li><li class="author-orcid-link last"><a href="http://orcid.org/0000-0002-6240-0371" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">ORCID record for Jitao Zhang</a></li></ul></div></div></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-highwire-panel-tabs pane-panels-ajax-tab-tabs" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="item-list"><ul class="tabs inline panels-ajax-tab"><li class="first"><a href="/content/10.64898/2026.01.26.701794v3" class="panels-ajax-tab-tab" data-panel-name="biorxiv_tab_art" data-target-id="highwire_article_tabs" data-entity-context="node:5296546" data-trigger="" data-url-enabled="1">Abstract</a><a href="/panels_ajax_tab/biorxiv_tab_art/node:5296546/1" rel="nofollow" style="display:none" class="js-crawler-link"></a></li><li><a href="/content/10.64898/2026.01.26.701794v3.full-text" class="panels-ajax-tab-tab" data-panel-name="article_tab_full_text" data-target-id="highwire_article_tabs" data-entity-context="node:5296546" data-trigger="full-text" data-url-enabled="1">Full Text</a><a href="/panels_ajax_tab/article_tab_full_text/node:5296546/1" rel="nofollow" style="display:none" class="js-crawler-link"></a></li><li><a href="/content/10.64898/2026.01.26.701794v3.article-info" class="panels-ajax-tab-tab" data-panel-name="biorxiv_tab_info" data-target-id="highwire_article_tabs" data-entity-context="node:5296546" data-trigger="article-info" data-url-enabled="1">Info/History</a><a href="/panels_ajax_tab/biorxiv_tab_info/node:5296546/1" rel="nofollow" style="display:none" class="js-crawler-link"></a></li><li><a href="/content/10.64898/2026.01.26.701794v3.article-metrics" class="panels-ajax-tab-tab" data-panel-name="article_tab_metrics" data-target-id="highwire_article_tabs" data-entity-context="node:5296546" data-trigger="article-metrics" data-url-enabled="1">Metrics</a><a href="/panels_ajax_tab/article_tab_metrics/node:5296546/1" rel="nofollow" style="display:none" class="js-crawler-link"></a></li><li class="last"><a href="/content/10.64898/2026.01.26.701794v3.full.pdf+html" class="panels-ajax-tab-tab" data-panel-name="biorxiv_tab_pdf" data-target-id="highwire_article_tabs" data-entity-context="node:5296546" data-trigger="full.pdf+html" data-url-enabled="1"><i class="icon-file-alt"></i> Preview PDF</a><a href="/panels_ajax_tab/biorxiv_tab_pdf/node:5296546/1" rel="nofollow" style="display:none" class="js-crawler-link"></a></li></ul></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-highwire-panel-tabs-container" >
+  
+      
+  
+  <div class="pane-content">
+    <div data-panels-ajax-tab-preloaded="biorxiv_tab_art" id="panels-ajax-tab-container-highwire_article_tabs" class="panels-ajax-tab-container"><div class="panels-ajax-tab-loading" style ="display:none"><img class="loading" src="https://www.biorxiv.org/sites/all/modules/contrib/panels_ajax_tab/images/loading.gif" alt="Loading" title="Loading" /></div><div class="panels-ajax-tab-wrap-biorxiv_tab_art"><div class="panel-display panel-1col clearfix" >
+  <div class="panel-panel panel-col">
+    <div><div class="panel-pane pane-highwire-markup" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="highwire-markup"><div xmlns="http://www.w3.org/1999/xhtml" data-highwire-cite-ref-tooltip-instance="highwire_reflinks_tooltip" class="content-block-markup" xmlns:xhtml="http://www.w3.org/1999/xhtml"><div class="article abstract-view "><span class="highwire-journal-article-marker-start"></span><div class="section abstract" id="abstract-1"><h2 class="">Abstract</h2><p id="p-2">Plexiform neurofibromas with neurofibromatosis type I (pNF1s) are benign peripheral nerve sheath tumors caused by <em>NF1</em> loss, leading to dysregulated RAS/mitogen-activated protein kinase (MAPK) signaling. While mitogen-activated protein kinase kinase (MEK) inhibitors, selumetinib and mirdametinib, can reduce tumor volume, surgical resection remains the primary treatment for immediate debulking and symptom relief. Complete removal is often limited by tumor infiltration along nerve plexuses, and residual tumors may undergo postsurgical tissue remodeling, producing localized regions of stiffened extracellular matrix (ECM). The impact of ECM stiffness on pNF1 progression and drug response is unknown. Using patient-derived pNF1 tumor cells cultured in 3D hydrogels with defined stiffness (1.5 kPa soft, 7 kPa stiff), we found that stiff ECM promoted spread morphology, increased growth, and progressive intracellular softening. Stiff ECM reduced lysyl oxidase (LOX) expression, reflecting mechanoadaptive ECM remodeling, and upregulated P-glycoprotein, leading to decreased sensitivity to selumetinib. These results provide the first evidence that ECM stiffening, such as that arising from postsurgical remodeling, directly drives pNF1 progression and therapeutic resistance. Our findings highlight mechanobiology as a key regulator of tumor behavior and support targeting ECM mechanics to improve clinical outcomes in NF1 patients.</p></div><h3>Competing Interest Statement</h3><p id="p-3">The authors have declared no competing interest.</p><div class="section fn-group" id="fn-group-1"><h2>Footnotes</h2><ul><li class="fn-update fn-group-summary-of-updates" id="fn-1"><p id="p-4">No changes or revisions have been made to this version of the manuscript.</p></li></ul></div><div class="funding-group"><h2>Funder Information Declared</h2><div class="award-group" id="award-group-1"><span class="funding-source">United States Department of Defense, <span class="institution-wrap"><span class="institution-id">https://ror.org/0447fe631</span></span></span><span class="award-id" id="award-id-1">, W81XWH-22-1-0564</span></div><div class="award-group" id="award-group-2"><span class="funding-source">National Institutes of Health, <span class="institution-wrap"><span class="institution-id">https://ror.org/01cwqze88</span></span></span><span class="award-id" id="award-id-2">, K25HD097288</span><span class="award-id" id="award-id-3">, R21HD112663</span></div></div><span class="highwire-journal-article-marker-end"></span></div><span class="related-urls"></span></div></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-biorxiv-copyright" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="field field-name-field-highwire-copyright field-type-text field-label-inline clearfix"><div class="field-label">Copyright&nbsp;</div><div class="field-items"><div class="field-item even">The copyright holder for this preprint is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity.<span class="license-type"> It is made available under a <a href="http://creativecommons.org/licenses/by-nc-nd/4.0/" class="" data-icon-position="" data-hide-link-title="0">CC-BY-NC-ND 4.0 International license</a>.</span></div></div></div>  </div>
+
+  
+  </div>
+</div>
+  </div>
+</div>
+</div></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-highwire-back-to-top" >
+  
+      
+  
+  <div class="pane-content">
+    <a href="#page" class="back-to-top" data-icon-position="" data-hide-link-title="0"><span class="icon-chevron-up"></span> Back to top</a>  </div>
+
+  
+  </div>
+</div>
+			</div>
+		</div>
+		
+		<div class="sidebar-right-wrapper grid-10 omega">
+			<div class="panel-panel panel-region-sidebar-right">
+			  <div class="inside"><div class="panel-pane pane-highwire-node-pager" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="pager highwire-pager pager-mini clearfix highwire-node-pager highwire-article-pager"><span class="pager-prev"><a href="/content/10.64898/2026.03.09.710487v1" title="Quantifying the effects of arbuscular mycorrhizal fungi and potato cyst nematodes on root system architecture using X-ray computed tomography" rel="prev" class="pager-link-prev link-icon"><span class="icon-circle-arrow-left"></span> <span class="title">Previous</span></a></span><span class="pager-next"><a href="/content/10.64898/2026.03.05.709871v1" title="Revision of Archaeosporomycetes with two old and two new fungal orders: Archaeosporales, Geosiphonales, Polonosporales, and Ambisporales" rel="next" class="pager-link-next link-icon-right link-icon"><span class="title">Next</span> <span class="icon-circle-arrow-right"></span></a></span></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-custom pane-1" >
+  
+      
+  
+  <div class="pane-content">
+    Posted&nbsp;March 09, 2026.  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-panels-mini pane-biorxiv-art-tools" >
+  
+      
+  
+  <div class="pane-content">
+    <div id="mini-panel-biorxiv_art_tools" class="highwire-2col-stacked panel-display">
+	  
+  <div class="panel-row-wrapper clearfix">
+		<div class="content-left-wrapper content-column">
+          <div class="panel-panel panel-region-content-left">
+            <div class="inside"><div class="panel-pane pane-highwire-variant-link" >
+  
+      
+  
+  <div class="pane-content">
+    <a href="/content/10.64898/2026.01.26.701794v3.full.pdf" target="_self" class="article-dl-pdf-link link-icon"><span class="icon-external-link-sign"></span> <span class="title">Download PDF</span></a>  </div>
+
+  
+  </div>
+</div>
+          </div>
+        </div>
+        
+        <div class="content-right-wrapper content-column">
+          <div class="panel-panel panel-region-content-right">
+            <div class="inside"><div class="panel-pane pane-minipanel-dialog-link pane-biorxiv-art-email" >
+  
+      
+  
+  <div class="pane-content">
+    <div class='minipanel-dialog-wrapper'><div class='minipanel-dialog-link-link'><a href="/" oncontextmenu="javascript: return false;" class="minipanel-dialog-link-trigger" title="Email this Article" data-icon-position="" data-hide-link-title="0"><i class = 'icon-envelope'></i> Email</a></div><div class='minipanel-dialog-link-mini' style='display:none'><div class="panel-display panel-1col clearfix" id="mini-panel-biorxiv_art_email">
+  <div class="panel-panel panel-col">
+    <div><div class="panel-pane pane-block pane-forward-form pane-forward" >
+  
+      
+  
+  <div class="pane-content">
+    <form action="/content/10.64898/2026.01.26.701794v3" method="post" id="forward-form" accept-charset="UTF-8"><div><div id="edit-instructions" class="form-item form-item-label-before form-type-item">
+ <p>Thank you for your interest in spreading the word about bioRxiv.</p><p>NOTE: Your email address is requested solely to identify you as the sender of this article.</p>
+</div>
+<div class="form-item form-item-label-before form-type-textfield form-item-email">
+  <label for="edit-email">Your Email <span class="form-required" title="This field is required.">*</span></label>
+ <input type="text" id="edit-email" name="email" value="" size="58" maxlength="256" class="form-text required" />
+</div>
+<div class="form-item form-item-label-before form-type-textfield form-item-name">
+  <label for="edit-name">Your Name <span class="form-required" title="This field is required.">*</span></label>
+ <input type="text" id="edit-name" name="name" value="" size="58" maxlength="256" class="form-text required" />
+</div>
+<div class="form-item form-item-label-before form-type-textarea form-item-recipients">
+  <label for="edit-recipients">Send To <span class="form-required" title="This field is required.">*</span></label>
+ <div class="form-textarea-wrapper resizable"><textarea id="edit-recipients" name="recipients" cols="50" rows="5" class="form-textarea required"></textarea></div>
+<div class="description">Enter multiple addresses on separate lines or separate them with commas.</div>
+</div>
+<div id="edit-page" class="form-item form-item-label-before form-type-item">
+  <label for="edit-page">You are going to email the following </label>
+ <a href="/content/10.64898/2026.01.26.701794v3" class="active" data-icon-position="" data-hide-link-title="0">Mechanical Stiffening Promotes Growth, Invasion, and Mitogen-Activated Protein Kinase Kinase (MEK) Inhibitor Resistance in 3D Plexiform Neurofibroma Cultures</a>
+</div>
+<div id="edit-subject" class="form-item form-item-label-before form-type-item">
+  <label for="edit-subject">Message Subject </label>
+ (Your Name) has forwarded a page to you from bioRxiv
+</div>
+<div id="edit-body" class="form-item form-item-label-before form-type-item">
+  <label for="edit-body">Message Body </label>
+ (Your Name) thought you would like to see this page from the bioRxiv website.
+</div>
+<div class="form-item form-item-label-before form-type-textarea form-item-message">
+  <label for="edit-message--2">Your Personal Message </label>
+ <div class="form-textarea-wrapper resizable"><textarea id="edit-message--2" name="message" cols="50" rows="10" class="form-textarea"></textarea></div>
+</div>
+<input type="hidden" name="path" value="node/5296546" />
+<input type="hidden" name="path_cid" value="" />
+<input type="hidden" name="forward_footer" value=" " />
+<input type="hidden" name="form_build_id" value="form-Y7XHk519ZHWTAHH2S8Zl497fm8NI5p4lN0UIzt1k-9k" />
+<input type="hidden" name="form_id" value="forward_form" />
+<fieldset class="captcha form-wrapper"><legend><span class="fieldset-legend">CAPTCHA</span></legend><div class="fieldset-wrapper"><div class="fieldset-description">This question is for testing whether or not you are a human visitor and to prevent automated spam submissions.</div><input type="hidden" name="captcha_sid" value="1276419209" />
+<input type="hidden" name="captcha_token" value="" />
+<input type="hidden" name="captcha_response" value="Google no captcha" />
+<div class="g-recaptcha" data-sitekey="6Lee5DUtAAAAAJoGlg8lbjlp4F4ASvO-EpADvZTN" data-theme="light" data-type="image"></div></div></fieldset>
+<div class="form-actions form-wrapper" id="edit-actions"><input type="submit" id="edit-submit" name="op" value="Send Message" class="form-submit" /></div></div></form>  </div>
+
+  
+  </div>
+</div>
+  </div>
+</div>
+</div></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-highwire-share-link highwire_clipboard_link_ajax"  id="shareit">
+  
+      
+  
+  <div class="pane-content">
+    <a href="/" class="link-icon"><span class="icon-share-alt"></span> <span class="title">Share</span></a>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-panels-mini pane-biorxiv-share highwire_clipboard_form_ajax_shareit" >
+  
+      
+  
+  <div class="pane-content">
+    
+<div class="panel-display omega-12-onecol" id="mini-panel-biorxiv_share">
+
+		  <div class="panel-panel grid-12 panel-region-preface">
+		  <div class="inside"><div class="panel-pane pane-highwire-article-citation" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="highwire-article-citation highwire-citation-type-highwire-article node5296546--3" data-node-nid="5296546" id="node-5296546--411475025" data-pisa="biorxiv;2026.01.26.701794v3" data-pisa-master="biorxiv;2026.01.26.701794" data-seqnum="5296546" data-apath="/biorxiv/early/2026/03/09/2026.01.26.701794.atom"><div  class="highwire-cite highwire-cite-highwire-article highwire-citation-biorxiv-article-pap-list clearfix" >
+
+      <div class="highwire-cite-title" >
+      <div class="highwire-cite-title">Mechanical Stiffening Promotes Growth, Invasion, and Mitogen-Activated Protein Kinase Kinase (MEK) Inhibitor Resistance in 3D Plexiform Neurofibroma Cultures</div>    </div>
+  
+      <div  class="highwire-cite-authors" ><span  class="highwire-citation-authors"><span class="highwire-citation-author first" data-delta="0"><span class="nlm-given-names">Kyungmin</span> <span class="nlm-surname">Ji</span></span>, <span class="highwire-citation-author" data-delta="1"><span class="nlm-given-names">Chenjun</span> <span class="nlm-surname">Shi</span></span>, <span class="highwire-citation-author" data-delta="2"><span class="nlm-given-names">Jitao</span> <span class="nlm-surname">Zhang</span></span></span></div>
+  
+      <div  class="highwire-cite-metadata" ><span  class="highwire-cite-metadata-journal highwire-cite-metadata">bioRxiv </span><span  class="highwire-cite-metadata-pages highwire-cite-metadata">2026.01.26.701794; </span><span  class="highwire-cite-metadata-doi highwire-cite-metadata"><span class="doi_label">doi:</span> https://doi.org/10.64898/2026.01.26.701794 </span></div>
+  
+  
+  </div>
+</div>  </div>
+
+  
+  </div>
+</div>
+	  </div>
+	
+  <div class="panel-panel grid-12 panel-region-content">
+  	<div class="inside"><div class="panel-pane pane-highwire-article-clipboard-copy" >
+  
+      
+  
+  <div class="pane-content">
+    <div class = "clipboard-copy">
+  <span class="label-url">
+    <label for="dynamic">Share This Article:</label>
+  </span>
+  <span class="input-text-url">
+    <input type="text" id="dynamic" value="https://www.biorxiv.org/content/10.64898/2026.01.26.701794v3" size="50"/>
+  </span>
+  <span class="copy-button button">
+    <button id="copy-dynamic" class="clipboardjs-button" data-clipboard-target="#dynamic" data-clipboard-alert-style="tooltip" data-clipboard-alert-text="Copied!">Copy</button>
+  </span>
+</div>
+  </div>
+
+  
+  </div>
+</div>
+  </div>
+	
+		  <div class="panel-panel grid-12 panel-region-postscript">
+	    <div class="inside"><div class="panel-pane pane-service-links text-center" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="service-links"><a href="http://twitter.com/share?url=https%3A//www.biorxiv.org/content/10.64898/2026.01.26.701794v3&amp;text=Mechanical%20Stiffening%20Promotes%20Growth%2C%20Invasion%2C%20and%20Mitogen-Activated%20Protein%20Kinase%20Kinase%20%28MEK%29%20Inhibitor%20Resistance%20in%203D%20Plexiform%20Neurofibroma%20Cultures" id="twitter" title="Share this on Twitter" class="service-links-twitter" rel="nofollow" data-icon-position="" data-hide-link-title="0"><img src="https://www.biorxiv.org/sites/all/modules/highwire/highwire/images/twitter.png" alt="Twitter logo" /></a> <a href="http://www.facebook.com/sharer.php?u=https%3A//www.biorxiv.org/content/10.64898/2026.01.26.701794v3&amp;t=Mechanical%20Stiffening%20Promotes%20Growth%2C%20Invasion%2C%20and%20Mitogen-Activated%20Protein%20Kinase%20Kinase%20%28MEK%29%20Inhibitor%20Resistance%20in%203D%20Plexiform%20Neurofibroma%20Cultures" id="facebook" title="Share on Facebook" class="service-links-facebook" rel="nofollow" data-icon-position="" data-hide-link-title="0"><img src="https://www.biorxiv.org/sites/all/modules/highwire/highwire/images/fb-blue.png" alt="Facebook logo" /></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A//www.biorxiv.org/content/10.64898/2026.01.26.701794v3&amp;title=Mechanical%20Stiffening%20Promotes%20Growth%2C%20Invasion%2C%20and%20Mitogen-Activated%20Protein%20Kinase%20Kinase%20%28MEK%29%20Inhibitor%20Resistance%20in%203D%20Plexiform%20Neurofibroma%20Cultures&amp;summary=&amp;source=bioRxiv" id="linkedin" title="Publish this post to LinkedIn" class="service-links-linkedin" rel="nofollow" data-icon-position="" data-hide-link-title="0"><img src="https://www.biorxiv.org/sites/all/modules/highwire/highwire/images/linkedin-32px.png" alt="LinkedIn logo" /></a> <a href="http://www.mendeley.com/import/?url=https%3A//www.biorxiv.org/content/10.64898/2026.01.26.701794v3&amp;title=Mechanical%20Stiffening%20Promotes%20Growth%2C%20Invasion%2C%20and%20Mitogen-Activated%20Protein%20Kinase%20Kinase%20%28MEK%29%20Inhibitor%20Resistance%20in%203D%20Plexiform%20Neurofibroma%20Cultures" id="mendeley" title="Share on Mendeley" class="service-links-mendeley" rel="nofollow" data-icon-position="" data-hide-link-title="0"><img src="https://www.biorxiv.org/sites/all/modules/highwire/highwire/images/mendeley.png" alt="Mendeley logo" /></a></div>  </div>
+
+  
+  </div>
+</div>
+	  </div>
+	
+</div>
+  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-minipanel-dialog-link pane-biorxiv-cite-tool" >
+  
+      
+  
+  <div class="pane-content">
+    <div class='minipanel-dialog-wrapper'><div class='minipanel-dialog-link-link'><a href="/" oncontextmenu="javascript: return false;" class="minipanel-dialog-link-trigger link-icon" title="Citation Tools"><span class="icon-globe"></span> <span class="title">Citation Tools</span></a></div><div class='minipanel-dialog-link-mini' style='display:none'><div class="panel-display panel-1col clearfix" id="mini-panel-biorxiv_cite_tool">
+  <div class="panel-panel panel-col">
+    <div><div class="panel-pane pane-highwire-citation-export" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="highwire-citation-export">  
+  <div class="highwire-citation-info">
+      <div class="highwire-article-citation highwire-citation-type-highwire-article cite-tool-node5296546--5" data-node-nid="5296546" id="citation-node-5296546--62600253" data-pisa="biorxiv;2026.01.26.701794v3" data-pisa-master="biorxiv;2026.01.26.701794" data-seqnum="5296546" data-apath="/biorxiv/early/2026/03/09/2026.01.26.701794.atom"><div  class="highwire-cite highwire-cite-highwire-article highwire-citation-biorxiv-article-pap-list clearfix" >
+
+      <div class="highwire-cite-title" >
+      <div class="highwire-cite-title">Mechanical Stiffening Promotes Growth, Invasion, and Mitogen-Activated Protein Kinase Kinase (MEK) Inhibitor Resistance in 3D Plexiform Neurofibroma Cultures</div>    </div>
+  
+      <div  class="highwire-cite-authors" ><span  class="highwire-citation-authors"><span class="highwire-citation-author first" data-delta="0"><span class="nlm-given-names">Kyungmin</span> <span class="nlm-surname">Ji</span></span>, <span class="highwire-citation-author" data-delta="1"><span class="nlm-given-names">Chenjun</span> <span class="nlm-surname">Shi</span></span>, <span class="highwire-citation-author" data-delta="2"><span class="nlm-given-names">Jitao</span> <span class="nlm-surname">Zhang</span></span></span></div>
+  
+      <div  class="highwire-cite-metadata" ><span  class="highwire-cite-metadata-journal highwire-cite-metadata">bioRxiv </span><span  class="highwire-cite-metadata-pages highwire-cite-metadata">2026.01.26.701794; </span><span  class="highwire-cite-metadata-doi highwire-cite-metadata"><span class="doi_label">doi:</span> https://doi.org/10.64898/2026.01.26.701794 </span></div>
+  
+  
+  </div>
+</div>  </div>
+  <div class="highwire-citation-formats">
+  	      <h2>Citation Manager Formats</h2>
+        <div class="highwire-citation-formats-links">
+      <span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.spage=&amp;rft.epage=&amp;rft.atitle=Mechanical%20Stiffening%20Promotes%20Growth%2C%20Invasion%2C%20and%20Mitogen-Activated%20Protein%20Kinase%20Kinase%20%28MEK%29%20Inhibitor%20Resistance%20in%203D%20Plexiform%20Neurofibroma%20Cultures&amp;rft.volume=&amp;rft.issue=&amp;rft.date=2026-01-01%2000%3A00%3A00&amp;rft.stitle=&amp;rft.jtitle=bioRxiv&amp;rft.au=Ji%2C+Kyungmin&amp;rft.au=Shi%2C+Chenjun&amp;rft.au=Zhang%2C+Jitao"></span><ul class="hw-citation-links inline button button-alt button-grid clearfix"><li class="bibtext first"><a href="/highwire/citation/5296546/bibtext" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">BibTeX</a></li><li class="bookends"><a href="/highwire/citation/5296546/bookends" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">Bookends</a></li><li class="easybib"><a href="/highwire/citation/5296546/easybib" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">EasyBib</a></li><li class="endnote-tagged"><a href="/highwire/citation/5296546/endnote-tagged" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">EndNote (tagged)</a></li><li class="endnote-8-xml"><a href="/highwire/citation/5296546/endnote-8-xml" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">EndNote 8 (xml)</a></li><li class="medlars"><a href="/highwire/citation/5296546/medlars" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">Medlars</a></li><li class="mendeley"><a href="/highwire/citation/5296546/mendeley" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">Mendeley</a></li><li class="papers"><a href="/highwire/citation/5296546/papers" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">Papers</a></li><li class="refworks-tagged"><a href="/highwire/citation/5296546/refworks-tagged" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">RefWorks Tagged</a></li><li class="reference-manager"><a href="/highwire/citation/5296546/reference-manager" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">Ref Manager</a></li><li class="ris"><a href="/highwire/citation/5296546/ris" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">RIS</a></li><li class="zotero last"><a href="/highwire/citation/5296546/zotero" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">Zotero</a></li></ul>    </div>
+  </div>
+</div>
+  </div>
+
+  
+  </div>
+</div>
+  </div>
+</div>
+</div></div>  </div>
+
+  
+  </div>
+</div>
+          </div>
+        </div>
+	</div> <!-- /.panel-row-wrapper -->	
+	
+	</div>
+
+  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-service-links" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="service-links"><div class="item-list"><ul><li class="first"><a href="http://twitter.com/share?url=https%3A//www.biorxiv.org/content/10.64898/2026.01.26.701794v3&amp;count=horizontal&amp;via=&amp;text=Mechanical%20Stiffening%20Promotes%20Growth%2C%20Invasion%2C%20and%20Mitogen-Activated%20Protein%20Kinase%20Kinase%20%28MEK%29%20Inhibitor%20Resistance%20in%203D%20Plexiform%20Neurofibroma%20Cultures&amp;counturl=https%3A//www.biorxiv.org/content/10.64898/2026.01.26.701794v3" class="twitter-share-button service-links-twitter-widget" id="twitter_widget" title="Tweet This" rel="nofollow" data-icon-position="" data-hide-link-title="0"><span class="element-invisible">Tweet Widget</span></a></li><li><a href="http://www.facebook.com/plugins/like.php?href=https%3A//www.biorxiv.org/content/10.64898/2026.01.26.701794v3&amp;layout=button_count&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;width=100&amp;height=21&amp;font=&amp;locale=" id="facebook_like" title="I Like it" class="service-links-facebook-like" rel="nofollow" data-icon-position="" data-hide-link-title="0"><span class="element-invisible">Facebook Like</span></a></li><li class="last"><a href="https://www.biorxiv.org/content/10.64898/2026.01.26.701794v3" id="google_plus_one" title="Plus it" class="service-links-google-plus-one" rel="nofollow" data-icon-position="" data-hide-link-title="0"><span class="element-invisible">Google Plus One</span></a></li></ul></div></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-highwire-article-collections" >
+  
+        <h2 class="pane-title">Subject Area</h2>
+    
+  
+  <div class="pane-content">
+    <div class="highwire-list-wrapper highwire-article-collections"><div class="highwire-list"><ul class="highwire-article-collection-term-list"><li class="first last odd"><span class="highwire-article-collection-term"><a href="/collection/cancer-biology" class="highlight" data-icon-position="" data-hide-link-title="0">Cancer Biology<i class="icon-caret-right"></i>
+</a></span></li></ul></div></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-panels-mini pane-biorxiv-subject-collections block-style-col2" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="panel-flexible panels-flexible-new clearfix" id="mini-panel-biorxiv_subject_collections">
+<div class="panel-flexible-inside panels-flexible-new-inside">
+<div class="panels-flexible-region panels-flexible-region-new-center panels-flexible-region-first panels-flexible-region-last">
+  <div class="inside panels-flexible-region-inside panels-flexible-region-new-center-inside panels-flexible-region-inside-first panels-flexible-region-inside-last">
+<div class="panel-pane pane-snippet" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="snippet biorxiv-subject-areas-table-title" id="biorxiv-subject-areas-table-title">
+  
+      
+  <div class="snippet-content">
+    <b>Subject Areas</b>  </div>
+
+</div>
+  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-snippet" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="snippet biorxiv-subject-areas-view-papers" id="biorxiv-subject-areas-view-papers">
+  
+      
+  <div class="snippet-content">
+    <a href="/content/early/recent"><strong>All Articles</strong></a>  </div>
+
+</div>
+  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-highwire-subject-collections" >
+  
+      
+  
+  <div class="pane-content">
+    <ul id="collection" class="collection highwire-list-expand"><li class="outer collection depth-2  child first"><div class = "data-wrapper"><a href="/collection/animal-behavior-and-cognition" class="" data-icon-position="" data-hide-link-title="0">Animal Behavior and Cognition</a> <span class = "article-count">(8354)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/biochemistry" class="" data-icon-position="" data-hide-link-title="0">Biochemistry</a> <span class = "article-count">(19510)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/bioengineering" class="" data-icon-position="" data-hide-link-title="0">Bioengineering</a> <span class = "article-count">(15673)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/bioinformatics" class="" data-icon-position="" data-hide-link-title="0">Bioinformatics</a> <span class = "article-count">(46905)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/biophysics" class="" data-icon-position="" data-hide-link-title="0">Biophysics</a> <span class = "article-count">(23542)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/cancer-biology" class="" data-icon-position="" data-hide-link-title="0">Cancer Biology</a> <span class = "article-count">(20648)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/cell-biology" class="" data-icon-position="" data-hide-link-title="0">Cell Biology</a> <span class = "article-count">(27948)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/clinical-trials" class="" data-icon-position="" data-hide-link-title="0">Clinical Trials</a> <span class = "article-count">(138)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/developmental-biology" class="" data-icon-position="" data-hide-link-title="0">Developmental Biology</a> <span class = "article-count">(14439)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/ecology" class="" data-icon-position="" data-hide-link-title="0">Ecology</a> <span class = "article-count">(21890)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/epidemiology" class="" data-icon-position="" data-hide-link-title="0">Epidemiology</a> <span class = "article-count">(2067)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/evolutionary-biology" class="" data-icon-position="" data-hide-link-title="0">Evolutionary Biology</a> <span class = "article-count">(26297)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/genetics" class="" data-icon-position="" data-hide-link-title="0">Genetics</a> <span class = "article-count">(16646)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/genomics" class="" data-icon-position="" data-hide-link-title="0">Genomics</a> <span class = "article-count">(24390)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/immunology" class="" data-icon-position="" data-hide-link-title="0">Immunology</a> <span class = "article-count">(19534)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/microbiology" class="" data-icon-position="" data-hide-link-title="0">Microbiology</a> <span class = "article-count">(44192)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/molecular-biology" class="" data-icon-position="" data-hide-link-title="0">Molecular Biology</a> <span class = "article-count">(18792)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/neuroscience" class="" data-icon-position="" data-hide-link-title="0">Neuroscience</a> <span class = "article-count">(97470)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/paleontology" class="" data-icon-position="" data-hide-link-title="0">Paleontology</a> <span class = "article-count">(724)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/pathology" class="" data-icon-position="" data-hide-link-title="0">Pathology</a> <span class = "article-count">(3127)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/pharmacology-and-toxicology" class="" data-icon-position="" data-hide-link-title="0">Pharmacology and Toxicology</a> <span class = "article-count">(5364)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/physiology" class="" data-icon-position="" data-hide-link-title="0">Physiology</a> <span class = "article-count">(8493)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/plant-biology" class="" data-icon-position="" data-hide-link-title="0">Plant Biology</a> <span class = "article-count">(16688)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/scientific-communication-and-education" class="" data-icon-position="" data-hide-link-title="0">Scientific Communication and Education</a> <span class = "article-count">(2148)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/synthetic-biology" class="" data-icon-position="" data-hide-link-title="0">Synthetic Biology</a> <span class = "article-count">(4751)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/systems-biology" class="" data-icon-position="" data-hide-link-title="0">Systems Biology</a> <span class = "article-count">(10588)</span></div></li>
+<li class="outer collection depth-2  child last"><div class = "data-wrapper"><a href="/collection/zoology" class="" data-icon-position="" data-hide-link-title="0">Zoology</a> <span class = "article-count">(2469)</span></div></li>
+</ul>  </div>
+
+  
+  </div>
+  </div>
+</div>
+</div>
+</div>
+  </div>
+
+  
+  </div>
+</div>
+			</div>
+		</div>
+	
+	</div> <!-- /.panel-row-wrapper -->	
+	
+	</div>
+
+    </div>
+  </div>
+</div>      </div>
+</div>  </div>
+</section>    
+  
+  </div>    <div class="region region-page-bottom" id="region-page-bottom">
+  <div class="region-inner region-page-bottom-inner">
+      </div>
+</div><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript" src="https://www.biorxiv.org/sites/default/files/js/js_C8MjDfCrOw9v2YeUdGb4IqObpP7qnrS0rkSMku4sC4c.js"></script>
+<script type="text/javascript" src="https://www.biorxiv.org/sites/default/files/js/js_XAw_CRK0-f9CvrNzsjsghFkViP1lB_yK0xB4EHqV77U.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+function euCookieComplianceLoadScripts() {}
+//--><!]]>
+</script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var eu_cookie_compliance_cookie_name = "";
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://d33xdlntwy0kbs.cloudfront.net/cshl_custom.js"></script>
+<script type="text/javascript" src="https://www.biorxiv.org/sites/default/files/js/js_2lJC5gTZ8B3-P19n2LPEd0viiCEmLJ5gcIAFYex1r0U.js"></script>
+<script type="text/javascript" src="https://www.biorxiv.org/sites/default/files/js/js_E7ZzhCXa6OBjxexIONUQCrKayJSMB8poN5FccOWSPFw.js"></script>
+  <script>window.__CF$cv$params={r:'a6a2b4ba49d1ff24',t:'MTc5NzMwODk1Mg==',u:'01a277f6331872c8bacff4ded8f1ee73',ut:'CpEixVT5Gzao15oRWlWVaPY1hZ0k6qtmDwtz6HK16dPJcV-38XWK2DwSNFHRdxlR9c3-Em6kih-u7IGXap4me4eielILGkdrBD8qWmG5IygzWUO9pkrmoNeuUoNGNP_h65fcF1qbA-N0JkL0lA2jn0-LIErcNQM2LvGCR8Z_osM_Axxn0MhXz2gx2ExM47YM2A',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6a2b4ba49d1ff24',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>

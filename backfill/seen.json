@@ -465,7 +465,10 @@
     "10.1007/s00198-025-07703-x": "20250929-001",
     "10.1111/hex.70448": "20250929-002",
     "10.1055/a-2729-1236": "20251113-001",
-    "10.1017/s0954579425100886": "20251112-001"
+    "10.1017/s0954579425100886": "20251112-001",
+    "10.51894/001c.158361": "20260116-001",
+    "10.1038/s41569-026-01247-1": "20260105-001",
+    "10.64898/2026.01.26.701794": "20260128-001"
   },
   "pmids": {
     "41661792": "20240121-002",
@@ -742,7 +745,9 @@
     "40926571": "20250910-002",
     "40926570": "20250910-001",
     "41232568": "20251113-001",
-    "41221819": "20251112-001"
+    "41221819": "20251112-001",
+    "41799876": "20260116-001",
+    "41582253": "20260105-001"
   },
   "urls": {
     "https://doi.org/10.1371/journal.pmen.0000005": "20240121-002",
@@ -1230,7 +1235,10 @@
     "https://msutoday.msu.edu/news/2025/09/emergency-departments-report-more-consults-for-hospice-palliative-care": "20250923-003",
     "https://statenews.com/article/2025/09/interim-dean-of-msu-college-of-medicine-announced": "20250930-001",
     "https://doi.org/10.1055/a-2729-1236": "20251113-001",
-    "https://doi.org/10.1017/s0954579425100886": "20251112-001"
+    "https://doi.org/10.1017/s0954579425100886": "20251112-001",
+    "https://doi.org/10.51894/001c.158361": "20260116-001",
+    "https://doi.org/10.1038/s41569-026-01247-1": "20260105-001",
+    "https://doi.org/10.64898/2026.01.26.701794": "20260128-001"
   },
   "titles": {
     "impact mental health burden illness septicemia mortality among patients hospitalized cancer": "20240121-002",
@@ -1704,7 +1712,10 @@
     "emergency departments report more consults hospice palliative care": "20250923-003",
     "interim dean medicine announced": "20250930-001",
     "retrospective cross sectional geographic food environment diabetes pregnancy": "20251113-001",
-    "systematic review meta analysis impact environmental disadvantage youth delayed reward discounting": "20251112-001"
+    "systematic review meta analysis impact environmental disadvantage youth delayed reward discounting": "20251112-001",
+    "improving diagnostic workup vertigo multidisciplinary review": "20260116-001",
+    "environmental exposome heart failure risk progression": "20260105-001",
+    "mechanical stiffening promotes growth invasion mitogen activated protein kinase kinase mek inhibitor": "20260128-001"
   },
   "awards": {}
 }

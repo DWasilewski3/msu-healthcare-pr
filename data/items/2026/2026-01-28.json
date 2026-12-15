@@ -1,0 +1,30 @@
+{
+  "date": "2026-01-28",
+  "items": [
+    {
+      "id": "20260128-001",
+      "college": "Human Medicine",
+      "department": "Neurology",
+      "people": [
+        "Kyungmin Ji"
+      ],
+      "type": "publication",
+      "headline": "Mechanical Stiffening Promotes Growth, Invasion, and Mitogen-activated protein kinase kinase (MEK) Inhibitor Resistance in 3D Plexiform Neurofibroma Cultures",
+      "summary": "Kyungmin Ji in Neurology at the College of Human Medicine published a paper in biorxiv.",
+      "sources": [
+        {
+          "name": "biorxiv",
+          "url": "https://doi.org/10.64898/2026.01.26.701794",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

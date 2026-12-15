@@ -1,0 +1,4 @@
+{
+  "status": 200,
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=10000&retstart=0&term=%28%22Retracted+Publication%22%5Bpt%5D+OR+%22Retraction+of+Publication%22%5Bpt%5D+OR+%22Expression+of+Concern%22%5Bpt%5D+OR+%22Published+Erratum%22%5Bpt%5D%29+AND+%22Michigan+State%22%5BAffiliation%5D+AND+%28%222026%2F01%2F01%22%5Bdp%5D+%3A+%222026%2F01%2F31%22%5Bdp%5D%29&tool=msu-healthpr-backfill&email=h0ravpjf%40mail.grokbot.com"
+}
