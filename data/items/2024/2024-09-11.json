@@ -1,0 +1,25 @@
+{
+  "date": "2024-09-11",
+  "items": [
+    {
+      "id": "20240911-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Nessel closes MSU Nassar investigation , says long - withheld documents had no new information",
+      "summary": "Demas Survivors of former Olympic and Michigan State University doctor Larry Nassar's decades-long sexual abuse have waited for thousands of documents from the university to be given to investigators at the Michigan State Attorney General's Office for more than six years. Larissa Boyce said \"I am standing here representing my 16-year-old self who was silenced and humiliated 23 years ago and, unfortunately, all of the hundreds of girls that were abused after me\".",
+      "sources": [
+        {
+          "name": "yahoo.com",
+          "url": "https://www.yahoo.com/news/nessel-closes-msu-nassar-investigation-172459463.html",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

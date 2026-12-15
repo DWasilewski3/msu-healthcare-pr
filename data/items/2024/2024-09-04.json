@@ -1,0 +1,25 @@
+{
+  "date": "2024-09-04",
+  "items": [
+    {
+      "id": "20240904-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Combined use of insulin and metformin enhances diabetic foot ulcer healing , research shows",
+      "summary": "Researchers from Michigan State University and South Shore Hospital have uncovered that the combination of two common diabetes drugs - injectable insulin and orally-administered metformin - increases the amount of metformin at the wound site. Morteza Mahmoudi said \"Our findings can affect the way that clinicians approach healing chronic wounds\".",
+      "sources": [
+        {
+          "name": "news-medical.net",
+          "url": "https://www.news-medical.net/news/20240904/Combined-use-of-insulin-and-metformin-enhances-diabetic-foot-ulcer-healing-research-shows.aspx",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

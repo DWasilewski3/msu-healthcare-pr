@@ -1,0 +1,25 @@
+{
+  "date": "2024-09-15",
+  "items": [
+    {
+      "id": "20240915-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Newsmakers for September 15",
+      "summary": "readingeagle.com published a story involving the College of Osteopathic Medicine.",
+      "sources": [
+        {
+          "name": "readingeagle.com",
+          "url": "https://www.readingeagle.com/2024/09/15/newsmakers-for-september-15/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

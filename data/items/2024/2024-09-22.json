@@ -1,0 +1,25 @@
+{
+  "date": "2024-09-22",
+  "items": [
+    {
+      "id": "20240922-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "MSU choice with Nassar scandal : save image or inflate settlement",
+      "summary": "The university’s frank, internal communications, which were released last week among thousands of Nassar-related documents, reveal a constant push and pull between the PR pros tasked with salvaging MSU’s image and the droves of lawyers hired to minimize the university’s legal exposure. Rachael Denhollander said \"I think they could have avoided liability in the vast majority of these cases\".",
+      "sources": [
+        {
+          "name": "statenews.com",
+          "url": "https://statenews.com/article/2024/09/msu-choice-with-nassar-scandal-save-image-or-inflate-settlement",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
