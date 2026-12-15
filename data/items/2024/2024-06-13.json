@@ -1,0 +1,25 @@
+{
+  "date": "2024-06-13",
+  "items": [
+    {
+      "id": "20240613-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Music becomes canvas for Mila Lynn exploration of Black history",
+      "summary": "Her exhibition Storytelling Through Music was commissioned by the MSU College of Music's Slavery To Freedom lecture series. Mila Lynn said \"Once you get to the 60’s, you have all different types of things, from blues to funk to jazz, and it’s just really a way that we communicate that we’re here\".",
+      "sources": [
+        {
+          "name": "wkar.org",
+          "url": "https://www.wkar.org/wkar-news/2024-06-13/music-becomes-canvas-for-mila-lynns-exploration-of-black-history-inside-the-arts",
+          "tier": 2
+        }
+      ],
+      "score": 43,
+      "score_reason": "Source tier 2 18; type 12; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

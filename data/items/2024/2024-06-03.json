@@ -1,0 +1,28 @@
+{
+  "date": "2024-06-03",
+  "items": [
+    {
+      "id": "20240603-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Endocrine Society issues new clinical practice guideline on vitamin D use and testing",
+      "summary": "news-medical.net published a story involving the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "news-medical.net",
+          "url": "https://www.news-medical.net/news/20240603/Endocrine-Society-issues-new-clinical-practice-guideline-on-vitamin-D-use-and-testing.aspx",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

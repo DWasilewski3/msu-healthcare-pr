@@ -30,6 +30,26 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20240628-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "WATCH : MSU Board of Trustees approves operation budget , tuition and free rate increase",
+      "summary": "(WILX) - The Michigan State University (MSU) Board of Trustees is meeting Friday morning to discuss the Health Equity Report Card for Flint and Genesee County.",
+      "sources": [
+        {
+          "name": "wilx.com",
+          "url": "https://www.wilx.com/2024/06/28/watch-msu-board-trustees-hold-meeting-flint/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

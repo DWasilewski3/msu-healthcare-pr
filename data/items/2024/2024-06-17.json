@@ -1,0 +1,28 @@
+{
+  "date": "2024-06-17",
+  "items": [
+    {
+      "id": "20240617-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "A catalyst for change : Henry Ford Health , MSU celebrate groundbreaking of research center in Detroit",
+      "summary": "The health sciences research center is the first physical embodiment of the Henry Ford + MSU partnership and will further enable groundbreaking discoveries and translational research for which the partnership is becoming known. Bob Riney said \"I am so energized not only by the life-changing research that’s already happening within the partnership, but also by the prospect of what more we can accomplish together inside the walls of the cutting-edge research center we are building in Detroit\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/a-catalyst-for-change-hfh-msu-groundbreaking",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

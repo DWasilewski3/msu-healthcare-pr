@@ -529,7 +529,32 @@
         "Bot wall on https://doi.org/10.1200/jco.2024.42.16_suppl.e16314",
         "Bot wall on https://doi.org/10.1136/annrheumdis-2024-eular.1518",
         "Re-opened 11 items; dropped 6"
-      ]
+      ],
+      "news_pass": {
+        "finished": "2026-12-15T17:58:50-05:00",
+        "candidates": 7,
+        "kept_new": 4,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 2,
+        "dropped_unverified": 0,
+        "notes": [
+          "GDELT query 0 status 429",
+          "GDELT candidates 12",
+          "EurekAlert query 0 links 50",
+          "EurekAlert query 1 links 12",
+          "EurekAlert query 2 links 50",
+          "EurekAlert query 3 links 0",
+          "EurekAlert candidates 112",
+          "Wayback msutoday.msu.edu/news/* status 0",
+          "Wayback osteopathicmedicine.msu.edu/news* status 0",
+          "Wayback nursing.msu.edu/news* status 0",
+          "Wayback candidate URLs 37",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "News pages confirmed 7 of 161; campus 150 outside 11 capped 0",
+          "Re-opened 4 items; dropped 0"
+        ]
+      }
     },
     "2024-07": {
       "status": "done",
