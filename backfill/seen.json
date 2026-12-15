@@ -503,7 +503,11 @@
     "10.4293/jsls.2026.00063": "20260701-001",
     "10.7759/cureus.113100": "20260718-001",
     "10.1177/19458924261474104": "20260730-001",
-    "10.1177/00031348261460470": "20260701-002"
+    "10.1177/00031348261460470": "20260701-002",
+    "10.1016/j.iccl.2026.05.002": "20260826-001",
+    "10.1001/jamanetworkopen.2026.29399": "20260821-001",
+    "10.1097/aln.0000000000006241": "20260818-001",
+    "10.1080/08998280.2026.2712806": "20260810-001"
   },
   "pmids": {
     "41661792": "20240121-002",
@@ -817,7 +821,11 @@
     "42746562": "20260701-001",
     "42626592": "20260718-001",
     "42530539": "20260730-001",
-    "42383329": "20260701-002"
+    "42383329": "20260701-002",
+    "42648857": "20260826-001",
+    "42627664": "20260821-001",
+    "42610589": "20260818-001",
+    "42573200": "20260810-001"
   },
   "urls": {
     "https://doi.org/10.1371/journal.pmen.0000005": "20240121-002",
@@ -1350,7 +1358,11 @@
     "https://doi.org/10.4293/jsls.2026.00063": "20260701-001",
     "https://doi.org/10.7759/cureus.113100": "20260718-001",
     "https://doi.org/10.1177/19458924261474104": "20260730-001",
-    "https://doi.org/10.1177/00031348261460470": "20260701-002"
+    "https://doi.org/10.1177/00031348261460470": "20260701-002",
+    "https://doi.org/10.1016/j.iccl.2026.05.002": "20260826-001",
+    "https://doi.org/10.1001/jamanetworkopen.2026.29399": "20260821-001",
+    "https://doi.org/10.1097/aln.0000000000006241": "20260818-001",
+    "https://doi.org/10.1080/08998280.2026.2712806": "20260810-001"
   },
   "titles": {
     "impact mental health burden illness septicemia mortality among patients hospitalized cancer": "20240121-002",
@@ -1865,7 +1877,11 @@
     "anal intraepithelial neoplasia detection routine colonoscopy review 3550 patients": "20260701-001",
     "solid pseudopapillary neoplasm pancreas diagnostic concordance clinicopathologic correlation fine needle aspiration long": "20260718-001",
     "microbial diversity odontogenic sinusitis next generation sequencing versus culture": "20260730-001",
-    "outcomes completion cholecystectomy association patient comorbidity national database": "20260701-002"
+    "outcomes completion cholecystectomy association patient comorbidity national database": "20260701-002",
+    "balloon expandable transcatheter aortic valve replacement comprehensive review current evidence clinical outcomes": "20260826-001",
+    "adherence sedative weaning opportunities length stay critically ill children": "20260821-001",
+    "pain during cesarean delivery comment": "20260818-001",
+    "palliative care documentation gastrointestinal bleeding hospitalizations national trends associated care patterns": "20260810-001"
   },
   "awards": {}
 }

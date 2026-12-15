@@ -3051,6 +3051,41 @@
       "department": "College-level",
       "evidence_url": "https://doi.org/10.1177/00031348261460470",
       "date": "2026-07-01"
+    },
+    {
+      "name": "Pedro A Villablanca",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.iccl.2026.05.002",
+      "date": "2026-08-26"
+    },
+    {
+      "name": "Francis Y Kim",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.1001/jamanetworkopen.2026.29399",
+      "date": "2026-08-21"
+    },
+    {
+      "name": "Carlo Pancaro",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/aln.0000000000006241",
+      "date": "2026-08-18"
+    },
+    {
+      "name": "Brian Nohomovich",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1080/08998280.2026.2712806",
+      "date": "2026-08-10"
+    },
+    {
+      "name": "Serge Sorser",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1080/08998280.2026.2712806",
+      "date": "2026-08-10"
     }
   ]
 }
