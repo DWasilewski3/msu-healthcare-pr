@@ -2687,6 +2687,118 @@
       "department": "College-level",
       "evidence_url": "https://doi.org/10.2106/jbjs.25.01106",
       "date": "2026-02-25"
+    },
+    {
+      "name": "Daniel W Griepp",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3389/fsurg.2026.1837265",
+      "date": "2026-03-23"
+    },
+    {
+      "name": "Daniel A Carr",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3389/fsurg.2026.1837265",
+      "date": "2026-03-23"
+    },
+    {
+      "name": "Bryce Sarcar",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3389/fsurg.2026.1837265",
+      "date": "2026-03-23"
+    },
+    {
+      "name": "Hepzibha Alexander",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3389/fsurg.2026.1837265",
+      "date": "2026-03-23"
+    },
+    {
+      "name": "Rabia Ahmed",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3389/fsurg.2026.1837265",
+      "date": "2026-03-23"
+    },
+    {
+      "name": "Andrew Beggs",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3389/fsurg.2026.1837265",
+      "date": "2026-03-23"
+    },
+    {
+      "name": "Dawit Worku",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1155/crpu/5586947",
+      "date": "2026-03-07"
+    },
+    {
+      "name": "Michael Convertino",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1155/crpu/5586947",
+      "date": "2026-03-07"
+    },
+    {
+      "name": "Alex Saunders",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1155/crpu/5586947",
+      "date": "2026-03-07"
+    },
+    {
+      "name": "Alehegn Gelaye",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1155/crpu/5586947",
+      "date": "2026-03-07"
+    },
+    {
+      "name": "Ahmad Rachid",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1155/crpu/5586947",
+      "date": "2026-03-07"
+    },
+    {
+      "name": "Mohamed I Khalil",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1073/pnas.2525730123",
+      "date": "2026-03-09"
+    },
+    {
+      "name": "Jie Wang",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1073/pnas.2525730123",
+      "date": "2026-03-09"
+    },
+    {
+      "name": "Lexi Vu",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1073/pnas.2525730123",
+      "date": "2026-03-09"
+    },
+    {
+      "name": "Canchai Yang",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1073/pnas.2525730123",
+      "date": "2026-03-09"
+    },
+    {
+      "name": "Smriti Chadha",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1073/pnas.2525730123",
+      "date": "2026-03-09"
     }
   ]
 }

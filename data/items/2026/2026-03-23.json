@@ -1,0 +1,35 @@
+{
+  "date": "2026-03-23",
+  "items": [
+    {
+      "id": "20260323-001",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Daniel W Griepp",
+        "Daniel A Carr",
+        "Bryce Sarcar",
+        "Hepzibha Alexander",
+        "Rabia Ahmed",
+        "Andrew Beggs"
+      ],
+      "type": "publication",
+      "headline": "Robotic-assisted vs. fluoroscopy-assisted MIS-TLIF: improved screw accuracy and reduced early opioid use with comparable long-term outcomes.",
+      "summary": "Daniel W Griepp and colleagues in Neurosurgery at the College of Human Medicine published a paper in Frontiers in surgery.",
+      "sources": [
+        {
+          "name": "Frontiers in surgery",
+          "url": "https://doi.org/10.3389/fsurg.2026.1837265",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-03-18",
+  "items": [
+    {
+      "id": "20260318-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Blocking a single protein could make hidden HPV - positive tumors vulnerable to treatment",
+      "summary": "news-medical.net published a story involving the College of Human Medicine. People named here are those the page ties to that college.",
+      "sources": [
+        {
+          "name": "news-medical.net",
+          "url": "https://www.news-medical.net/news/20260318/Blocking-a-single-protein-could-make-hidden-HPV-positive-tumors-vulnerable-to-treatment.aspx",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

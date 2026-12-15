@@ -1,0 +1,45 @@
+{
+  "date": "2026-03-02",
+  "items": [
+    {
+      "id": "20260302-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "GLP - 1s May Increase Risk Of Osteoporosis And Gout",
+      "summary": "1003thepeak.iheart.com published a story involving the College of Human Medicine. People named here are those the page ties to that college.",
+      "sources": [
+        {
+          "name": "1003thepeak.iheart.com",
+          "url": "https://1003thepeak.iheart.com/content/2026-03-02-glp-1s-may-increase-risk-of-osteoporosis-and-gout/",
+          "tier": 3
+        },
+        {
+          "name": "101magic.iheart.com",
+          "url": "https://101magic.iheart.com/content/2026-03-02-glp-1s-may-increase-risk-of-osteoporosis-and-gout/",
+          "tier": 3
+        },
+        {
+          "name": "1031thebeat.iheart.com",
+          "url": "https://1031thebeat.iheart.com/content/2026-03-02-glp-1s-may-increase-risk-of-osteoporosis-and-gout/",
+          "tier": 3
+        },
+        {
+          "name": "939thewolf.iheart.com",
+          "url": "https://939thewolf.iheart.com/content/2026-03-02-glp-1s-may-increase-risk-of-osteoporosis-and-gout/?pname=www.939thewolf.com&sc=dnsredirect",
+          "tier": 3
+        },
+        {
+          "name": "969thekat.iheart.com",
+          "url": "https://969thekat.iheart.com/content/2026-03-02-glp-1s-may-increase-risk-of-osteoporosis-and-gout/",
+          "tier": 3
+        }
+      ],
+      "score": 33,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 15; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

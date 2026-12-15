@@ -473,7 +473,12 @@
     "10.2106/jbjs.25.01106": "20260225-001",
     "10.1038/s44303-026-00144-z": "20260220-001",
     "10.1172/jci202267": "20260216-001",
-    "10.1038/s41586-026-10202-6": "20260207-001"
+    "10.1038/s41586-026-10202-6": "20260207-001",
+    "10.3389/fsurg.2026.1837265": "20260323-001",
+    "10.1155/crpu/5586947": "20260307-001",
+    "10.7759/cureus.106007": "20260319-001",
+    "10.1073/pnas.2525730123": "20260309-001",
+    "10.1126/sciadv.adv1236": "20260304-001"
   },
   "pmids": {
     "41661792": "20240121-002",
@@ -757,7 +762,12 @@
     "41739900": "20260225-001",
     "41720972": "20260220-001",
     "41697747": "20260216-001",
-    "41652772": "20260207-001"
+    "41652772": "20260207-001",
+    "42453362": "20260323-001",
+    "42181852": "20260307-001",
+    "42051820": "20260319-001",
+    "41802050": "20260309-001",
+    "41779851": "20260304-001"
   },
   "urls": {
     "https://doi.org/10.1371/journal.pmen.0000005": "20240121-002",
@@ -1253,7 +1263,18 @@
     "https://doi.org/10.2106/jbjs.25.01106": "20260225-001",
     "https://doi.org/10.1038/s44303-026-00144-z": "20260220-001",
     "https://doi.org/10.1172/jci202267": "20260216-001",
-    "https://doi.org/10.1038/s41586-026-10202-6": "20260207-001"
+    "https://doi.org/10.1038/s41586-026-10202-6": "20260207-001",
+    "https://doi.org/10.3389/fsurg.2026.1837265": "20260323-001",
+    "https://doi.org/10.1155/crpu/5586947": "20260307-001",
+    "https://doi.org/10.7759/cureus.106007": "20260319-001",
+    "https://doi.org/10.1073/pnas.2525730123": "20260309-001",
+    "https://doi.org/10.1126/sciadv.adv1236": "20260304-001",
+    "https://www.news-medical.net/news/20260318/Blocking-a-single-protein-could-make-hidden-HPV-positive-tumors-vulnerable-to-treatment.aspx": "20260318-001",
+    "https://1003thepeak.iheart.com/content/2026-03-02-glp-1s-may-increase-risk-of-osteoporosis-and-gout/": "20260302-001",
+    "https://101magic.iheart.com/content/2026-03-02-glp-1s-may-increase-risk-of-osteoporosis-and-gout/": "20260302-001",
+    "https://1031thebeat.iheart.com/content/2026-03-02-glp-1s-may-increase-risk-of-osteoporosis-and-gout/": "20260302-001",
+    "https://939thewolf.iheart.com/content/2026-03-02-glp-1s-may-increase-risk-of-osteoporosis-and-gout/?pname=www.939thewolf.com&sc=dnsredirect": "20260302-001",
+    "https://969thekat.iheart.com/content/2026-03-02-glp-1s-may-increase-risk-of-osteoporosis-and-gout/": "20260302-001"
   },
   "titles": {
     "impact mental health burden illness septicemia mortality among patients hospitalized cancer": "20240121-002",
@@ -1735,7 +1756,14 @@
     "measuring value orthopaedics perspectives": "20260225-001",
     "publisher correction hepatic organic anion transporting polypeptides oatps mri reporter proteins": "20260220-001",
     "one health horsepower hemostasis sel1lecting stable platelet adhesion": "20260216-001",
-    "author correction phgdh heterogeneity potentiates cancer cell dissemination metastasis": "20260207-001"
+    "author correction phgdh heterogeneity potentiates cancer cell dissemination metastasis": "20260207-001",
+    "robotic assisted fluoroscopy assisted mis tlif improved screw accuracy reduced early opioid": "20260323-001",
+    "solitary cavitary right upper lobe lesion revealing disseminated cryptococcosis kidney transplant recipient": "20260307-001",
+    "pupillary dilation adolescent psychogenic non epileptic seizures case report": "20260319-001",
+    "membrane associated ubiquitin ligase marchf8 degrades mhc hpv positive head neck cancer": "20260309-001",
+    "transcriptional regulation ventral hippocampus nucleus accumbens circuit excitability drives cocaine seeking": "20260304-001",
+    "blocking single protein could make hidden hpv positive tumors vulnerable treatment": "20260318-001",
+    "glp may increase risk osteoporosis gout": "20260302-001"
   },
   "awards": {}
 }
