@@ -1,0 +1,59 @@
+{
+  "date": "2025-06-25",
+  "items": [
+    {
+      "id": "20250625-001",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "people": [
+        "Chunmei Fu",
+        "Li Zhou",
+        "Qing‐Sheng Mi",
+        "Aimin Jiang"
+      ],
+      "type": "publication",
+      "headline": "Balancing Immunity: GSK-3’s Divergent Roles in Dendritic Cell-Mediated T-Cell Priming and Memory Responses",
+      "summary": "Chunmei Fu and colleagues in Immunology at the College of Human Medicine published a paper in International Journal of Molecular Sciences.",
+      "sources": [
+        {
+          "name": "International Journal of Molecular Sciences",
+          "url": "https://doi.org/10.3390/ijms26136078",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250625-002",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "people": [
+        "Jennifer Johnson",
+        "Brian Ahmedani"
+      ],
+      "type": "publication",
+      "headline": "Suicide Risk Screening in Jails: Protocol for a Pilot Study Leveraging the Mental Health Research Network Algorithm and Health Care Data",
+      "summary": "Jennifer Johnson and colleagues in Public Health at the College of Human Medicine published a paper in JMIR Research Protocols.",
+      "sources": [
+        {
+          "name": "JMIR Research Protocols",
+          "url": "https://doi.org/10.2196/68517",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

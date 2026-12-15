@@ -1248,7 +1248,69 @@
       ]
     },
     "2025-06": {
-      "status": "pending"
+      "status": "done",
+      "started": "2026-12-14T20:32:54-05:00",
+      "finished": "2026-12-14T20:32:54-05:00",
+      "threshold": 25,
+      "candidates": 1268,
+      "merged": 774,
+      "kept": 35,
+      "dropped_low_score": 166,
+      "dropped_not_in_scope": 564,
+      "dropped_unverified": 0,
+      "by_origin": {
+        "pubmed": 405,
+        "openalex": 682,
+        "reporter": 11,
+        "biorxiv": 6,
+        "crossref": 1,
+        "nsf": 25,
+        "usaspending": 100,
+        "gdelt": 0,
+        "courtlistener": 0
+      },
+      "by_type": {
+        "publication": 35
+      },
+      "by_college": {
+        "Human Medicine": 31,
+        "Osteopathic Medicine": 3,
+        "Nursing": 1
+      },
+      "risk": 0,
+      "henry_ford": 28,
+      "notes": [
+        "Carried from earlier queries: 38",
+        "OpenAlex institution I87216513",
+        "PubMed msu pmids 406",
+        "PubMed chm pmids 89",
+        "PubMed com pmids 24",
+        "PubMed nursing pmids 19",
+        "PubMed hfh pmids 36",
+        "PubMed risk pmids 3",
+        "PubMed articles parsed 405",
+        "OpenAlex works 682 institution I87216513",
+        "europepmc failed: The read operation timed out",
+        "NIH RePORTER records 11",
+        "biorxiv status 0",
+        "bioRxiv/medRxiv records 6",
+        "Crossref risk records 1",
+        "NSF records 25",
+        "USAspending records 100",
+        "GDELT query 0 status 429",
+        "GDELT query 2 status 429",
+        "GDELT query 3 status 429",
+        "GDELT query 4 status 429",
+        "GDELT candidates 0",
+        "CourtListener status 401 (no token; public search blocked)",
+        "wayback failed: The read operation timed out",
+        "News pages confirmed 0 of 0; capped 0",
+        "Bot wall on https://doi.org/10.1002/mp.17921",
+        "Bot wall on https://doi.org/10.1126/science.adx8621",
+        "Bot wall on https://doi.org/10.35712/aig.v6.i1.106149",
+        "Bot wall on https://doi.org/10.5534/wjmh.250039",
+        "Re-opened 15 items; dropped 9"
+      ]
     },
     "2025-07": {
       "status": "pending"

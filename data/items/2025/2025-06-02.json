@@ -1,0 +1,61 @@
+{
+  "date": "2025-06-02",
+  "items": [
+    {
+      "id": "20250602-001",
+      "college": "Osteopathic Medicine",
+      "department": "Radiation Oncology",
+      "people": [
+        "Stephen Brown",
+        "Mohammad Ghassemi",
+        "James Ewing",
+        "Benjamin Movsas",
+        "Kundan Thind",
+        "Farzan Siddiqui"
+      ],
+      "type": "publication",
+      "headline": "Characterization of acute radiation‐induced vascular changes in animal model of brain tumors using time frequency analysis of DCE MRI information",
+      "summary": "Stephen Brown and colleagues in Radiation Oncology at the College of Osteopathic Medicine published a paper in Medical Physics.",
+      "sources": [
+        {
+          "name": "Medical Physics",
+          "url": "https://doi.org/10.1002/mp.17921",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250602-002",
+      "college": "Human Medicine",
+      "department": "Neurology",
+      "people": [
+        "Ashhar Ali",
+        "John Craig"
+      ],
+      "type": "publication",
+      "headline": "Clinical Features and ICHD Headache Diagnoses for Patients With Prominent Craniofacial Pain Referred by a Rhinologist to Headache Specialists",
+      "summary": "Ashhar Ali and colleagues in Neurology at the College of Human Medicine published a paper in Clinical Neuropharmacology.",
+      "sources": [
+        {
+          "name": "Clinical Neuropharmacology",
+          "url": "https://doi.org/10.1097/wnf.0000000000000641",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

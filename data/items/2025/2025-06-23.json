@@ -1,0 +1,78 @@
+{
+  "date": "2025-06-23",
+  "items": [
+    {
+      "id": "20250623-001",
+      "college": "Human Medicine",
+      "department": "Food Science and Human Nutrition",
+      "people": [
+        "Lorraine Weatherspoon"
+      ],
+      "type": "publication",
+      "headline": "Lifestyle Interventions for Treatment and Remission of Type 2 Diabetes and Prediabetes in Adults: A Clinical Practice Guideline From the American College of Lifestyle Medicine.",
+      "summary": "Lorraine Weatherspoon in Food Science and Human Nutrition at the College of Human Medicine published a paper in American journal of lifestyle medicine.",
+      "sources": [
+        {
+          "name": "American journal of lifestyle medicine",
+          "url": "https://doi.org/10.1177/15598276251325488",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250623-002",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Jean Kerver",
+        "Christine Johnson"
+      ],
+      "type": "publication",
+      "headline": "Gestational vitamin D concentration and child cognitive development: a longitudinal cohort study in the Environmental influences on Child Health Outcomes Program",
+      "summary": "Jean Kerver and colleagues in Epidemiology and Biostatistics at the College of Human Medicine published a paper in American Journal of Clinical Nutrition.",
+      "sources": [
+        {
+          "name": "American Journal of Clinical Nutrition",
+          "url": "https://doi.org/10.1016/j.ajcnut.2025.06.017",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250623-003",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Mei Lü"
+      ],
+      "type": "publication",
+      "headline": "Pre‐Diagnosis Alkaline Phosphatase and Antimitochondrial Antibody Positivity Vary by Race/Ethnicity Among Patients With Primary Biliary Cholangitis",
+      "summary": "Mei Lü in Public Health Sciences at the College of Human Medicine published a paper in Journal of Gastroenterology and Hepatology.",
+      "sources": [
+        {
+          "name": "Journal of Gastroenterology and Hepatology",
+          "url": "https://doi.org/10.1111/jgh.17035",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

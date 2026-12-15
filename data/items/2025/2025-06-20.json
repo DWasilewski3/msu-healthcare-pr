@@ -1,0 +1,80 @@
+{
+  "date": "2025-06-20",
+  "items": [
+    {
+      "id": "20250620-001",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "people": [
+        "Amber Pearson"
+      ],
+      "type": "publication",
+      "headline": "Greenspace will not always disproportionately benefit disadvantaged urban residents",
+      "summary": "Amber Pearson in Public Health at the College of Human Medicine published a paper in Nature Cities.",
+      "sources": [
+        {
+          "name": "Nature Cities",
+          "url": "https://doi.org/10.1038/s44284-025-00265-3",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250620-002",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "people": [
+        "Jennifer A Cowger"
+      ],
+      "type": "publication",
+      "headline": "To build a better VAD: What is needed to make MCS truly competitive with cardiac transplantation for long-term outcomes?",
+      "summary": "Jennifer A Cowger in Cardiovascular Medicine at the College of Human Medicine published a paper in JHLT open.",
+      "sources": [
+        {
+          "name": "JHLT open",
+          "url": "https://doi.org/10.1016/j.jhlto.2025.100325",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250620-003",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "people": [
+        "Herbert Aronow",
+        "Bryan Kelly",
+        "Rana Awdish",
+        "Khaldoon Alaswad"
+      ],
+      "type": "publication",
+      "headline": "Association between frailty, use of advanced therapies, in-hospital outcomes, and 30-day readmission in elderly patients admitted with acute pulmonary embolism",
+      "summary": "Herbert Aronow and colleagues in Cardiovascular Medicine at the College of Human Medicine published a paper in Cardiovascular revascularization medicine.",
+      "sources": [
+        {
+          "name": "Cardiovascular revascularization medicine",
+          "url": "https://doi.org/10.1016/j.carrev.2025.06.017",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

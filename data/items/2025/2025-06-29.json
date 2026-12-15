@@ -1,0 +1,30 @@
+{
+  "date": "2025-06-29",
+  "items": [
+    {
+      "id": "20250629-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Amarnath Rambhatla"
+      ],
+      "type": "publication",
+      "headline": "The Global State of Contemporary Andrology Practice: A Comprehensive Analysis of Clinical Practice, Training Pathways, and Emerging Challenges",
+      "summary": "Amarnath Rambhatla at the College of Human Medicine published a paper in The World Journal of Men s Health.",
+      "sources": [
+        {
+          "name": "The World Journal of Men s Health",
+          "url": "https://doi.org/10.5534/wjmh.250039",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "date": "2025-06-05",
+  "items": [
+    {
+      "id": "20250605-001",
+      "college": "Human Medicine",
+      "department": "Translational Neuroscience",
+      "people": [
+        "Christopher Kemp"
+      ],
+      "type": "publication",
+      "headline": "In defense of silly science The Salmon Cannon And The Levitating Frog Carly Anne York Basic Books, 2025. 288 pp.",
+      "summary": "Christopher Kemp in Translational Neuroscience at the College of Human Medicine published a paper in Science.",
+      "sources": [
+        {
+          "name": "Science",
+          "url": "https://doi.org/10.1126/science.adx8621",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250605-002",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Leif R. Neitzel",
+        "Charles Williams",
+        "Charles Hong"
+      ],
+      "type": "publication",
+      "headline": "The TRIP12 E3 ligase induces SWI/SNF component BRG1-β-catenin interaction to promote Wnt signaling",
+      "summary": "Leif R. Neitzel and colleagues in Medicine at the College of Human Medicine published a paper in Nature Communications.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://doi.org/10.1038/s41467-025-60535-5",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20250605-003",
+      "college": "Human Medicine",
+      "department": "Psychology",
+      "people": [
+        "Ted Schwaba",
+        "James Lee"
+      ],
+      "type": "publication",
+      "headline": "Robust inference and widespread genetic correlates from a large-scale genetic association study of human personality.",
+      "summary": "Ted Schwaba and colleagues in Psychology at the College of Human Medicine published a paper in bioRxiv : the preprint server for biology.",
+      "sources": [
+        {
+          "name": "bioRxiv : the preprint server for biology",
+          "url": "https://doi.org/10.1101/2025.05.16.648988",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250605-004",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "people": [
+        "Emmanuel N. Paul",
+        "Tyler J. Carpenter",
+        "Jose Teixeira",
+        "Andrew Bossick",
+        "Ghassan Allo",
+        "Ganesa Wegienka"
+      ],
+      "type": "publication",
+      "headline": "The Human Myometrial Transcriptome and the DNA Methylome of Testosterone-treated Patients Resemble the Myometria from Fibroid Patients",
+      "summary": "Emmanuel N. Paul and colleagues in Obstetrics, Gynecology and Reproductive Biology at the College of Human Medicine published a paper in Reproductive Sciences.",
+      "sources": [
+        {
+          "name": "Reproductive Sciences",
+          "url": "https://doi.org/10.1007/s43032-025-01893-9",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}
