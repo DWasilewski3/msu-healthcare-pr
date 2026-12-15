@@ -3142,6 +3142,20 @@
       "department": "Medicine",
       "evidence_url": "https://doi.org/10.1007/s44470-026-00076-w",
       "date": "2026-10-24"
+    },
+    {
+      "name": "Ayesha Kothari",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/dss.0000000000005475",
+      "date": "2026-11-20"
+    },
+    {
+      "name": "Gerald Paul Wright",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/dss.0000000000005475",
+      "date": "2026-11-20"
     }
   ]
 }

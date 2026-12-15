@@ -1,0 +1,4 @@
+{
+  "status": 200,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AFF%3A%22Michigan+State%22+AND+FIRST_PDATE%3A%5B2026-11-01+TO+2026-11-30%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A"
+}
