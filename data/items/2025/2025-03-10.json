@@ -1,0 +1,106 @@
+{
+  "date": "2025-03-10",
+  "items": [
+    {
+      "id": "20250310-001",
+      "college": "Human Medicine",
+      "department": "Biochemistry and Molecular Biology",
+      "people": [
+        "Sophia Lunt"
+      ],
+      "type": "publication",
+      "headline": "A functional single-cell metabolic survey identifies Elovl1 as a target to enhance CD8<sup>+</sup> T cell fitness in solid tumours.",
+      "summary": "Sophia Lunt in Biochemistry and Molecular Biology at the College of Human Medicine published a paper in Nature Metabolism.",
+      "sources": [
+        {
+          "name": "Nature Metabolism",
+          "url": "https://doi.org/10.1038/s42255-025-01233-w",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250310-002",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Kristen Upson",
+        "Ganesa Wegienka"
+      ],
+      "type": "publication",
+      "headline": "A Prospective Ultrasound Study of Whole Blood Metals and Incidence of Uterine Leiomyomata",
+      "summary": "Kristen Upson and colleagues in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Environmental Health Perspectives.",
+      "sources": [
+        {
+          "name": "Environmental Health Perspectives",
+          "url": "https://doi.org/10.1289/ehp15218",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250310-003",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "people": [
+        "Erin N. Haley",
+        "Alyssa Vanderziel",
+        "Amy M Loree",
+        "Lisa Renee Miller-Matero"
+      ],
+      "type": "publication",
+      "headline": "Psychological factors associated with binge eating among women with infertility.",
+      "summary": "Erin N. Haley and colleagues in Health Policy and Health Services at the College of Human Medicine published a paper in Eating Behaviors.",
+      "sources": [
+        {
+          "name": "Eating Behaviors",
+          "url": "https://doi.org/10.1016/j.eatbeh.2025.101965",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250310-004",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Henry W. Lim"
+      ],
+      "type": "publication",
+      "headline": "The Changing Landscape of Photodermatology.",
+      "summary": "Henry W. Lim at the College of Human Medicine published a paper in Journal of Investigative Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of Investigative Dermatology",
+          "url": "https://doi.org/10.1016/j.jid.2025.02.008",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

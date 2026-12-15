@@ -1062,7 +1062,66 @@
       ]
     },
     "2025-03": {
-      "status": "pending"
+      "status": "done",
+      "started": "2026-12-14T19:55:54-05:00",
+      "finished": "2026-12-14T19:55:54-05:00",
+      "threshold": 25,
+      "candidates": 1694,
+      "merged": 872,
+      "kept": 33,
+      "dropped_low_score": 182,
+      "dropped_not_in_scope": 648,
+      "dropped_unverified": 0,
+      "by_origin": {
+        "pubmed": 452,
+        "openalex": 762,
+        "europepmc": 303,
+        "reporter": 4,
+        "biorxiv": 7,
+        "crossref": 3,
+        "nsf": 25,
+        "usaspending": 100,
+        "gdelt": 6,
+        "courtlistener": 0
+      },
+      "by_type": {
+        "publication": 32,
+        "risk": 1
+      },
+      "by_college": {
+        "Human Medicine": 29,
+        "Nursing": 1,
+        "Osteopathic Medicine": 3
+      },
+      "risk": 1,
+      "henry_ford": 24,
+      "notes": [
+        "Carried from earlier queries: 36",
+        "OpenAlex institution I87216513",
+        "PubMed msu pmids 456",
+        "PubMed chm pmids 90",
+        "PubMed com pmids 25",
+        "PubMed nursing pmids 16",
+        "PubMed hfh pmids 38",
+        "PubMed risk pmids 3",
+        "PubMed articles parsed 452",
+        "OpenAlex works 762 institution I87216513",
+        "Europe PMC records 303",
+        "NIH RePORTER records 4",
+        "bioRxiv/medRxiv records 7",
+        "Crossref risk records 3",
+        "NSF records 25",
+        "USAspending records 100",
+        "GDELT query 1 status 429",
+        "GDELT query 3 status 429",
+        "GDELT candidates 6",
+        "CourtListener status 401 (no token; public search blocked)",
+        "wayback failed: The read operation timed out",
+        "News pages confirmed 2 of 6; capped 0",
+        "Bot wall on https://doi.org/10.1289/ehp15218",
+        "Bot wall on https://doi.org/10.1161/jaha.124.038120",
+        "Re-opened 14 items; dropped 9"
+      ]
     },
     "2025-04": {
       "status": "pending"

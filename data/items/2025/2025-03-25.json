@@ -1,0 +1,53 @@
+{
+  "date": "2025-03-25",
+  "items": [
+    {
+      "id": "20250325-001",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "people": [
+        "Lucas D. Pozzo‐Miller"
+      ],
+      "type": "risk",
+      "headline": "Publisher Correction: Rett syndrome.",
+      "summary": "A correction notice was published for work involving Lucas D. Pozzo‐Miller in Pediatrics and Human Development at the College of Human Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Nature reviews. Disease primers",
+          "url": "https://doi.org/10.1038/s41572-025-00610-9",
+          "tier": 1
+        }
+      ],
+      "score": 57,
+      "score_reason": "Source tier 1 40; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "high"
+    },
+    {
+      "id": "20250325-002",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Eric Adjei Boakye",
+        "Farzan Siddiqui"
+      ],
+      "type": "publication",
+      "headline": "Human papillomavirus‐related cancers and human papillomavirus vaccination among Arab Americans: A call to unveil disparities and bridge the research gaps",
+      "summary": "Eric Adjei Boakye and colleagues in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Cancer.",
+      "sources": [
+        {
+          "name": "Cancer",
+          "url": "https://doi.org/10.1002/cncr.35830",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

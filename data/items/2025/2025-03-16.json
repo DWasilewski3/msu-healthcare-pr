@@ -1,0 +1,33 @@
+{
+  "date": "2025-03-16",
+  "items": [
+    {
+      "id": "20250316-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Vijay K. Mittal",
+        "Hana Kallabat",
+        "Jeffrey C. Flynn",
+        "Joseph L Crutcher"
+      ],
+      "type": "publication",
+      "headline": "Impact of a Summer Program in Healthcare on Career Decisions for High School and College Students – A Single Institution Experience",
+      "summary": "Vijay K. Mittal and colleagues at the College of Human Medicine published a paper in Michigan Medical Education and Health Bulletin.",
+      "sources": [
+        {
+          "name": "Michigan Medical Education and Health Bulletin",
+          "url": "https://doi.org/10.69735/001c.132400",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

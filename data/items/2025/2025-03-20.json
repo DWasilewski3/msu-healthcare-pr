@@ -1,0 +1,55 @@
+{
+  "date": "2025-03-20",
+  "items": [
+    {
+      "id": "20250320-001",
+      "college": "Human Medicine",
+      "department": "Pathobiology and Diagnostic Investigation",
+      "people": [
+        "Bonnie K. Harrington"
+      ],
+      "type": "publication",
+      "headline": "TP53 mutations and TET2 deficiency cooperate to drive leukemogenesis and establish an immunosuppressive environment.",
+      "summary": "Bonnie K. Harrington in Pathobiology and Diagnostic Investigation at the College of Human Medicine published a paper in Journal of Clinical Investigation.",
+      "sources": [
+        {
+          "name": "Journal of Clinical Investigation",
+          "url": "https://doi.org/10.1172/jci184021",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low"
+    },
+    {
+      "id": "20250320-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Hussein Mackie",
+        "Abdul Yassin‐Kassab",
+        "Amrita Ray",
+        "John Craig"
+      ],
+      "type": "publication",
+      "headline": "Rapid Intrathecal Fluorescein Injection During Cerebrospinal Fluid Leak Repair Is Safe and Effective.",
+      "summary": "Hussein Mackie and colleagues at the College of Human Medicine published a paper in The Laryngoscope.",
+      "sources": [
+        {
+          "name": "The Laryngoscope",
+          "url": "https://doi.org/10.1002/lary.32135",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

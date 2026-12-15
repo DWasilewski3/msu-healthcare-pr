@@ -1,0 +1,27 @@
+{
+  "date": "2025-03-03",
+  "items": [
+    {
+      "id": "20250303-001",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Evan Reynolds"
+      ],
+      "type": "publication",
+      "headline": "Diagnostic Testing for Patients With Peripheral Neuropathy.",
+      "summary": "Evan Reynolds in Epidemiology and Biostatistics at the College of Human Medicine published a paper in JAMA neurology.",
+      "sources": [
+        {
+          "name": "JAMA neurology",
+          "url": "https://doi.org/10.1001/jamaneurol.2025.0001",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
