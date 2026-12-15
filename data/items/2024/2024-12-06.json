@@ -1,0 +1,25 @@
+{
+  "date": "2024-12-06",
+  "items": [
+    {
+      "id": "20241206-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "Navigating the holiday season : MSU experts can comment",
+      "summary": "Health, emotion and relationships Jason Moser is a professor of clinical science and cognitive neuroscience in the Department of Psychology in MSU’s College of Social Science.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/navigating-the-holiday-season-msu-experts-can-comment",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
