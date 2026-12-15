@@ -96,6 +96,66 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20240422-004",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Nanoparticles Deliver Drugs Directly Across the Blood - Brain Barrier",
+      "summary": "Morteza Mahmoudi, Associate Professor, Department of Radiology, College of Human Medicine, Michigan State University Consistency in Lab Analysis of Nanomaterials Mahmoudi and his research team have published two papers on the biological identity of nanoparticles.",
+      "sources": [
+        {
+          "name": "azonano.com",
+          "url": "https://www.azonano.com/news.aspx?newsID=40839",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20240422-005",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Nanoparticles could help patients with MS , ALS , and Parkinson",
+      "summary": "Topic --> --> Tags ALS multiple sclerosis nanotechnology Parkinson's disease University Michigan State University New research shows how a new treatment helps patients with MS, ALS, or Parkinson’s disease. Morteza Mahmoudi said \"Our work is focused on identifying the biological identity of nanoparticles, including the type of proteins that come to their surfaces\".",
+      "sources": [
+        {
+          "name": "futurity.org",
+          "url": "https://www.futurity.org/nanoparticle-treatment-ms-als-parkinsons-disease-3209752/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20240422-006",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Children of Flint water crisis making a change as environmental and health activists",
+      "summary": "cbsnews.com published a story involving the College of Human Medicine. Cruz Duhart said \"One of the biggest issues about growing up in Flint is that people had already decided and predetermined who we were\".",
+      "sources": [
+        {
+          "name": "cbsnews.com",
+          "url": "https://www.cbsnews.com/detroit/news/children-of-flint-water-crisis-making-a-change-as-environmental-health-activists/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

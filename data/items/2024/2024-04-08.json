@@ -1,0 +1,27 @@
+{
+  "date": "2024-04-08",
+  "items": [
+    {
+      "id": "20240408-001",
+      "college": "Osteopathic Medicine",
+      "department": "Family and Community Medicine",
+      "people": [
+        "Clare Luz"
+      ],
+      "type": "news",
+      "headline": "Program on ageism coming up",
+      "summary": "An in-person session is also offered at the MSU Federal Credit Union Community Room --Farm Lane Branch located at 4825 Mt. Clare Luz said \"The MSU AgeAlive Annual Research Forum offers the campus and community an opportunity to learn more about the important aging-related research that is happening at MSU\".",
+      "sources": [
+        {
+          "name": "miningjournal.net",
+          "url": "https://www.miningjournal.net/news/local/2024/04/program-on-ageism-coming-up/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

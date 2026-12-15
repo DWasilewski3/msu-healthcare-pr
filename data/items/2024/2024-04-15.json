@@ -1,0 +1,25 @@
+{
+  "date": "2024-04-15",
+  "items": [
+    {
+      "id": "20240415-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "With patients as co - researchers , report calls for dementia support",
+      "summary": "The report, titled Transforming Life with Dementia, was released Monday during an event at at the Michigan State University College of Human Medicine in Grand Rapids.",
+      "sources": [
+        {
+          "name": "yahoo.com",
+          "url": "https://www.yahoo.com/news/patients-co-researchers-report-calls-202723073.html",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

@@ -330,7 +330,32 @@
         "Bot wall on https://doi.org/10.1093/sleep/zsae067.0007",
         "Bot wall on https://doi.org/10.1093/sleep/zsae067.0366",
         "Re-opened 16 items; dropped 4"
-      ]
+      ],
+      "news_pass": {
+        "finished": "2026-12-15T17:48:14-05:00",
+        "candidates": 25,
+        "kept_new": 9,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 3,
+        "dropped_unverified": 0,
+        "notes": [
+          "GDELT query 4 status 429",
+          "GDELT candidates 57",
+          "EurekAlert query 0 links 50",
+          "EurekAlert query 1 links 12",
+          "EurekAlert query 2 links 50",
+          "EurekAlert query 3 links 0",
+          "EurekAlert candidates 112",
+          "Wayback msutoday.msu.edu/news/* status 0",
+          "Wayback osteopathicmedicine.msu.edu/news* status 0",
+          "Wayback nursing.msu.edu/news* status 200",
+          "Wayback candidate URLs 28",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "News pages confirmed 25 of 197; campus 141 outside 56 capped 0",
+          "Re-opened 9 items; dropped 0"
+        ]
+      }
     },
     "2024-05": {
       "status": "done",

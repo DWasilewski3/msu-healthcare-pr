@@ -51,6 +51,29 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20240424-003",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "MSU research , education and clinical care meet the health needs of the entire state",
+      "summary": "left, and Beekman in the MSU Audio Studios (1:28) – Beauchamp describes his role as executive vice president.",
+      "sources": [
+        {
+          "name": "wkar.org",
+          "url": "https://www.wkar.org/show/msu-today-with-russ-white/2024-04-24/msu-research-education-and-clinical-care-meet-the-health-needs-of-the-entire-state",
+          "tier": 2
+        }
+      ],
+      "score": 43,
+      "score_reason": "Source tier 2 18; type 12; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

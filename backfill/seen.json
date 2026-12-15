@@ -1401,7 +1401,16 @@
     "https://www.sciencedaily.com/releases/2024/03/240306150529.htm": "20240306-001",
     "https://www.wisbusiness.com/2024/oneida-comprehensive-health-division-introduces-new-medical-and-pharmacy-directors/": "20240325-001",
     "https://www.fox17online.com/news/local-news/kent/whats-going-on-this-weekend-in-west-michigan-march-16-17": "20240316-001",
-    "https://impact89fm.org/122468/news/the-state-03-27-24/": "20240327-002"
+    "https://impact89fm.org/122468/news/the-state-03-27-24/": "20240327-002",
+    "https://www.wkar.org/show/msu-today-with-russ-white/2024-04-26/msu-researchers-on-vaccine-hesitancy-and-respectfully-educating-citizens": "20240427-001",
+    "https://www.wkar.org/show/msu-today-with-russ-white/2024-04-24/msu-research-education-and-clinical-care-meet-the-health-needs-of-the-entire-state": "20240424-003",
+    "https://www.wkar.org/wkar-news/2024-04-12/msu-approves-335m-medical-research-center-in-detroit": "20240412-001",
+    "https://www.miningjournal.net/news/local/2024/04/program-on-ageism-coming-up/": "20240408-001",
+    "https://www.yahoo.com/news/patients-co-researchers-report-calls-202723073.html": "20240415-001",
+    "https://www.azonano.com/news.aspx?newsID=40839": "20240422-004",
+    "https://www.futurity.org/nanoparticle-treatment-ms-als-parkinsons-disease-3209752/": "20240422-005",
+    "https://www.cbsnews.com/detroit/news/children-of-flint-water-crisis-making-a-change-as-environmental-health-activists/": "20240422-006",
+    "https://impact89fm.org/122760/news/the-state-04-11-24/": "20240411-001"
   },
   "titles": {
     "impact mental health burden illness septicemia mortality among patients hospitalized cancer": "20240121-002",
@@ -1940,7 +1949,15 @@
     "walk dome physicians": "20240401-002",
     "psychosocial stressors linked higher inflammation black pregnant women": "20240306-001",
     "oneida comprehensive health division introduces medical pharmacy directors": "20240325-001",
-    "what going this weekend west march": "20240316-001"
+    "what going this weekend west march": "20240316-001",
+    "researchers vaccine hesitancy respectfully educating citizens": "20240427-001",
+    "research education clinical care meet health needs entire": "20240424-003",
+    "approves 335m medical research center detroit": "20240412-001",
+    "program ageism coming": "20240408-001",
+    "patients researchers report calls dementia support": "20240415-001",
+    "nanoparticles deliver drugs directly across blood brain barrier": "20240422-004",
+    "nanoparticles could help patients als parkinson": "20240422-005",
+    "children flint water crisis making change environmental health activists": "20240422-006"
   },
   "awards": {}
 }

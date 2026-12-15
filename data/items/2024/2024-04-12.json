@@ -1,0 +1,28 @@
+{
+  "date": "2024-04-12",
+  "items": [
+    {
+      "id": "20240412-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "MSU approves $335M medical research center in Detroit",
+      "summary": "The research center, a cornerstone of a 30-year agreement signed in 2021 between Henry Ford and MSU, is poised to become the university’s largest research facility yet. Dan Kelly said \"With the approval of the Henry Ford Health and Michigan State University Research Center, we are setting the stage for a future where health care innovation, education and community involvement come together\".",
+      "sources": [
+        {
+          "name": "wkar.org",
+          "url": "https://www.wkar.org/wkar-news/2024-04-12/msu-approves-335m-medical-research-center-in-detroit",
+          "tier": 2
+        }
+      ],
+      "score": 43,
+      "score_reason": "Source tier 2 18; type 12; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}
