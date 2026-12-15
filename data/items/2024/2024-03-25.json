@@ -1,0 +1,25 @@
+{
+  "date": "2024-03-25",
+  "items": [
+    {
+      "id": "20240325-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Oneida Comprehensive Health Division : Introduces new medical and pharmacy directors",
+      "summary": "She has been a pediatrician for more than 25 years having graduated from the Michigan State University – College of Osteopathic Medicine in 1995 and completing her residency in a combined program for MD’s and DO’s through Michigan State University at Sparrow Hospital in 1998.",
+      "sources": [
+        {
+          "name": "wisbusiness.com",
+          "url": "https://www.wisbusiness.com/2024/oneida-comprehensive-health-division-introduces-new-medical-and-pharmacy-directors/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

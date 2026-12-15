@@ -25,6 +25,26 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20240321-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "Michigan is seeing a rise in measles : MSU experts can comment on related health issues",
+      "summary": "Peter Gulick is a professor of osteopathic medical specialties in the MSU College of Osteopathic Medicine and serves as adjunct faculty in the College of Human Medicine and the College of Nursing.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/michigan-rise-in-measles-expert-advisory",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

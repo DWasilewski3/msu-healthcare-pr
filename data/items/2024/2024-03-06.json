@@ -1,0 +1,25 @@
+{
+  "date": "2024-03-06",
+  "items": [
+    {
+      "id": "20240306-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Psychosocial stressors linked to higher inflammation in Black pregnant women",
+      "summary": "Other authors on the paper are Carmen Giurgescu, professor and associate dean for research and principal investigator of the broader study, University of Central Florida College of Nursing; Dawn P. Christopher Engeland said \"Understanding these unique stressors might give us a better shot at trying to intervene\".",
+      "sources": [
+        {
+          "name": "sciencedaily.com",
+          "url": "https://www.sciencedaily.com/releases/2024/03/240306150529.htm",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

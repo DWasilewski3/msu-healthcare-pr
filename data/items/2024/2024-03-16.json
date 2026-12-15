@@ -1,0 +1,25 @@
+{
+  "date": "2024-03-16",
+  "items": [
+    {
+      "id": "20240316-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "What going on this weekend in West Michigan ( March 16 & 17 )",
+      "summary": "Neuroscience Fair at the Grand Rapids Public Museum Michigan State University’s College of Human Medicine is hosting a Neuroscience Fair on Saturday, March 16 from 10 a.m.",
+      "sources": [
+        {
+          "name": "fox17online.com",
+          "url": "https://www.fox17online.com/news/local-news/kent/whats-going-on-this-weekend-in-west-michigan-march-16-17",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

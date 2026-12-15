@@ -22,6 +22,26 @@
       "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 12; recency 5.",
       "flag": "risk",
       "confidence": "high"
+    },
+    {
+      "id": "20240327-002",
+      "college": "Nursing",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "The State – 03 / 27 / 24",
+      "summary": "MSU settles racial discrimination, harassment lawsuit with former police employee Michigan State University has settled a lawsuit with Crystal Perry, a former HR administrator at MSU Department of Police and Public Safety.",
+      "sources": [
+        {
+          "name": "impact89fm.org",
+          "url": "https://impact89fm.org/122468/news/the-state-03-27-24/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }
