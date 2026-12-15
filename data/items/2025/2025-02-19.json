@@ -22,6 +22,26 @@
       "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 12; recency 5.",
       "flag": "risk",
       "confidence": "high"
+    },
+    {
+      "id": "20250219-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Trump administration proposed funding cuts raise concerns for MSU and others",
+      "summary": "Jack Lipton, Associate Dean for Research Analytics at Michigan State University's College of Human Medicine, about the impact this rate change could have if it goes through.",
+      "sources": [
+        {
+          "name": "fox17online.com",
+          "url": "https://www.fox17online.com/news/local-news/trump-administrations-proposed-funding-cuts-raise-concerns-for-msu-and-others",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

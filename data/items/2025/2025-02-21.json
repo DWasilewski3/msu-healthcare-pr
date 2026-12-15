@@ -1,0 +1,27 @@
+{
+  "date": "2025-02-21",
+  "items": [
+    {
+      "id": "20250221-001",
+      "college": "Human Medicine",
+      "department": "MSU-Hurley Children's Hospital Pediatric Public Health Initiative",
+      "people": [
+        "Mona Hanna"
+      ],
+      "type": "news",
+      "headline": "UP program gives cash to parents of newborns",
+      "summary": "The program is run by Michigan State University-Hurley Children's Hospital Pediatric Public Health Initiative in collaboration with the University of Michigan's Poverty Solutions and administered by GiveDirectly. John Damoose said \"It's about time we start celebrating our kids\".",
+      "sources": [
+        {
+          "name": "dailypress.net",
+          "url": "https://www.dailypress.net/news/local-news/2025/02/up-program-gives-cash-to-parents-of-newborns/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

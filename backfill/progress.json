@@ -1388,7 +1388,32 @@
         "News pages confirmed 19 of 28; capped 0",
         "Bot wall on https://doi.org/10.1093/schbul/sbaf020",
         "Re-opened 13 items; dropped 6"
-      ]
+      ],
+      "news_pass": {
+        "finished": "2026-12-15T18:42:37-05:00",
+        "candidates": 19,
+        "kept_new": 14,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 0,
+        "dropped_unverified": 0,
+        "notes": [
+          "GDELT candidates 28",
+          "EurekAlert query 0 links 50",
+          "EurekAlert query 1 links 12",
+          "EurekAlert query 2 links 50",
+          "EurekAlert query 3 links 0",
+          "EurekAlert candidates 112",
+          "Wayback msutoday.msu.edu/news/* status 0",
+          "Wayback nursing.msu.edu/news* status 200",
+          "Wayback henryfordmsu.org/news* status 0",
+          "Wayback candidate URLs 50",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "News pages confirmed 19 of 190; campus 162 outside 28 capped 0",
+          "Re-opened 15 items; dropped 1"
+        ]
+      }
     },
     "2025-03": {
       "status": "done",

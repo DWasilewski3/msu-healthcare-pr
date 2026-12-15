@@ -25,6 +25,41 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250201-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Post - partum depression is costing us billions . Can cities help ?",
+      "summary": "advocate-news.com published a story involving the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "advocate-news.com",
+          "url": "https://www.advocate-news.com/2025/02/01/post-partum-depression-is-costing-us-billions-can-cities-help/",
+          "tier": 3
+        },
+        {
+          "name": "bostonherald.com",
+          "url": "https://www.bostonherald.com/2025/02/01/post-partum-depression-is-costing-us-billions-can-cities-help/",
+          "tier": 3
+        },
+        {
+          "name": "mendocinobeacon.com",
+          "url": "https://www.mendocinobeacon.com/2025/02/01/post-partum-depression-is-costing-us-billions-can-cities-help/",
+          "tier": 3
+        },
+        {
+          "name": "sun-sentinel.com",
+          "url": "https://www.sun-sentinel.com/2025/02/01/post-partum-depression-is-costing-us-billions-can-cities-help/",
+          "tier": 3
+        }
+      ],
+      "score": 33,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 15; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

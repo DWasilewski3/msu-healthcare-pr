@@ -48,6 +48,88 @@
       "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
       "flag": "none",
       "confidence": "high"
+    },
+    {
+      "id": "20250227-003",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "MSU looking at merging its two medical schools",
+      "summary": "Michigan State University is looking to revamp the way it trains the next generation of doctors, including a proposal to merge two teaching approaches that have long been separated. Kevin Guskiewicz said \"One would be to take our two medical colleges ... and create a united College of Medicine, still offering the D.O. degree and the M.D. degree\".",
+      "sources": [
+        {
+          "name": "yahoo.com",
+          "url": "https://www.yahoo.com/news/msu-looking-merging-two-medical-173049579.html",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250227-004",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Christina Druskovich : A Mentorship Opportunity with the Society for Pediatric Dermatology",
+      "summary": "Druskovich, whose mentorship focus was on genodermatoses , spoke about her experiences being mentored by Harper Price, MD, the Division Chief and Fellowship Director of Pediatric Dermatology for Phoenix Children’s Hospital and clinical assistant professor at the University of Arizona College of Medicine. Christina Druskovich said \"I actually met Dr. Price at the SPD in 2023, and we just started a kind of informal mentorship\".",
+      "sources": [
+        {
+          "name": "hcplive.com",
+          "url": "https://www.hcplive.com/view/christina-druskovich-mentorship-opportunity-society-for-pediatric-dermatology",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250227-005",
+      "college": "Human Medicine",
+      "department": "MSU-Hurley Children's Hospital Pediatric Public Health Initiative",
+      "people": [
+        "Mona Hanna"
+      ],
+      "type": "news",
+      "headline": "Dr . Mona Hanna is among united states TODAY 2025 Women of the Year",
+      "summary": "Mona Hanna is among USA TODAY's 2025 Women of the Year Nushrat Rahman, Detroit Free Press Updated Thu, February 27, 2025 at 1:34 PM UTC 6 min read Add Yahoo as a preferred source to see more of our stories on Google.",
+      "sources": [
+        {
+          "name": "yahoo.com",
+          "url": "https://www.yahoo.com/news/dr-mona-hanna-among-usa-133425176.html",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250227-006",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "More people giving up alcohol or going California sober",
+      "summary": "foxnews.com published a story involving the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "foxnews.com",
+          "url": "https://www.foxnews.com/health/ditching-alcohol-going-california-sober-heres-what-need-know",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

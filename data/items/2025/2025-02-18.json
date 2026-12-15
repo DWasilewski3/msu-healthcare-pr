@@ -59,6 +59,26 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250218-003",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "A DO is president of the Michigan Radiological Society for the first time",
+      "summary": "He is also the vice president of Botsford Medical Imaging, PC, and is a clinical associate professor at Michigan State University College of Osteopathic Medicine (MSUCOM).",
+      "sources": [
+        {
+          "name": "thedo.osteopathic.org",
+          "url": "https://thedo.osteopathic.org/2025/02/a-do-is-president-of-the-michigan-radiological-society-for-the-first-time-in-the-organizations-history/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

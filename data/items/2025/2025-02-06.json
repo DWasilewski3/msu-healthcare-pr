@@ -1,0 +1,25 @@
+{
+  "date": "2025-02-06",
+  "items": [
+    {
+      "id": "20250206-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Vitamin D deficiency can be more fatal than you think . 60 % of suicidal people lack vitamin D",
+      "summary": "An investigative report, co-authored by a Michigan State University (MSU) researcher, has unveiled a potential association between deficient vitamin D levels, heightened systemic inflammation , and an elevated likelihood of attempting suicide.",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/magazines/panache/vitamin-d-deficiency-can-be-more-fatal-than-you-think-60-of-suicidal-people-lack-vitamin-d/articleshow/117983101.cms",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

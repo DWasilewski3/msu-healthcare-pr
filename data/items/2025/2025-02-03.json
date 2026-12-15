@@ -28,6 +28,26 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250203-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Ramanan joins Vitruvian Health Heart & Vascular at Hamilton",
+      "summary": "dailycitizen.news published a story involving the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "dailycitizen.news",
+          "url": "https://www.dailycitizen.news/news/local_news/ramanan-joins-vitruvian-health-heart-vascular-at-hamilton/article_65b16d3a-e236-11ef-86ca-97478129075d.html",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

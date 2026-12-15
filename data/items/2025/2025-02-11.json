@@ -25,6 +25,28 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250211-002",
+      "college": "Human Medicine",
+      "department": "MSU-Hurley Children's Hospital Pediatric Public Health Initiative",
+      "people": [
+        "Mona Hanna"
+      ],
+      "type": "news",
+      "headline": "Pregnant people , parents with newborns to receive $7 , 500 from Rx Kids",
+      "summary": "wwmt.com published a story involving Mona Hanna at the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "wwmt.com",
+          "url": "https://wwmt.com/news/local/rx-kids-75000-newborns-expectant-parents-community-support-kalamazoo-flint-give-directly-kalamazoo-community-foundation-kzcf-tnaf",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }
