@@ -25,6 +25,26 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20240815-002",
+      "college": "Nursing",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "MSU researcher identifies ways to reduce cancer risk among LGBTQIA+ people",
+      "summary": "Contact Information | Site Map | Privacy Statement | Site Accessibility | Call MSU: (517) 355-1855 | Visit: msu.edu | Notice of Nondiscrimination | SPARTANS WILL | © Michigan State University | Latest News. Kluitenberg Harris said \"With a better understanding of cancer screening discrepancies among sexual minorities, the probability of finding a cancer early is greatly enhanced and ultimately reduces the risk of death from a late-stage diagnosis\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/reduce-cancer-risk-among-lgbtqia-people",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

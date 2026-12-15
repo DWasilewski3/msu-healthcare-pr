@@ -1,0 +1,4 @@
+{
+  "status": 200,
+  "url": "https://web.archive.org/cdx/search/cdx?url=henryfordmsu.org/news*&from=20240801&to=20240831&output=json&fl=original,timestamp,statuscode&filter=statuscode:200&collapse=urlkey&limit=80"
+}

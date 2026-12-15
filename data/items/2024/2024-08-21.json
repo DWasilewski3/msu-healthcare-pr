@@ -1,0 +1,27 @@
+{
+  "date": "2024-08-21",
+  "items": [
+    {
+      "id": "20240821-001",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "people": [
+        "Jennifer Johnson"
+      ],
+      "type": "press-release",
+      "headline": "A Spartan transforming public health",
+      "summary": "But Jennifer Johnson is among those lucky few.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/a-spartan-transforming-public-health",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
