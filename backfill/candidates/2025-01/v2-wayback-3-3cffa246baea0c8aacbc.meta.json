@@ -1,0 +1,4 @@
+{
+  "status": 200,
+  "url": "https://web.archive.org/cdx/search/cdx?url=nursing.msu.edu/news*&from=20250101&to=20250131&output=json&fl=original,timestamp,statuscode&filter=statuscode:200&collapse=urlkey&limit=80"
+}

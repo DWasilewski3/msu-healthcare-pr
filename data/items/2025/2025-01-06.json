@@ -49,6 +49,55 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250106-003",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "people": [
+        "Teresa Woodruff"
+      ],
+      "type": "news",
+      "headline": "National Medal of Science awarded to oncofertility innovator , MSU Research Foundation Professor Teresa Woodruff",
+      "summary": "Woodruff joined an elite group of Americans who have received two national medals of honor when President Joe Biden announced the latest recipients of the National Medal of Science on Jan. Kevin Guskiewicz said \"Teresa Woodruff is an outstanding scientist, leader and humanitarian\".",
+      "sources": [
+        {
+          "name": "wkar.org",
+          "url": "https://www.wkar.org/show/msu-today-with-russ-white/2025-01-06/national-medal-of-science-awarded-to-oncofertility-innovator-msu-research-foundation-professor-teresa-woodruff",
+          "tier": 2
+        },
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/national-medal-of-science-awarded-to-tkw",
+          "tier": 3
+        }
+      ],
+      "score": 43,
+      "score_reason": "Source tier 2 18; type 12; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250106-004",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "people": [
+        "Teresa Woodruff"
+      ],
+      "type": "news",
+      "headline": "Former Interim MSU President receives National Medal of Science",
+      "summary": "Woodruff was presented with the national medal at a ceremony at the Eisenhower Executive Office Building in Washington, D.C.",
+      "sources": [
+        {
+          "name": "yahoo.com",
+          "url": "https://www.yahoo.com/news/former-interim-msu-president-receives-160854863.html",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }
