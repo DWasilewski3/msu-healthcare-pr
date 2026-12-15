@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-01",
+  "items": [
+    {
+      "id": "20261001-001",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Jessica L Mellinger"
+      ],
+      "type": "publication",
+      "headline": "Two diseases, one trial: Designing integrated treatments for alcohol-associated hepatitis and alcohol use disorder.",
+      "summary": "Jessica L Mellinger in Internal Medicine at the College of Human Medicine published a paper in Hepatology (Baltimore, Md.).",
+      "sources": [
+        {
+          "name": "Hepatology (Baltimore, Md.)",
+          "url": "https://doi.org/10.1097/hep.0000000000001896",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

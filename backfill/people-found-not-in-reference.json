@@ -3135,6 +3135,13 @@
       "department": "Immunology",
       "evidence_url": "https://doi.org/10.1126/sciadv.aei6934",
       "date": "2026-09-16"
+    },
+    {
+      "name": "Christopher L Drake",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1007/s44470-026-00076-w",
+      "date": "2026-10-24"
     }
   ]
 }
