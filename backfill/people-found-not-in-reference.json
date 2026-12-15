@@ -3086,6 +3086,55 @@
       "department": "College-level",
       "evidence_url": "https://doi.org/10.1080/08998280.2026.2712806",
       "date": "2026-08-10"
+    },
+    {
+      "name": "Jennifer E Raffo",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "evidence_url": "https://doi.org/10.1136/bmjopen-2026-126045",
+      "date": "2026-09-29"
+    },
+    {
+      "name": "Matthew C Bombard",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1001/jamanetworkopen.2026.35312",
+      "date": "2026-09-22"
+    },
+    {
+      "name": "J Adam Oostema",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1001/jamanetworkopen.2026.35312",
+      "date": "2026-09-22"
+    },
+    {
+      "name": "Ritam Sinha",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1126/sciadv.aei6934",
+      "date": "2026-09-16"
+    },
+    {
+      "name": "Cristina Kraemer Zimpel",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1126/sciadv.aei6934",
+      "date": "2026-09-16"
+    },
+    {
+      "name": "Elizabeth Ottosen",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1126/sciadv.aei6934",
+      "date": "2026-09-16"
+    },
+    {
+      "name": "Rhiannon M LeVeque",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1126/sciadv.aei6934",
+      "date": "2026-09-16"
     }
   ]
 }

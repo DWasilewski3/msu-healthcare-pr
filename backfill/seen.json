@@ -507,7 +507,13 @@
     "10.1016/j.iccl.2026.05.002": "20260826-001",
     "10.1001/jamanetworkopen.2026.29399": "20260821-001",
     "10.1097/aln.0000000000006241": "20260818-001",
-    "10.1080/08998280.2026.2712806": "20260810-001"
+    "10.1080/08998280.2026.2712806": "20260810-001",
+    "10.1080/2833373x.2026.2703318": "20260918-001",
+    "10.1136/bmjopen-2026-126045": "20260929-001",
+    "10.1001/jamanetworkopen.2026.35312": "20260922-001",
+    "10.1126/sciadv.aei6934": "20260916-001",
+    "10.1038/s41467-026-77177-w": "20260910-001",
+    "10.1001/jamanetworkopen.2026.32884": "20260908-001"
   },
   "pmids": {
     "41661792": "20240121-002",
@@ -825,7 +831,13 @@
     "42648857": "20260826-001",
     "42627664": "20260821-001",
     "42610589": "20260818-001",
-    "42573200": "20260810-001"
+    "42573200": "20260810-001",
+    "42757350": "20260918-001",
+    "42810787": "20260929-001",
+    "42771345": "20260922-001",
+    "42748259": "20260916-001",
+    "42722691": "20260910-001",
+    "42709439": "20260908-001"
   },
   "urls": {
     "https://doi.org/10.1371/journal.pmen.0000005": "20240121-002",
@@ -1362,7 +1374,13 @@
     "https://doi.org/10.1016/j.iccl.2026.05.002": "20260826-001",
     "https://doi.org/10.1001/jamanetworkopen.2026.29399": "20260821-001",
     "https://doi.org/10.1097/aln.0000000000006241": "20260818-001",
-    "https://doi.org/10.1080/08998280.2026.2712806": "20260810-001"
+    "https://doi.org/10.1080/08998280.2026.2712806": "20260810-001",
+    "https://doi.org/10.1080/2833373x.2026.2703318": "20260918-001",
+    "https://doi.org/10.1136/bmjopen-2026-126045": "20260929-001",
+    "https://doi.org/10.1001/jamanetworkopen.2026.35312": "20260922-001",
+    "https://doi.org/10.1126/sciadv.aei6934": "20260916-001",
+    "https://doi.org/10.1038/s41467-026-77177-w": "20260910-001",
+    "https://doi.org/10.1001/jamanetworkopen.2026.32884": "20260908-001"
   },
   "titles": {
     "impact mental health burden illness septicemia mortality among patients hospitalized cancer": "20240121-002",
@@ -1881,7 +1899,13 @@
     "balloon expandable transcatheter aortic valve replacement comprehensive review current evidence clinical outcomes": "20260826-001",
     "adherence sedative weaning opportunities length stay critically ill children": "20260821-001",
     "pain during cesarean delivery comment": "20260818-001",
-    "palliative care documentation gastrointestinal bleeding hospitalizations national trends associated care patterns": "20260810-001"
+    "palliative care documentation gastrointestinal bleeding hospitalizations national trends associated care patterns": "20260810-001",
+    "assisted human loop pipeline converting historical documents into structured database feasibility environmental": "20260918-001",
+    "pragmatic trial multilevel community centred intervention reduce pregnancy related associated morbidity mortality": "20260929-001",
+    "decision moments pulmonary embolism diagnostic quality emergency department": "20260922-001",
+    "microbiota derived indole limits campylobacter jejuni colonization inhibiting respiration metabolism": "20260916-001",
+    "author correction influence protein aggregates extracellular vesicles lipoprotein fusion ionizable lipid nanoparticles": "20260910-001",
+    "residential lead service lines child blood lead levels flint 2010 2019": "20260908-001"
   },
   "awards": {}
 }

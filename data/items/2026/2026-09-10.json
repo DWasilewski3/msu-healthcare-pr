@@ -1,0 +1,27 @@
+{
+  "date": "2026-09-10",
+  "items": [
+    {
+      "id": "20260910-001",
+      "college": "Human Medicine",
+      "department": "Precision Health Program",
+      "people": [
+        "Morteza Mahmoudi"
+      ],
+      "type": "risk",
+      "headline": "Author Correction: Influence of protein aggregates, extracellular vesicles, and lipoprotein fusion on ionizable lipid nanoparticles protein corona analysis.",
+      "summary": "A correction notice was published for work involving Morteza Mahmoudi in Precision Health Program at the College of Human Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Nature communications",
+          "url": "https://doi.org/10.1038/s41467-026-77177-w",
+          "tier": 1
+        }
+      ],
+      "score": 57,
+      "score_reason": "Source tier 1 40; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "high"
+    }
+  ]
+}
