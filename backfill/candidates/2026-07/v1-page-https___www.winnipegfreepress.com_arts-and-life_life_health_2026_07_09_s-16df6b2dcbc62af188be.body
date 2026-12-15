@@ -1,0 +1,2323 @@
+	<!doctype html>
+<html class="no-js no-svg" lang="en-US">
+<head>
+	<meta charset="UTF-8" />
+	<script type="text/javascript">
+		(function() {
+			try {
+				const savedTheme = localStorage.getItem('theme');
+				const theme = savedTheme + '-theme';
+
+				document.documentElement.classList.add(theme);
+			} catch (e) {}
+		})();
+	</script>
+	
+	
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+	<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Open+Sans+Condensed:ital,wght@0,300;0,700;1,300&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&family=PT+Serif:ital@0;1&family=Prata&display=swap">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans+Condensed:ital,wght@0,300;0,700;1,300&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&family=PT+Serif:ital@0;1&family=Prata&display=swap">
+
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="profile" href="http://gmpg.org/xfn/11">
+	<script type="text/javascript">
+		var accountServerUrl = 'https://account.winnipegfreepress.com';
+		var publicationVariables = {"gaUAID":"UA-350959-63","ga4ID":"G-770Z3PGDW4","publicationUri":"winnipegfreepress"};
+		var pageVariables = {"siteUrl":"https:\/\/www.winnipegfreepress.com","publicationName":"Winnipeg Free Press","isFreeSite":false,"dfpData":"{\"contentid\":602365877,\"imp\":\"world\",\"channels\":[\"arts-and-life\",\"life\",\"health\",\"world\",\"weather-cloudy-with-wind\",\"weather-cloudy-with-wind\",\"weather-05-0\"]}","gptadunit":"\/21658289790,23270905379\/winnipegfreepress\/winnipegfreepress.com"};
+					var pageSections = ["arts-and-life\/life\/health","world"];
+			</script>
+		<meta name="msvalidate.01" content="D3AA1136BFD7D47D1077B4D55BB2A75E" />
+
+			<meta property="og:type" content="article" />
+<meta name='cXenseParse:articleid' content='602365877'/>
+<meta property='mrf:cms_id' content='wfp-602365877' />
+<meta property='og:title' content='Sturgis closure may be ‘first of more’ for Michigan rural hospitals'/>
+<meta property='twitter:title' content='Sturgis closure may be ‘first of more’ for Michigan rural hospitals'/>
+<meta property='og:description' content='Beth Kelley spent most of her life working at Sturgis Hospital. For 32 years, the nurse said it was “unusual to walk down the hall and not recognize somebody.” The independently owned hospital had served its community in rural St. Joseph County for more than a century.'/>
+<meta property='twitter:description' content='Beth Kelley spent most of her life working at Sturgis Hospital. For 32 years, the nurse said it was “unusual to walk down the hall and not recognize somebody.” The independently owned hospital had served its community in rural St. Joseph County for more than a century.'/>
+<meta property='og:url' content="https://www.winnipegfreepress.com/arts-and-life/life/health/2026/07/09/sturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals" />
+<meta property='twitter:url' content="https://www.winnipegfreepress.com/arts-and-life/life/health/2026/07/09/sturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals" />
+<meta name='cXenseParse:wfp-headline' content='Sturgis closure may be ‘first of more’ for Michigan rural hospitals' />
+
+	<meta name="cXenseParse:recs:custom3" content="story"/>
+	<meta name="cXenseParse:wfp-mediacommentscost" content="story"/>
+
+	<meta name='cXenseParse:author' content="Eli Newman/bridge Michigan, The Associated Press"/>
+	<meta property='og:article:author' content="Eli Newman/bridge Michigan, The Associated Press"/>
+			<meta name="cXenseParse:wfp-wireoutlet" content="The Associated Press"/>
+				<meta property="mrf:authors" content="Eli Newman/bridge Michigan;The Associated Press" />
+
+	<meta property='article:opinion' content='false'/>
+
+	<meta name="cXenseParse:wfp-urgency" content="3"/>
+
+<meta name='publish-date' content="2026-07-09 13:06:50 CDT" />
+<meta name='cXenseParse:recs:publishtime' content='2026-07-09T13:06:50-05:00' />
+<meta name='cXenseParse:recs:wfp-updatedtime' content='2026-07-09T13:06:50-05:00' />
+<meta property='article:modified_time' content='2026-07-09T13:06:50-05:00' />
+<meta name='cXenseParse:recs:wordcount' content='1677'/>
+
+	<meta name='cXenseParse:wfp-ispremium' content='false'/>
+			<meta property='article:content_tier' content='metered'/>
+	
+	<meta name='cXenseParse:wfp-isjumbo' content='false'/>
+
+	<meta name='cXenseParse:wfp-contenttypename' content="WFP CP Article"/>
+	<meta name='cXenseParse:recs:custom4' content="WFP CP Article"/>
+
+
+<meta name='cXenseParse:recs:description' content="Beth Kelley spent most of her life working at Sturgis Hospital. For 32 years, the nurse said it was “unusual to walk down the hall and not recognize somebody.” The independently owned hospital had served its community in rural St. Joseph County for more than a century. | “I like the small hospital atmosphere,” Kelley, 56, told Bridge Michigan. “I know this is maybe a little cliché, but it’s like family.” | When administrators held a town hall last month to tell staff the hospital would close about 70 hours later, Kelley said the room filled with “shock” and “devastation.” The decision left many long-serving employees like herself “scrambled trying to find a job” while they worked their remaining shift hours. | Sturgis Hospital shuttered its doors June 19, citing “years of ongoing financial challenges” facing rural health care providers. The facility had 84 licensed beds and about 300 associates working, according to the hospital." />
+<meta property='article:location' content='city:winnipeg,canada' />
+
+	<meta property='fb:app_id' content='129054303830226' />
+	<meta property='fb:pages' content='68559611193' />
+	<meta property='twitter:site' content='@WinnipegNews' />
+
+	<meta name="cXenseParse:taxonomy" content="arts-and-life/life/health" />
+	<meta name="cXenseParse:recs:category" content="arts-and-life/life/health" />
+	<meta property="article:tag" content="Health" />
+	<meta name="cXenseParse:taxonomy" content="world" />
+	<meta name="cXenseParse:recs:category" content="world" />
+	<meta property="article:tag" content="World" />
+
+
+
+			<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "NewsArticle",
+			"mainEntityOfPage": {
+				"@type": "WebPage",
+				"@id": "https://www.winnipegfreepress.com/arts-and-life/life/health/2026/07/09/sturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals"
+			},
+			"headline": "Sturgis closure may be ‘first of more’ for Michigan rural hospitals",
+
+					"image": [
+				"false"
+			],
+					"datePublished": "2026-07-09T13:06:50-05:00",
+			"dateModified": "2026-07-09T13:06:50-05:00",
+					"author": {
+				"@type": "Person",
+				"name": "Eli Newman/bridge Michigan, The Associated Press"
+			},
+		
+		"publisher": {
+			"@type": "Organization",
+			"name": "Winnipeg Free Press",
+			"logo": {
+				"@type": "ImageObject",
+									"url": "https://account.winnipegfreepress.com/assets/display/img/fp-logo-black.png"
+							}
+		},
+		"isPartOf": {
+			"@type": ["CreativeWork", "Product"],
+			"name" : "Winnipeg Free Press",
+							"productID": "www.winnipegfreepress.com:all_access_digital"
+					},
+		"description": "Beth Kelley spent most of her life working at Sturgis Hospital. For 32 years, the nurse said it was “unusual to walk down the hall and not recognize somebody.” The independently owned hospital had served its community in rural St. Joseph County for more than a century."
+					,"isAccessibleForFree": false,
+			"hasPart":
+			{
+				"@type": "WebPageElement",
+				"isAccessibleForFree": false,
+				"cssSelector" : ".full-access"
+			}
+							,"keywords": "Health, World"
+			,"articleSection": "Health, World"
+							,"about": [{"@type":"Thing","name":"Health"},{"@type":"Thing","name":"World"}]
+				}
+		</script>
+		
+	<meta property='og:site_name' content='Winnipeg Free Press'/>
+	<meta name='twitter:domain' content='www.winnipegfreepress.com'>
+
+			<meta name="description" content="Beth Kelley spent most of her life working at Sturgis Hospital. For 32 years, the nurse said it was “unusual to walk down the hall and not recognize somebody.” The independently owned hospital had served its community in rural St. Joseph County for more than a century.">
+		
+		
+						<meta property='og:image' content='https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2022/11/fb-og-image.png' />
+			<meta property='twitter:image' content='https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2022/11/fb-og-image.png' />
+				<meta name='cXenseParse:recs:image' content='noimage'/>
+	
+	<title>Sturgis closure may be ‘first of more’ for Michigan rural hospitals &#8211; Winnipeg Free Press</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel='dns-prefetch' href='//js-na3.hs-scripts.com' />
+<link rel='dns-prefetch' href='//cdn.parsely.com' />
+<link rel="alternate" type="application/rss+xml" title="Winnipeg Free Press &raquo; Feed" href="https://www.winnipegfreepress.com/feed" />
+<link rel="alternate" type="application/rss+xml" title="Winnipeg Free Press &raquo; Comments Feed" href="https://www.winnipegfreepress.com/comments/feed" />
+<link rel="alternate" type="text/calendar" title="Winnipeg Free Press &raquo; iCal Feed" href="https://www.winnipegfreepress.com/events/?ical=1" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.winnipegfreepress.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.winnipegfreepress.com%2Farts-and-life%2Flife%2Fhealth%2F2026%2F07%2F09%2Fsturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.winnipegfreepress.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.winnipegfreepress.com%2Farts-and-life%2Flife%2Fhealth%2F2026%2F07%2F09%2Fsturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='all-css-12' href='https://www.winnipegfreepress.com/_static/??-eJylkNFuwyAMRX9ohqXJtO1h2rc44LTewCBMGvXvy6K9rZXW5AmD7z3iXrtkcEkqSbUucDsgzpDDfGRRO5V15W3g0U5txoU0RTKRxTjVJ7vJDmNB8bqXUug4Byx7MZoC+72Q8wv8XGFCt6kdllrSl5rzqzmY5y2EhbCeqAA3/aZq8ynVpAtn2u4EfxGM7MBhrpzkV/8ocGUVGGfxoXX7ZnrT3YzUEkdq5gwsDkZUgvXJar2EvznuyrFUdoH0/47KD8k9lm+Iya9/+owf09B5fD8MfdcPV4VCUNQ=' type='text/css' media='all' />
+<style id="jetpack-stats-inline-css">
+img#wpstats{display:none}
+/*# sourceURL=jetpack-stats-inline-css */
+</style>
+<link rel='stylesheet' id='all-css-14' href='https://www.winnipegfreepress.com/wp-content/themes/wfp-theme/style.css?m=7d4b129e911bg' type='text/css' media='all' />
+<script id="jquery-core-js" src="https://www.winnipegfreepress.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://www.winnipegfreepress.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0"></script>
+<script type="text/javascript" src="https://www.winnipegfreepress.com/_static/??-eJyt0L1OxDAMAOAXIk57OQQLYuAF2Jhzia915PxcnPTo21MBEjeigjx4sP3Zsr4W5XJqmJp2TFtSsavCfaIk+lw/S14znbS3axC1jDAO8ACREgS507+fP1OasJZKW89i4AiHW4SS4+5RdBBN0U4onK1Hv2NRuHSsK1SMecG3mRpKsQ7VMoDZYjfoMvN22IstjXL6L+6Vu+y3ypxblisVhB73POsHUEzT3E75/e+SX5ON5JT7ftVX/437HJ/McD8eD/5xNM6ED9Lc7tI=" ></script><link rel="modulepreload" fetchpriority="high" href="https://www.winnipegfreepress.com/wp-content/client-mu-plugins/frontend/notification-topics.js?ver=202610290914" as="script" /><script type="module" src="https://www.winnipegfreepress.com/wp-content/client-mu-plugins/frontend/notification-topics.js?ver=202610290914"></script><script data-wp-strategy="defer" defer id="post-js-js" src="https://www.winnipegfreepress.com/wp-content/client-mu-plugins/frontend/post.js?ver=202610290914"></script>
+<script type="text/javascript" src="https://www.winnipegfreepress.com/wp-content/client-mu-plugins/frontend/lib/swiper-bundle-v8.3.1.min.js?m=6b328d71c786g" ></script><link rel="https://api.w.org/" href="https://www.winnipegfreepress.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.winnipegfreepress.com/wp-json/wp/v2/posts/602365877" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.winnipegfreepress.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.2" />
+<link rel="canonical" href="https://www.winnipegfreepress.com/arts-and-life/life/health/2026/07/09/sturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals" />
+<link rel='shortlink' href='https://www.winnipegfreepress.com/?p=602365877' />
+			<!-- DO NOT COPY THIS SNIPPET! Start of Page Analytics Tracking for HubSpot WordPress plugin v11.3.85-->
+			<script class="hsq-set-content-id" data-content-id="blog-post">
+				var _hsq = _hsq || [];
+				_hsq.push(["setContentType", "blog-post"]);
+			</script>
+			<!-- DO NOT COPY THIS SNIPPET! End of Page Analytics Tracking for HubSpot WordPress plugin -->
+			<meta name="tec-api-version" content="v1"><meta name="tec-api-origin" content="https://www.winnipegfreepress.com"><link rel="alternate" href="https://www.winnipegfreepress.com/wp-json/tribe/events/v1/" /><script type="application/ld+json" class="wp-parsely-metadata">{"@context":"https:\/\/schema.org","@type":"NewsArticle","headline":"Sturgis closure may be \u2018first of more\u2019 for Michigan rural hospitals","url":"http:\/\/www.winnipegfreepress.com\/arts-and-life\/life\/health\/2026\/07\/09\/sturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals","mainEntityOfPage":{"@type":"WebPage","@id":"http:\/\/www.winnipegfreepress.com\/arts-and-life\/life\/health\/2026\/07\/09\/sturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals"},"thumbnailUrl":"","image":{"@type":"ImageObject","url":""},"articleSection":"Health","author":[{"@type":"Person","name":"feedloaderapi"}],"creator":["feedloaderapi"],"publisher":{"@type":"Organization","name":"Winnipeg Free Press","logo":"https:\/\/www.winnipegfreepress.com\/wp-content\/uploads\/sites\/2\/2023\/06\/cropped-FP-site-icon-1.png"},"keywords":[],"dateCreated":"2026-07-09T18:06:50Z","datePublished":"2026-07-09T18:06:50Z","dateModified":"2026-07-09T18:06:50Z"}</script><link rel="icon" href="https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2023/06/cropped-FP-site-icon-1.png?w=32" sizes="32x32" />
+<link rel="icon" href="https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2023/06/cropped-FP-site-icon-1.png?w=192" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2023/06/cropped-FP-site-icon-1.png?w=180" />
+<meta name="msapplication-TileImage" content="https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2023/06/cropped-FP-site-icon-1.png?w=270" />
+
+	
+	<script type="text/javascript">
+		var account = {
+			"is_logged_in": false,
+			"events_to_fire" : []
+		};
+
+		var accountDeferral = jQuery.Deferred();
+		var adsDeferral = jQuery.Deferred();
+		var didScroll = false;
+		var useHistory = true;
+		var loadingCategoryPage = false;
+
+		accountDeferral.done(async function () {
+			if (account.is_logged_in) {
+				var _hsq = window._hsq = window._hsq || [];
+				_hsq.push(['identify', {email: account.email }]);
+				window.marfeel.cmd.push(['compass', function(compass) {
+					compass.setSiteUserId(account.fpid);
+				}]);
+				if (account.subscribed_newsletters){
+					window.marfeel.cmd.push(['compass', function(compass) {
+						compass.setUserVar('subscribed_newsletters', account.subscribed_newsletters);
+					}]);
+				}
+			}
+		});
+
+					var dfpData = JSON.parse(pageVariables.dfpData);
+			var dfpString =  "cid%3D"+ dfpData.contentid +"%26ck%3D" + dfpData.channels.toString().replaceAll(",","%2C");
+				
+	</script>
+		
+		<script type="text/javascript">
+					var articleData = {"id":602365877,"url":"https:\/\/www.winnipegfreepress.com\/arts-and-life\/life\/health\/2026\/07\/09\/sturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals","title":"Sturgis closure may be \u2018first of more\u2019 for Michigan rural hospitals","is_free":false,"is_premium":false,"author":"Eli Newman\/bridge Michigan, The Associated Press","word_count":1677,"publish_date":"2026-07-09T13:06:50-05:00","content_type":"WFP CP Article"};
+							jQuery(window).ready(function() {
+				FP_Site_setupInfiniteScroll('health');
+			});
+									jQuery(window).ready(function() {
+				var lightbox = new PhotoSwipeLightbox({
+					bgOpacity: 1,
+					zoom: true,
+					showHideAnimationType: 'zoom',
+					gallery: '.story',
+					children: '.photo',
+					pswpModule: PhotoSwipe 
+				});
+				const captionPlugin = new PhotoSwipeDynamicCaption(lightbox, {
+					type: 'below',
+					captionContent: '.dynamic-caption'
+				});
+				lightbox.init();
+			});
+			</script>
+	</head>
+
+	
+<!-- start base.twig -->
+	<body class="wp-singular post-template-default single single-post postid-602365877 single-format-standard wp-theme-fp-inc-base-theme wp-child-theme-wfp-theme tribe-no-js tribe-theme-fp-inc-base-theme" data-template="base.twig">
+									<!-- Google Tag Manager (noscript) -->
+				<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TK48WJ9"
+				height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+				<!-- End Google Tag Manager (noscript) -->
+										<div class="wallpaper-container" style="position: absolute">
+				<div id="wallpaper" class="ad-wallpaper"></div>
+			</div>
+							<div class="mobile-interstitial-container" style="position: absolute">
+				<div id="mobile-interstitial" class="ad-mobile-interstitial"></div>
+			</div>
+				<div class="container" id="inner-wrap">
+			<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+				<div class="slide-menu notranslate" id="slide-menu">
+		<h3>December 15, 2026 <a href="#" id="nav-close-btn" title="close" class="fr"><i class="fa fa-times"></i></a></h3>
+		<div class="weather">
+			<i class="wi wi-day-cloudy-windy" style="font-size: 1.5em;line-height: 1.5em;margin-right: .25em;"></i>
+			<p class="info">Winnipeg<br>
+			<span class="bold">-8&deg; C</span>, Cloudy with wind</p>
+			<p class="full"><a href="https://www.winnipegfreepress.com/weather">Full Forecast</a></p>
+		</div>
+		<div class="account-icons-links">
+			<ul class="account-icons">
+	<li>
+		<a class="slide-menu-section" title="Contact Menu" href="javascript:void(0);">
+			<i class="fas fa-envelope contact-icon"></i>
+		</a>
+		<ul class="slide-menu-inner">
+						<li><a href="https://www.winnipegfreepress.com/contact-us">Contact Us</a></li>
+							<li><a href="https://www.winnipegfreepress.com/advertising">Advertising Contact</a></li>
+						<li><a href="https://www.winnipegfreepress.com/send_a_letter">Send a Letter to the Editor</a></li>
+							<li><a href="https://www.winnipegfreepress.com/biographies">Staff biographies</a></li>
+						<li><a href="https://www.winnipegfreepress.com/newstips">Submit a News Tip</a></li>
+			<li><a href="https://account.winnipegfreepress.com/email-alerts">Subscribe to Newsletters</a></li>
+							<li><a href="https://www.winnipegfreepress.com/notification-topics">Notifications</a></li>
+					</ul>
+	</li>
+	<li>
+		<a class="slide-menu-section" title="Account Settings Menu" href="javascript:void(0);">
+	<i class="fas fa-user-cog settings-icon"></i>
+</a>
+<ul class="slide-menu-inner">
+			<li class="block-logged-in"><a href="https://account.winnipegfreepress.com/home">My Account</a></li>
+		<li class="block-logged-in"><a href="https://account.winnipegfreepress.com/logout">Log Out</a></li>
+		<li class="block-not-logged-in"><a href="https://account.winnipegfreepress.com/login?rurl=https%3A%2F%2Fwww.winnipegfreepress.com%2Farts-and-life%2Flife%2Fhealth%2F2026%2F07%2F09%2Fsturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals">Log in</a></li>
+		<li class="block-not-logged-in"><a href="https://account.winnipegfreepress.com/register">Create Account</a></li>
+		<li class="hr"></li>
+		<li><a class="view-type-anchor grid-view" href="javascript:">Grid View</a></li>
+	<li><a class="view-type-anchor list-view" href="javascript:">List View</a></li>
+	<li><a class="view-type-anchor compact-view" href="javascript:">Compact View</a></li>
+	<li><a class="text-size-anchor" href="javascript:">Text Size</a></li>
+	<li><a class="translate-anchor" href="javascript:">Translate</a></li>
+	<li class="hr"></li>
+	<li><a class="dark-mode-anchor dark-mode" href="javascript:">Dark Mode</a></li>
+	<li><a class="dark-mode-anchor light-mode" href="javascript:">Light Mode</a></li>
+	<li><a class="dark-mode-anchor default-mode" href="javascript:">System Default</a></li>
+</ul>	</li>
+	<li>
+		<a href="https://www.winnipegfreepress.com/help" title="Help"><i class="fas fa-question fa-width-auto"></i></a>
+	</li>
+</ul>			<div class="header-links">
+			<div class="block-logged-in">
+							<a href="https://www.winnipegfreepress.com/subscribe/?utm_source=WFP&amp;utm_medium=NavTextLink&amp;utm_campaign=Subscribe" class="block-non-subscriber">Subscribe</a>
+						<a href="https://account.winnipegfreepress.com/home" class="block-subscriber">Manage Subscription</a>
+		</div>
+		<div class="block-not-logged-in">
+			<a href="https://account.winnipegfreepress.com/login?rurl=https%3A%2F%2Fwww.winnipegfreepress.com%2Farts-and-life%2Flife%2Fhealth%2F2026%2F07%2F09%2Fsturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals">Log in</a>
+			<a href="https://account.winnipegfreepress.com/register">Create Account</a>
+		</div>
+					<a href="http://ee.winnipegfreepress.com/">E-Edition</a>
+			</div>		</div>
+		<ul role="menu">
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000214" role="menuitem" aria-label="line break">
+					<a class="slide-menu-section" target="_self" href="#">
+						Replica E-Edition
+													<i class="fa fa-plus"></i>
+											</a>
+											<ul class="slide-menu-inner">
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000215">
+									<a class="slide-menu-section" target="_self" href="/e-edition/">
+										About the E-Edition
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000216">
+									<a class="slide-menu-section" target="_self" href="http://ee.winnipegfreepress.com/">
+										Winnipeg Free Press
+																			</a>
+																	</li>
+													</ul>
+									</li>
+							<li class="hr menu-item menu-item-type-custom menu-item-object-custom menu-item-600000275" role="menuitem" aria-label="line break">
+					<a class="slide-menu-section" target="_self" href="#">
+						hr
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000220" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="/">
+						Front page
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000221" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life">
+						Arts &amp; Life
+													<i class="fa fa-plus"></i>
+											</a>
+											<ul class="slide-menu-inner">
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000222">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life">
+										All Arts &amp; Life
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000223">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/arts">
+										The Arts
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000224">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/life/autos">
+										Autos
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000225">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/books">
+										Books
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000226">
+									<a class="slide-menu-section" target="_self" href="/book-club">
+										Book Club
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000227">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/life/cannabis">
+										Cannabis
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000228">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/celebrities">
+										Celebrities
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000229">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/diversions">
+										Diversions
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000230">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/diversions/puzzles">
+										Puzzles
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000231">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/life/greenpage">
+										Environment
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000232">
+									<a class="slide-menu-section" target="_self" href="/events/">
+										Events
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000233">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/life/faith">
+										Faith
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000234">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/food">
+										Food &amp; Drink
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000235">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/life/health">
+										Health
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000236">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/life">
+										Life &amp; Style
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000237">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/movies">
+										Movies
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000238">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/music">
+										Music
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000239">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/life/sci-tech">
+										Science &amp; Technology
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000240">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/tv">
+										TV
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000241">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./travel">
+										Travel
+																			</a>
+																	</li>
+													</ul>
+									</li>
+							<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000242" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./business">
+						Business
+													<i class="fa fa-plus"></i>
+											</a>
+											<ul class="slide-menu-inner">
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000243">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./business">
+										All Business
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000244">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./business/agriculture">
+										Agriculture
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000245">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./business/finance">
+										Personal Finance
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600052952">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/manitobas-top-employers">
+										Manitoba’s Top Employers
+																			</a>
+																	</li>
+													</ul>
+									</li>
+							<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000247" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./canada">
+						Canada
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000248" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./local">
+						Local
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000249" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./opinion">
+						Opinion
+													<i class="fa fa-plus"></i>
+											</a>
+											<ul class="slide-menu-inner">
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000250">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./opinion">
+										All Opinion
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000251">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./opinion/analysis">
+										Analysis
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000252">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./opinion/columnists">
+										Columnists
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000253">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./opinion/editorial-cartoon">
+										Editorial Cartoon
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000254">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./opinion/editorials">
+										Editorials
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000255">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./opinion/letters-to-the-editor">
+										Letters to the Editor
+																			</a>
+																	</li>
+													</ul>
+									</li>
+							<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000256" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports">
+						Sports
+													<i class="fa fa-plus"></i>
+											</a>
+											<ul class="slide-menu-inner">
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000257">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports">
+										All Sports
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000258">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/amateur">
+										Amateur
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000259">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/autoracing">
+										Auto Racing
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000260">
+									<a class="slide-menu-section" target="_self" href="/sports/football/bombers">
+										Blue Bombers
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000261">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/curling">
+										Curling
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000262">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/football">
+										Football
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000263">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/baseball/goldeyes">
+										Goldeyes
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000264">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/golf">
+										Golf
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-601927775">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./special/greycup">
+										Grey Cup
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000265">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/high-school">
+										High School
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000266">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/hockey">
+										Hockey
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000267">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/horseracing">
+										Horse Racing
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000268">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/hockey/jets">
+										Winnipeg Jets
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000269">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/hockey/manitoba-moose">
+										Moose
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-601105858">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/golf/manitoba-open">
+										Manitoba Open
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000271">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/baseball">
+										MLB
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000272">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/basketball">
+										NBA
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000273">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/olympics">
+										Olympics
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000274">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sports/soccer">
+										Soccer
+																			</a>
+																	</li>
+													</ul>
+									</li>
+							<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000276" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./world">
+						World
+											</a>
+									</li>
+							<li class="new menu-item menu-item-type-custom menu-item-object-custom menu-item-600000278" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="/special-events">
+						WFP Events
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-600377936" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/free-press-101">
+						Free Press 101:  How we practise journalism
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-601985478" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/education">
+						Media Literacy &#038; Learning
+											</a>
+									</li>
+							<li class="hr menu-item menu-item-type-custom menu-item-object-custom menu-item-600000279" role="menuitem" aria-label="line break">
+					<a class="slide-menu-section" target="_self" href="#">
+						hr
+											</a>
+									</li>
+							<li class="new menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000320" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./fp-features">
+						FP Features
+													<i class="fa fa-plus"></i>
+											</a>
+											<ul class="slide-menu-inner">
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000321">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./fp-features">
+										All FP Features
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600052950">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/manitobas-top-employers">
+										Manitoba’s Top Employers
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-601633368">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/publications">
+										Publications
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000329">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./sponsored-content">
+										Sponsored Articles
+																			</a>
+																	</li>
+													</ul>
+									</li>
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000282" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="/advertising/">
+						Media Kit
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000280" role="menuitem" aria-label="line break">
+					<a class="slide-menu-section" target="_self" href="#">
+						About Us
+													<i class="fa fa-plus"></i>
+											</a>
+											<ul class="slide-menu-inner">
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000281">
+									<a class="slide-menu-section" target="_self" href="/about-us/">
+										About Us
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000283">
+									<a class="slide-menu-section" target="_self" href="/contact-us/">
+										Contact Us
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000284">
+									<a class="slide-menu-section" target="_self" href="/carriers-retailers/">
+										Carrier Positions &amp; Retailer Requests
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000285">
+									<a class="slide-menu-section" target="_self" href="http://www.fpnewspapers.com/">
+										FP Newspapers Inc.
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000286">
+									<a class="slide-menu-section" target="_self" href="/history/">
+										History
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000287">
+									<a class="slide-menu-section" target="_self" href="/internships/">
+										Internships
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000288">
+									<a class="slide-menu-section" target="_self" href="/job-opportunities/">
+										Job Opportunities
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-600782654">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/local-journalism-initiative">
+										Local Journalism Initiative
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000291">
+									<a class="slide-menu-section" target="_self" href="/retail-locations/">
+										Retail Locations
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000292">
+									<a class="slide-menu-section" target="_self" href="/biographies/">
+										Staff Biographies
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000293">
+									<a class="slide-menu-section" target="_self" href="/terms-conditions/">
+										Terms and Conditions
+																			</a>
+																	</li>
+													</ul>
+									</li>
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000294" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://archives.winnipegfreepress.com/">
+						Archives
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-602264438" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/community-connect">
+						Community Connect
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-602264437" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://marketplace.winnipegfreepress.com/">
+						Classifieds
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000304" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="/contests">
+						Contests
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000330" role="menuitem" aria-label="line break">
+					<a class="slide-menu-section" target="_self" href="#">
+						Homes
+													<i class="fa fa-plus"></i>
+											</a>
+											<ul class="slide-menu-inner">
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000331">
+									<a class="slide-menu-section" target="_self" href="//homes.winnipegfreepress.com/winnipeg-real-estate/">
+										Property Listings
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000332">
+									<a class="slide-menu-section" target="_self" href="//homes.winnipegfreepress.com/winnipeg-real-estate-news/category-featured/">
+										Featured News
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000333">
+									<a class="slide-menu-section" target="_self" href="//homes.winnipegfreepress.com/winnipeg-real-estate-news/category-renovation-design/">
+										Renovation and design
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000334">
+									<a class="slide-menu-section" target="_self" href="//homes.winnipegfreepress.com/winnipeg-real-estate-news/category-new-homes/">
+										New homes
+																			</a>
+																	</li>
+															<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000335">
+									<a class="slide-menu-section" target="_self" href="//homes.winnipegfreepress.com/winnipeg-real-estate-news/category-resale-homes/">
+										Resale homes
+																			</a>
+																	</li>
+													</ul>
+									</li>
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000336" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://account.winnipegfreepress.com/email-alerts">
+						Newsletters
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000337" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="//passages.winnipegfreepress.com">
+						Obituaries
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-600182277" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/podcasts">
+						Podcasts
+													<i class="fa fa-plus"></i>
+											</a>
+											<ul class="slide-menu-inner">
+															<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-600182280">
+									<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/podcasts/niigaan-and-the-lone-ranger">
+										Niigaan and the Lone Ranger
+																			</a>
+																	</li>
+													</ul>
+									</li>
+							<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000338" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/./arts-and-life/diversions/puzzles">
+						Puzzles
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000339" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="//store.winnipegfreepress.com">
+						Photos and Books
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-602348861" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/licensing">
+						Copyright and Licensing Requests
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-601670562" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://shop.winnipegfreepress.com/">
+						Merch
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-600128444" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/patron">
+						Become a Patron
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000290" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="/privacy-policy/">
+						Privacy Policy
+											</a>
+									</li>
+							<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-601598196" role="menuitem">
+					<a class="slide-menu-section" target="_self" href="https://www.winnipegfreepress.com/contact-us">
+						Contact Us
+											</a>
+									</li>
+										<li role="menuitem">
+					<a href="javascript:void(0);" id="more-open-btn">More <i class="fas fa-caret-right"></i></a>
+				</li>
+					</ul>
+					<div class="social-icons">
+									<a href="https://bsky.app/profile/winnipegfreepress.com" target="_blank" title="Winnipeg Free Press on Bluesky"><i class="fab fa-bluesky"></i></a>
+									<a href="https://www.facebook.com/winnipegfreepress" target="_blank" title="Winnipeg Free Press on Facebook"><i class="fab fa-facebook-f"></i></a>
+									<a href="https://twitter.com/winnipegnews" target="_blank" title="Winnipeg Free Press on Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+									<a href="https://instagram.com/winnipegfreepress/" target="_blank" title="Winnipeg Free Press on Instagram"><i class="fab fa-instagram"></i></a>
+																	<a rel="me" href="https://journa.host/@winnipegfreepress" target="_blank" title="Winnipeg Free Press on Mastodon"><i class="fab fa-mastodon"></i></a>
+							</div>
+				<p class="copyright">&copy; 2026 Winnipeg Free Press</p>
+	</div>
+	<div class="more-nav">
+		<a href="javascript:void(0);" class="more-nav-close-btn"><i class="fas fa-times"></i> Close </a>
+		
+		<ul>
+							<li>
+											<p class="sectionTitle menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012">Quick Links</p>
+													<ul class="sectionSections">
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="https://www.winnipegfreepress.com/free-press-101">Free Press 101:  How we practise journalism</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="/">Home</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="https://www.winnipegfreepress.com/./local">Local</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="https://www.winnipegfreepress.com/./canada">Canada</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="https://www.winnipegfreepress.com/./world">World</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="https://www.winnipegfreepress.com/community-connect">Community Connect</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="http://marketplace.winnipegfreepress.com/">Classifieds</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="https://fpnewsplatform.winnipegfreepress.com/email-alerts/">Newsletters</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="https://passages.winnipegfreepress.com/">Obituaries</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="http://store.winnipegfreepress.com/">Photo and Book Store</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="https://www.winnipegfreepress.com/licensing">Copyright and Licensing Requests</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="https://archives.winnipegfreepress.com/">Archives</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="https://www.winnipegfreepress.com/contests">Contests</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="/publications">Publications</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="/sponsored-content">Sponsored Content</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="/privacy-policy/">Privacy Policy</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="https://www.winnipegfreepress.com/employee-code-of-conduct">Employee Code of Conduct Policy</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="https://www.winnipegfreepress.com/supplier-code-of-conduct">Supplier Code of Conduct Policy</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000012"><a href="https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2024/04/Report-on-Forced-Labour-and-Child-Labour-in-Supply-Chains.pdf">Report on Forced Labour and Child Labour in Supply Chains</a></li>
+															</ul>
+																	<p class="sectionTitle menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000016">Ways to support us</p>
+													<ul class="sectionSections">
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000016"><a href="https://www.winnipegfreepress.com/patron">Become a Patron</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000016"><a href="https://account.winnipegfreepress.com/pages/support">Pay it Forward program</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000016"><a href="/subscribe">Subscribe</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000016"><a href="/arts-and-life/life/faith/generous-faith-groups-fund-more-religious-journalism-506573262.html">Support Faith coverage</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000016"><a href="/arts-and-life/hoping-to-earn-your-applause-with-our-cultural-gift-to-you-575761662.html">Support Arts coverage</a></li>
+															</ul>
+															</li>
+							<li>
+											<p class="sectionTitle menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000019">Replica E-Edition</p>
+													<ul class="sectionSections">
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000019"><a href="/e-edition/">About the E-Edition</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000019"><a href="http://ee.winnipegfreepress.com/">Winnipeg Free Press</a></li>
+															</ul>
+																	<p class="sectionTitle menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000108">Business</p>
+													<ul class="sectionSections">
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000108"><a href="https://www.winnipegfreepress.com/./business">All Business</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000108"><a href="https://www.winnipegfreepress.com/./business/agriculture">Agriculture</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000108"><a href="https://www.winnipegfreepress.com/./business/finance">Personal Finance</a></li>
+															</ul>
+															</li>
+							<li>
+											<p class="sectionTitle menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112">Arts &amp; Life</p>
+													<ul class="sectionSections">
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life">All Arts &amp; Life</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/arts">The Arts</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/life/autos">Autos</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/books">Books</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/life/cannabis">Cannabis</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/celebrities">Celebrities</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/diversions">Diversions</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/diversions/puzzles">Puzzles</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/life/greenpage">Environment</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="/events/">Events</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/life/faith">Faith</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/food">Food &amp; Drink</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/life/health">Health</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/life">Life &amp; Style</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/movies">Movies</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/music">Music</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/life/sci-tech">Science &amp; Technology</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/tv">TV</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000112"><a href="https://www.winnipegfreepress.com/./travel">Travel</a></li>
+															</ul>
+															</li>
+							<li>
+											<p class="sectionTitle menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134">Sports</p>
+													<ul class="sectionSections">
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports">All Sports</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/amateur">Amateur</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/autoracing">Auto Racing</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="/sports/football/bombers/">Blue Bombers</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/curling">Curling</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/football">Football</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/baseball/goldeyes">Goldeyes</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/golf">Golf</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./special/greycup">Grey Cup</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/high-school">High School</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/hockey">Hockey</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/horseracing">Horse Racing</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/hockey/jets">Winnipeg Jets</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/hockey/manitoba-moose">Manitoba Moose</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/golf/manitoba-open">Manitoba Open</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/baseball">MLB</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/basketball">NBA</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/olympics">Olympics</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000134"><a href="https://www.winnipegfreepress.com/./sports/soccer">Soccer</a></li>
+															</ul>
+															</li>
+							<li>
+											<p class="sectionTitle menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000159">Opinion</p>
+													<ul class="sectionSections">
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000159"><a href="https://www.winnipegfreepress.com/./opinion">All Opinion</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000159"><a href="https://www.winnipegfreepress.com/./opinion/analysis">Analysis</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000159"><a href="https://www.winnipegfreepress.com/./opinion/columnists">Columnists</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000159"><a href="https://www.winnipegfreepress.com/./opinion/editorials">Editorials</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000159"><a href="https://www.winnipegfreepress.com/./opinion/editorial-cartoon">Editorial Cartoon</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000159"><a href="https://www.winnipegfreepress.com/./opinion/letters-to-the-editor">Letters to the Editor</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000159"><a href="/opinion/send_a_letter/">Send a Letter to the Editor</a></li>
+															</ul>
+																	<p class="sectionTitle menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000167">Media</p>
+													<ul class="sectionSections">
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000167"><a href="https://www.winnipegfreepress.com/./multimedia">All Media</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000167"><a href="https://www.winnipegfreepress.com/./multimedia/fp-slideshow">Photo Galleries</a></li>
+																	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000167"><a href="https://www.winnipegfreepress.com/./multimedia/video">Video</a></li>
+															</ul>
+																	<p class="sectionTitle menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000171">Homes</p>
+													<ul class="sectionSections">
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000171"><a href="https://homes.winnipegfreepress.com/winnipeg-real-estate/">Property Listings</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000171"><a href="https://homes.winnipegfreepress.com/winnipeg-real-estate-news/category-featured/">Featured News</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000171"><a href="https://homes.winnipegfreepress.com/winnipeg-real-estate-news/category-renovation-design/">Renovation and design</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000171"><a href="https://homes.winnipegfreepress.com/winnipeg-real-estate-news/category-new-homes/">New homes</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000171"><a href="https://homes.winnipegfreepress.com/winnipeg-real-estate-news/category-resale-homes/">Resale homes</a></li>
+															</ul>
+															</li>
+							<li>
+											<p class="sectionTitle menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000213">About Us</p>
+													<ul class="sectionSections">
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000213"><a href="/about-us/">About Us</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000213"><a href="/advertising/">Media Kit</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000213"><a href="/contact-us/">Contact Us</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000213"><a href="/carriers-retailers/">Carrier Positions &amp; Retailer Requests</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000213"><a href="http://www.fpnewspapers.com/">FP Newspapers Inc.</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000213"><a href="/history/">History</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000213"><a href="/internships/">Internships</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000213"><a href="/job-opportunities/">Job Opportunities</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000213"><a href="/privacy-policy/">Privacy Policy</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000213"><a href="/retail-locations/">Retail Locations</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000213"><a href="/biographies/">Staff Biographies</a></li>
+																	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-600000213"><a href="/terms-conditions/">Terms and Conditions</a></li>
+															</ul>
+															</li>
+					</ul>
+	</div>
+							<div class="billboard-ad-space sticky">
+					<div class="billboard-wrapper">
+						<div id="leaderboard" class="ad-leaderboard"></div>
+					</div>
+				</div>
+										<header>
+					<div class="top-header">
+						<div class="wrapper">
+							<div class="top-left">
+								<a href="Javascript: void(0);" id="nav-open-btn2" class="mobile-nav-btn open-side-nav"><i class="fas fa-bars"></i></a>
+								<div class="header-links">
+			<div class="block-logged-in">
+							<a href="https://www.winnipegfreepress.com/subscribe/?utm_source=WFP&amp;utm_medium=NavTextLink&amp;utm_campaign=Subscribe" class="block-non-subscriber">Subscribe</a>
+						<a href="https://account.winnipegfreepress.com/home" class="block-subscriber">Manage Subscription</a>
+		</div>
+		<div class="block-not-logged-in">
+			<a href="https://account.winnipegfreepress.com/login?rurl=https%3A%2F%2Fwww.winnipegfreepress.com%2Farts-and-life%2Flife%2Fhealth%2F2026%2F07%2F09%2Fsturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals">Log in</a>
+			<a href="https://account.winnipegfreepress.com/register">Create Account</a>
+		</div>
+					<a href="http://ee.winnipegfreepress.com/">E-Edition</a>
+			</div>							</div>
+							<div class="site-identity">
+																	<a class="hdr-logo-link" href="https://www.winnipegfreepress.com" rel="home"><img src="https://www.winnipegfreepress.com/wp-content/themes/wfp-theme/assets/images/freepress_blue.svg" alt="Winnipeg Free Press Logo"></a>
+																									<span>SERVING MANITOBA SINCE 1872 <i class="fa-brands fa-canadian-maple-leaf"></i> PROUDLY CANADIAN</span>
+																							</div>
+							<div class="top-right">
+								<div class="jumbo-search collapsed">
+									<form role="search" action="https://www.winnipegfreepress.com">
+										<input type="search" class="form-control" name="s" placeholder="Search" value="">
+										<input hidden name="orderby" value="date">
+										<input hidden name="order" value="DESC">
+										<i class="fas fa-search openSearch"></i>
+										<button type="submit" class="submit" style="display: none;" aria-label="Search"><i class="fas fa-search"></i></button>
+									</form>
+								</div>
+								<ul class="account-icons">
+	<li>
+		<a class="slide-menu-section" title="Contact Menu" href="javascript:void(0);">
+			<i class="fas fa-envelope contact-icon"></i>
+		</a>
+		<ul class="slide-menu-inner">
+						<li><a href="https://www.winnipegfreepress.com/contact-us">Contact Us</a></li>
+							<li><a href="https://www.winnipegfreepress.com/advertising">Advertising Contact</a></li>
+						<li><a href="https://www.winnipegfreepress.com/send_a_letter">Send a Letter to the Editor</a></li>
+							<li><a href="https://www.winnipegfreepress.com/biographies">Staff biographies</a></li>
+						<li><a href="https://www.winnipegfreepress.com/newstips">Submit a News Tip</a></li>
+			<li><a href="https://account.winnipegfreepress.com/email-alerts">Subscribe to Newsletters</a></li>
+							<li><a href="https://www.winnipegfreepress.com/notification-topics">Notifications</a></li>
+					</ul>
+	</li>
+	<li>
+		<a class="slide-menu-section" title="Account Settings Menu" href="javascript:void(0);">
+	<i class="fas fa-user-cog settings-icon"></i>
+</a>
+<ul class="slide-menu-inner">
+			<li class="block-logged-in"><a href="https://account.winnipegfreepress.com/home">My Account</a></li>
+		<li class="block-logged-in"><a href="https://account.winnipegfreepress.com/logout">Log Out</a></li>
+		<li class="block-not-logged-in"><a href="https://account.winnipegfreepress.com/login?rurl=https%3A%2F%2Fwww.winnipegfreepress.com%2Farts-and-life%2Flife%2Fhealth%2F2026%2F07%2F09%2Fsturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals">Log in</a></li>
+		<li class="block-not-logged-in"><a href="https://account.winnipegfreepress.com/register">Create Account</a></li>
+		<li class="hr"></li>
+		<li><a class="view-type-anchor grid-view" href="javascript:">Grid View</a></li>
+	<li><a class="view-type-anchor list-view" href="javascript:">List View</a></li>
+	<li><a class="view-type-anchor compact-view" href="javascript:">Compact View</a></li>
+	<li><a class="text-size-anchor" href="javascript:">Text Size</a></li>
+	<li><a class="translate-anchor" href="javascript:">Translate</a></li>
+	<li class="hr"></li>
+	<li><a class="dark-mode-anchor dark-mode" href="javascript:">Dark Mode</a></li>
+	<li><a class="dark-mode-anchor light-mode" href="javascript:">Light Mode</a></li>
+	<li><a class="dark-mode-anchor default-mode" href="javascript:">System Default</a></li>
+</ul>	</li>
+	<li>
+		<a href="https://www.winnipegfreepress.com/help" title="Help"><i class="fas fa-question fa-width-auto"></i></a>
+	</li>
+</ul>							</div>
+						</div>
+					</div>
+					<!-- old nav/breadcrumbs -->
+					<script type="text/javascript">
+						( function($) {
+							$(document).ready(function(){
+								$(".jumbo-search i.openSearch").on('click', function() {
+									$(".jumbo-search").toggleClass("collapsed");
+									$(".jumbo-search button.submit" ).show();
+									$(".jumbo-search i.openSearch" ).hide();
+									$(".jumbo-search input[type='search']" ).focus();
+								});
+							});
+						} ) ( jQuery );	
+					</script>
+				</header>
+				<nav id="nav-main" class="nav-main leaderboard-sticky" role="navigation">
+						<ul>
+		<li>
+			<a href="Javascript: void(0);" id="nav-open-btn" class="nav-btn open-side-nav"><i class="fas fa-bars"></i> Sections</a>
+		</li>
+					<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000007">
+			<a href="https://www.winnipegfreepress.com/./local">Local</a>
+							</li>
+					<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000008">
+			<a href="https://www.winnipegfreepress.com/./arts-and-life">Arts &amp; Life</a>
+									<ul>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000009">
+								<a href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/arts">The Arts</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000035">
+								<a href="https://www.winnipegfreepress.com/./arts-and-life/life/autos">Autos</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000036">
+								<a href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/books">Books</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000037">
+								<a href="https://www.winnipegfreepress.com/./arts-and-life/diversions">Diversions</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000038">
+								<a href="https://www.winnipegfreepress.com/./arts-and-life/life/greenpage">Environment</a>
+															</li>
+													<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600435842">
+								<a href="https://www.winnipegfreepress.com/events/">Events</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000039">
+								<a href="https://www.winnipegfreepress.com/./arts-and-life/life/faith">Faith</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000040">
+								<a href="https://www.winnipegfreepress.com/./arts-and-life/food">Food &amp; Drink</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000041">
+								<a href="https://www.winnipegfreepress.com/./arts-and-life/life/health">Health</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000042">
+								<a href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/movies">Movies</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000043">
+								<a href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/music">Music</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000044">
+								<a href="https://www.winnipegfreepress.com/./arts-and-life/entertainment/tv">TV</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000045">
+								<a href="https://www.winnipegfreepress.com/./travel">Travel</a>
+															</li>
+											</ul>
+							</li>
+					<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000029">
+			<a href="https://www.winnipegfreepress.com/./business">Business</a>
+									<ul>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000048">
+								<a href="https://www.winnipegfreepress.com/./business">All Business</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000030">
+								<a href="https://www.winnipegfreepress.com/./business/agriculture">Agriculture</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000046">
+								<a href="https://www.winnipegfreepress.com/./business/finance">Personal Finance</a>
+															</li>
+													<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600052949">
+								<a href="https://www.winnipegfreepress.com/manitobas-top-employers">Manitoba’s Top Employers</a>
+															</li>
+											</ul>
+							</li>
+					<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000032">
+			<a href="https://www.winnipegfreepress.com/./sports">Sports</a>
+									<ul>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000049">
+								<a href="https://www.winnipegfreepress.com/./sports">All Sports</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000050">
+								<a href="https://www.winnipegfreepress.com/./sports/amateur">Amateur</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000145">
+								<a href="https://www.winnipegfreepress.com/./sports/basketball">Basketball</a>
+															</li>
+													<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000143">
+								<a href="/sports/football/bombers">Blue Bombers</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000051">
+								<a href="https://www.winnipegfreepress.com/./sports/curling">Curling</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000052">
+								<a href="https://www.winnipegfreepress.com/./sports/football">Football</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000142">
+								<a href="https://www.winnipegfreepress.com/./sports/baseball/goldeyes">Goldeyes</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-601922826">
+								<a href="https://www.winnipegfreepress.com/./special/greycup">Grey Cup</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000053">
+								<a href="https://www.winnipegfreepress.com/./sports/high-school">High School</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000054">
+								<a href="https://www.winnipegfreepress.com/./sports/hockey">Hockey</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000055">
+								<a href="https://www.winnipegfreepress.com/./sports/hockey/jets">Jets</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-601105864">
+								<a href="https://www.winnipegfreepress.com/./sports/golf/manitoba-open">Manitoba Open</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000056">
+								<a href="https://www.winnipegfreepress.com/./sports/hockey/manitoba-moose">Moose</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000146">
+								<a href="https://www.winnipegfreepress.com/./sports/baseball">MLB</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-601081784">
+								<a href="https://www.winnipegfreepress.com/./sports/olympics">Olympics</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000058">
+								<a href="https://www.winnipegfreepress.com/./sports/soccer">Soccer</a>
+															</li>
+											</ul>
+							</li>
+					<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000033">
+			<a href="https://www.winnipegfreepress.com/./opinion">Opinion</a>
+									<ul>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000059">
+								<a href="https://www.winnipegfreepress.com/./opinion">All Opinion</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000060">
+								<a href="https://www.winnipegfreepress.com/./opinion/analysis">Analysis</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000061">
+								<a href="https://www.winnipegfreepress.com/./opinion/columnists">Columnists</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000062">
+								<a href="https://www.winnipegfreepress.com/./opinion/editorials">Editorials</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000063">
+								<a href="https://www.winnipegfreepress.com/./opinion/editorial-cartoon">Editorial Cartoon</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600000064">
+								<a href="https://www.winnipegfreepress.com/./opinion/letters-to-the-editor">Letters to the Editor</a>
+															</li>
+											</ul>
+							</li>
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000066">
+			<a href="https://homes.winnipegfreepress.com/winnipeg-real-estate">Homes</a>
+							</li>
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-602264433">
+			<a href="https://www.winnipegfreepress.com/community-connect">Community Connect</a>
+							</li>
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-602264434">
+			<a href="https://marketplace.winnipegfreepress.com/">Classifieds</a>
+							</li>
+					<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-600000034">
+			<a href="https://www.winnipegfreepress.com/./fp-features">FP Features</a>
+									<ul>
+													<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600052948">
+								<a href="https://www.winnipegfreepress.com/manitobas-top-employers">Manitoba’s Top Employers</a>
+															</li>
+													<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-601633367">
+								<a href="https://www.winnipegfreepress.com/publications">Publications</a>
+															</li>
+													<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600025239">
+								<a href="https://www.winnipegfreepress.com/./sponsored-content">Sponsored Content</a>
+															</li>
+											</ul>
+							</li>
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600000069">
+			<a href="https://passages.winnipegfreepress.com/">Obituaries</a>
+							</li>
+											<li class="subscribebtn block-non-subscriber">
+											<a href="https://account.winnipegfreepress.com/subscribe/PUZZLE/?utm_source=WFP&amp;utm_medium=Button&amp;utm_campaign=Subscribe" class="button click-subscribe-button">
+						
+						Subscribe
+													<span>$2.88/WEEK</span>
+											</a>
+				</li>
+							<li class="mobile-account-links account-icons">
+			<a class="slide-menu-section" title="Account Settings Menu" href="javascript:void(0);">
+	<i class="fas fa-user-cog settings-icon"></i>
+</a>
+<ul class="slide-menu-inner">
+			<li class="block-logged-in"><a href="https://account.winnipegfreepress.com/home">My Account</a></li>
+		<li class="block-logged-in"><a href="https://account.winnipegfreepress.com/logout">Log Out</a></li>
+		<li class="block-not-logged-in"><a href="https://account.winnipegfreepress.com/login?rurl=https%3A%2F%2Fwww.winnipegfreepress.com%2Farts-and-life%2Flife%2Fhealth%2F2026%2F07%2F09%2Fsturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals">Log in</a></li>
+		<li class="block-not-logged-in"><a href="https://account.winnipegfreepress.com/register">Create Account</a></li>
+		<li class="hr"></li>
+		<li><a class="view-type-anchor grid-view" href="javascript:">Grid View</a></li>
+	<li><a class="view-type-anchor list-view" href="javascript:">List View</a></li>
+	<li><a class="view-type-anchor compact-view" href="javascript:">Compact View</a></li>
+	<li><a class="text-size-anchor" href="javascript:">Text Size</a></li>
+	<li><a class="translate-anchor" href="javascript:">Translate</a></li>
+	<li class="hr"></li>
+	<li><a class="dark-mode-anchor dark-mode" href="javascript:">Dark Mode</a></li>
+	<li><a class="dark-mode-anchor light-mode" href="javascript:">Light Mode</a></li>
+	<li><a class="dark-mode-anchor default-mode" href="javascript:">System Default</a></li>
+</ul>		</li>
+	</ul>
+				</nav>
+				<div class="breadcrumb-wrap">
+					<div class="breadcrumbs" typeof="BreadcrumbList" vocab="https://schema.org/">
+						<span property="itemListElement" typeof="ListItem"><a  class="home" href="https://www.winnipegfreepress.com" property="item" title="Go to Winnipeg Free Press." typeof="WebPage"><span class="griffin" property="name">The Free Press</span><i class="fas fa-home"></i></a><meta content="1" property="position"></span> <i class="fas fa-angle-right"></i> <span property="itemListElement" typeof="ListItem"><a  class="taxonomy category" href="https://www.winnipegfreepress.com/./arts-and-life" property="item" title="Arts &amp; Life" typeof="WebPage"><span property="name">Arts &amp; Life</span></a><meta content="2" property="position"></span> <i class="fas fa-angle-right"></i> <span property="itemListElement" typeof="ListItem"><a  class="taxonomy category" href="https://www.winnipegfreepress.com/./arts-and-life/life" property="item" title="Life &amp; Style" typeof="WebPage"><span property="name">Life &amp; Style</span></a><meta content="3" property="position"></span> <i class="fas fa-angle-right"></i> <span property="itemListElement" typeof="ListItem"><a  class="taxonomy category" href="https://www.winnipegfreepress.com/./arts-and-life/life/health" property="item" title="Health" typeof="WebPage"><span property="name">Health</span></a><meta content="4" property="position"></span> <i class="fas fa-angle-right"></i> <span property="itemListElement" typeof="ListItem"><span class="post post-post current-item" property="name">Sturgis closure may be ‘first of more’ for Michigan rural hospitals</span><meta content="https://www.winnipegfreepress.com/arts-and-life/life/health/2026/07/09/sturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals" property="url"><meta content="5" property="position"></span>
+					</div>
+				</div>
+				
+									<div class="popup notifications-banner griffin">
+	<div class="popup-body">
+		<div><img src="/favicon.ico" alt="notifications banner icon"/></div>
+		<div>The Winnipeg Free Press would like to show you notifications for breaking news and noteworthy local journalism.</div>
+	</div>
+	<div class="popup-actions">
+		<div class="button cancel" id="notifications-banner-cancel">No Thanks</div>
+		<div class="button allow" id="notifications-banner-allow">Allow</div>
+	</div>
+</div>				
+																			<script type="text/javascript">
+	const topicsEnv = '';
+</script>
+<div class="notification-settings popup griffin">
+	<h2>Notification Settings</h2>
+		<div id="notification-topic-unsupported-browser" class="griffin">
+		<p>This browser doesn't support push notifications at the moment. Check browsers features, update your browser or try to use one from the list of recommended to manage your notifications settings:</p>
+		<ul>
+			<li>Firefox (27+)</li>
+			<li>Google Chrome (30+)</li>
+			<li>Safari ( MacOS 13+ with browser 16.1+ and iOS 16.4+ ) / <span style="font-style: italic; color: blue;">Note</span> make sure Push API support enabled under Settings > Safari > Advanced > Experimental Features</li>
+			<li>Microsoft Edge</li>
+		</ul>
+	</div>
+	<div id="notification-topic-permission" class="griffin">
+		<p>If you wish to manage your notification settings from this browser you will need to update your browser's settings for this site. Just click button below and allow notifications for this site</p>
+		<p><span style="font-style: italic; color: blue;">Note</span> Safari 16.4+ working on iOS devices also need this site app to be installed at device's Home Screen for Push Notifications to work</p>
+		<a href="#" class="button">Manage Notification Settings</a>
+	</div>
+	<div id="notification-topic-permission-denied" class="griffin">
+		<p>Notifications are blocked for this site. If you wish to manage your notification settings from this browser you will need to update your browser's settings. Usually you'd need to click on site options icon to the left of address bar and change notifications preferences/permissions from there</p>
+	</div>
+	<div id="notification-topic-list" class="notification-list griffin">
+				<div id="breaking-news">
+						<span style="display: block; overflow:hidden;">
+				<h4>Breaking News</h4>
+				<p>Urgent and important stories</p>
+				<span id="breaking-news-spinner" class="blocking-toggle">
+					<img src="https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2023/02/CB-bx_loader.gif?w=28" class="topic-processing"/>
+					<a id="breaking-news-toggle" class="button button-small toggle wfptoggle"></a>
+				</span>
+				<p id="breaking-news-message"></p>
+			</span>
+		</div>
+				<div id="recommended-reads">
+						<span style="display: block; overflow:hidden;">
+				<h4>Recommended Reads</h4>
+				<p>Noteworthy news and features</p>
+				<span id="recommended-reads-spinner" class="blocking-toggle">
+					<img src="https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2023/02/CB-bx_loader.gif?w=28" class="topic-processing"/>
+					<a id="recommended-reads-toggle" class="button button-small toggle wfptoggle"></a>
+				</span>
+				<p id="recommended-reads-message"></p>
+			</span>
+		</div>
+			</div>
+		<div class="popup-actions">
+		<div class="cancel" id="notifications-list-cancel">Close</div>
+	</div>
+	</div>									
+						<section id="content" role="main" class="content-wrapper">
+				<div class="wrapper ">
+															<div class="search mobile-search">
+						<form role="search" action="https://www.winnipegfreepress.com">
+							<input type="search" class="form-control" name="s" placeholder="Search" value="">
+							<button type="submit" class="submit">
+								<i class="fas fa-search"></i>
+							</button>
+						</form>
+					</div>
+						<div class="content-wrapper">
+		<article class="article-content post-type-post" id="post-602365877">
+																							<div class="article-title">
+				<div class="content">
+					<div>
+						<h1>
+														Sturgis closure may be ‘first of more’ for Michigan rural hospitals
+						</h1>
+						<h2></h2>
+						<span class="byline">
+					<span class="bylineInfo">
+							By: Eli Newman/bridge Michigan, The Associated Press
+				<span class="dateTime">Posted: <strong><time datetime="2026-07-09 13:06:50">1:06 PM CDT Thursday, Jul. 9, 2026</time></strong></span>
+			</span>
+</span>					</div>
+									</div>
+									<div class="article-ad">
+						<p>Advertisement</p>
+						<p><a href="https://www.winnipegfreepress.com/mediakit/">Advertise with us</a></p>
+						<div id="big_box_top" class="ad-article"></div>
+					</div>
+							</div>
+			<ul class="interactive">
+	<li class="social">
+		<a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-via="WinnipegNews" data-related="WinnipegNews" data-show-count="true">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+	</li>
+	<li class="social">
+		<a class="bluesky-share-button" target="_blank" rel="noopener" href="https://bsky.app/intent/compose?text=Sturgis%20closure%20may%20be%20%E2%80%98first%20of%20more%E2%80%99%20for%20Michigan%20rural%20hospitals%0Ahttps%3A%2F%2Fwww.winnipegfreepress.com%2Farts-and-life%2Flife%2Fhealth%2F2026%2F07%2F09%2Fsturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals"><i class="fa-brands fa-bluesky"></i> Share</a>
+	</li>
+	<li>
+		<a href="javascript:window.print();" title="Print Sturgis closure may be ‘first of more’ for Michigan rural hospitals"><i class="fas fa-print"></i> Print</a>
+	</li>
+	<li>
+						<a href="mailto:?subject=Sturgis closure may be ‘first of more’ for Michigan rural hospitals - via the Winnipeg Free Press&amp;body=https://www.winnipegfreepress.com/arts-and-life/life/health/2026/07/09/sturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals" title="Share by Email" target="_blank"><i class="fas fa-envelope"></i> Email</a>
+		
+	</li>
+	<li class="block-logged-in">
+		<a title="Bookmark" href="#"><span class="fa-stack fa-xs"><i class="fas fa-bookmark fa-stack-2x"></i><i class="fas fa-check fa-stack-1x fa-sm fa-inverse"></i></span> Read Later</a>
+	</li>
+</ul>													<div class="storycontent">
+	<div class="end-of-meter">
+	<div class="teaser"><p>Beth Kelley spent most of her life working at Sturgis Hospital. For 32 years, the nurse said it was “unusual to walk down the hall and not recognize somebody.” The independently owned hospital had served its community in rural St. Joseph County for more than a century.</p></div>
+	<p class="one-click-reg-title">Read this article for free:</p>
+	<div class="one-click-reg-container">
+		<form class="one-click-reg" action="javascript:void(0)">
+			<p class="error" style="display:none;"></p>
+			<label for="email">Email Address:</label>
+			<input type="email" name="email">
+			<div class="griffin">
+				<label for="password">Password:</label>
+				<input type="password" name="password" autocomplete="off">
+			</div>
+			<input type="checkbox" name="terms">
+			<label for="terms">I consent to the <a id='terms' href='https://www.winnipegfreepress.com/terms-conditions'>Terms and Conditions, Cookie and Privacy Policies</a>.</label>
+			<br>
+			<input type="checkbox" name="casl">
+			<label for="casl">I consent to the <a id='casl' href='https://account.winnipegfreepress.com/casl'>CASL agreement</a>.</label>
+			
+												
+			<input type="submit" value="Continue Reading">
+			<p class="small">By clicking the button above, an account will be created and you will begin to receive some of our recommended newsletters. You may opt out of any newsletter by visiting your <a href="https://account.winnipegfreepress.com/email-alerts">Email and Communication Preferences</a> page or by clicking "unsubscribe" at the bottom of any email.</p>
+		</form>
+		<div class="swgContainer">
+			<div id="swg-smart-button"></div>
+			<h4>or</h4>
+		</div>
+		<p>Already have an account? <a href="https://account.winnipegfreepress.com/login?fromArticle=1&rurl=https://www.winnipegfreepress.com/arts-and-life/life/health/2026/07/09/sturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals">Log in here &raquo;</a></p>
+	</div>
+</div>
+
+<div class="end-of-trial">
+	<p class="one-click-reg-title">To continue reading, please subscribe:</p>
+		
+	<div class="block-not-recent-subscriber">
+		<div class="eot-puzzlepromo26">
+			<img src="https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/freepress-puzzles.png" alt="Subscribe and receive one of four Free Press front-page puzzles.">
+			<div class="eot-subscribe">
+				<div class="eot-top">
+					<h4>Digital Subscription</h4>
+					<p><strong>One year of digital access for only $2.88 a week</strong>*</p>
+				</div>
+				<div class="eot-content">
+					<ul>
+						<li>Enjoy unlimited reading on winnipegfreepress.com</li>
+						<li>Read the E-Edition, our digital replica newspaper</li>
+						<li>Access News Break, our award-winning app</li>
+						<li>Play interactive puzzles</li>
+						<li>Receive a free 500-piece front-page puzzle</li>
+					</ul>
+					<div id="add-credit-card-div-not-recent-subscriber"></div>
+					<p style="padding: 1rem 0 3rem;">After you start a subscription, you’ll pick from one of four 500-piece front-page puzzles.</p>
+				</div>
+				<div class="swgContainer">
+					<div id="swg-smart-button"></div>
+				</div>
+			</div>
+		</div>
+		<p class="eot-fine-print">*Billed as $11.52 plus GST every four weeks. After 52 weeks, price increases to the regular rate of $20.95 plus GST every four weeks. Minimum 52-week subscription commitment is required. If the subscription is cancelled prior to 52 weeks, there will be a charge for the puzzle. Offer only available to customers that have not subscribed in the past 60 days. </p>
+	</div>
+	<div class="block-recent-subscriber">
+		<div class="eot-subscribe">
+			<div class="eot-top">
+				<h4>Monthly Digital Subscription</h4>
+				<p><strong>$4.99/week</strong>*</p>
+			</div>
+			<div class="eot-content">
+				<ul>
+					<li>Enjoy unlimited reading on winnipegfreepress.com</li>
+					<li>Read the E-Edition, our digital replica newspaper</li>
+					<li>Access News Break, our award-winning app</li>
+					<li>Play interactive puzzles</li>
+				</ul>
+				<div id="add-credit-card-div-recent-subscriber"></div>
+			</div>
+			<div class="swgContainer">
+				<div id="swg-smart-button"></div>
+			</div>
+		</div>
+		<p class="eot-fine-print">*Billed as $19.95 plus GST every four weeks. Cancel any time.</p>
+	</div>
+	
+	<style>
+		#add-credit-card-div-not-recent-subscriber .error,
+		#add-credit-card-div-recent-subscriber .error
+		{ display: none; }
+	</style>
+	<script type="text/javascript">
+		var add_cc_url = '';
+		jQuery.when(accountDeferral).done(function() {
+			if (account.content_to_display == 'end-of-trial') {
+				if (account.is_recent_subscriber == true) {
+					load_element = '#add-credit-card-div-recent-subscriber';
+					campaign_code = 'default';
+				} else {
+					load_element = '#add-credit-card-div-not-recent-subscriber';
+					campaign_code = 'ENDOFTRIALPUZZLE';
+				}
+				
+				var helper_script = document.createElement('script');
+				helper_script.setAttribute('src','https://account.winnipegfreepress.com/assets/display/js/subscribe.js');
+				document.head.appendChild(helper_script);
+				
+				add_cc_url = "https://account.winnipegfreepress.com/subscribe-payment/add-credit-card?campaign=" + campaign_code;
+				/*jQuery.ajax({
+					url: add_cc_url,
+					method: "GET",
+					xhrFields: {
+						withCredentials: true
+					}
+				}).done(function (response) {
+					jQuery(load_element).html(response);
+					jQuery('.error').hide();
+					jQuery('#add-credit-card-form').append('<input type="hidden" id="email" name="email" value="'+ account.email +'" />');
+					jQuery('#csrfToken').val(account.csrf_token);
+				});*/
+				
+				jQuery(load_element).load(add_cc_url, function() {
+					jQuery('.error').hide();
+					jQuery('#add-credit-card-form').append('<input type="hidden" id="email" name="email" value="'+ account.email +'" />');
+					jQuery('#csrfToken').val(account.csrf_token);
+				});
+			}
+		});
+	</script>
+</div>
+
+<div class="wfp-bsn-promo">
+	<p class="one-click-reg-title">To continue reading, please subscribe:</p>
+	<div class="eot-subscribe">
+		<div class="eot-top">
+			<h4>Add <em>Free Press</em> access to your <em>Brandon Sun</em> subscription for only an additional</h4>
+			<p><strong>$1 for the first 4 weeks*</strong></p>
+		</div>
+		<div class="eot-content">
+			<ul>
+				<li>Enjoy unlimited reading on winnipegfreepress.com</li>
+				<li>Read the E-Edition, our digital replica newspaper</li>
+				<li>Access News Break, our award-winning app</li>
+				<li>Play interactive puzzles</li>
+			</ul>
+			<a class="button" href="https://account.winnipegfreepress.com/subscribe-wfp-bsn-promo?rurl=https://www.winnipegfreepress.com/arts-and-life/life/health/2026/07/09/sturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals">Start now</a>
+		</div>
+	</div>
+	<p class="eot-fine-print">*Your next <em>Brandon Sun</em> subscription payment will increase by $1.00 and you will be charged $17.95 plus GST for four weeks. After four weeks, your payment will increase to $24.95 plus GST every four weeks.</p>
+</div>
+
+<div class="free-with-login">
+	<div class="teaser"><p>Beth Kelley spent most of her life working at Sturgis Hospital. For 32 years, the nurse said it was “unusual to walk down the hall and not recognize somebody.” The independently owned hospital had served its community in rural St. Joseph County for more than a century.</p></div>
+	<p class="one-click-reg-title">Read unlimited articles for free today:</p>
+	<div class="one-click-reg-container">
+		<form class="one-click-reg" action="javascript:void(0)">
+			<p class="error" style="display:none;"></p>
+			<label for="email">Email Address:</label>
+			<input type="email" name="email">
+			<div class="griffin">
+				<label for="password">Password:</label>
+				<input type="password" name="password">
+			</div>
+			<input type="checkbox" name="terms">
+			<label for="terms">I consent to the <a id='terms' href='https://www.winnipegfreepress.com/terms-conditions'>Terms and Conditions, Cookie and Privacy Policies</a>.</label>
+			<br>
+			<input type="checkbox" name="casl">
+			<label for="casl">I consent to the <a id='casl' href='https://account.winnipegfreepress.com/casl'>CASL agreement</a>.</label>
+
+			<input type="submit" value="Continue Reading">
+			<p class="small">By clicking the button above, an account will be created and you will begin to receive some of our recommended newsletters. You may opt out of any newsletter by visiting your <a href="https://account.winnipegfreepress.com/email-alerts">Email and Communication Preferences</a> page or by clicking "unsubscribe" at the bottom of any email.</p>
+		</form>
+		<div class="swgContainer">
+			<div id="swg-smart-button"></div>
+			<h4>or</h4>
+		</div>
+		<p>Already have an account? <a href="https://account.winnipegfreepress.com/login?fromArticle=1&rurl=https://www.winnipegfreepress.com/arts-and-life/life/health/2026/07/09/sturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals">Log in here &raquo;</a></p>
+	</div>
+</div>	<div class="full-access ">
+								<div class="story">
+			
+																					
+			
+			<p>Beth Kelley spent most of her life working at Sturgis Hospital. For 32 years, the nurse said it was “unusual to walk down the hall and not recognize somebody.” The independently owned hospital had served its community in rural St. Joseph County for more than a century.</p>
+<p>“I like the small hospital atmosphere,” Kelley, 56, told Bridge Michigan. “I know this is maybe a little cliché, but it’s like family.”</p>
+<p>When administrators held a town hall last month to tell staff the hospital would close about 70 hours later, Kelley said the room filled with “shock” and “devastation.” The decision left many long-serving employees like herself “scrambled trying to find a job” while they worked their remaining shift hours.</p>
+<p>Sturgis Hospital shuttered its doors June 19, citing “years of ongoing financial challenges” facing rural health care providers. The facility had 84 licensed beds and about 300 associates working, according to the hospital.</p>
+<p>There were warning signs. The facility had been winding down services in recent years, even as it obtained a city-issued pandemic relief loan, a state lifeline and new federal status — Sturgis Hospital became Michigan’s first designated rural emergency hospital in 2023, which allows for increased support from the US Centers for Medicare &amp; Medicaid Services.</p>
+<p>It’s not the only rural hospital in Michigan to be impacted by a shifting health care landscape. These health care facilities, sometimes the only medical care providers available for miles, have been navigating several problems, including declining payer reimbursements, rising operating costs, and a federal reworking of Medicaid and Medicare — programs used by the bulk of patients in rural hospital settings.</p>
+<p>For Kelley and others, the Sturgis Hospital closure is part of a bigger trend and serves as a wake-up call for her and others in the field.</p>
+<p>“As a nurse, we took care of patients, and that’s all we did. It’s all we cared about. We didn’t care about the financial end of it,” Kelley said. “Those days are gone.”</p>
+<p><strong>Service cuts</strong></p>
+<p>Rural hospital closures, reductions, restructuring and consolidation dominate the contemporary health care landscape in Michigan, according to researchers, physicians and policy advocates working in the field.</p>
+<p>For one thing, Michigan’s population is aging, which puts strain on the state’s health care system. In addition, many point to problematic payment models that don’t offset costs for service, and federal program reductions outlined in HR 1 — the “One Big Beautiful Bill.”</p>
+<p>Five rural hospitals have closed in Michigan since 2005, according to the Cecil G. Sheps Center for Health Services Research at the University of North Carolina at Chapel Hill.</p>
+<p>As Congress debated the One Big Beautiful Bill last year, the Sheps Center estimated four of 63 rural hospitals in Michigan could be at risk for closure, highlighting facilities that had run a three-year deficit or existed as one of the top Medicaid revenue earners in the country. Sturgis Hospital was not included.</p>
+<p>Even if a hospital does manage to remain open, many have to drop major parts of their operation to survive. Last year, the labor and delivery unit at Aspirus Ironwood Hospital and the obstetrics unit at MyMichigan Medical Center in Tawas City closed.</p>
+<p>Rural birthing hospitals are costly and difficult to staff, according to Michael Shepherd, an assistant professor at the University of Michigan School of Public Health focused on rural health disparities and health policy in the US.</p>
+<p>“Half of births in rural communities are being paid for by Medicaid at the moment,” Shepherd told Bridge following passage of President Donald Trump’s One Big Beautiful Bill, which calls for slashing Medicaid. “So what you’re talking about is a not very profitable service line — it’s very expensive and one that’s about to face massive financial shortfalls.”</p>
+<p>Sturgis Hospital had closed its birthing center in 2018. Last month, it ended the remaining services nearby residents relied on — surgery, laboratory, medical imaging, physical therapy, endoscopy and cardiac rehabilitation services.</p>
+<p>From 2 miles to 25</p>
+<p>While other clinics exist to fill the gap, the absence of an emergency department in Sturgis has left facilities in Three Rivers, Coldwater and LaGrange, Indiana as the closest alternatives to patients.</p>
+<p>That reality has a “substantial operational effect” on the city’s emergency medical services, according to Sturgis Director of Public Safety Ryan Banaszak. When ambulances leave their service areas, he said longer distances and travel times affect their ability to respond.</p>
+<p>“What was once approximately a 2-mile transport for patients has now become closer to 25 miles, which takes ambulance personnel and equipment out of service for a much longer period of time,” Banaszak said in an email.</p>
+<p>It’s more than distance for some patients — while Parkview LaGrange Hospital may be the closest drive from Sturgis at less than 20 minutes, low-income patients may still face obstacles finding medical coverage.</p>
+<p>“If you are a Michigan Medicaid patient, you can’t simply go across the border to another hospital,” said Joe Gavan, CEO of Cass Family Clinic, a federally qualified health center operating in rural southwest Michigan. The loss of the Sturgis Hospital, he said, is “a huge burden on the folks that are impacted the most.”</p>
+<p>Rebecca Burns, health officer of the Branch-Hillsdale-St. Joseph Community Health Agency, said she is “saddened by the loss” of the hospital. The public health agency continues to operate a site in Sturgis.</p>
+<p>“We stand ready to continue to provide public health preventative services to residents as they need them,” Burns said.</p>
+<p><strong>Another perspective</strong></p>
+<p>Dr. Andrea Wendling sees a pattern play across rural systems which lands patients in emergency rooms and causes hospitals to operate on tight margins.</p>
+<p>“People aren’t doing the primary care and they’re not doing the preventative care in between,” said Wendling, a family doctor who practices at a clinic in Boyne City and serves as senior associate dean for academic affairs for the Michigan State University College of Human Medicine.</p>
+<p>“When they’re not able to pay that bill and there’s not insurance for them to pay, that’s a loss for those hospitals, and they need to have a certain percentage of paying customers in order to be able to fund the service that they provide.”</p>
+<p>Wendling, who has spent much of her life living and working in rural hospital settings and ensuring its continued workforce, worries the Sturgis Hospital closure is “the first of more closings that we’re going to see over the next few years” in the state.</p>
+<p>She said independent hospitals are pressured to join bigger systems for economic benefit: Acquisition allows for smoother negotiations with big insurance payers, stronger purchasing power and reduced administrative costs.</p>
+<p>But acquisition is no guarantee of survival. Sturgis Hospital had been acquired by a health care company in 2023, but city officials reported last August the deal was slow to close “by all indications.” A representative from the company declined to comment.</p>
+<p>“Despite extensive efforts by hospital leadership and the Board of Directors to secure the hospital’s future, including pursuing potential acquisition opportunities and partnerships, a sustainable path forward could not be achieved,” Sturgis Hospital noted in its announcement.</p>
+<p>The closure underscores the need for rural hospitals to use every tool for financial sustainability, including dollars from the 340B drug cost program and “ swing beds,” according to Lauren LaPine-Ray, vice president of policy and rural health for the Michigan Health &amp; Hospital Association. Under swing bed arrangements, hospitals can shift the use of their beds to provide either acute or post-acute care on an as-needed basis.</p>
+<p>“Rural hospitals need sustainable policies that account for the unique challenges associated with providing care in communities with lower patient volumes, workforce shortages and populations that are older, sicker and more likely to rely on Medicare and Medicaid,” LaPine-Ray said in an email.</p>
+<p>Michigan has received a $173 million grant from the Rural Health Transformation Program, but the federal initiative has been scrutinized by hospital leaders operating in the targeted areas.</p>
+<p>The Michigan Department of Health and Human Services has been criticized because under its grant funding criteria, some populous counties, including Wayne, Washtenaw and Oakland, would qualify as “partially rural” while St. Clair, Monroe, Jackson and Ottawa counties would not.</p>
+<p><strong>Looking forward</strong></p>
+<p>For Kelley, the change the hospital’s closure forces is out of her hands.</p>
+<p>“I was pretty comfortable, so to start over is a little rough,” the nurse said.</p>
+<p>The hospital is behind on paying out certain paid time off and retirement benefits, Kelley said, and she’s “doubtful” she’ll get back her vacation and sick time.</p>
+<p>Representatives for the Michigan Nurses Association say union members lost health insurance coverage on the day of closure, with some employees reporting issues getting temporary COBRA coverage.</p>
+<p>A call to the hospital by Bridge was not answered in time for publication of this story.</p>
+<p>Kelley, who lives in Centreville, about 17 miles away from Sturgis, has found new work at Three Rivers Health Hospital as an as-needed nurse working part-time.</p>
+<p>It’s an adjustment from her guaranteed, full-time pay position at Sturgis Hospital. “I’m hoping for 40 hours a week, but that’s probably not realistic.”</p>
+<p>While the commute will be slightly closer for Kelley, she said the closure of the Sturgis Hospital will mean longer drives for some patients to reach a health care facility.</p>
+<p>“For some of those people, it could be a matter of life and death.”</p>
+<p>___</p>
+<p>This story was originally published by Bridge Michigan and distributed through a partnership with The Associated Press.</p>
+<div class="collageplus"></div>
+			
+			
+						
+						
+				
+
+
+
+					</div>
+		
+					<div class="sidebar">
+				
+																			
+
+
+
+													
+																	<div id="top_static_skyscraper_container" class="content article-ad skyscraper" style="height:630px;">
+	<p>Advertisement <a href="https://www.winnipegfreepress.com/advertising">Advertise With Us</a></p>
+	<div id="skyscraper_top" class="ad-skyscraper"></div>
+</div>
+<div id="skyscraper_shaft" class="article-ad skyscraper">
+	<div id="skyscraper_container" class="content">
+		<p>Advertisement <a href="https://www.winnipegfreepress.com/advertising">Advertise With Us</a></p>
+		<div id="skyscraper_bottom" class="ad-skyscraper"></div>
+	</div>
+</div>
+							</div>
+				
+		
+		
+							<ul class="interactive">
+	<li class="social">
+		<a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-via="WinnipegNews" data-related="WinnipegNews" data-show-count="true">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+	</li>
+	<li class="social">
+		<a class="bluesky-share-button" target="_blank" rel="noopener" href="https://bsky.app/intent/compose?text=Sturgis%20closure%20may%20be%20%E2%80%98first%20of%20more%E2%80%99%20for%20Michigan%20rural%20hospitals%0Ahttps%3A%2F%2Fwww.winnipegfreepress.com%2Farts-and-life%2Flife%2Fhealth%2F2026%2F07%2F09%2Fsturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals"><i class="fa-brands fa-bluesky"></i> Share</a>
+	</li>
+	<li>
+		<a href="javascript:window.print();" title="Print Sturgis closure may be ‘first of more’ for Michigan rural hospitals"><i class="fas fa-print"></i> Print</a>
+	</li>
+	<li>
+						<a href="mailto:?subject=Sturgis closure may be ‘first of more’ for Michigan rural hospitals - via the Winnipeg Free Press&amp;body=https://www.winnipegfreepress.com/arts-and-life/life/health/2026/07/09/sturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals" title="Share by Email" target="_blank"><i class="fas fa-envelope"></i> Email</a>
+		
+	</li>
+	<li class="block-logged-in">
+		<a title="Bookmark" href="#"><span class="fa-stack fa-xs"><i class="fas fa-bookmark fa-stack-2x"></i><i class="fas fa-check fa-stack-1x fa-sm fa-inverse"></i></span> Read Later</a>
+	</li>
+</ul>			<div class="flex story-buttons">
+	<a href="https://www.winnipegfreepress.com/fact-check?fact_check_title=Sturgis closure may be ‘first of more’ for Michigan rural hospitals" class="button report">Report Error</a>
+	<a href="https://www.winnipegfreepress.com/newstips?news_tip_title=Sturgis closure may be ‘first of more’ for Michigan rural hospitals" class="button submit-tip">Submit a Tip</a>
+</div>
+		
+											</div>
+</div>						
+		</article>
+					<div id="bdnsun-bottom-article-banner-container" class="tile six-col ad v4_tile_ad_banner" size="3">
+				<div class="tile-content">
+					<p>Advertisement</p>
+					<p><a href="https://www.winnipegfreepress.com/advertising">Learn more about Winnipeg Free Press Advertising solutions</a></p>
+					<div class="ad-banner placeholder" id="bdnsun-bottom-article-banner"></div>
+				</div>
+			</div>
+			
+	</div>
+						<!-- Flipp Controller Tag-->
+			<script>
+				const flippScriptPromise = new Promise((resolve, reject) => {
+					const script = document.createElement('script');
+					document.body.appendChild(script);
+					script.onload = resolve;
+					script.onerror = reject;
+					script.async = true;
+					script.src = "https://cdn-gateflipp.flippback.com/tag/js/flipptag.js?site_id=1277713";
+				});
+
+				flippScriptPromise.then(() => {
+					window.flippxp = window.flippxp || {run: []};
+					window.flippxp.vimpTrackerFunc = function() {
+						// TODO tracking
+					};
+					window.flippxp.run.push(function() {
+						window.flippxp.registerSlot("#flipp-ux-slot-23fdsf", "Free Press Standard Tag", 1277713, [308656]);
+					});
+							
+					// Define an observer instance for tracking Flipp flyer visability
+					var observer = new IntersectionObserver(onIntersection);
+
+					function onIntersection(entries) {
+						entries.forEach(entry => {
+							if (entry.isIntersecting && !entry.target.classList.contains('visible')) {
+							entry.target.classList.add('visible');
+							if(entry.target.id === "flipp-ux-slot-23fdsf"){
+								gtag('event', 'DisplayedFlippContainer', {'event_category': 'DisplayedFlippContainer','event_location':'article'});
+							}else{
+								gtag('event', 'DisplayedFlippFlyer', {'event_category': 'DisplayedFlippFlyer','event_location':'article'});
+							}
+							observer.unobserve(entry.target);
+							}
+						});
+					}
+
+					jQuery(function() {
+						// Fire event to indicate Flipp flyer code was loaded on the page
+						gtag('event', 'InitFlippCode', {'event_category': 'InitFlippCode','event_location':'article'});
+
+						observer.observe(document.querySelector('#flipp-ux-slot-23fdsf'));
+						observer.observe(document.querySelector('.flipp-ux-header'));
+					});
+				})
+				.catch(err => {
+					console.warn(`Failed to initialize or render Flipp content`);
+				});
+			</script>
+							<div class="tile-container">
+					<h3>More Stories</h3>
+											<div id="article_600025451" class="tile nophoto v4_tile_article_noimage story-tile" size="1">
+	<div class="grouping">
+				<h2><a href="https://www.winnipegfreepress.com/puzzles-palace">Puzzles Palace</a></h2>
+		<span class="tile-info">
+		
+	<span class="icons">
+												<span class="duration">1 minute read</span>
+							
+			</span>
+	
+	
+								<span class="pubdate">Thursday, Dec. 10, 2026</span>
+					
+</span>
+	</div>
+	<div class="content">
+		<p>To solve our puzzles, please subscribe with this special offer:</p><p>	</p><p>Digital SubscriptionOne year of digital access for only $2.88 a week*</p>
+	</div>
+	<span class="fade">
+			<span class="fr"></span>
+		<a href="" class="fas fa-bookmark read-later" data-click-article-id="600025451" title="Read Later"><i class="fas fa-check"></i></a>
+</span>
+</div>
+											<div id="article_602575291" class="tile withphoto v4_tile_article_image story-tile" size="1">
+	<div class="img-container">
+		<a href="https://www.winnipegfreepress.com/breakingnews/2026/12/14/nosy-nurse-disciplined-for-accessing-private-medical-records">
+			<img 
+				
+				src="https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/4801892_web1_nurses.jpg?w=500" 
+				srcset="
+					https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/4801892_web1_nurses.jpg?w=1000 2x
+				"
+				alt="FREE PRESS FILES
+                                A former registered nurse pleaded guilty to professional misconduct in front of a disciplinary committee of the College of Registered Nurses of Manitoba in September."
+			>
+		</a>
+	</div>
+	<div class="grouping">
+				<h2><a href="https://www.winnipegfreepress.com/breakingnews/2026/12/14/nosy-nurse-disciplined-for-accessing-private-medical-records">Nosy nurse disciplined for accessing private medical records</a></h2>
+		<span class="tile-info">
+			<span class="author">Erik Pindera</span>
+		
+	<span class="icons">
+												<span class="duration">3 minute read</span>
+							
+					<span class="hover-element" data-click-article-id="602575291">Preview</span>
+			<div id="summary_for_article_602575291" class="overlay">
+		<h2><a href="https://www.winnipegfreepress.com/breakingnews/2026/12/14/nosy-nurse-disciplined-for-accessing-private-medical-records">Nosy nurse disciplined for accessing private medical records</a></h2>
+	<span class="tile-info">
+			<span class="author">Erik Pindera</span>
+		
+	<span class="icons">
+												<span class="duration">3 minute read</span>
+							
+			</span>
+	
+	
+						<span class="pubdate">Yesterday at 4:09 PM EST</span>
+				
+</span>
+	<p>A former registered nurse who repeatedly and improperly looked at private medical records she had no reason to access has been reprimanded by the profession&rsquo;s provincial regulator.</p><p>Brande Yahnke, a registered nurse since 2007 with no prior disciplinary history, pleaded guilty to professional misconduct in front of a disciplinary committee of the College of Registered Nurses of Manitoba in September.</p><p>Yahnke admitted she &ldquo;breached the privacy of clients, colleagues, supervisors, and members of the public by accessing the personal medical health records of at least 40 different individuals without the consent of the individuals, while not engaged in a therapeutic nursing relationship and/or outside of their scope of practice as a registered nurse,&rdquo; the college said in a November disciplinary decision, which was recently made public.</p><p>Yahnke told the college she does not intend to practice as a nurse again. If she were to seek to re-enter the profession, she would need to complete an ethics course, as ordered by the college.</p>
+	<span class="fade">
+			<a href="https://www.winnipegfreepress.com/breakingnews/2026/12/14/nosy-nurse-disciplined-for-accessing-private-medical-records" class="button fr">Read</a>
+		<a href="" class="fas fa-bookmark read-later" data-click-article-id="602575291" title="Read Later"><i class="fas fa-check"></i></a>
+</span>
+</div>
+			</span>
+	
+	
+						<span class="pubdate">Yesterday at 4:09 PM EST</span>
+				
+</span>
+	</div>
+</div>
+											<div id="article_602575505" class="tile withphoto v4_tile_article_image story-tile" size="1">
+	<div class="img-container">
+		<a href="https://www.winnipegfreepress.com/breakingnews/2026/12/14/just-trying-to-put-my-best-foot-forward-every-day">
+			<img 
+				
+				src="https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/4802395_web1_CP177274027.jpg?w=500" 
+				srcset="
+					https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/4802395_web1_CP177274027.jpg?w=1000 2x
+				"
+				alt="Tony Gutierrez / THE ASSOCIATED PRESS FILES
+                                Winnipeg Jets netminder Stuart Skinner hasn&rsquo;t been happy with his play as of late."
+			>
+		</a>
+	</div>
+	<div class="grouping">
+				<h2><a href="https://www.winnipegfreepress.com/breakingnews/2026/12/14/just-trying-to-put-my-best-foot-forward-every-day">Jets netminder Skinner eager to hit the ice after reset with goalie coach Flaherty</a></h2>
+		<span class="tile-info">
+			<span class="author">Mike McIntyre</span>
+		
+	<span class="icons">
+												<span class="duration">6 minute read</span>
+							
+					<span class="hover-element" data-click-article-id="602575505">Preview</span>
+			<div id="summary_for_article_602575505" class="overlay">
+		<h2><a href="https://www.winnipegfreepress.com/breakingnews/2026/12/14/just-trying-to-put-my-best-foot-forward-every-day">Jets netminder Skinner eager to hit the ice after reset with goalie coach Flaherty</a></h2>
+	<span class="tile-info">
+			<span class="author">Mike McIntyre</span>
+		
+	<span class="icons">
+												<span class="duration">6 minute read</span>
+							
+			</span>
+	
+	
+						<span class="pubdate">Yesterday at 6:00 PM EST</span>
+				
+</span>
+	<p>ST. LOUIS &mdash; Stuart Skinner will be the first to admit he wasn&rsquo;t particularly happy with where his game was headed.</p><p>A strong start to his Winnipeg Jets career had given way to inconsistency, with seemingly more downs than ups during recent outings.</p><p>The numbers don&rsquo;t lie: A solid 2.97 goals-against average and .899 save percentage through nine games in October. A mediocre 3.24 GAA and .880 SV% in 11 November appearances. And then an ugly 4.34 GAA and .864 SV% in his first two December outings before a timeout was essentially called by the coaches.</p><p>As a result, Skinner welcomed the opportunity to head into the lab with goalie coach Wade Flaherty, hoping to fine-tune a few areas of his game that had started to slip.</p>
+	<span class="fade">
+			<a href="https://www.winnipegfreepress.com/breakingnews/2026/12/14/just-trying-to-put-my-best-foot-forward-every-day" class="button fr">Read</a>
+		<a href="" class="fas fa-bookmark read-later" data-click-article-id="602575505" title="Read Later"><i class="fas fa-check"></i></a>
+</span>
+</div>
+			</span>
+	
+	
+						<span class="pubdate">Yesterday at 6:00 PM EST</span>
+				
+</span>
+	</div>
+</div>
+											<div id="article_602574063" class="tile withphoto v4_tile_article_image story-tile" size="1">
+	<div class="img-container">
+		<a href="https://www.winnipegfreepress.com/business/2026/12/14/brewing-up-next-generation-of-tea-devotees">
+			<img 
+				
+				src="https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/4741817_web1_261211-Cornelia-Owners--.jpg?w=500" 
+				srcset="
+					https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/4741817_web1_261211-Cornelia-Owners--.jpg?w=1000 2x
+				"
+				alt="RUTH BONNEVILLE / FREE PRESS
+                                BIZ - Made in MB - Cornelia Bean Group photo: Cory and her husband Bob Krul (right side) with their son and daughter-in-law Curtis Krul and his wife Kelli, inside the store. Story: Cornelia Bean, a longstanding family business on Academy. The original owners, Cory and her husband Bob Krul, are passing the business on to their children, Curtis Krul and his wife Kelli, Curtis&rsquo; parents started the business over 20 years ago (2004). This is for the Dec. 14 &lsquo;Made in Manitoba&rsquo; article. The business was names afterCornelia Boon, Cory&rsquo;s grandmother. There is a photo of her displayed in the store above the fireplace and they have incorporated her photo in their new packaging along with their Dutch roots with a Dutch blue. There is a coffee &ldquo;lab&rdquo; toward the back of the store where they make drinks. If Bob Krul has any of his Brewt tea infusers or Boreal Wildcraft &ldquo;The Wall&rdquo; cups, perhaps get a photo of those. Photos of some of their packaged gifts available in their store. Story by Aaron Dec 11th, 2026"
+			>
+		</a>
+	</div>
+	<div class="grouping">
+				<h2><a href="https://www.winnipegfreepress.com/business/2026/12/14/brewing-up-next-generation-of-tea-devotees">Cornelia Bean brewing up next generation of tea devotees</a></h2>
+		<span class="tile-info">
+			<span class="author">Aaron Epp</span>
+		
+	<span class="icons">
+												<span class="duration">6 minute read</span>
+							
+					<span class="hover-element" data-click-article-id="602574063">Preview</span>
+			<div id="summary_for_article_602574063" class="overlay">
+		<h2><a href="https://www.winnipegfreepress.com/business/2026/12/14/brewing-up-next-generation-of-tea-devotees">Cornelia Bean brewing up next generation of tea devotees</a></h2>
+	<span class="tile-info">
+			<span class="author">Aaron Epp</span>
+		
+	<span class="icons">
+												<span class="duration">6 minute read</span>
+							
+			</span>
+	
+	
+						<span class="pubdate">Yesterday at 6:00 AM EST</span>
+				
+</span>
+	<p>In Curtis and Kelli Krul’s home, drinking tea is a way to connect with loved ones.</p><p>The husband and wife own Cornelia Bean Ltd., a coffee and tea retail boutique in Winnipeg’s Wellington Crescent neighbourhood. They often make tea after supper and drink it together while their two young daughters play nearby.</p><p>It’s not about quenching their thirst or even necessarily talking through the day’s events in between sips. It’s about slowing down and being present with one another.</p><p>All of that is to say the Kruls are not only the owners of Cornelia Bean, but also customers.</p>
+	<span class="fade">
+			<a href="https://www.winnipegfreepress.com/business/2026/12/14/brewing-up-next-generation-of-tea-devotees" class="button fr">Read</a>
+		<a href="" class="fas fa-bookmark read-later" data-click-article-id="602574063" title="Read Later"><i class="fas fa-check"></i></a>
+</span>
+</div>
+			</span>
+	
+	
+						<span class="pubdate">Yesterday at 6:00 AM EST</span>
+				
+</span>
+	</div>
+</div>
+											<div id="article_602575959" class="tile nophoto v4_tile_article_noimage story-tile" size="1">
+	<div class="grouping">
+				<h2><a href="https://www.winnipegfreepress.com/opinion/analysis/2026/12/15/journalism-should-be-on-g20-agenda">Journalism should be on G20 agenda</a></h2>
+		<span class="tile-info">
+			<span class="author">Stig Ørskov and Irene Lanzaco</span>
+		
+	<span class="icons">
+												<span class="duration">4 minute read</span>
+							
+			</span>
+	
+	
+						<span class="pubdate">2:00 AM EST</span>
+				
+</span>
+	</div>
+	<div class="content">
+		<p>The world&rsquo;s most powerful leaders depend on reliable information to make decisions. So do the people they govern. Yet for the G20 leaders currently meeting in Miami, one issue that is not on the agenda &mdash; but should be &mdash; is the future of the independent journalism that provides it.</p><p>For the heads of state and government gathering in Miami, the ambition should be clear: a world where independent journalism has both the freedom and the means to thrive.</p><p>We are calling on G20 leaders to help make that possible.</p><p>In practical terms that means protecting journalists and publishers from censorship, intimidation and political interference. It also means recognizing that a free press needs a viable business to survive. Publishers must be able to enforce their rights and negotiate fair payment when technology companies use their work.</p>
+	</div>
+	<span class="fade">
+			<span class="fr"></span>
+		<a href="" class="fas fa-bookmark read-later" data-click-article-id="602575959" title="Read Later"><i class="fas fa-check"></i></a>
+</span>
+</div>
+											<div id="article_602573875" class="tile withphoto v4_tile_article_image story-tile" size="1">
+	<div class="img-container">
+		<a href="https://www.winnipegfreepress.com/breakingnews/2026/12/14/sharing-the-magic-of-soup">
+			<img 
+				
+				src="https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/4784403_web1_261209-Soup-Fairies-00074.jpg?w=500" 
+				srcset="
+					https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/4784403_web1_261209-Soup-Fairies-00074.jpg?w=1000 2x
+				"
+				alt="MIKAELA MACKENZIE / FREE PRESS
+Volunteer Kim Shaw (left), volunteer Sheri Bakker, co-founder Paulette Cote and co-founder Peter Czehryn with the Winnipeg Soup Fairies on Wednesday, Dec. 9, 2026. For AV volunteer story. Free Press 2026"
+			>
+		</a>
+	</div>
+	<div class="grouping">
+				<h2><a href="https://www.winnipegfreepress.com/breakingnews/2026/12/14/sharing-the-magic-of-soup">Soup Fairies deliver hearty bowls to cancer patients</a></h2>
+		<span class="tile-info">
+			<span class="author">AV Kitching</span>
+		
+	<span class="icons">
+												<span class="duration">8 minute read</span>
+							
+					<span class="hover-element" data-click-article-id="602573875">Preview</span>
+			<div id="summary_for_article_602573875" class="overlay">
+		<h2><a href="https://www.winnipegfreepress.com/breakingnews/2026/12/14/sharing-the-magic-of-soup">Soup Fairies deliver hearty bowls to cancer patients</a></h2>
+	<span class="tile-info">
+			<span class="author">AV Kitching</span>
+		
+	<span class="icons">
+												<span class="duration">8 minute read</span>
+							
+			</span>
+	
+	
+						<span class="pubdate">Yesterday at 6:00 AM EST</span>
+				
+</span>
+	<p>Winnipeg Soup Fairies started six years ago, in the winter of 2020, when the world was still in the grips of the COVID-19 pandemic.</p><p>Paulette Cote, 63, had just lost her mother to cancer and was learning to steer herself through her grief. The idea to start sharing soup was inspired by her mother’s generous spirit.</p><p>Back then it was just her and husband Peter Czehryn, 71, dishing out soup every week to share with friends and family.</p><p>The couple, married 35 years next February, handled everything together — shopping and prepping ingredients, making the soup and distributing the one-litre tubs of soup.</p>
+	<span class="fade">
+			<a href="https://www.winnipegfreepress.com/breakingnews/2026/12/14/sharing-the-magic-of-soup" class="button fr">Read</a>
+		<a href="" class="fas fa-bookmark read-later" data-click-article-id="602573875" title="Read Later"><i class="fas fa-check"></i></a>
+</span>
+</div>
+			</span>
+	
+	
+						<span class="pubdate">Yesterday at 6:00 AM EST</span>
+				
+</span>
+	</div>
+</div>
+									</div>
+						<!-- Flipp Anchor Tag-->
+			<div id="flipp-ux-slot-23fdsf">
+				<div class="flipp-ux-header" style="display: none">
+					<h3>Featured Local Savings</h3>
+				</div>
+			</div>
+							</div>
+							</section>
+		</div>
+
+					<footer id="footer">
+					<div class="footer-logo">
+		<a href="https://www.winnipegfreepress.com" rel="home">
+			<img src="https://www.winnipegfreepress.com/wp-content/themes/wfp-theme/assets/images/freepress_white.svg" alt="Winnipeg Free Press Logo">
+		</a>
+	</div>
+		<div class="footer-menu">
+		<div class="slide-menu-section">
+			<a href="javascript:void(0);">Links</a>
+		</div>
+		<div class="slide-menu-inner">
+						<div class="footer-nav">
+									<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600852110" href="https://ee.winnipegfreepress.com/">Replica E-Edition</a>
+									<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600852111" href="/">Front Page</a>
+									<a class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600852115" href="https://www.winnipegfreepress.com/./arts-and-life">Arts &amp; Life</a>
+									<a class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-600852118" href="https://www.winnipegfreepress.com/./business">Business</a>
+									<a class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600852119" href="https://www.winnipegfreepress.com/./canada">Canada</a>
+									<a class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600852117" href="https://www.winnipegfreepress.com/./local">Local</a>
+									<a class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600852121" href="https://www.winnipegfreepress.com/./opinion">Opinion</a>
+									<a class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600852122" href="https://www.winnipegfreepress.com/./sports">Sports</a>
+									<a class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600852120" href="https://www.winnipegfreepress.com/./world">World</a>
+									<a class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600852124" href="https://www.winnipegfreepress.com/./reader-bridge">Reader Bridge</a>
+							</div>
+						<div class="footer-nav">
+									<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600852125" href="/special-events">WFP Events</a>
+									<a class="menu-item menu-item-type-post_type menu-item-object-page menu-item-600852126" href="https://www.winnipegfreepress.com/free-press-101">Free Press 101:  How we practise journalism</a>
+									<a class="menu-item menu-item-type-post_type menu-item-object-page menu-item-600885649" href="https://www.winnipegfreepress.com/advertising">Media Kit</a>
+									<a class="menu-item menu-item-type-post_type menu-item-object-page menu-item-600852127" href="https://www.winnipegfreepress.com/about-us">About Us</a>
+									<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600852128" href="https://archives.winnipegfreepress.com/">Archives</a>
+									<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-602264443" href="https://www.winnipegfreepress.com/community-connect">Community Connect</a>
+									<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-602264444" href="https://marketplace.winnipegfreepress.com/">Classifieds</a>
+									<a class="menu-item menu-item-type-post_type menu-item-object-page menu-item-600852131" href="https://www.winnipegfreepress.com/contests">Contests</a>
+							</div>
+						<div class="footer-nav">
+									<a class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600852137" href="https://www.winnipegfreepress.com/./fp-features">FP Features</a>
+									<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600852145" href="https://homes.winnipegfreepress.com/">Homes</a>
+									<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600852149" href="https://account.winnipegfreepress.com/email-alerts">Newsletters</a>
+									<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600852151" href="//passages.winnipegfreepress.com">Obituaries</a>
+									<a class="menu-item menu-item-type-post_type menu-item-object-page menu-item-600852152" href="https://www.winnipegfreepress.com/podcasts">Podcasts</a>
+									<a class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-600852153" href="https://www.winnipegfreepress.com/./arts-and-life/diversions/puzzles">Puzzles</a>
+									<a class="menu-item menu-item-type-custom menu-item-object-custom menu-item-600852154" href="//store.winnipegfreepress.com">Photo and Book Store</a>
+									<a class="menu-item menu-item-type-post_type menu-item-object-page menu-item-600852157" href="https://www.winnipegfreepress.com/patron">Become a Free Press Patron</a>
+									<a class="menu-item menu-item-type-post_type menu-item-object-page menu-item-600917439" href="https://www.winnipegfreepress.com/privacy-policy">Privacy Policy</a>
+							</div>
+					</div>
+		<ul class="account-icons">
+	<li>
+		<a class="slide-menu-section" title="Contact Menu" href="javascript:void(0);">
+			<i class="fas fa-envelope contact-icon"></i>
+		</a>
+		<ul class="slide-menu-inner">
+						<li><a href="https://www.winnipegfreepress.com/contact-us">Contact Us</a></li>
+							<li><a href="https://www.winnipegfreepress.com/advertising">Advertising Contact</a></li>
+						<li><a href="https://www.winnipegfreepress.com/send_a_letter">Send a Letter to the Editor</a></li>
+							<li><a href="https://www.winnipegfreepress.com/biographies">Staff biographies</a></li>
+						<li><a href="https://www.winnipegfreepress.com/newstips">Submit a News Tip</a></li>
+			<li><a href="https://account.winnipegfreepress.com/email-alerts">Subscribe to Newsletters</a></li>
+							<li><a href="https://www.winnipegfreepress.com/notification-topics">Notifications</a></li>
+					</ul>
+	</li>
+	<li>
+		<a class="slide-menu-section" title="Account Settings Menu" href="javascript:void(0);">
+	<i class="fas fa-user-cog settings-icon"></i>
+</a>
+<ul class="slide-menu-inner">
+			<li class="block-logged-in"><a href="https://account.winnipegfreepress.com/home">My Account</a></li>
+		<li class="block-logged-in"><a href="https://account.winnipegfreepress.com/logout">Log Out</a></li>
+		<li class="block-not-logged-in"><a href="https://account.winnipegfreepress.com/login?rurl=https%3A%2F%2Fwww.winnipegfreepress.com%2Farts-and-life%2Flife%2Fhealth%2F2026%2F07%2F09%2Fsturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals">Log in</a></li>
+		<li class="block-not-logged-in"><a href="https://account.winnipegfreepress.com/register">Create Account</a></li>
+		<li class="hr"></li>
+		<li><a class="view-type-anchor grid-view" href="javascript:">Grid View</a></li>
+	<li><a class="view-type-anchor list-view" href="javascript:">List View</a></li>
+	<li><a class="view-type-anchor compact-view" href="javascript:">Compact View</a></li>
+	<li><a class="text-size-anchor" href="javascript:">Text Size</a></li>
+	<li><a class="translate-anchor" href="javascript:">Translate</a></li>
+	<li class="hr"></li>
+	<li><a class="dark-mode-anchor dark-mode" href="javascript:">Dark Mode</a></li>
+	<li><a class="dark-mode-anchor light-mode" href="javascript:">Light Mode</a></li>
+	<li><a class="dark-mode-anchor default-mode" href="javascript:">System Default</a></li>
+</ul>	</li>
+	<li>
+		<a href="https://www.winnipegfreepress.com/help" title="Help"><i class="fas fa-question fa-width-auto"></i></a>
+	</li>
+</ul>	</div>
+	<div class="footer-bottom">
+	&copy;2026 Winnipeg Free Press
+</div>
+
+	<link rel="manifest" href="/manifest.json">
+	<!-- Google Tag Manager -->
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-TK48WJ9');</script>
+	<!-- End Google Tag Manager -->
+	<script type="text/javascript">
+		var notificationTopics = ["breaking-news","recommended-reads"];
+	</script>
+	<!-- Broadstreet Analytics -->
+	<script src="https://flux.broadstreet.ai/emit/11196.js" async></script>
+<!-- Marfeel -->
+<script type="text/javascript">
+	!function(){"use strict";function e(e){var t=!(arguments.length>1&&void 0!==arguments[1])||arguments[1],c=document.createElement("script");c.src=e,t?c.type="module":(c.async=!0,c.type="text/javascript",c.setAttribute("nomodule",""));var n=document.getElementsByTagName("script")[0];n.parentNode.insertBefore(c,n)}!function(t,c){!function(t,c,n){var a,o,r;n.accountId=c,null!==(a=t.marfeel)&&void 0!==a||(t.marfeel={}),null!==(o=(r=t.marfeel).cmd)&&void 0!==o||(r.cmd=[]),t.marfeel.config=n;var i="https://sdk.mrf.io/statics";e("".concat(i,"/marfeel-sdk.js?id=").concat(c),!0),e("".concat(i,"/marfeel-sdk.es5.js?id=").concat(c),!1)}(t,c,arguments.length>2&&void 0!==arguments[2]?arguments[2]:{})}(window,10197/* AccountId */,{} /* Config */)}();
+	
+	function googleTranslateElementInit() {
+		new google.translate.TranslateElement({pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.HORIZONTAL, gaTrack: true, gaId: 'UA-350959-63'}, 'google_translate_element');
+	}
+	
+			window.googletag = window.googletag || {cmd: []};
+		
+		
+</script>
+<script async defer type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+	<script src="https://rdc.m32.media/m32hb.min.js"></script>
+	<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" type="text/javascript"></script>
+		<script async defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.3/gsap.min.js"></script>
+	<script async defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.3/ScrollTrigger.min.js"></script>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-770Z3PGDW4"></script>
+<script type="text/javascript">
+	function splitStringWithDelimiter(str, delimiter, trimParts = true) {
+		const splitted = str.split(delimiter);
+		return splitted.map(function(s) {
+			return trimParts ? s.trim() : s;
+		});
+		return str;
+	}
+	
+	function getCookie(key) {
+		let allCookies = document.cookie;
+		if (!allCookies) {
+			return null;
+		} else {
+			allCookies = decodeURIComponent(allCookies);
+			let cookies = splitStringWithDelimiter(allCookies, ';');
+			if (typeof cookies == "string") {
+				cookies = [cookies];
+			}
+			const entries = cookies.map(cookie => splitStringWithDelimiter(cookie, '='));
+			for (const [k, v] of entries) {
+				if (k === key) {
+					let stringValue = v;
+					try {
+						stringValue = v.trim();
+						return JSON.parse(stringValue);
+					} catch (err) {
+						return stringValue ? stringValue : null;
+					}
+				}
+			}
+		}
+		return null;
+	}
+	
+	window.dataLayer = window.dataLayer || [];
+	function gtag() { dataLayer.push(arguments); };
+	gtag('js', new Date());
+	gtag('set', 'send_page_view', false);
+	
+	const subscriptionType = getCookie('fpnp__subscription_type');
+	const whitelistGroup = getCookie('fpnp__whitelist_group');
+	const institution = getCookie('fpnp__institution');
+	const bulk_business = getCookie('fpnp__bulk_business');
+	const bulk_location = getCookie('fpnp__bulk_location');
+	
+	if(subscriptionType){
+		gtag('set', 'user_properties', { subscription_type: subscriptionType });
+		let marfeelUserType = 'paid';
+		if (subscriptionType === 'no-active-subscription'){
+			marfeelUserType = 'logged';
+		}
+		window.marfeel.cmd.push(['compass', function(compass) {
+			compass.setUserType(marfeelUserType);
+			compass.setUserVar('subscription_type', subscriptionType);
+		}]);
+	} else {
+		gtag('set', 'user_properties', { subscription_type: 'not-logged-in' });
+		window.marfeel.cmd.push(['compass', function(compass) {
+			compass.setUserVar('subscription_type', 'not-logged-in');
+		}]);
+	}
+	if(whitelistGroup){
+		gtag('set', 'user_properties', { whitelist: whitelistGroup });
+		window.marfeel.cmd.push(['compass', function(compass) {
+			compass.setUserVar('whitelist', whitelistGroup);
+		}]);
+	}
+	if(institution){
+		gtag('set', 'user_properties', { institution: institution });
+		window.marfeel.cmd.push(['compass', function(compass) {
+			compass.setUserVar('institution', institution);
+		}]);
+	}
+	if(bulk_business){
+		gtag('set', 'user_properties', { bulk_business: bulk_business });
+		window.marfeel.cmd.push(['compass', function(compass) {
+			compass.setUserVar('bulk_business', bulk_business);
+		}]);
+	}
+	if(bulk_location){
+		gtag('set', 'user_properties', { bulk_location: bulk_location });
+		window.marfeel.cmd.push(['compass', function(compass) {
+			compass.setUserVar('bulk_location', bulk_location);
+		}]);
+	}
+			gtag('set', {publish_date: '2026-07-09T13:06:50-05:00'});
+					gtag('set', {author: "Eli Newman/bridge Michigan, The Associated Press"});
+							gtag('set', {content_type: "WFP CP Article"});
+							gtag('set', {is_jumbo: 'false'});
+				gtag('set', {word_count: '1677'});
+							gtag('set', { wordpress_categories: "arts-and-life/life/health,world" });
+						var postdate = new Date('2026-07-08');
+			var seven_days_ago = new Date('2026-12-07');
+			var story_path = postdate < seven_days_ago
+				? '/story/arts-and-life/life/health/world/'
+				: '/story/arts-and-life/life/health/world/sturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals';
+			var _hsq = window._hsq = window._hsq || [];
+			_hsq.push(['setPath', story_path]);
+				gtag('config', publicationVariables.ga4ID,{send_page_view: false});
+			gtag('config', 'G-HGDPZC87X7',{send_page_view: false});
+	</script>			</footer>
+			<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/sites/2/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/wfp-theme/*","/wp-content/themes/fp-inc-base-theme/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+		<script>
+		( function ( body ) {
+			'use strict';
+			body.className = body.className.replace( /\btribe-no-js\b/, 'tribe-js' );
+		} )( document.body );
+		</script>
+		<script> /* <![CDATA[ */var tribe_l10n_datatables = {"aria":{"sort_ascending":": activate to sort column ascending","sort_descending":": activate to sort column descending"},"length_menu":"Show _MENU_ entries","empty_table":"No data available in table","info":"Showing _START_ to _END_ of _TOTAL_ entries","info_empty":"Showing 0 to 0 of 0 entries","info_filtered":"(filtered from _MAX_ total entries)","zero_records":"No matching records found","search":"Search:","all_selected_text":"All items on this page were selected. ","select_all_link":"Select all pages","clear_selection":"Clear Selection.","pagination":{"all":"All","next":"Next","previous":"Previous"},"select":{"rows":{"0":"","_":": Selected %d rows","1":": Selected 1 row"}},"datepicker":{"dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["S","M","T","W","T","F","S"],"monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesMin":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"nextText":"Next","prevText":"Prev","currentText":"Today","closeText":"Done","today":"Today","clear":"Clear"}};/* ]]> */ </script><script type="text/javascript" src="https://www.winnipegfreepress.com/wp-content/plugins/the-events-calendar/common/build/js/user-agent.js?m=103a9bb1c156g" ></script><script id="leadin-script-loader-js-js-extra">
+var leadin_wordpress = {"userRole":"visitor","pageType":"post","leadinPluginVersion":"11.3.85"};
+//# sourceURL=leadin-script-loader-js-js-extra
+</script>
+<script data-wp-strategy="defer" defer async defer id='hs-script-loader' src="https://js-na3.hs-scripts.com/342270667.js?integration=WordPress&#038;ver=11.3.85"></script>
+<script type="text/javascript" src="https://www.winnipegfreepress.com/wp-includes/js/dist/hooks.min.js?m=87f2d7e598f3g" ></script><script id="wp-i18n-js" src="https://www.winnipegfreepress.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="wp-parsely-loader-js-before">
+window.wpParselySiteId = 'winnipegfreepress.com';
+//# sourceURL=wp-parsely-loader-js-before
+</script>
+<script data-wp-strategy="defer" defer id="wp-parsely-loader-js" src="https://www.winnipegfreepress.com/wp-content/mu-plugins/wp-parsely-3.26/build/loader.js?ver=ecf94842061bea03d54b"></script>
+<script data-wp-strategy="defer" defer id="parsely-cfg" data-parsely-site="winnipegfreepress.com" src="https://cdn.parsely.com/keys/winnipegfreepress.com/p.js?ver=3.26.1"></script>
+<script id="jetpack-stats-js-before">
+_stq = window._stq || [];
+_stq.push([ "view", {"v":"ext","blog":"200448927","post":"602365877","tz":"-5","srv":"www.winnipegfreepress.com","hp":"vip","j":"1:16.4"} ]);
+_stq.push([ "clickTrackerInit", "200448927", "602365877" ]);
+//# sourceURL=jetpack-stats-js-before
+</script>
+<script data-wp-strategy="defer" defer fetchpriority="low" id="jetpack-stats-js" src="https://stats.wp.com/e-202651.js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://www.winnipegfreepress.com/wp-includes/js/wp-emoji-release.min.js?ver=7.2"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,"wpEmojiSettingsSupports"),i=["flag","emoji"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\udec8")}}function l(e,t,n,r){let a;if(!(a=("undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0})))throw new Error("Unable to obtain a 2D context for the emoji support tests.");a.textBaseline="top",a.font="600 32px Arial";const o={};return e.forEach(e=>{o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if("object"==typeof t&&"number"==typeof t.timestamp&&(new Date).valueOf()<t.timestamp+604800&&"object"==typeof t.supportTests)return t.supportTests}catch(e){}return null}();if(e)t(e);else{if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&"function"==typeof URL.createObjectURL&&"undefined"!=typeof Blob)try{var n="postMessage("+l.toString()+"("+[JSON.stringify(i),u.toString(),p.toString(),f.toString()].join(",")+"));",r=new Blob([n],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,"flag"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))});
+//# sourceURL=https://www.winnipegfreepress.com/wp-includes/js/wp-emoji-loader.min.js
+</script>
+
+			</body>
+</html>
+<!-- end base.twig -->

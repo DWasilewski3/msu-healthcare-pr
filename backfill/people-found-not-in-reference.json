@@ -2960,6 +2960,97 @@
       "department": "College-level",
       "evidence_url": "https://doi.org/10.1001/jamanetworkopen.2026.16641",
       "date": "2026-06-11"
+    },
+    {
+      "name": "Connor M Bunch",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.3389/frhs.2026.1933469",
+      "date": "2026-07-09"
+    },
+    {
+      "name": "Koby Herman",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.4293/jsls.2026.00063",
+      "date": "2026-07-01"
+    },
+    {
+      "name": "Jasneet S Bhullar",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.4293/jsls.2026.00063",
+      "date": "2026-07-01"
+    },
+    {
+      "name": "Jai P Singh",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.4293/jsls.2026.00063",
+      "date": "2026-07-01"
+    },
+    {
+      "name": "Guriqbal Bhullar",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.4293/jsls.2026.00063",
+      "date": "2026-07-01"
+    },
+    {
+      "name": "Molly Flanagan Synowicz",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.4293/jsls.2026.00063",
+      "date": "2026-07-01"
+    },
+    {
+      "name": "Ernesto R Drelichman",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.4293/jsls.2026.00063",
+      "date": "2026-07-01"
+    },
+    {
+      "name": "Beena U Ahsan",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.7759/cureus.113100",
+      "date": "2026-07-18"
+    },
+    {
+      "name": "Lisi Yuan",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.7759/cureus.113100",
+      "date": "2026-07-18"
+    },
+    {
+      "name": "Marta S Stega",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1177/00031348261460470",
+      "date": "2026-07-01"
+    },
+    {
+      "name": "Binit Katuwal",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1177/00031348261460470",
+      "date": "2026-07-01"
+    },
+    {
+      "name": "Michael J Jacobs",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1177/00031348261460470",
+      "date": "2026-07-01"
+    },
+    {
+      "name": "Vijay K Mittal",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1177/00031348261460470",
+      "date": "2026-07-01"
     }
   ]
 }

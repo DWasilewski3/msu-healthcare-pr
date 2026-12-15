@@ -1,0 +1,31 @@
+{
+  "date": "2026-07-30",
+  "items": [
+    {
+      "id": "20260730-001",
+      "college": "Human Medicine",
+      "department": "Otolaryngology",
+      "people": [
+        "Amrita Ray",
+        "John Craig"
+      ],
+      "type": "publication",
+      "headline": "Microbial Diversity in Odontogenic Sinusitis: Next-Generation Sequencing Versus Culture.",
+      "summary": "Amrita Ray and colleagues in Otolaryngology at the College of Human Medicine published a paper in American journal of rhinology & allergy.",
+      "sources": [
+        {
+          "name": "American journal of rhinology & allergy",
+          "url": "https://doi.org/10.1177/19458924261474104",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}
