@@ -1,0 +1,28 @@
+{
+  "date": "2026-02-20",
+  "items": [
+    {
+      "id": "20260220-001",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "people": [
+        "Andrea Amalfitano",
+        "Erik Marcellus Shapiro"
+      ],
+      "type": "risk",
+      "headline": "Publisher Correction: Hepatic organic anion transporting polypeptides (OATPs) as MRI reporter proteins.",
+      "summary": "A correction notice was published for work involving Andrea Amalfitano and colleagues in Immunology at the College of Human Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Npj imaging",
+          "url": "https://doi.org/10.1038/s44303-026-00144-z",
+          "tier": 2
+        }
+      ],
+      "score": 35,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "medium"
+    }
+  ]
+}

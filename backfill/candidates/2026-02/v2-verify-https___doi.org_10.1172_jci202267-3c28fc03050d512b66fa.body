@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]> <html lang='en' class='no-js lt-ie10 lt-ie9 lt-ie8 lt-ie7'> <![endif]-->
+<!--[if IE 7]>    <html lang='en' class='no-js lt-ie10 lt-ie9 lt-ie8'> <![endif]-->
+<!--[if IE 8]>    <html lang='en' class='no-js lt-ie10 lt-ie9'> <![endif]-->
+<!--[if IE 9]>    <html lang='en' class='no-js lt-ie10'> <![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!--> <html lang='en' class='no-js'> <!--<![endif]-->
+<head>
+<script src="https://www.google.com/recaptcha/enterprise.js?render=6LdqSIwsAAAAAMaqy5uLiYS-EPIhRnFwvbhTZS9y"></script>
+<meta charset='utf-8'>
+<meta content='text/html; charset=UTF-8' http-equiv='Content-Type'>
+<meta content='The Journal of Clinical Investigation' name='AUTHOR'>
+<!-- /Set the viewport width to device width for mobile -->
+<meta content='width=device-width, initial-scale=1.0' name='viewport'>
+<link href='/rss' rel='alternate' title='JCI New Article RSS' type='application/rss+xml'>
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="jmL9bVjGy9oHietXHM_iG5FUnlShIwlKxp-rZsYOqLcl7yThYSsHQJ-r1pCXGA0F9XTI1Mm1R9eK9g88BeRzJw" />
+<meta name="citation_title" content="One Health horsepower in hemostasis: SEL1Lecting stable platelet adhesion" />
+<meta name="citation_author" content="Caitlin D. Schneider" />
+<meta name="citation_author" content="James P. Luyendyk" />
+
+<meta name="citation_journal_title" content="The Journal of Clinical Investigation" />
+<meta name="citation_journal_abbrev" content="J Clin Invest" />
+<meta name="citation_publisher" content="American Society for Clinical Investigation" />
+<meta name="citation_issue" content="4" />
+<meta name="citation_volume" content="136" />
+<meta name="citation_doi" content="10.1172/JCI202267" />
+<meta name="citation_pmid" content="0" />
+
+
+<meta name="citation_publication_date" content="2026/02/16" />
+<meta name="citation_html_url" content="http://www.jci.org/articles/view/202267" />
+<meta name="citation_pdf_url" content="http://www.jci.org/articles/view/202267/files/pdf" />
+<meta name="citation_xml_url" content="http://www.jci.org/articles/view/202267/xml" />
+<meta name="citation_issn" content="0021-9738" />
+<meta name="citation_fulltext_world_readable" content="" />
+<meta name="citation_reference" content="citation_title=Is my patient a bleeder? A diagnostic framework for mild bleeding disorders;citation_author=T Quiroga;citation_author=D Mezzano;citation_journal_title=Hematology Am Soc Hematol Educ Program;citation_volume=2012;citation_pages=466-474;citation_year=2012;" />
+<meta name="citation_reference" content="citation_title=Bleeding disorder of unknown cause: an illustrated review on current practice, knowledge gaps, and future perspectives;citation_author=ALL Monard;citation_journal_title=Res Pract Thromb Haemost;citation_volume=8;citation_issue=8;citation_pages=-;citation_year=2024;" />
+<meta name="citation_reference" content="citation_title=ER-associated degradation pathway protein SEL1L plays an evolutionarily conserved role in platelet adhesion;citation_author=AR Dahlgren;citation_journal_title=J Clin Invest;citation_volume=136;citation_issue=4;citation_pages=-;citation_year=2026;" />
+<meta name="citation_reference" content="citation_title=Investigation of a novel, heritable bleeding diathesis of Thoroughbred horses and development of a screening assay;citation_author=JW Norris;citation_journal_title=J Vet Intern Med;citation_volume=20;citation_issue=6;citation_pages=1450-1456;citation_year=2006;" />
+<meta name="citation_reference" content="citation_title=SEL1L-HRD1-mediated ERAD in mammals;citation_author=HH Wang;citation_journal_title=Nat Cell Biol;citation_volume=27;citation_issue=7;citation_pages=1063-1073;citation_year=2025;" />
+<meta name="citation_reference" content="citation_title=Regulation of hepatic inclusions and fibrinogen biogenesis by SEL1L-HRD1 ERAD;citation_author=Z Song;citation_journal_title=Nat Commun;citation_volume=15;citation_issue=1;citation_pages=-;citation_year=2024;" />
+<meta name="citation_reference" content="citation_title=Autophagy-enhancing drug carbamazepine diminishes hepatocellular death in fibrinogen storage disease;citation_author=F Puls;citation_journal_title=J Hepatol;citation_volume=59;citation_issue=3;citation_pages=626-630;citation_year=2013;" />
+<meta name="citation_reference" content="citation_title=One Health: animal models of heritable human bleeding diseases;citation_author=WJ Dodds;citation_journal_title=Animals (Basel);citation_volume=13;citation_issue=1;citation_pages=-;citation_year=2022;" />
+<meta name="citation_reference" content="citation_title=Canine models of inherited bleeding disorders in the development of coagulation assays, novel protein replacement and gene therapies;citation_author=TC Nichols;citation_journal_title=J Thromb Haemost;citation_volume=14;citation_issue=5;citation_pages=894-905;citation_year=2016;" />
+<meta name="citation_reference" content="citation_title=Phylogenetic and functional analysis of ADAMTS13 identifies highly conserved domains essential for allosteric regulation;citation_author=J Muia;citation_journal_title=Blood;citation_volume=133;citation_issue=17;citation_pages=1899-1908;citation_year=2019;" />
+<meta name="citation_reference" content="citation_title=Cattle-FRETS71, a novel fluorogenic substrate with broad applicability for characterizing ADAMTS13 properties and function;citation_author=JC Barton;citation_journal_title=J Thromb Haemost;citation_volume=21;citation_issue=12;citation_pages=3393-3401;citation_year=2023;" />
+<meta name="citation_reference" content="citation_title=Warfarin: from rat poison to clinical use;citation_author=GB Lim;citation_journal_title=Nat Rev Cardiol;citation_volume=;citation_pages=-;citation_year=;" />
+<meta name="citation_reference" content="citation_title=The first 3500 years of aspirin history from its roots – a concise summary;citation_author=MR Montinari;citation_journal_title=Vascul Pharmacol;citation_volume=113;citation_pages=1-8;citation_year=2019;" />
+<meta name="citation_reference" content="citation_title=Running thin: implications of a heparin shortage;citation_author=CP McCarthy;citation_journal_title=Lancet;citation_volume=395;citation_issue=10223;citation_pages=534-536;citation_year=2020;" />
+<meta name="citation_reference" content="citation_title=Translational success stories: development of direct thrombin inhibitors;citation_author=M Coppens;citation_journal_title=Circ Res;citation_volume=111;citation_issue=7;citation_pages=920-929;citation_year=2012;" />
+<meta name="citation_reference" content="citation_title=Coagulation parameters following equine herpesvirus type 1 infection in horses;citation_author=ME Wilson;citation_journal_title=Equine Vet J;citation_volume=51;citation_issue=1;citation_pages=102-107;citation_year=2019;" />
+<meta name="citation_reference" content="citation_title=Endothelial cell infection and thrombosis in paralysis caused by equid herpesvirus-1: equine stroke;citation_author=N Edington;citation_journal_title=Arch Virol;citation_volume=90;citation_issue=1–2;citation_pages=111-124;citation_year=1986;" />
+
+
+
+<meta name="DC.Format" content="text/html" />
+<meta name="DC.Language" content="en" />
+<meta content="One Health horsepower in hemostasis: SEL1Lecting stable platelet adhesion" name="DC.Title" />
+<meta content="10.1172/JCI202267" name="DC.Identifier" />
+<meta content="2026-02-16" name="DC.Date" />
+<meta content="American Society for Clinical Investigation" name="DC.Publisher" />
+<meta content="Caitlin D. Schneider" name="DC.Contributor" />
+<meta content="James P. Luyendyk" name="DC.Contributor" />
+
+<!-- / = favicon_link_tag favicon_filename -->
+<title>
+JCI -
+One Health horsepower in hemostasis: SEL1Lecting stable platelet adhesion
+</title>
+
+<!--[if gt IE 8]><!--><link rel="stylesheet" href="/assets/application-4e3473ed7442aa1dc35d11f58ed4edfbd690fa57a3eb3a1daca0cd68dc7fb1e0.css" media="all" /><!--<![endif]-->
+<!--[if (lt IE 9)]>
+<link rel="stylesheet" href="/assets/ie8/application-c9c1df9dc6f969fb6db3e6e1316b9ac163cdd7a9a2bd67746820c5d31a80258f.css" media="all" />
+<script src="/assets/ie8/ie8-head-e4cc6664a4e806f330a789c9756cfe50f1bb936ea97fe6e2dde7db04b3daa038.js"></script>
+<![endif]-->
+
+<style>
+  @font-face {
+    font-family: "klavika-bold";
+    src: url("//dm5migu4zj3pb.cloudfront.net/fonts/klavika/eot/KlavikaWebBasicBold.eot");
+    src:
+      url("//dm5migu4zj3pb.cloudfront.net/fonts/klavika/eot/KlavikaWebBasicBold.eot?#iefix") format("embedded-opentype"),
+      url("//dm5migu4zj3pb.cloudfront.net/fonts/klavika/woff/KlavikaWebBasicBold.woff") format("woff");
+  }
+  @font-face {
+    font-family: "klavika-regular";
+    src: url("//dm5migu4zj3pb.cloudfront.net/fonts/klavika/eot/KlavikaWebBasicRegular.eot");
+    src:
+      url("//dm5migu4zj3pb.cloudfront.net/fonts/klavika/eot/KlavikaWebBasicRegular.eot?#iefix") format("embedded-opentype"),
+      url("//dm5migu4zj3pb.cloudfront.net/fonts/klavika/woff/KlavikaWebBasicRegular.woff") format("woff");
+  }
+  @font-face {
+    font-family: "foundation-icons";
+    src: url("//dm5migu4zj3pb.cloudfront.net/fonts/foundation-icons-3/foundation-icons.eot");
+    src: url("//dm5migu4zj3pb.cloudfront.net/fonts/foundation-icons-3/foundation-icons.eot?#iefix") format("embedded-opentype"),
+         url("//dm5migu4zj3pb.cloudfront.net/fonts/foundation-icons-3/foundation-icons.woff") format("woff"),
+         url("//dm5migu4zj3pb.cloudfront.net/fonts/foundation-icons-3/foundation-icons.ttf") format("truetype"),
+         url("//dm5migu4zj3pb.cloudfront.net/fonts/foundation-icons-3/foundation-icons.svg#fontcustom") format("svg");
+    font-weight: normal;
+    font-style: normal;
+  }
+</style>
+
+<script>
+  //Google Tag Manager Data Layer
+  //Values must be set before GTM tags are triggered
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    'siteName': 'content-jci',
+    'ipAddress': '45.79.183.19',
+    'environment': 'production',
+  });
+</script>
+<script src="/assets/vendor/modernizr-2f68aa04c7424c280c5bc9db8b68f7f6ff70bcd38254c5b89383eac8e89b1781.js"></script>
+<script type='text/javascript'>
+	var googletag = googletag || {};
+	googletag.cmd = googletag.cmd || [];
+	(function () {
+		var gads = document.createElement('script');
+		gads.async = true;
+		gads.type = 'text/javascript';
+		var useSSL = 'https:' == document.location.protocol;
+		gads.src = (useSSL ? 'https:' : 'http:') + '//www.googletagservices.com/tag/js/gpt.js';
+		var node = document.getElementsByTagName('script')[0];
+		node.parentNode.insertBefore(gads, node);
+	})();
+
+	googletag.cmd.push(function () {
+
+		// NOTE: This script manages google ads, more info at doc/GoogleAds.md
+
+		var mapping = googletag.sizeMapping().addSize([800, 600], [300, 250]).addSize([640, 480], [260, 217]).build();
+		var mapping2 = googletag.sizeMapping()
+		   .addSize([1920, 1080], [728, 90])//All desktop like resolutions are set to 728x90
+		   .addSize([800, 600], [728, 90])
+		   .addSize([640, 480], [728, 90])
+		   .addSize([0, 0], [320, 50]) //Smaller than 640x480 screens
+		   .build();
+			
+		googletag.defineSlot('/82117132/jci-homepage-med-rectangle-left-col-top', [[300, 250],[260, 217]], 'jci-homepage-med-rectangle-left-col-top').defineSizeMapping(mapping).addService(googletag.pubads());
+
+		googletag.defineSlot('/82117132/jci-article-interior-leaderboard-top', [[728, 90],[320, 50]], 'jci-article-interior-leaderboard-top').defineSizeMapping(mapping2).addService(googletag.pubads());
+		googletag.defineSlot('/82117132/jci-article-interior-leaderboard-bottom', [728, 90], 'jci-article-interior-leaderboard-bottom').addService(googletag.pubads());
+		googletag.defineSlot('/82117132/jci-article-interior-skyscraper-right-col', [160, 600], 'jci-article-interior-skyscraper-right-col').addService(googletag.pubads());
+		googletag.defineSlot('/82117132/jci-interior-skyscraper-right-col', [160, 600], 'jci-interior-skyscraper-right-col').addService(googletag.pubads());
+
+		// collapseEmptyDivs requires all slots be defined above.
+		googletag.pubads().collapseEmptyDivs(true);
+		googletag.enableServices();
+	});
+</script>
+
+</head>
+
+<body class='' id='articles_controller'>
+<div class='row centered'>
+<noscript> <style type="text/css"> .pagecontainer {display:none;} </style> <div style="background-color:red; color: white; padding: 16px;" class="noscriptmsg"> You don't have javascript enabled. Please enable javascript for full site funcionality. </div> </noscript>
+</div>
+<div class='off-canvas-wrap' data-offcanvas=''>
+<div class='inner-wrap'>
+<div class='fixed show-for-large-up'>
+<div class='row menu-align' id='logo-bar'>
+<div class='small-12 columns'>
+<div class='cross-journal-container'>
+Go to
+<a href='http://insight.jci.org'>JCI Insight</a>
+</div>
+<a href="/"><img src="/assets/common/jci-spelled-out-white-on-transparent.20160208-958617d51a205b239bcef41eae5703962aee0ae2fcc9fbda0237e635a09ac7f3.png" /></a>
+</div>
+</div>
+
+<div class='row menu-align' id='journal-bar'>
+<div class='small-12 columns'>
+<ul class='inline-list'>
+<li><a href="/kiosks/about">About</a></li>
+<li><a href="/kiosks/editorial-board">Editors</a></li>
+<li><a href="/kiosks/about/consulting-editors">Consulting Editors</a></li>
+<li><a href="/kiosks/authors">For authors</a></li>
+<li><a href="/kiosks/journal-stats">Journal stats</a></li>
+<li><a href="/kiosks/ethics">Publication ethics</a></li>
+<li><a href="/kiosks/connect">Publication alerts by email</a></li>
+<li><a href="/kiosks/advertise">Advertising</a></li>
+<li><a href="https://the-asci.org/controllers/asci/JobBoard.php">Job board</a></li>
+<li><a href="/kiosks/contact">Contact</a></li>
+
+</ul>
+</div>
+</div>
+
+<div id='content-bar'>
+<nav class='top-bar' data-topbar=''>
+<section class='top-bar-section'>
+<ul class='left'>
+<li class='not-click'>
+<a href="/tags/141">Clinical Research and Public Health</a>
+</li>
+<li class='not-click'>
+<a id="topmenu_current_issue" href="/current">Current issue</a>
+</li>
+<li class='not-click'>
+<a href="/archive">Past issues</a>
+</li>
+<li class='has-dropdown not-click'>
+<a>By specialty</a>
+<ul class='dropdown'>
+<li><a href="/tags/118">COVID-19</a></li>
+<li><a href="/tags/15">Cardiology</a></li>
+<li><a href="/tags/21">Gastroenterology</a></li>
+<li><a href="/tags/25">Immunology</a></li>
+<li><a href="/tags/28">Metabolism</a></li>
+<li><a href="/tags/31">Nephrology</a></li>
+<li><a href="/tags/32">Neuroscience</a></li>
+<li><a href="/tags/33">Oncology</a></li>
+<li><a href="/tags/36">Pulmonology</a></li>
+<li><a href="/tags/42">Vascular biology</a></li>
+<li><a href="/specialties">All ...</a></li>
+</ul>
+</li>
+<li class='has-dropdown not-click'>
+<a href="/videos">Videos</a>
+<ul class='dropdown'>
+<li><a href="/videos/asci_milestone_awards">ASCI Milestone Awards</a></li>
+<li><a href="/videos/video_abstracts">Video Abstracts</a></li>
+<li><a href="/videos/cgms">Conversations with Giants in Medicine</a></li>
+</ul>
+</li>
+<li class='has-dropdown not-click'>
+<a href="/tags/reviews">Reviews</a>
+<ul class='dropdown'>
+<li>
+<label>Reviews</label>
+</li>
+<li><a href="/tags/reviews">View all reviews ...</a></li>
+<li class='divider'></li>
+<li>
+<label>Review Series</label>
+</li>
+<li><a href="/review_series/138">Emerging therapeutic strategies in breast cancer (Oct 2026)</a></li>
+<li><a href="/review_series/136">The cGAS-STING pathway: DNA sensing in health and disease (Jun 2026)</a></li>
+<li><a href="/review_series/135">Neurodegeneration (Mar 2026)</a></li>
+<li><a href="/review_series/134">Clinical innovation and scientific progress in GLP-1 medicine (Nov 2025)</a></li>
+<li><a href="/review_series/133">Pancreatic Cancer (Jul 2025)</a></li>
+<li><a href="/review_series/132">Complement Biology and Therapeutics (May 2025)</a></li>
+<li><a href="/review_series/131">Evolving insights into MASLD and MASH pathogenesis and treatment (Apr 2025)</a></li>
+<li>
+<a href="/review_series">View all review series ...</a>
+</li>
+</ul>
+</li>
+<li class='not-click'>
+<a href="/tags/111">Viewpoint</a>
+</li>
+<li class='has-dropdown not-click'>
+<a>Collections</a>
+<ul class='dropdown'>
+<li><a href="/in-press-preview">In-Press Preview</a></li>
+<li><a href="/tags/141">Clinical Research and Public Health</a></li>
+<li><a href="/tags/127">Research Letters</a></li>
+<li><a href="/tags/75">Letters to the Editor</a></li>
+<li><a href="/tags/56">Editorials</a></li>
+<li><a href="/tags/44">Commentaries</a></li>
+<li><a href="/tags/123">Editor&#39;s notes</a></li>
+<li><a href="/tags/2">Reviews</a></li>
+<li><a href="/tags/111">Viewpoints</a></li>
+<li><a href="/collections/topic/jci-100th-anniversary">100th anniversary</a></li>
+<li><a href="/top_articles">Top read articles</a></li>
+
+</ul>
+</li>
+</ul>
+<ul class='right'>
+<li class='has-form'>
+<div id='search-area'>
+<a class="finder_link" href="/finder">Search Articles</a>
+<form action="/search/results" accept-charset="UTF-8" method="get"><input type="text" name="q" id="q" value="" placeholder="Search the JCI" />
+<input type="image" src="/assets/search-black-ba9b554d6f74b1c93d6e6ab71d1c9830c18a20fc6b7e72393f136f5d875141ac.png" value="" />
+<input type="hidden" id="recaptcha-token-SEARCH_BAR" name="g-recaptcha-response" value="empty"/>
+<script type="text/javascript">
+		grecaptcha.enterprise.ready(async () => {
+			const token = await grecaptcha.enterprise.execute('6LdqSIwsAAAAAMaqy5uLiYS-EPIhRnFwvbhTZS9y', {action: 'SEARCH_BAR'});
+			document.getElementById("recaptcha-token-SEARCH_BAR").value = token;
+		});
+</script>
+
+</form></div>
+</li>
+</ul>
+</section>
+</nav>
+</div>
+
+</div>
+<!--[if gt IE 8]><!--><nav class='tab-bar hide-for-large-up fixed' id='small-navbar'>
+<section class='left-small'>
+<a class='left-off-canvas-toggle menu-icon'>
+<span></span>
+</a>
+</section>
+<section class='middle tab-bar-section'>
+<h1 class='title'><a href="/"><img width="40" src="/assets/common/jci-only-white-6c989e8f9744a714482158b82319d50aa8437aa4c8524c4f3dcf8450299cd4b7.png" /></a></h1>
+</section>
+</nav>
+<aside class='left-off-canvas-menu'>
+<ul class='off-canvas-list'>
+<li>
+<label>The Journal of Clinical Investigation</label>
+</li>
+<li><form action="/search/results" accept-charset="UTF-8" method="get"><div class='row collapse' id='search-div-offcanvas'>
+<div class='small-8 columns'>
+<input name='q' placeholder='Search the JCI' type='text'>
+</div>
+<div class='small-4 columns'>
+<input type="image" src="/assets/common/search-white-530f3f95b9080d73eba51eaeffdf1a3922af42ccc277a2d1d987b8aa24423c96.png" id="search-icon-offcanvas" />
+</div>
+</div>
+</form></li>
+<li><a id="offcanvas_current_issue" href="/current">Current issue</a></li>
+<li><a href="/archive">Past issues</a></li>
+<li><a href="/specialties">Specialties</a></li>
+<li><a href="/tags/reviews">Reviews</a></li>
+<li><a href="/review_series">Review series</a></li>
+<li>
+<label>Videos</label>
+</li>
+<li><a href="/videos/asci_milestone_awards">ASCI Milestone Awards</a></li>
+<li><a href="/videos/video_abstracts">Video Abstracts</a></li>
+<li><a href="/videos/cgms">Conversations with Giants in Medicine</a></li>
+<li>
+<label>Collections</label>
+</li>
+<li><a href="/in-press-preview">In-Press Preview</a></li>
+<li><a href="/tags/141">Clinical Research and Public Health</a></li>
+<li><a href="/tags/127">Research Letters</a></li>
+<li><a href="/tags/75">Letters to the Editor</a></li>
+<li><a href="/tags/56">Editorials</a></li>
+<li><a href="/tags/44">Commentaries</a></li>
+<li><a href="/tags/123">Editor&#39;s notes</a></li>
+<li><a href="/tags/2">Reviews</a></li>
+<li><a href="/tags/111">Viewpoints</a></li>
+<li><a href="/collections/topic/jci-100th-anniversary">100th anniversary</a></li>
+<li><a href="/top_articles">Top read articles</a></li>
+
+<li>
+<label>Journal Details</label>
+</li>
+<li><a href="/kiosks/about">About</a></li>
+<li><a href="/kiosks/editorial-board">Editors</a></li>
+<li><a href="/kiosks/about/consulting-editors">Consulting Editors</a></li>
+<li><a href="/kiosks/authors">For authors</a></li>
+<li><a href="/kiosks/journal-stats">Journal stats</a></li>
+<li><a href="/kiosks/ethics">Publication ethics</a></li>
+<li><a href="/kiosks/connect">Publication alerts by email</a></li>
+<li><a href="/kiosks/advertise">Advertising</a></li>
+<li><a href="https://the-asci.org/controllers/asci/JobBoard.php">Job board</a></li>
+<li><a href="/kiosks/contact">Contact</a></li>
+
+</ul>
+</aside>
+<a class='exit-off-canvas'></a><!--<![endif]-->
+
+	<!-- Provides top level banner in small view -->
+<nav class='fixed hide-for-large-up' id='article-tools-nav'>
+<a class='article-menu-button' href='#top' id='top-button' title='Go to top'>
+<i class='fi-arrow-up'></i>
+Top
+</a>
+<button aria-controls='tools-menu' aria-expanded='false' class='article-menu-button' data-dropdown='tools-menu' href='#'>
+<i class='fi-list'></i>
+<span>Tools</span>
+</button>
+<div class='f-dropdown medium content' data-dropdown-content='' id='tools-menu'>
+<ul class='side-nav' id='article-tools'>
+<li class='hide-for-small'>
+<a href="/articles/view/202267/pdf">View PDF <img class="article-tools-icon" src="//dm5migu4zj3pb.cloudfront.net/images/adobe_pdf_file_icon.png" /></a>
+</li>
+<li><a href="/articles/view/202267/cite">Download citation information</a></li>
+<li><a href="/eletters/submit/202267">Send a comment</a></li>
+<li><a href="/kiosks/terms">Terms of use</a></li>
+<li><a href="/kiosks/publish/abbreviations">Standard abbreviations</a></li>
+<li><a href="/feedback?reference=202267">Need help? Email the journal</a></li>
+<script>
+var addthis_share = {
+	email_template: 'jci_share_article',
+	email_vars: {
+		short_title: 'One Health horsepower in hemostasis: SEL1Lecting stable...',
+		author_list: 'Caitlin D. Schneider, James P. Luyendyk',
+	}
+}
+</script>
+<div class="addthis_sharing_toolbox" data-title="JCI - One Health horsepower in hemostasis: SEL1Lecting stable platelet adhesion"></div>
+
+</ul>
+
+</div>
+<button aria-controls='goto-menu' aria-expanded='false' class='article-menu-button' data-dropdown='goto-menu' href='#'>
+<i class='fi-list'></i>
+<span>Go to</span>
+</button>
+<div class='f-dropdown content' data-dropdown-content='' id='goto-menu'>
+<ul class='side-nav'>
+<li><a href="#top">Top</a></li>
+<li><a href="#ABS">Abstract</a></li>
+<li><a href="#SEC1">SEL1L in platelets: off the beaten path</a></li>
+<li><a href="#SEC2">One Health paradigms have powered major antithrombotic advances</a></li>
+<li><a href="#SEC3">Betting on cross-disciplinary and cross-species exploration</a></li>
+<li><a href="#SEC4">Funding support</a></li>
+<li><a href="#ACK">Acknowledgments</a></li>
+<li><a href="#FN">Footnotes</a></li>
+<li><a href="#BIBL">References</a></li>
+<li><a href="#version_history">Version history</a></li>
+</ul>
+
+</div>
+<button class='article-menu-button' data-pdf-url='/articles/view/202267/pdf' id='article-tools-pdf-button'>
+<span>
+<img class="article-tools-icon" src="//dm5migu4zj3pb.cloudfront.net/images/adobe_pdf_file_icon.png" />
+PDF
+</span>
+</button>
+<button aria-controls='metrics-menu' aria-expanded='false' class='article-menu-button' data-dropdown='metrics-menu' href='#'>
+<i class='fi-list'></i>
+<span>Metrics</span>
+</button>
+<div class='f-dropdown medium content' data-dropdown-content='' id='metrics-menu'>
+<div class='altmetric-embed' data-badge-details='right' data-badge-type='medium-donut' data-doi='10.1172/JCI202267' style='background-color: white;'></div>
+<ul class='side-nav' id='article-metrics'>
+<li><a href="/articles/view/202267/usage">Article usage</a></li>
+<li>
+<a href="/articles/view/202267/citations">Citations to this article
+<span class='article-citation-count'></span>
+</a></li>
+</ul>
+
+</div>
+</nav>
+
+
+
+<!--[if (lt IE 9)]>
+<div class='alert-box info' data-alert=''>
+Please note that the JCI no longer supports your version of Internet Explorer. We recommend upgrading to the latest version of
+<a href="http://windows.microsoft.com/en-us/internet-explorer/download-ie">Internet Explorer</a>,
+<a href="https://www.google.com/chrome/browser/desktop/index.html">Google Chrome</a>, or
+<a href="https://www.mozilla.org/en-US/firefox/new/">Firefox</a>
+<a class='close' href='#'>&times;</a>
+</div>
+<![endif]-->
+
+<div class='row content-wrapper'>
+<div class='small-12 columns'>
+<div class='menu-align'>
+<div class='row'>
+<div class='large-10 medium-9 small-12 columns'>
+
+
+
+<div class="row">
+	<div class='ad-leaderboard-wrapper'>
+<div class='ad-leaderboard' id='jci-article-interior-leaderboard-top'>
+<span class='secondary label'>
+<p>
+Advertisement
+</p>
+</span>
+<script>
+  try {
+    googletag.cmd.push(function() {
+      googletag.display('jci-article-interior-leaderboard-top');
+    })
+  } catch(e){}
+</script>
+</div>
+</div>
+
+</div>
+
+
+<div class="row">
+	<div class="small-12 large-9 columns">
+		<div id="subscriber_label"></div>
+		
+<p class='tag-list'>
+<a href="/tags/44"><span style='margin-right: 6px' class="label-article-type">Commentary</span></a>
+<span class='license'>
+Open Access    |    <a href="/kiosks/terms"><img src="/assets/open_access_logo-ed0138215cced03e2b07c1a4924d43763f3d547ded809189c07b4816d6764fe8.png" /></a><a href="https://doi.org/10.1172/JCI202267">10.1172/JCI202267</a>
+</span>
+</p>
+
+<div>
+<!-- AddToAny BEGIN -->
+<div class="a2a_kit a2a_kit_size_20 a2a_default_style">
+<a class="a2a_dd" href="https://www.addtoany.com/share"></a>
+<a class="a2a_button_x"></a>
+<a class="a2a_button_facebook"></a>
+<a class="a2a_button_linkedin"></a>
+<a class="a2a_button_wechat"></a>
+<a class="a2a_button_bluesky"></a>
+<a class="a2a_button_email"></a>
+<a class="a2a_button_copy_link"></a>
+</div>
+<script async src="https://static.addtoany.com/menu/page.js"></script>
+<!-- AddToAny END -->
+</div>
+
+<p>
+<b></b>
+</p>
+<h1 class="article-title">One Health horsepower in hemostasis: SEL1Lecting stable platelet adhesion</h1>
+
+
+<h4 class="author-list">
+	<a class="author-affiliation show-more" href="javascript:void(0);" data-dropdown="author-affiliation-0">
+		Caitlin D. Schneider<sup>1</sup> and 
+	</a>
+	<a class="author-affiliation show-more" href="javascript:void(0);" data-dropdown="author-affiliation-1">
+		James P. Luyendyk<sup>1,2</sup>
+	</a>
+</h4>
+	<div class="f-dropdown content large" data-dropdown-content id="author-affiliation-0">
+		<p><p class="affiliations"><sup>1</sup>Department of Pharmacology and Toxicology, and</p><p class="affiliations"><sup>2</sup>Department of Pathobiology and Diagnostic Investigation, College of Veterinary Medicine, Michigan State University, East Lansing, Michigan, USA.</p></p>
+			
+  <p>Address correspondence to: James P. Luyendyk, Department of Pathobiology and Diagnostic Investigation, College of Veterinary Medicine, Michigan State University, 1129 Farm Lane, 253 Food Safety Toxicology, East Lansing, Michigan 48824, USA. Phone: 517.884.2057; Email: <a href="mailto:luyendyk@msu.edu">luyendyk@msu.edu</a>.</p>
+
+
+			<p>
+				Find articles by
+				Schneider, C.
+				in:
+				<a target="_blank"
+					 href="https://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=search&#x0026;db=pubmed&#x0026;term=Schneider+C[au]&#x0026;dispmax=50"
+				>PubMed
+				</a> |
+				<a target="_blank"
+					 href="https://scholar.google.com/scholar?q=%22author%3AC+Schneider%22"
+				>Google Scholar
+				</a> 
+			</p>
+	</div>
+	<div class="f-dropdown content large" data-dropdown-content id="author-affiliation-1">
+		<p><p class="affiliations"><sup>1</sup>Department of Pharmacology and Toxicology, and</p><p class="affiliations"><sup>2</sup>Department of Pathobiology and Diagnostic Investigation, College of Veterinary Medicine, Michigan State University, East Lansing, Michigan, USA.</p></p>
+			
+  <p>Address correspondence to: James P. Luyendyk, Department of Pathobiology and Diagnostic Investigation, College of Veterinary Medicine, Michigan State University, 1129 Farm Lane, 253 Food Safety Toxicology, East Lansing, Michigan 48824, USA. Phone: 517.884.2057; Email: <a href="mailto:luyendyk@msu.edu">luyendyk@msu.edu</a>.</p>
+
+
+			<p>
+				Find articles by
+				Luyendyk, J.
+				in:
+				<a target="_blank"
+					 href="https://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=search&#x0026;db=pubmed&#x0026;term=Luyendyk+J[au]&#x0026;dispmax=50"
+				>PubMed
+				</a> |
+				<a target="_blank"
+					 href="https://scholar.google.com/scholar?q=%22author%3AJ+Luyendyk%22"
+				>Google Scholar
+				</a> 
+			</p>
+	</div>
+
+
+<p class='publication_date'>
+Published February 16, 2026
+-
+<a class='show-more' data-dropdown='full-publication-dropdown' href='javascript:void(0);'>
+More info
+</a>
+</p>
+<div class='f-dropdown content large' data-dropdown-content='' id='full-publication-dropdown'>
+<div class='copyright'>
+Published in
+<a href="/136/4">Volume 136, Issue 4</a>
+on
+February 16, 2026
+<br>
+<i>
+J Clin Invest.
+</i>
+2026;136(4):e202267.
+<a href="https://doi.org/10.1172/JCI202267">https://doi.org/10.1172/JCI202267</a>.
+<br>
+© 2026 Schneider﻿﻿﻿ et al.
+This work is licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.
+</div>
+
+<div class='publication_date'>
+Published February 16, 2026
+-
+<a href="#version_history">Version history</a>
+</div>
+
+</div>
+
+<a href="/articles/view/202267/pdf">View PDF <img class="article-tools-icon" src="//dm5migu4zj3pb.cloudfront.net/images/adobe_pdf_file_icon.png" /></a>
+<hr>
+<h3>Related article:</h3>
+<div class='row'>
+<div class='small-12 medium-9 columns'>
+<div class='row'>
+<div class='small-12 columns'>
+<h5 class='article-title' style='display: inline-block;'><a href="/articles/view/191433">ER-associated degradation pathway protein SEL1L plays an evolutionarily conserved role in platelet adhesion</a></h5>
+</div>
+</div>
+<div class='row'>
+<div class='small-12 columns article-metadata'>
+<a class="show-for-small" href="/articles/view/191433">Anna R. Dahlgren, Francesca Careddu, Jeffrey W. Norris, Christian A. Di Buduo, Livia Stanger, Reheman Adili, Erin M. Kropp, Qing Li, Michael Holinstat, Ida Biunno, Alessandra Balduini, Fern Tablin, Jordan A. Shavit, Carrie J. Finno</a>
+<a class='hide-for-small show-more' data-reveal-id='article46974-more' href='#'>
+<div class='article-authors'>
+Anna R. Dahlgren, Francesca Careddu, Jeffrey W. Norris, Christian A. Di Buduo, Livia Stanger, Reheman Adili, Erin M. Kropp, Qing Li, Michael Holinstat, Ida Biunno, Alessandra Balduini, Fern Tablin, Jordan A. Shavit, Carrie J. Finno
+</div>
+</a>
+<div>
+Using a multi-species approach, SEL1L was determined to have a role in platelet function, specifically in helping platelets properly adhere to sites of injury.
+</div>
+<div class='row'>
+<div class='small-12 columns article-links'>
+</div>
+</div>
+<div class='row'>
+<div class='small-12 columns'>
+<a href="/tags/51"><span class='label-article-type'>
+Research Article
+</span>
+</a><a href="/tags/22"><span class='label-specialty'>
+Genetics
+</span>
+</a><a href="/tags/23"><span class='label-specialty'>
+Hematology
+</span>
+</a><a href="/tags/42"><span class='label-specialty'>
+Vascular biology
+</span>
+</a><span class='altmetric-embed' data-badge-popover='bottom' data-badge-type='2' data-doi='10.1172/JCI191433' data-hide-no-mentions='true'></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class='reveal-modal xlarge' data-reveal='' id='article46974-more'>
+<div class='row'>
+<div class='small-12 columns'>
+<h4><a href="/articles/view/191433">ER-associated degradation pathway protein SEL1L plays an evolutionarily conserved role in platelet adhesion</a></h4>
+</div>
+<div class='small-12 columns'>
+<ul class='button-group'>
+<li><a class="button tiny" href="/articles/view/191433">Text</a></li>
+<li><a class="button tiny" href="/articles/view/191433/pdf">PDF</a></li>
+</ul>
+</div>
+<div class='small-12 columns'>
+<h5>Abstract</h5>
+</div>
+<div class='small-12 columns'>
+<p>SEL1L is a well-known protein in the ER-associated degradation (ERAD) pathway. While it is known to be expressed in platelets, SEL1L has never been shown to play an active role. Here, we present evidence that SEL1L regulates platelet function. We first identified SEL1L through the study of Atypical Equine Thrombasthenia (AET), an autosomal recessive platelet disorder found in thoroughbred horses. A missense variant in SEL1L (c.1810A&gt;G p.Ile604Val) was found in AET-affected horses, which we show is associated with decreased protein expression. SEL1L is intracellular in equine platelets and localizes to the surface upon activation with thrombin. Platelets from homozygous horses exhibited substantially decreased spreading on immobilized collagen. Human megakaryocytes were found to have 2 SEL1L protein isoforms that increase in expression during megakaryopoiesis, although only 1 isoform was delivered to mature platelets. Studies using inducible mouse and constitutive zebrafish KOs demonstrated that SEL1L is necessary for efficient platelet or thrombocyte (fish equivalent) adhesion to sites of endothelial injury. These data reveal a previously undescribed and conserved role for the ERAD pathway in the etiology of AET and platelet function, and GWAS data suggest that it may play a role in human platelet disorders as well.</p>
+</div>
+<div class='small-12 columns'>
+<h5>Authors</h5>
+</div>
+<div class='small-12 columns'>
+<p>Anna R. Dahlgren, Francesca Careddu, Jeffrey W. Norris, Christian A. Di Buduo, Livia Stanger, Reheman Adili, Erin M. Kropp, Qing Li, Michael Holinstat, Ida Biunno, Alessandra Balduini, Fern Tablin, Jordan A. Shavit, Carrie J. Finno</p>
+</div>
+</div>
+<a class='close-reveal-modal'>&#215;</a>
+</div>
+
+<hr>
+
+
+
+			<div class="content_well">
+<a class="in-page" name="ABS"></a><dl class="article-section" data-accordion=""><dd class="accordion-navigation active">
+<a href="#section-abstract"><span class="toggle-icon"></span><span class="section-title">Abstract</span></a><div id="section-abstract" class="content active"><p>Comparative biology approaches have produced foundational discoveries in the mechanisms underlying thrombosis and hemostasis. In this issue of the <i>JCI</i>, work by Dahlgren and colleagues continues in this tradition using an approach that integrated a multispecies investigation of conserved function with genomic exploration and discovery. Dahlgren et al. describe the identification of pathogenic variants in the ER-associated degradation pathway protein SEL1L in a rare platelet disorder affecting horses. After establishing a conserved role for SEL1L in zebrafish, mouse, and human platelet function, the study found evidence for SEL1L variants in association with bleeding phenotypes in human GWAS. Altogether, the findings elucidate a previously unrecognized component of platelet function, laying the groundwork for mechanistic explanation of a subset of human bleeding phenotypes and providing a powerful endorsement of integrative, collaborative research.</p></div>
+</dd></dl>
+<p>Major advances have been made in defining the precise origin of bleeding disorders. Among many changes, the fundamental basis can now include a reduction in key hemostatic proteins (e.g., von Willebrand factor [VWF], procoagulants) or specific defects in platelet function. However, a substantial challenge remains in identifying the molecular mechanisms underlying bleeding disorders. For most patients (up to 70%) referred for bleeding tendency, a formal diagnosis includes “unknown cause” (<span class="xref"><a id="#B1-link" href="#B1" onclick="showRefSection();">1</a></span>). Considerable scientific and clinical energy is being invested in uncovering these mechanisms (<span class="xref"><span class="gen"></span><a id="#B2-link" href="#B2" onclick="showRefSection();">2</a></span>), and right out of the starting gate, it may be useful to change our tack to an integrated approach. The One Health approach involves collaboration between human, animal, and environmental health specialists to address health outcomes across disciplines in a manner that could not be achieved by a single-pronged approach. Under this paradigm, the lines demarcating human, animal, and environmental health disciplines become incredibly porous as interconnections at multiple levels are recognized. One Health approaches are becoming more frequently implemented in issues such as antimicrobial resistance or zoonotic disease.</p>
+<p>In this issue of JCI, Dahlgren et al. have loosened the reins on disciplinary boundaries and describe impactful observations driven by a collaboration that seems serendipitous (<span class="xref"><a id="#B3-link" href="#B3" onclick="showRefSection();">3</a></span>). Such is often the case when game-changing discoveries result from viewing challenges through a One Health lens. Described as a multispecies investigation by the research team, the story told by Dahlgren et al. transcends the boilerplate approach of many multispecies investigations by tracing the conserved functions of a novel candidate protein from an equine disease to unexplained phenotypes in human GWAS. This study represents truly unbridled thinking that emphasizes acceleration of the current path, or even a paradigm shift, in strategies to identify the molecular basis of bleeding disorders. Embracing the interconnectedness of species, as done by Dahlgren et al., unlocks a new opportunity to understand disease mechanisms and improve outcomes in both human and veterinary medicine. By investigating a unique bleeding disorder in horses, extending their observations to experimental settings in multiple species, and hitching the results to genomic evidence and human platelets, the authors demonstrate how cross-species collaboration can reveal conserved pathways in platelet biology (<a id="#F1-link" href="#F1" onclick="showFigSection(this);">Figure 1</a>).</p>
+<a class="in-page" name="F1" id="F1-target"></a><div class="figure">
+<a href="/articles/view/202267/figure/1"><img class="figure_thumbnail" align="left" src="//dm5migu4zj3pb.cloudfront.net/manuscripts/202000/202267/small/JCI202267.f1.gif" alt="Multispecies research to advance understanding of bleeding disorders." title="Multispecies research to advance understanding of bleeding disorders."></a><a class="figure_number" href="/articles/view/202267/figure/1">Figure 1</a><p><span class="figure_title">Multispecies research to advance understanding of bleeding disorders.</span> Dahlgren et al. (<span class="xref"><a id="#B3-link" href="#B3" onclick="showRefSection();">3</a></span>) used a multispecies One Heath–framed approach to uncover mechanisms underlying AET, a rare bleeding disorder in horses. After identifying missense mutations in SEL1L in the equine disease, mechanistic implications were determined using mice, zebrafish, and human platelets, and the translational implications include identification of variants of SEL1L potentially connected to bleeding disorders of unknown origin in humans. There is abundant potential for this approach, pairing challenges in veterinary and human medicine, to address smoldering challenges in the field of hemostasis and thrombosis.</p>
+</div>
+<a class="in-page" name="SEC3"></a><dl class="article-section" data-accordion=""><dd class="accordion-navigation active">
+<a href="#section-3"><span class="toggle-icon"></span><span class="section-title">SEL1L in platelets: off the beaten path</span></a><div id="section-3" class="content active">
+<p>Dahlgren et al. sought to uncover the genetic basis of atypical equine thrombasthenia (AET) (<span class="xref"><a id="#B3-link" href="#B3" onclick="showRefSection();">3</a></span>), a rare inherited platelet disorder in thoroughbred horses (<span class="xref"><span class="gen"></span><a id="#B4-link" href="#B4" onclick="showRefSection();">4</a></span>). Levels of the coagulation protease thrombin and its proteolytic target fibrinogen were normal in AET-affected horses. Yet, functionally, platelets from horses with AET displayed a unique agonist-specific defect in activation, namely, an impaired response to thrombin stimulation, a robust activator of platelets. Through whole-genome sequencing and association studies, the authors identified a missense variant in SEL1L (c.1810A&gt;G p.Ile604Val) as the likely causative mutation. SEL1L is a key adaptor protein in the ER-associated degradation (ERAD) pathway (<span class="xref"><span class="gen"></span><a id="#B5-link" href="#B5" onclick="showRefSection();">5</a></span>), which functions as a quality control manager for proteins in cells and operates by targeting misfolded proteins for degradation.</p>
+<p>Although the role of SEL1L has been vetted in nucleated cells, its function in platelets remained unclear. Dahlgren et al. set out to identify a role for SEL1L in anucleate platelets (<span class="xref"><a id="#B3-link" href="#B3" onclick="showRefSection();">3</a></span>). Expression of the AET-associated variant decreased SEL1L protein expression and impaired platelet spreading on collagen in models based on equine tissue. Importantly, the team then extended their investigation beyond the paddock using human megakaryocytes, conditional knockout mice, and zebrafish models. Across these models, SEL1L deficiency consistently resulted in defective platelet (or thrombocyte) adhesion to sites of endothelial injury, highlighting a conserved role for SEL1L in hemostasis. GWAS in humans linked SEL1L variants to bleeding phenotypes, suggesting relevance in both human and veterinary medicine. Collectively, these findings position SEL1L as a key player in platelet biology and underscore the power of One Health research as an approach to potentially move the needle on identifying new bleeding disorders in animals and humans.</p>
+<p>SEL1L seems to be connected to other aspects of hemostasis beyond its role in platelet activation. Prior studies demonstrated that the SEL1L-HRD1 ERAD complex regulates the production of coagulation proteins by liver parenchymal cells (hepatocytes) (<span class="xref"><a id="#B6-link" href="#B6" onclick="showRefSection();">6</a></span>). SEL1L-deficient hepatocytes retained fibrinogen, leading to its intracellular accumulation and the formation of fibrinogen-rich inclusion bodies (<span class="xref"><span class="gen"></span><a id="#B6-link" href="#B6" onclick="showRefSection();">6</a></span>). Similar fibrinogen-containing hepatic inclusion bodies have been reported clinically in individuals with hepatic fibrinogen storage disease (HFSD). In both congenital (mutations in fibrinogen Aα and γ chains) and acquired (e.g., due to hepatocellular carcinoma or hepatitis B virus infection) HFSD, distinct protein profiles within these hepatic inclusion bodies suggest impaired autophagy and lysosome-mediated degradation, with pharmacological stimulation of autophagy in HFSD holding therapeutic promise (<span class="xref"><span class="gen"></span><a id="#B7-link" href="#B7" onclick="showRefSection();">7</a></span>). Taken together, these findings suggest a relationship between SEL1L-HRD1 ERAD complexes and diseases of hepatic fibrinogen accumulation, with the potential for there to be multiple pressure points linking SEL1L to hemostasis.</p>
+</div>
+</dd></dl>
+<a class="in-page" name="SEC4"></a><dl class="article-section" data-accordion=""><dd class="accordion-navigation active">
+<a href="#section-4"><span class="toggle-icon"></span><span class="section-title">One Health paradigms have powered major antithrombotic advances</span></a><div id="section-4" class="content active">
+<p>The field of hemostasis and thrombosis is full of examples where comparative medicine and integrative biology have bridged the gap between species, leading to breakthroughs that benefit both veterinary and human medicine (<span class="xref"><a id="#B8-link" href="#B8" onclick="showRefSection();">8</a></span>). Classic studies of canine hemophilia, for instance, provided foundational models for understanding factor VIII and IX deficiencies, ultimately informing the development of replacement therapies for humans (<span class="xref"><span class="gen"></span><a id="#B9-link" href="#B9" onclick="showRefSection();">9</a></span>). Similarly, research into bovine and murine models of von Willebrand disease (VWD) has illuminated the molecular underpinnings of platelet adhesion and aggregation. The list goes on. Diagnosis of VWD in horses is directly enabled by tests that were developed for human medicine. The key regulator of VWF, a protease termed ADAMTS13, varies tremendously in sequence and structure across species (<span class="xref"><span class="gen"></span><a id="#B10-link" href="#B10" onclick="showRefSection();">10</a></span>). Defining this cross-species variation has allowed reciprocal development of improved assays based on bovine proteins that have utility in humans and beyond (<span class="xref"><span class="gen"></span><a id="#B11-link" href="#B11" onclick="showRefSection();">11</a></span>).</p>
+<p>The “mane” event, however, is the history of major life-saving antithrombotic drug pharmacology delivered by One Health partnerships. The history of warfarin development begins with a production agriculture twist, unanticipated deaths in cattle, and a genuine veterinary toxicologist origin story worthy of a true-crime documentary (<span class="xref"><a id="#B12-link" href="#B12" onclick="showRefSection();">12</a></span>). The story of aspirin is much the same, with tremendous pharmacology built over centuries on principles that the bark of a willow tree has medicinal properties (<span class="xref"><span class="gen"></span><a id="#B13-link" href="#B13" onclick="showRefSection();">13</a></span>). Anticoagulant heparin is routinely isolated from the intestines of pigs, leaving the supply of a life-saving anticoagulant drug subject to global supply chains, antimicrobial resistance and regulation, and disease detection by local, state, and federal veterinary diagnostic laboratories (<span class="xref"><span class="gen"></span><a id="#B14-link" href="#B14" onclick="showRefSection();">14</a></span>). For those who care for patients with heparin-induced thrombocytopenia (HIT), thank your favorite Michigan lake and the hematophagous organisms that call it home, as they produce hirudin, from which the knowledge originated to produce bivalirudin, a common medicine administered to patients with HIT (<span class="xref"><span class="gen"></span><a id="#B15-link" href="#B15" onclick="showRefSection();">15</a></span>).</p>
+<p>With origin stories like these, it may not be putting the cart before the horse to suggest that the study by Dahlgren et al. (<span class="xref"><a id="#B3-link" href="#B3" onclick="showRefSection();">3</a></span>) should spur action in studies seeking the next target and/or pathway regulating hemostasis and thrombosis. Indeed, there are needs in veterinary medicine that are awaiting collaborative approaches, including thrombotic complications of infectious disease in horses, such as equine herpesvirus myeloencephalopathy (<span class="xref"><span class="gen"></span><a id="#B16-link" href="#B16" onclick="showRefSection();">16</a></span>, <span class="xref"><span class="gen"></span><a id="#B17-link" href="#B17" onclick="showRefSection();">17</a></span>), the impact of which is emphasized by an outbreak noted just prior to the writing of this commentary. Experts in thrombosis are encouraged to gallop into action in this area.</p>
+</div>
+</dd></dl>
+<a class="in-page" name="SEC5"></a><dl class="article-section" data-accordion=""><dd class="accordion-navigation active">
+<a href="#section-5"><span class="toggle-icon"></span><span class="section-title">Betting on cross-disciplinary and cross-species exploration</span></a><div id="section-5" class="content active"><p>The late Robert Redford’s character in the 1998 movie <i>The Horse Whisperer</i> stated, “Truth is, I help horses with people problems.” The work of Dahlgren et al. calls this quote into action and identifies reciprocity in its central theme (<span class="xref"><a id="#B3-link" href="#B3" onclick="showRefSection();">3</a></span>). Specifically, individuals bringing the capacity to bridge research expertise in human and veterinary medicine can provide strong mechanistic evidence of the basis of a rare disease in horses (<a id="#F1-link" href="#F1" onclick="showFigSection(this);">Figure 1</a>). Indeed, Dahlgren et al. have uncovered what we believe to be a novel origin of unknown bleeding not only in horses, but also in humans, informed by expertise in hematology and fully customizable genetic approaches in zebrafish. Whether from funding agencies or philanthropy, now is the time to pony up support for partnerships like those typified by Dahlgren et al.’s study. One Health and cross-species critical thinking can address the grand challenges at the intersection of human, animal, and environmental health.</p></div>
+</dd></dl>
+<a class="in-page" name="SEC6"></a><dl class="article-section" data-accordion=""><dd class="accordion-navigation active">
+<a href="#section-6"><span class="toggle-icon"></span><span class="section-title">Funding support</span></a><div id="section-6" class="content active">
+<p>This work is the result of NIH funding, in whole or in part, and is subject to the NIH Public Access Policy. Through acceptance of this federal funding, the NIH has been given a right to make the work publicly available in PubMed Central.</p>
+<ul>
+<li>NIH grant R01 DK136733 to JPL.</li>
+<li>The Albert C. and Lois E. Dehn Endowment to Michigan State University for Veterinary Medicine (Pathobiology and Diagnostic Investigation) to JPL.</li>
+</ul>
+</div>
+</dd></dl>
+<a class="in-page" name="ACK"></a><dl class="article-section" data-accordion=""><dd class="accordion-navigation active">
+<a href="#acknowledgments"><span class="toggle-icon"></span><span class="section-title">Acknowledgments</span></a><div id="acknowledgments" class="content active">
+<p>The content is solely the responsibility of the authors and does not necessarily represent the official views of the NIH.</p>
+<p>Address correspondence to: James P. Luyendyk, Department of Pathobiology and Diagnostic Investigation, College of Veterinary Medicine, Michigan State University, 1129 Farm Lane, 253 Food Safety Toxicology, East Lansing, Michigan 48824, USA. Phone: 517.884.2057; Email: <a href="mailto:luyendyk@msu.edu">luyendyk@msu.edu</a>.</p>
+</div>
+</dd></dl>
+<a class="in-page" name="FN"></a><dl class="article-section" data-accordion=""><dd class="accordion-navigation active">
+<a href="#footnotes"><span class="toggle-icon"></span><span class="section-title">Footnotes</span></a><div id="footnotes" class="content active">
+<p><b>Copyright:</b> © 2026, Schneider et al. This is an open access article published under the terms of the Creative Commons Attribution 4.0 International License.</p>
+<p><b>Reference information:</b><i> J Clin Invest</i>. 2026;136(4):e202267. https://doi.org/10.1172/JCI202267.</p>
+<p>See the related article at <a href="https://doi.org/10.1172/JCI191433">ER-associated degradation pathway protein SEL1L plays an evolutionarily conserved role in platelet adhesion</a>.</p>
+</div>
+</dd></dl>
+<a class="in-page" name="BIBL" id="BIBL-target"></a><dl class="article-section" data-accordion=""><dd class="accordion-navigation active">
+<a href="#references"><span class="toggle-icon"></span><span class="section-title">References</span></a><div id="references" class="content active"><ol compact>
+<a class="in-page" name="B1"></a><li class="reference" value="1">Quiroga T, Mezzano D. Is my patient a bleeder? A diagnostic framework for mild bleeding disorders. <i>Hematology Am Soc Hematol Educ Program</i>. 2012;2012:466–474.<div class="reference_linkouts">View this article via: <a target="_blank" href="https://doi.org/10.1182/asheducation.V2012.1.466.3798741"> CrossRef </a><a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/23233621"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=Is+my+patient+a+bleeder?+A+diagnostic+framework+for+mild+bleeding+disorders&amp;author=Quiroga&amp;journal=Hematology%20Am%20Soc%20Hematol%20Educ%20Program&amp;year=2012&amp;volume=2012&amp;pages=466-474&amp;doi=10.1182/asheducation.V2012.1.466.3798741&amp;pmid=23233621">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B2"></a><li class="reference" value="2">Monard ALL, et al. Bleeding disorder of unknown cause: an illustrated review on current practice, knowledge gaps, and future perspectives. <i>Res Pract Thromb Haemost</i>. 2024;8(8):102625. <div class="reference_linkouts">View this article via: <a target="_blank" href="https://doi.org/10.1016/j.rpth.2024.102625"> CrossRef </a><a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/39687924"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=Bleeding+disorder+of+unknown+cause:+an+illustrated+review+on+current+practice,+knowledge+gaps,+and+future+perspectives&amp;author=Monard&amp;journal=Res%20Pract%20Thromb%20Haemost&amp;year=2024&amp;volume=8&amp;issue=8&amp;pages=&amp;doi=10.1016/j.rpth.2024.102625&amp;pmid=39687924">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B3"></a><li class="reference" value="3">Dahlgren AR, et al. ER-associated degradation pathway protein SEL1L plays an evolutionarily conserved role in platelet adhesion. <i>J Clin Invest</i>. 2026;136(4):e191433. <div class="reference_linkouts">View this article via: <a class="self-reference" href="https://doi.org/10.1172/JCI191433">
+						JCI
+					</a><a target="_blank" href="https://doi.org/10.1172/JCI191433"> CrossRef </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=ER-associated+degradation+pathway+protein+SEL1L+plays+an+evolutionarily+conserved+role+in+platelet+adhesion&amp;author=Dahlgren&amp;journal=J%20Clin%20Invest&amp;year=2026&amp;volume=136&amp;issue=4&amp;pages=&amp;doi=10.1172/JCI191433&amp;">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B4"></a><li class="reference" value="4">Norris JW, et al. Investigation of a novel, heritable bleeding diathesis of Thoroughbred horses and development of a screening assay. <i>J Vet Intern Med</i>. 2006;20(6):1450–1456.<div class="reference_linkouts">View this article via: <a target="_blank" href="https://doi.org/10.1111/j.1939-1676.2006.tb00765.x"> CrossRef </a><a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/17186864"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=Investigation+of+a+novel,+heritable+bleeding+diathesis+of+Thoroughbred+horses+and+development+of+a+screening+assay&amp;author=Norris&amp;journal=J%20Vet%20Intern%20Med&amp;year=2006&amp;volume=20&amp;issue=6&amp;pages=1450-1456&amp;doi=10.1111/j.1939-1676.2006.tb00765.x&amp;pmid=17186864">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B5"></a><li class="reference" value="5">Wang HH, et al. SEL1L-HRD1-mediated ERAD in mammals. <i>Nat Cell Biol</i>. 2025;27(7):1063–1073.<div class="reference_linkouts">View this article via: <a target="_blank" href="https://doi.org/10.1038/s41556-025-01690-1"> CrossRef </a><a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/40562846"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=SEL1L-HRD1-mediated+ERAD+in+mammals&amp;author=Wang&amp;journal=Nat%20Cell%20Biol&amp;year=2025&amp;volume=27&amp;issue=7&amp;pages=1063-1073&amp;doi=10.1038/s41556-025-01690-1&amp;pmid=40562846">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B6"></a><li class="reference" value="6">Song Z, et al. Regulation of hepatic inclusions and fibrinogen biogenesis by SEL1L-HRD1 ERAD. <i>Nat Commun</i>. 2024;15(1):9244. <div class="reference_linkouts">View this article via: <a target="_blank" href="https://doi.org/10.1038/s41467-024-53639-x"> CrossRef </a><a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/39455574"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=Regulation+of+hepatic+inclusions+and+fibrinogen+biogenesis+by+SEL1L-HRD1+ERAD&amp;author=Song&amp;journal=Nat%20Commun&amp;year=2024&amp;volume=15&amp;issue=1&amp;pages=&amp;doi=10.1038/s41467-024-53639-x&amp;pmid=39455574">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B7"></a><li class="reference" value="7">Puls F, et al. Autophagy-enhancing drug carbamazepine diminishes hepatocellular death in fibrinogen storage disease. <i>J Hepatol</i>. 2013;59(3):626–630.<div class="reference_linkouts">View this article via: <a target="_blank" href="https://doi.org/10.1016/j.jhep.2013.05.018"> CrossRef </a><a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/23707368"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=Autophagy-enhancing+drug+carbamazepine+diminishes+hepatocellular+death+in+fibrinogen+storage+disease&amp;author=Puls&amp;journal=J%20Hepatol&amp;year=2013&amp;volume=59&amp;issue=3&amp;pages=626-630&amp;doi=10.1016/j.jhep.2013.05.018&amp;pmid=23707368">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B8"></a><li class="reference" value="8">Dodds WJ. One Health: animal models of heritable human bleeding diseases. <i>Animals (Basel)</i>. 2022;13(1):87. <div class="reference_linkouts">View this article via: <a target="_blank" href="https://doi.org/10.3390/ani13010087"> CrossRef </a><a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/36611696"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=One+Health:+animal+models+of+heritable+human+bleeding+diseases&amp;author=Dodds&amp;journal=Animals%20(Basel)&amp;year=2022&amp;volume=13&amp;issue=1&amp;pages=&amp;doi=10.3390/ani13010087&amp;pmid=36611696">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B9"></a><li class="reference" value="9">Nichols TC, et al. Canine models of inherited bleeding disorders in the development of coagulation assays, novel protein replacement and gene therapies. <i>J Thromb Haemost</i>. 2016;14(5):894–905.<div class="reference_linkouts">View this article via: <a target="_blank" href="https://doi.org/10.1111/jth.13301"> CrossRef </a><a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/26924758"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=Canine+models+of+inherited+bleeding+disorders+in+the+development+of+coagulation+assays,+novel+protein+replacement+and+gene+therapies&amp;author=Nichols&amp;journal=J%20Thromb%20Haemost&amp;year=2016&amp;volume=14&amp;issue=5&amp;pages=894-905&amp;doi=10.1111/jth.13301&amp;pmid=26924758">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B10"></a><li class="reference" value="10">Muia J, et al. Phylogenetic and functional analysis of ADAMTS13 identifies highly conserved domains essential for allosteric regulation. <i>Blood</i>. 2019;133(17):1899–1908.<div class="reference_linkouts">View this article via: <a target="_blank" href="https://doi.org/10.1182/blood-2018-11-886275"> CrossRef </a><a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/30700419"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=Phylogenetic+and+functional+analysis+of+ADAMTS13+identifies+highly+conserved+domains+essential+for+allosteric+regulation&amp;author=Muia&amp;journal=Blood&amp;year=2019&amp;volume=133&amp;issue=17&amp;pages=1899-1908&amp;doi=10.1182/blood-2018-11-886275&amp;pmid=30700419">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B11"></a><li class="reference" value="11">Barton JC, et al. Cattle-FRETS71, a novel fluorogenic substrate with broad applicability for characterizing ADAMTS13 properties and function. <i>J Thromb Haemost</i>. 2023;21(12):3393–3401.<div class="reference_linkouts">View this article via: <a target="_blank" href="https://doi.org/10.1016/j.jtha.2023.08.016"> CrossRef </a><a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/37633642"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=Cattle-FRETS71,+a+novel+fluorogenic+substrate+with+broad+applicability+for+characterizing+ADAMTS13+properties+and+function&amp;author=Barton&amp;journal=J%20Thromb%20Haemost&amp;year=2023&amp;volume=21&amp;issue=12&amp;pages=3393-3401&amp;doi=10.1016/j.jtha.2023.08.016&amp;pmid=37633642">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B12"></a><li class="reference" value="12">Lim GB. Warfarin: from rat poison to clinical use. [published online December 14, 2017]. <i>Nat Rev Cardiol</i>. <a target="_blank" href="https://doi.org/10.1038/nrcardio.2017">https://doi.org/10.1038/nrcardio.2017</a>. <div class="reference_linkouts">View this article via: <a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/29238065"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=Warfarin:+from+rat+poison+to+clinical+use&amp;author=Lim&amp;journal=Nat%20Rev%20Cardiol&amp;pages=&amp;pmid=29238065">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B13"></a><li class="reference" value="13">Montinari MR, et al. The first 3500 years of aspirin history from its roots – a concise summary. <i>Vascul Pharmacol</i>. 2019;113:1–8.<div class="reference_linkouts">View this article via: <a target="_blank" href="https://doi.org/10.1016/j.vph.2018.10.008"> CrossRef </a><a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/30391545"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=The+first+3500+years+of+aspirin+history+from+its+roots+%E2%80%93+a+concise+summary&amp;author=Montinari&amp;journal=Vascul%20Pharmacol&amp;year=2019&amp;volume=113&amp;pages=1-8&amp;doi=10.1016/j.vph.2018.10.008&amp;pmid=30391545">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B14"></a><li class="reference" value="14">McCarthy CP, et al. Running thin: implications of a heparin shortage. <i>Lancet</i>. 2020;395(10223):534–536.<div class="reference_linkouts">View this article via: <a target="_blank" href="https://doi.org/10.1016/S0140-6736(19)33135-6"> CrossRef </a><a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/31982034"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=Running+thin:+implications+of+a+heparin+shortage&amp;author=McCarthy&amp;journal=Lancet&amp;year=2020&amp;volume=395&amp;issue=10223&amp;pages=534-536&amp;doi=10.1016/S0140-6736(19)33135-6&amp;pmid=31982034">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B15"></a><li class="reference" value="15">Coppens M, et al. Translational success stories: development of direct thrombin inhibitors. <i>Circ Res</i>. 2012;111(7):920–929.<div class="reference_linkouts">View this article via: <a target="_blank" href="https://doi.org/10.1161/CIRCRESAHA.112.264903"> CrossRef </a><a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/22982873"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=Translational+success+stories:+development+of+direct+thrombin+inhibitors&amp;author=Coppens&amp;journal=Circ%20Res&amp;year=2012&amp;volume=111&amp;issue=7&amp;pages=920-929&amp;doi=10.1161/CIRCRESAHA.112.264903&amp;pmid=22982873">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B16"></a><li class="reference" value="16">Wilson ME, et al. Coagulation parameters following equine herpesvirus type 1 infection in horses. <i>Equine Vet J</i>. 2019;51(1):102–107.<div class="reference_linkouts">View this article via: <a target="_blank" href="https://doi.org/10.1111/evj.12843"> CrossRef </a><a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/29658149"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=Coagulation+parameters+following+equine+herpesvirus+type+1+infection+in+horses&amp;author=Wilson&amp;journal=Equine%20Vet%20J&amp;year=2019&amp;volume=51&amp;issue=1&amp;pages=102-107&amp;doi=10.1111/evj.12843&amp;pmid=29658149">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+<a class="in-page" name="B17"></a><li class="reference" value="17">Edington N, et al. Endothelial cell infection and thrombosis in paralysis caused by equid herpesvirus-1: equine stroke. <i>Arch Virol</i>. 1986;90(1–2):111–124.<div class="reference_linkouts">View this article via: <a target="_blank" href="https://doi.org/10.1007/BF01314149"> CrossRef </a><a target="_blank" href="http://www.ncbi.nlm.nih.gov/pubmed/3015074"> PubMed </a><a target="_blank" href="https://scholar.google.com/scholar_lookup?title=Endothelial+cell+infection+and+thrombosis+in+paralysis+caused+by+equid+herpesvirus-1:+equine+stroke&amp;author=Edington&amp;journal=Arch%20Virol&amp;year=1986&amp;volume=90&amp;issue=1%E2%80%932&amp;pages=111-124&amp;doi=10.1007/BF01314149&amp;pmid=3015074">
+
+				Google Scholar
+			</a>
+</div>
+</li>
+</ol></div>
+</dd></dl>
+</div>
+
+			<dl class='article-section' data-accordion>
+<dd class='accordion-navigation active'>
+<a href='#version_history'>
+<span class='toggle-icon'></span>
+<span class='section-title'>Version history</span>
+</a>
+<div class='content active' id='version_history'>
+<ul>
+<li>
+Version
+1
+(February 16, 2026):
+Electronic publication
+</li>
+</ul>
+</div>
+</dd>
+</dl>
+
+	</div>
+
+	<div class="large-3 columns show-for-large-up">
+		<div id='sidebar-container'>
+<div id='sidebar'>
+<div class='non-sticky-content'>
+<h4 class='subheader'>Article tools</h4>
+<ul class='side-nav' id='article-tools'>
+<li class='hide-for-small'>
+<a href="/articles/view/202267/pdf">View PDF <img class="article-tools-icon" src="//dm5migu4zj3pb.cloudfront.net/images/adobe_pdf_file_icon.png" /></a>
+</li>
+<li><a href="/articles/view/202267/cite">Download citation information</a></li>
+<li><a href="/eletters/submit/202267">Send a comment</a></li>
+<li><a href="/kiosks/terms">Terms of use</a></li>
+<li><a href="/kiosks/publish/abbreviations">Standard abbreviations</a></li>
+<li><a href="/feedback?reference=202267">Need help? Email the journal</a></li>
+<script>
+var addthis_share = {
+	email_template: 'jci_share_article',
+	email_vars: {
+		short_title: 'One Health horsepower in hemostasis: SEL1Lecting stable...',
+		author_list: 'Caitlin D. Schneider, James P. Luyendyk',
+	}
+}
+</script>
+<div class="addthis_sharing_toolbox" data-title="JCI - One Health horsepower in hemostasis: SEL1Lecting stable platelet adhesion"></div>
+
+</ul>
+
+
+
+
+
+<h4 class='subheader'>Metrics</h4>
+<div class='altmetric-embed centered' data-badge-popover='left' data-badge-type='medium-donut' data-doi='10.1172/JCI202267'></div>
+<ul class='side-nav' id='article-metrics'>
+<li><a href="/articles/view/202267/usage">Article usage</a></li>
+<li>
+<a href="/articles/view/202267/citations">Citations to this article
+<span class='article-citation-count'></span>
+</a></li>
+</ul>
+
+</div>
+<div class='sticky-content'>
+<h4 class='subheader'>Go to</h4>
+<div id='goto'>
+<ul class='side-nav'>
+<li><a href="#top">Top</a></li>
+<li><a href="#ABS">Abstract</a></li>
+<li><a href="#SEC1">SEL1L in platelets: off the beaten path</a></li>
+<li><a href="#SEC2">One Health paradigms have powered major antithrombotic advances</a></li>
+<li><a href="#SEC3">Betting on cross-disciplinary and cross-species exploration</a></li>
+<li><a href="#SEC4">Funding support</a></li>
+<li><a href="#ACK">Acknowledgments</a></li>
+<li><a href="#FN">Footnotes</a></li>
+<li><a href="#BIBL">References</a></li>
+<li><a href="#version_history">Version history</a></li>
+</ul>
+
+</div>
+</div>
+</div>
+</div>
+
+	</div>
+</div>
+<div class="row hide-for-small">
+	<div class="medium-12 columns">
+		<div style='width:100%; text-align: center;'>
+<div id='jci-article-interior-leaderboard-bottom'>
+<span class='secondary label'>Advertisement</span>
+<script>
+  try {
+    googletag.cmd.push(function() {
+      googletag.display('jci-article-interior-leaderboard-bottom');
+    })
+  } catch(e){}
+</script>
+</div>
+</div>
+
+	</div>
+</div>
+
+</div>
+<div class='large-2 medium-3 hide-for-small columns' style='padding: 12px 9px 12px 9px;'>
+<div style='width:100%; text-align: center;'>
+<div class='ad-interior-r-sideboard' id='jci-article-interior-skyscraper-right-col'>
+<span class='secondary label'>Advertisement</span>
+<script>
+  try {
+    googletag.cmd.push(function() {
+      googletag.display('jci-article-interior-skyscraper-right-col');
+    })
+  } catch(e){}
+</script>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+<div id='footer'>
+<div class='row panel-padding'>
+<div class='small-6 columns'>
+<div id='social-links'>
+<a onclick="trackOutboundLink(&#39;/twitter?ref=footer&#39;);" href="/twitter"><img title="Twitter" src="/assets/social/twitter-round-blue-78025a92064e3594e44e4ccf5446aefeafba696cd3c8e4a7be1850c7c9f62aba.png" /></a>
+<a onclick="trackOutboundLink(&#39;/facebook?ref=footer&#39;);" href="/facebook"><img title="Facebook" src="/assets/social/facebook-round-blue-2787910d46dcbdbee4bd34030fee044e5a77cfda2221af9191d437b2f5fadeb1.png" /></a>
+<a href="/rss"><img title="RSS" src="/assets/social/rss-round-color-6f5fa8e93dc066ee4923a36ba6a7cb97d53c5b77de78a2c7b2a721adc603f342.png" /></a>
+</div>
+
+<br>
+Copyright &#169; 2026
+<a href="http://www.the-asci.org">American Society for Clinical Investigation</a>
+<br>
+ISSN: 0021-9738 (print), 1558-8238 (online)
+</div>
+<div class='small-6 columns'>
+<div class='row'>
+<div class='small-12 columns'>
+<h4 class='notices-signup'>Sign up for email alerts</h4>
+<form action='https://notices.jci.org/subscribers/new' method='get'>
+<input name='utm_source' type='hidden' value='jci'>
+<input name='utm_medium' type='hidden' value='web'>
+<input name='utm_campaign' type='hidden' value='email_signup'>
+<input name='utm_content' type='hidden' value='footer'>
+<div class='row'>
+<div class='small-12 medium-9 columns'>
+<input name='email_address' placeholder='Your email address' required type='text'>
+</div>
+<div class='small-12 medium-3 columns'>
+<input class='button tiny orange' type='submit' value='Sign up'>
+</div>
+</div>
+</form>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+</div>
+<!--[if gt IE 8]><!--><script src="/assets/application-27f18b5fe3b7302e5b3e3c6d7cf9bb3f54759fad32679209f5aef429b89f3aef.js"></script><!--<![endif]-->
+<!--[if (lt IE 9)]>
+<script src="/assets/ie8/application-8c033a599105d459c98ea08bf9ef15e25d3fed26e913e4a8de4a5101d04025fd.js"></script>
+<![endif]-->
+<script src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-4d8389db4b0bb592" async="async"></script>
+<script src="//d1bxh8uas1mnw7.cloudfront.net/assets/embed.js" async="async"></script>
+
+	<script type="text/javascript">
+		jQuery(document).ready(function() {
+			ArticleStickyNav.init();
+			display_citation_count(202267);
+			setMaxGaSize(jQuery('div.inner-wrap .fixed.show-for-large-up'), jQuery('div#section-graphical-abstract img'));
+		});
+	</script>
+
+<!--[if lt IE 9]>
+<script src="/assets/ie8/ie8-1af1fadfa0df4a7f5fcf8fc444742398e0579e1d8aede97903d74bad8167eb5f.js"></script>
+<![endif]-->
+
+</body>
+</html>

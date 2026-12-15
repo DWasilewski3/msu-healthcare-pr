@@ -2680,6 +2680,13 @@
       "department": "College-level",
       "evidence_url": "https://doi.org/10.51894/001c.158361",
       "date": "2026-01-16"
+    },
+    {
+      "name": "Charles S Day",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.2106/jbjs.25.01106",
+      "date": "2026-02-25"
     }
   ]
 }

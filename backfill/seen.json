@@ -468,7 +468,12 @@
     "10.1017/s0954579425100886": "20251112-001",
     "10.51894/001c.158361": "20260116-001",
     "10.1038/s41569-026-01247-1": "20260105-001",
-    "10.64898/2026.01.26.701794": "20260128-001"
+    "10.64898/2026.01.26.701794": "20260128-001",
+    "10.3389/fonc.2026.1808752": "20260211-001",
+    "10.2106/jbjs.25.01106": "20260225-001",
+    "10.1038/s44303-026-00144-z": "20260220-001",
+    "10.1172/jci202267": "20260216-001",
+    "10.1038/s41586-026-10202-6": "20260207-001"
   },
   "pmids": {
     "41661792": "20240121-002",
@@ -747,7 +752,12 @@
     "41232568": "20251113-001",
     "41221819": "20251112-001",
     "41799876": "20260116-001",
-    "41582253": "20260105-001"
+    "41582253": "20260105-001",
+    "42211518": "20260211-001",
+    "41739900": "20260225-001",
+    "41720972": "20260220-001",
+    "41697747": "20260216-001",
+    "41652772": "20260207-001"
   },
   "urls": {
     "https://doi.org/10.1371/journal.pmen.0000005": "20240121-002",
@@ -1238,7 +1248,12 @@
     "https://doi.org/10.1017/s0954579425100886": "20251112-001",
     "https://doi.org/10.51894/001c.158361": "20260116-001",
     "https://doi.org/10.1038/s41569-026-01247-1": "20260105-001",
-    "https://doi.org/10.64898/2026.01.26.701794": "20260128-001"
+    "https://doi.org/10.64898/2026.01.26.701794": "20260128-001",
+    "https://doi.org/10.3389/fonc.2026.1808752": "20260211-001",
+    "https://doi.org/10.2106/jbjs.25.01106": "20260225-001",
+    "https://doi.org/10.1038/s44303-026-00144-z": "20260220-001",
+    "https://doi.org/10.1172/jci202267": "20260216-001",
+    "https://doi.org/10.1038/s41586-026-10202-6": "20260207-001"
   },
   "titles": {
     "impact mental health burden illness septicemia mortality among patients hospitalized cancer": "20240121-002",
@@ -1715,7 +1730,12 @@
     "systematic review meta analysis impact environmental disadvantage youth delayed reward discounting": "20251112-001",
     "improving diagnostic workup vertigo multidisciplinary review": "20260116-001",
     "environmental exposome heart failure risk progression": "20260105-001",
-    "mechanical stiffening promotes growth invasion mitogen activated protein kinase kinase mek inhibitor": "20260128-001"
+    "mechanical stiffening promotes growth invasion mitogen activated protein kinase kinase mek inhibitor": "20260128-001",
+    "inhibition gpr68 induces ferroptosis diffuse intrinsic pontine gliomas": "20260211-001",
+    "measuring value orthopaedics perspectives": "20260225-001",
+    "publisher correction hepatic organic anion transporting polypeptides oatps mri reporter proteins": "20260220-001",
+    "one health horsepower hemostasis sel1lecting stable platelet adhesion": "20260216-001",
+    "author correction phgdh heterogeneity potentiates cancer cell dissemination metastasis": "20260207-001"
   },
   "awards": {}
 }
