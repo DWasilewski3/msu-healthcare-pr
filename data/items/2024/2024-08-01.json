@@ -47,6 +47,26 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20240801-003",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "ApolloMD Announces Winner of 2024 Emergency Medicine Scholarship for Residents",
+      "summary": "prnewswire.com published a story involving the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "prnewswire.com",
+          "url": "https://www.prnewswire.com/news-releases/apollomd-announces-winner-of-2024-emergency-medicine-scholarship-for-residents-302212703.html",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

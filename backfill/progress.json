@@ -643,7 +643,32 @@
         "wayback failed: The read operation timed out",
         "News pages confirmed 4 of 5; capped 0",
         "Re-opened 11 items; dropped 11"
-      ]
+      ],
+      "news_pass": {
+        "finished": "2026-12-15T18:04:33-05:00",
+        "candidates": 6,
+        "kept_new": 6,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 0,
+        "dropped_unverified": 0,
+        "notes": [
+          "GDELT query 2 status 429",
+          "GDELT query 3 status 429",
+          "GDELT candidates 11",
+          "EurekAlert query 0 links 50",
+          "EurekAlert query 1 links 12",
+          "EurekAlert query 2 links 50",
+          "EurekAlert query 3 links 0",
+          "EurekAlert candidates 112",
+          "Wayback msutoday.msu.edu/news/* status 0",
+          "Wayback osteopathicmedicine.msu.edu/news* status 0",
+          "Wayback nursing.msu.edu/news* status 200",
+          "Wayback candidate URLs 7",
+          "News pages confirmed 6 of 130; campus 119 outside 11 capped 0",
+          "Re-opened 6 items; dropped 0"
+        ]
+      }
     },
     "2024-08": {
       "status": "done",

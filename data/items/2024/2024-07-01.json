@@ -1,0 +1,25 @@
+{
+  "date": "2024-07-01",
+  "items": [
+    {
+      "id": "20240701-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Federal grant supports infant and maternal health in Dearborn",
+      "summary": "pressandguide.com published a story involving the College of Human Medicine. Ali Abazeed said \"This initiative will provide critical programming for mothers and children when they are most in need. This is in direct alignment with the DPH vision of health\".",
+      "sources": [
+        {
+          "name": "pressandguide.com",
+          "url": "https://www.pressandguide.com/2024/07/01/federal-grant-supports-infant-and-maternal-health-in-dearborn/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
