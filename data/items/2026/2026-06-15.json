@@ -1,0 +1,27 @@
+{
+  "date": "2026-06-15",
+  "items": [
+    {
+      "id": "20260615-001",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "people": [
+        "Satyajit Tripathy"
+      ],
+      "type": "risk",
+      "headline": "Retraction Note: Surface modification minimizes the toxicity of silver nanoparticles: an in vitro and in vivo study.",
+      "summary": "A retraction notice was published for work involving Satyajit Tripathy in Immunology at the College of Human Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Journal of biological inorganic chemistry : JBIC : a publication of the Society of Biological Inorganic Chemistry",
+          "url": "https://doi.org/10.1007/s00775-026-02157-w",
+          "tier": 2
+        }
+      ],
+      "score": 35,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "medium"
+    }
+  ]
+}

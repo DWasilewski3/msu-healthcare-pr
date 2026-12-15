@@ -2883,6 +2883,83 @@
       "department": "College-level",
       "evidence_url": "https://doi.org/10.1007/s10880-026-10151-2",
       "date": "2026-04-08"
+    },
+    {
+      "name": "Tyler Lo",
+      "college": "Human Medicine",
+      "department": "Medical Education",
+      "evidence_url": "https://doi.org/10.3389/or.2026.1906725",
+      "date": "2026-06-11"
+    },
+    {
+      "name": "Boyd F Richards",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3389/or.2026.1906725",
+      "date": "2026-06-11"
+    },
+    {
+      "name": "Armando Bunjaj",
+      "college": "Human Medicine",
+      "department": "Medical Education",
+      "evidence_url": "https://doi.org/10.3389/or.2026.1906725",
+      "date": "2026-06-11"
+    },
+    {
+      "name": "Jeffrey P Turnbull",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3389/or.2026.1906725",
+      "date": "2026-06-11"
+    },
+    {
+      "name": "Shivum Desai",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3389/or.2026.1906725",
+      "date": "2026-06-11"
+    },
+    {
+      "name": "Ammar Alsalahi",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3389/or.2026.1906725",
+      "date": "2026-06-11"
+    },
+    {
+      "name": "Charles S Day",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.2106/jbjs.26.00229",
+      "date": "2026-06-03"
+    },
+    {
+      "name": "Tammy Movsas",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1056/nejmc2605697",
+      "date": "2026-06-24"
+    },
+    {
+      "name": "Indra Adrianto",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1172/jci.insight.200187",
+      "date": "2026-06-22"
+    },
+    {
+      "name": "Satyajit Tripathy",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1007/s00775-026-02157-w",
+      "date": "2026-06-15"
+    },
+    {
+      "name": "Rana Awdish",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1001/jamanetworkopen.2026.16641",
+      "date": "2026-06-11"
     }
   ]
 }

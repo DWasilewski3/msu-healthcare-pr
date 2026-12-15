@@ -485,7 +485,19 @@
     "10.1186/s12987-026-00810-9": "20260428-001",
     "10.1007/s10461-026-05137-y": "20260403-001",
     "10.1007/s10880-026-10151-2": "20260408-001",
-    "10.1001/jamanetworkopen.2026.5014": "20260409-001"
+    "10.1001/jamanetworkopen.2026.5014": "20260409-001",
+    "10.3389/or.2026.1906725": "20260611-002",
+    "10.17179/excli2026-9644": "20260609-001",
+    "10.2106/jbjs.26.00229": "20260603-002",
+    "10.1056/nejmc2605697": "20260624-001",
+    "10.1172/jci.insight.200187": "20260622-001",
+    "10.1097/ncq.0000000000000993": "20260619-002",
+    "10.1097/ncq.0000000000000991": "20260619-001",
+    "10.1001/jamanetworkopen.2026.18883": "20260617-001",
+    "10.1007/s00775-026-02157-w": "20260615-001",
+    "10.21203/rs.3.rs-9878473/v1": "20260610-001",
+    "10.1001/jamanetworkopen.2026.16641": "20260611-001",
+    "10.1056/nejmoa2601337": "20260603-001"
   },
   "pmids": {
     "41661792": "20240121-002",
@@ -781,7 +793,19 @@
     "42050684": "20260428-001",
     "42045639": "20260403-001",
     "42010055": "20260408-001",
-    "41954938": "20260409-001"
+    "41954938": "20260409-001",
+    "42577360": "20260611-002",
+    "42517087": "20260609-001",
+    "42233949": "20260603-002",
+    "42341313": "20260624-001",
+    "42325093": "20260622-001",
+    "42319361": "20260619-002",
+    "42319357": "20260619-001",
+    "42307947": "20260617-001",
+    "42295432": "20260615-001",
+    "42282032": "20260610-001",
+    "42275060": "20260611-001",
+    "42233621": "20260603-001"
   },
   "urls": {
     "https://doi.org/10.1371/journal.pmen.0000005": "20240121-002",
@@ -1296,7 +1320,19 @@
     "https://doi.org/10.1007/s10461-026-05137-y": "20260403-001",
     "https://doi.org/10.1007/s10880-026-10151-2": "20260408-001",
     "https://doi.org/10.1001/jamanetworkopen.2026.5014": "20260409-001",
-    "https://www.wkar.org/wkar-news/2026-04-10/controversial-merger-of-two-michigan-state-university-colleges-approved-in-board-of-trustees-meeting": "20260410-001"
+    "https://www.wkar.org/wkar-news/2026-04-10/controversial-merger-of-two-michigan-state-university-colleges-approved-in-board-of-trustees-meeting": "20260410-001",
+    "https://doi.org/10.3389/or.2026.1906725": "20260611-002",
+    "https://doi.org/10.17179/excli2026-9644": "20260609-001",
+    "https://doi.org/10.2106/jbjs.26.00229": "20260603-002",
+    "https://doi.org/10.1056/nejmc2605697": "20260624-001",
+    "https://doi.org/10.1172/jci.insight.200187": "20260622-001",
+    "https://doi.org/10.1097/ncq.0000000000000993": "20260619-002",
+    "https://doi.org/10.1097/ncq.0000000000000991": "20260619-001",
+    "https://doi.org/10.1001/jamanetworkopen.2026.18883": "20260617-001",
+    "https://doi.org/10.1007/s00775-026-02157-w": "20260615-001",
+    "https://doi.org/10.21203/rs.3.rs-9878473/v1": "20260610-001",
+    "https://doi.org/10.1001/jamanetworkopen.2026.16641": "20260611-001",
+    "https://doi.org/10.1056/nejmoa2601337": "20260603-001"
   },
   "titles": {
     "impact mental health burden illness septicemia mortality among patients hospitalized cancer": "20240121-002",
@@ -1793,7 +1829,19 @@
     "hiv pre exposure prophylaxis prep initiation cascade patient experiences primary care health": "20260403-001",
     "role psychosocial risk status relation outcomes following cognitive behavioral therapy youth abdominal": "20260408-001",
     "survival treatment patterns stage iii inflammatory noninflammatory breast cancer": "20260409-001",
-    "controversial merger two colleges approved board trustees meeting": "20260410-001"
+    "controversial merger two colleges approved board trustees meeting": "20260410-001",
+    "glioblastoma neuro immune network disorder rethinking tumor microenvironment neural circuit integration therapeutic": "20260611-002",
+    "retraction landmark glyphosate safety publication williams kroes munro 2000 should reversed": "20260609-001",
+    "cost analysis foundational measuring value commentary article jeffrey mun drivers labor supply": "20260603-002",
+    "clinical implications minipuberty": "20260624-001",
+    "single cell spatial profiling identifies mucosal like epithelial signature hidradenitis suppurativa tunnels": "20260622-001",
+    "making stick science implementation": "20260619-002",
+    "evidence synthesis agile design bridging gap between evidence based practice quality improvement": "20260619-001",
+    "gestational exposure classes priority chemicals birth outcomes echo cohort": "20260617-001",
+    "retraction note surface modification minimizes toxicity silver nanoparticles vitro vivo": "20260615-001",
+    "reliability assessment metal quantification formalin fixed paraffin embedded human liver tissue studying": "20260610-001",
+    "remote monitoring approaches reduce readmissions after infection sepsis randomized clinical trial": "20260611-001",
+    "obexelimab treatment igg4 related disease": "20260603-001"
   },
   "awards": {}
 }

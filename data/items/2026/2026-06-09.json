@@ -1,0 +1,27 @@
+{
+  "date": "2026-06-09",
+  "items": [
+    {
+      "id": "20260609-001",
+      "college": "Human Medicine",
+      "department": "Pharmacology and Toxicology",
+      "people": [
+        "Norbert E Kaminski"
+      ],
+      "type": "risk",
+      "headline": "Retraction of the landmark glyphosate safety publication by Williams, Kroes and Munro (2000) should be reversed.",
+      "summary": "A retraction notice was published for work involving Norbert E Kaminski in Pharmacology and Toxicology at the College of Human Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "EXCLI journal",
+          "url": "https://doi.org/10.17179/excli2026-9644",
+          "tier": 2
+        }
+      ],
+      "score": 35,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "low"
+    }
+  ]
+}
