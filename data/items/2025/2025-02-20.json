@@ -1,0 +1,136 @@
+{
+  "date": "2025-02-20",
+  "items": [
+    {
+      "id": "20250220-001",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "people": [
+        "Bin Chen",
+        "Yuehua Cui"
+      ],
+      "type": "publication",
+      "headline": "STANCE: a unified statistical model to detect cell-type-specific spatially variable genes in spatial transcriptomics.",
+      "summary": "Bin Chen and colleagues in Pediatrics and Human Development at the College of Human Medicine published a paper in Nature Communications.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://doi.org/10.1038/s41467-025-57117-w",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250220-002",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "people": [
+        "Jennifer Johnson",
+        "Amy M Loree",
+        "Alla Sikorskii",
+        "Leeanne Roman",
+        "James Dearing",
+        "Hannah Bolder"
+      ],
+      "type": "publication",
+      "headline": "A cluster randomized stepped wedge implementation trial of scale-up approaches to ending pregnancy-related and -associated morbidity and mortality disparities in 12 Michigan counties: rationale and study protocol.",
+      "summary": "Jennifer Johnson and colleagues in Public Health at the College of Human Medicine published a paper in Implementation Science Communications.",
+      "sources": [
+        {
+          "name": "Implementation Science Communications",
+          "url": "https://doi.org/10.1186/s43058-024-00677-7",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250220-003",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Jesse Veenstra",
+        "David M. Ozog"
+      ],
+      "type": "publication",
+      "headline": "Benzoyl peroxide acne treatment shows no significant association with benzene-related cancers: A multicenter retrospective analysis.",
+      "summary": "Jesse Veenstra and colleagues in Medicine at the College of Human Medicine published a paper in Journal of the American Academy of Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of the American Academy of Dermatology",
+          "url": "https://doi.org/10.1016/j.jaad.2025.02.038",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250220-004",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Christine Neslund-Dudas",
+        "Samantha Tam"
+      ],
+      "type": "publication",
+      "headline": "Identifying Barriers to Being Offered and Accepting a Telehealth Visit for Cancer Care: Unpacking the Multi-Levels of Documented Racial Disparities in Telehealth Use.",
+      "summary": "Christine Neslund-Dudas and colleagues in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Health Services Research.",
+      "sources": [
+        {
+          "name": "Health Services Research",
+          "url": "https://doi.org/10.1111/1475-6773.14461",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250220-005",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Henry W. Lim",
+        "David M. Ozog"
+      ],
+      "type": "publication",
+      "headline": "Photodynamic therapy: Clinical applications in dermatology.",
+      "summary": "Henry W. Lim and colleagues at the College of Human Medicine published a paper in Journal of the American Academy of Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of the American Academy of Dermatology",
+          "url": "https://doi.org/10.1016/j.jaad.2024.12.050",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

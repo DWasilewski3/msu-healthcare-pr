@@ -1,0 +1,30 @@
+{
+  "date": "2025-02-01",
+  "items": [
+    {
+      "id": "20250201-001",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "people": [
+        "Alan P. Baptist"
+      ],
+      "type": "publication",
+      "headline": "Sustained Effectiveness With Long-Term Lanadelumab Treatment: An EMPOWER Subgroup Analysis",
+      "summary": "Alan P. Baptist in Immunology at the College of Human Medicine published a paper in Journal of Allergy and Clinical Immunology.",
+      "sources": [
+        {
+          "name": "Journal of Allergy and Clinical Immunology",
+          "url": "https://doi.org/10.1016/j.jaci.2024.12.661",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2025-02-12",
+  "items": [
+    {
+      "id": "20250212-001",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Mustafa M. Turkmani"
+      ],
+      "type": "publication",
+      "headline": "The effect of sodium-glucose co-transporter 2 inhibitors on clinical outcomes after acute myocardial infarction: a systematic review and meta-analysis of randomized controlled trials.",
+      "summary": "Mustafa M. Turkmani in Internal Medicine at the College of Human Medicine published a paper in Future cardiology.",
+      "sources": [
+        {
+          "name": "Future cardiology",
+          "url": "https://doi.org/10.1080/14796678.2025.2464449",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

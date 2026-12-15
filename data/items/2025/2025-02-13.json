@@ -1,0 +1,59 @@
+{
+  "date": "2025-02-13",
+  "items": [
+    {
+      "id": "20250213-001",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "people": [
+        "Erin N. Haley",
+        "Jordan Braciszewski",
+        "Amy M Loree",
+        "Lisa Renee Miller-Matero",
+        "Arthur Carlin"
+      ],
+      "type": "publication",
+      "headline": "Gender and Racial Differences in the Overvaluation of Shape, Weight, Excess Skin, and Psychosocial Correlates Following Bariatric Surgery.",
+      "summary": "Erin N. Haley and colleagues in Health Policy and Health Services at the College of Human Medicine published a paper in Obesity Surgery.",
+      "sources": [
+        {
+          "name": "Obesity Surgery",
+          "url": "https://doi.org/10.1007/s11695-025-07736-5",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250213-002",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "people": [
+        "Jaspreet Singh"
+      ],
+      "type": "publication",
+      "headline": "Generation and Characterization of Human iPSC-Derived Astrocytes with Potential for Modeling X-Linked Adrenoleukodystrophy Phenotypes.",
+      "summary": "Jaspreet Singh in Physiology at the College of Human Medicine published a paper in International Journal of Molecular Sciences.",
+      "sources": [
+        {
+          "name": "International Journal of Molecular Sciences",
+          "url": "https://doi.org/10.3390/ijms26041576",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

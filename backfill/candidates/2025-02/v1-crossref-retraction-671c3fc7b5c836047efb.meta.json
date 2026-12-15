@@ -1,0 +1,4 @@
+{
+  "status": 200,
+  "url": "https://api.crossref.org/works?filter=update-type%3Aretraction%2Cfrom-update-date%3A2025-02-01%2Cuntil-update-date%3A2025-02-28&query.affiliation=Michigan+State+University&rows=200&mailto=h0ravpjf%40mail.grokbot.com"
+}

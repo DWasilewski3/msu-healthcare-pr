@@ -1003,7 +1003,63 @@
       ]
     },
     "2025-02": {
-      "status": "pending"
+      "status": "done",
+      "started": "2026-12-14T19:35:56-05:00",
+      "finished": "2026-12-14T19:35:56-05:00",
+      "threshold": 25,
+      "candidates": 1571,
+      "merged": 779,
+      "kept": 31,
+      "dropped_low_score": 169,
+      "dropped_not_in_scope": 573,
+      "dropped_unverified": 0,
+      "by_origin": {
+        "pubmed": 421,
+        "openalex": 659,
+        "europepmc": 318,
+        "reporter": 2,
+        "crossref": 1,
+        "nsf": 25,
+        "usaspending": 100,
+        "gdelt": 28,
+        "courtlistener": 0
+      },
+      "by_type": {
+        "publication": 29,
+        "risk": 1,
+        "news": 1
+      },
+      "by_college": {
+        "Human Medicine": 28,
+        "Nursing": 1,
+        "Osteopathic Medicine": 2
+      },
+      "risk": 1,
+      "henry_ford": 23,
+      "notes": [
+        "Carried from earlier queries: 26",
+        "OpenAlex institution I87216513",
+        "PubMed msu pmids 426",
+        "PubMed chm pmids 79",
+        "PubMed com pmids 25",
+        "PubMed nursing pmids 12",
+        "PubMed hfh pmids 38",
+        "PubMed risk pmids 3",
+        "PubMed articles parsed 421",
+        "OpenAlex works 659 institution I87216513",
+        "Europe PMC records 318",
+        "NIH RePORTER records 2",
+        "biorxiv failed: The read operation timed out",
+        "Crossref risk records 1",
+        "NSF records 25",
+        "USAspending records 100",
+        "GDELT candidates 28",
+        "CourtListener status 401 (no token; public search blocked)",
+        "wayback failed: The read operation timed out",
+        "News pages confirmed 19 of 28; capped 0",
+        "Bot wall on https://doi.org/10.1093/schbul/sbaf020",
+        "Re-opened 13 items; dropped 6"
+      ]
     },
     "2025-03": {
       "status": "pending"

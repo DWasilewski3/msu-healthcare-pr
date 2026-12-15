@@ -1,0 +1,55 @@
+{
+  "date": "2025-02-04",
+  "items": [
+    {
+      "id": "20250204-001",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "people": [
+        "Andrea E. Cassidy‐Bushrow"
+      ],
+      "type": "publication",
+      "headline": "Associations among positive child health measures in the environmental influences on child health outcomes (ECHO) cohort.",
+      "summary": "Andrea E. Cassidy‐Bushrow in Pediatrics and Human Development at the College of Human Medicine published a paper in Quality of Life Research.",
+      "sources": [
+        {
+          "name": "Quality of Life Research",
+          "url": "https://doi.org/10.1007/s11136-025-03900-7",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250204-002",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "people": [
+        "Pedro Arturo Villablanca"
+      ],
+      "type": "publication",
+      "headline": "Beyond the Valve: When Kidneys Shape the Destiny of M-TEER Outcomes.",
+      "summary": "Pedro Arturo Villablanca in Cardiovascular Medicine at the College of Human Medicine published a paper in JACC Asia.",
+      "sources": [
+        {
+          "name": "JACC Asia",
+          "url": "https://doi.org/10.1016/j.jacasi.2024.12.005",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}
