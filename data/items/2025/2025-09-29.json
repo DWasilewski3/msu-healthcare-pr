@@ -1,0 +1,55 @@
+{
+  "date": "2025-09-29",
+  "items": [
+    {
+      "id": "20250929-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Sudhaker D. Rao"
+      ],
+      "type": "publication",
+      "headline": "Personalizing denosumab therapy in postmenopausal Indian women with osteoporosis: predictive role of bone turnover markers and body mass index in determining dosing interval",
+      "summary": "Sudhaker D. Rao at the College of Human Medicine published a paper in Osteoporosis International.",
+      "sources": [
+        {
+          "name": "Osteoporosis International",
+          "url": "https://doi.org/10.1007/s00198-025-07703-x",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250929-002",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Eric Adjei Boakye"
+      ],
+      "type": "publication",
+      "headline": "U.S. Vietnamese Parents' Perceptions of Different Approaches for Confirming Adolescent HPV Vaccination Records in Research Studies",
+      "summary": "Eric Adjei Boakye in Public Health Sciences at the College of Human Medicine published a paper in Health Expectations.",
+      "sources": [
+        {
+          "name": "Health Expectations",
+          "url": "https://doi.org/10.1111/hex.70448",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

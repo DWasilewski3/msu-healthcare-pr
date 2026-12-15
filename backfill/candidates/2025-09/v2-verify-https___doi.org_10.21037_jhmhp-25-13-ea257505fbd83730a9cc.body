@@ -1,0 +1,761 @@
+<?xml version="1.0" encoding="UTF-8"?><!doctype html><!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en"> <![endif]--><!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en"> <![endif]--><!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en"> <![endif]--><!--[if gt IE 8]><!--><html class="no-js" lang="en"> <!--<![endif]--><head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-T2Q9C23B');</script>
+    <!-- End Google Tag Manager -->
+    
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="application-name" content="https://jhmhp.amegroups.org"/>
+
+    <title>Role of physician-nurse-patient hospital rounds on patient safety and quality of care: a review of community hospital experience - Wasfie - Journal of Hospital Management and Health Policy</title>
+    <meta name="description" content="Role of physician-nurse-patient hospital rounds on patient safety and quality of care: a review of community hospital experience"/>
+        <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" />
+
+	<meta name="DC.Contributor.Sponsor" xml:lang="en" content=""/>
+	<meta name="DC.Creator.PersonalName" content="Tarik Wasfie"/>
+	<meta name="DC.Creator.PersonalName" content="Autumm Heeter"/>
+	<meta name="DC.Date.created" scheme="ISO8601" content="2025-09-04"/>
+	<meta name="DC.Date.dateSubmitted" scheme="ISO8601" content="2025-09-04"/>
+	<meta name="DC.Date.issued" scheme="ISO8601" content="2025-09-30"/>
+	<meta name="DC.Date.modified" scheme="ISO8601" content="2025-09-25"/>
+	<meta name="DC.Description" xml:lang="en" content=""/>
+	<meta name="DC.Format" scheme="IMT" content="application/pdf"/>		
+	<meta name="DC.Format" scheme="IMT" content="text/html"/>		
+	<meta name="DC.Format" scheme="IMT" content="application/pdf"/>		
+	<meta name="DC.Format" scheme="IMT" content="application/pdf"/>		
+	<meta name="DC.Identifier" content="9753"/>
+		<meta name="DC.Identifier.DOI" content="10.21037/jhmhp-25-13"/>
+	<meta name="DC.Identifier.URI" content="https://jhmhp.amegroups.org/article/view/9753"/>
+	<meta name="DC.Language" scheme="ISO639-1" content="en"/>
+	<meta name="DC.Source" content="Journal of Hospital Management and Health Policy"/>
+	<meta name="DC.Source.ISSN" content="2523-2533"/>
+	<meta name="DC.Source.Issue" content="0"/>
+	<meta name="DC.Source.URI" content="https://jhmhp.amegroups.org/"/>
+	<meta name="DC.Source.Volume" content="9"/>
+	<meta name="DC.Title" content="Role of physician-nurse-patient hospital rounds on patient safety and quality of care: a review of community hospital experience"/>
+		<meta name="DC.Type" content="Text.Serial.Journal"/>
+	<meta name="DC.Type.articleType" content="Brief Report"/>	
+    <meta name="gs_meta_revision" content="1.1" />
+<meta name="citation_title" content="Role of physician-nurse-patient hospital rounds on patient safety and quality of care: a review of community hospital experience"/>
+	<meta name="citation_author" content="Tarik Wasfie"/>
+	<meta name="citation_author" content="Autumm Heeter"/>
+            <meta name="citation_publication_date" content="2025/09/30"/>
+    
+    <meta name="citation_online_date" content="2025/09/03"/>
+    <meta name="citation_doi" content="10.21037/jhmhp-25-13"/>
+<meta name="citation_volume" content="9"/>
+<meta name="citation_issue" content="0"/>
+		<meta name="citation_pdf_url" content="https://jhmhp.amegroups.org/article/view/9753/pdf"/>
+<meta name="citation_fulltext_html_url" content="https://jhmhp.amegroups.org/article/view/9753/html"/>
+<meta name="citation_abstract_html_url" content="https://jhmhp.amegroups.org/article/view/9753"/>
+<meta name="citation_journal_title" content="Journal of Hospital Management and Health Policy"/>
+<meta name="citation_issn" content="2523-2533"/>
+<meta name="citation_language" content="en"/>
+<meta name="citation_publisher" content="AME Publishing Company"/>
+    
+    <meta name="twitter:card" content="summary"/>
+<meta property="og:image" content="https://cdn.amegroups.cn/journals/tgh/images/jhmhp/apple-touch-icon-144x144.png"/>
+<meta property="og:title" content="Role of physician-nurse-patient hospital rounds on patient safety and quality of care: a review of community hospital experience"/>
+<meta property="og:description" content="Role of physician-nurse-patient hospital rounds on patient safety and quality of care: a review of community hospital experience"/>
+
+<link rel="shortcut icon" href="//cdn.amegroups.cn/journals/tgh/images/jhmhp/favicon.ico">
+<link href="https://jhmhp.amegroups.org" title="Journal of Hospital Management and Health Policy" rel="index"/>
+
+<link type="text/css" href="//cdn.amegroups.cn/journals/tgh/styles/bootstrap.css?v=20261215100917-5aa3f3e2-393d-4a4f-ab8d-a8136fc07131
+" rel="stylesheet"/>
+<link type="text/css" href="//cdn.amegroups.cn/journals/tgh/styles/bootstrap-responsive.css?v=20261215100917-5aa3f3e2-393d-4a4f-ab8d-a8136fc07131
+" rel="stylesheet"/>
+<link type="text/css" href="//cdn.amegroups.cn/journals/tgh/styles/most.css?v=20261215100917-5aa3f3e2-393d-4a4f-ab8d-a8136fc07131
+" rel="stylesheet"/>
+    <link type="text/css" href="//cdn.amegroups.cn/journals/tgh/styles/jhmhp.css?v=20261215100917-5aa3f3e2-393d-4a4f-ab8d-a8136fc07131
+" rel="stylesheet"/>
+    <link rel="apple-touch-icon" href="//cdn.amegroups.cn/journals/tgh/images/jhmhp/apple-touch-icon.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="//cdn.amegroups.cn/journals/tgh/images/jhmhp/apple-touch-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="//cdn.amegroups.cn/journals/tgh/images/jhmhp/apple-touch-icon-114x114.png" />
+    <link rel="apple-touch-icon" sizes="144x144" href="//cdn.amegroups.cn/journals/tgh/images/jhmhp/apple-touch-icon-144x144.png" />
+
+<script src="//cdn.amegroups.cn/journals/tgh/js/modernizr-2.0.min.js?v=20261215100917-5aa3f3e2-393d-4a4f-ab8d-a8136fc07131
+"></script>
+<script src="//cdn.amegroups.cn/journals/tgh/js/jquery-3.2.1.js?v=20261215100917-5aa3f3e2-393d-4a4f-ab8d-a8136fc07131
+"></script>
+<script>
+     var journal_path = 'jhmhp';
+     var up_path = 'https://jhmhp.amegroups.org/manager/uploadImage/2';
+     var submit_upload_path = 'https://jhmhp.amegroups.org/author/saveSubmit/4';
+     document.cookie="user_id=0;path=/";
+</script>
+<script src="//cdn.amegroups.cn/journals/tgh/js/jquery-1.10.2.min.js?v=20261215100917-5aa3f3e2-393d-4a4f-ab8d-a8136fc07131
+" ></script><script src="//cdn.amegroups.cn/journals/tgh/js/jquery-migrate-1.2.1.js?v=20261215100917-5aa3f3e2-393d-4a4f-ab8d-a8136fc07131
+" ></script><script src="//cdn.amegroups.cn/journals/tgh/js/common.js?g=common&v=20261215100917-5aa3f3e2-393d-4a4f-ab8d-a8136fc07131
+" ></script>
+
+    <link rel="stylesheet" href="//cdn.amegroups.cn/static/iconmoon/style.css?v=20261215100917-5aa3f3e2-393d-4a4f-ab8d-a8136fc07131
+" type="text/css" />
+
+
+	<script language="javascript" type="text/javascript" src="//cdn.amegroups.cn/journals/tgh/js/articleView.js
+?v=20261215100917-5aa3f3e2-393d-4a4f-ab8d-a8136fc07131
+"></script>
+	<script language="javascript" type="text/javascript" src="//cdn.amegroups.cn/journals/tgh/js/pdfobject.js?v=20261215100917-5aa3f3e2-393d-4a4f-ab8d-a8136fc07131
+"></script>
+
+<link type="text/css" href="//cdn.amegroups.cn/static/ojs/public/global.css" rel="stylesheet"/>
+<script src="//cdn.amegroups.cn/static/ojs/public/global.js"></script></head><body class="journal-jhmhp controller-article action-view"><!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T2Q9C23B"height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) --><div id="container"><header id="header"><div name="ame-ad-100191"></div><div id="top-nav"><div class="container"><div id="user-bar"><div class="pull-left"><span>Have a website account?<a class="btn-login" href="https://jhmhp.amegroups.org/login">Log In</a> or<a class="btn-login btn-register" href="https://jhmhp.amegroups.org/user/register">Register</a><span class="hidden-phone"> for exclusive website content.</span></span></div>
+                        <div class="pull-right hidden-phone">
+                            <a class="btn-login" target="_blank" title="Subscribe" href="https://news.amepc.org/h/t/54119B546C97F4A2"><span class="icon-envelop"></span>&nbsp;Subscribe</a>
+                        </div>
+                    </div></div></div><div class="container"><div class="container"><div class="pull-left"><div id="logo"><a href="https://jhmhp.amegroups.org/"title="Journal of Hospital Management and Health Policy" ><img class="img-title" src="//cdn.amegroups.cn/journals/tgh/public/journals/30/homeHeaderTitleImage_en_US.png/w1400?v=VV20261215" alt="" onerror="this.style.display='none'"/></a></div></div><div id="search-form" class="pull-right">
+    <form method="post" action="" class="form-horizontal" onsubmit="return applySearch(true)">
+        <div class="control-group">
+            <div class="input-append">
+                <input type="text" id="search-query" name="query" placeholder="Search" maxlength="255" value="" class="span3"/>
+                <input type="submit" value="Go" class="btn"/>
+            </div>
+            <div class="text-right">
+                <a href="" onclick="return applySearch(false)" style="margin-left: 10px;">Advanced Search</a>
+            </div>
+        </div>
+    </form>
+</div>
+
+    <script>
+        /**
+         * 搜索表单提交方法
+         * 使用 Apply [All-Fields] 方式搜索
+         * term 搜索词有值则导向【Apply高级搜索结果页面】，无值则导向【Apply高级搜索页面】
+         * journals 默认为当前杂志
+         * issues 默认为当前杂志
+         */
+        function applySearch(search) {
+            // DC杂志ID
+            let dcJournalId = 10;
+            // 当前杂志缩写
+            let journalPath = 'jhmhp'
+            // 搜索词
+            let query = $('#search-query').val();
+            // 当前环境
+            let app_local = 'prod';
+            // Apply URL
+            let apply_url = '';
+
+            // 判定环境
+            if ( app_local === 'test' ) {
+                apply_url = '//apply.amegroups.net/';
+            }else{
+                apply_url = '//apply.amegroups.com/';
+            }
+
+            // 判断搜索词是否为空和是否有DC杂志ID
+            if (search && query && dcJournalId) {
+                // apply_url = apply_url+'s?term='+query+'&journals='+dcJournalId+'&issues='+dcJournalId;
+                apply_url = apply_url+'s?term='+query+'&journals='+dcJournalId;
+            }else{
+                // 判断是否有杂志缩写
+                if ( journalPath ) {
+                    apply_url = apply_url+'advanced?term='+journalPath+'[Journal]';
+                }else{
+                    apply_url = apply_url+'advanced';
+                }
+            }
+
+            // 另窗口打开
+            window.open(apply_url);
+            return false;
+        }
+    </script>
+</div><nav id="nav">
+    <ul class="clearfix">
+        <li><a href="https://jhmhp.amegroups.org/index">Home</a></li>
+                    <li>
+                <a href="#">Journal Info</a>
+                <ul class="clearfix">
+                    <li><a href="https://jhmhp.amegroups.org/about">About <span class="journal-path">jhmhp</span></a></li>
+                    <li><a href="/pages/view/indexing">Indexing and Archiving</a></li>
+		    <li><a href="https://jhmhp.amegroups.org/about/editorInChief">Editor-in-Chief</a></li>
+                    <li><a href="https://jhmhp.amegroups.org/about/editorialTeam">Editorial Board</a></li>
+                                                                                    <li><a href="https://jhmhp.amegroups.org/about/formereditor">Former Editorial Board</a></li>
+                    <li><a href="/pages/view/peer-review-process">Peer Review Process</a></li>
+                    <li><a href="/page/about/supplements-and-series">Supplements and Series</a></li>
+                    <li><a href="/page/about/advertising-policy">Advertising Policy</a></li>
+                    <li><a href="/pages/view/testimonials">Testimonials</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="#">For Authors</a>
+                <ul class="clearfix" style="min-width:255px;">
+                    <li><a href="/pages/view/guidelines-for-authors">Author Instructions</a></li>
+                    <li><a href="https://jhmhp.amegroups.org/author/submit">Online Submission</a></li>
+                                            <li><a href="/pages/view/submit-multimedia-files">Submit Multimedia Files</a></li>
+                                        <li><a href="/page/about/reference-style">Reference Style</a></li>
+                    <li><a href="http://editing.amegroups.cn/" target="_blank">AME Editing Service</a></li>
+                    <li><a href="/post/category/interviews-with-outstanding-authors">Interviews with Outstanding Authors</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">For Reviewers</a>
+                <ul class="clearfix">
+                    <li><a href="/pages/view/guidelines-for-reviewers">Guidelines for Reviewers</a></li>
+                    <li><a href="https://jhmhp.amegroups.org/reviewer">Online Review</a></li>
+                    <li><a href="/post/category/reviewers">Reviewers</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">Ethics and Policies</a>
+                <ul class="clearfix" style="min-width: 390px">
+                    <li><a href="https://www.amegroups.com/pages/journal-management#content-title" target="_blank">Journal Management (Editorial Roles)</a></li>
+                    <li><a href="/page/about/editorial-policies">Editorial Policies</a></li>
+                    <li><a href="https://www.amegroups.com/guideline-for-responsible-ai-usage" target="_blank">Guideline for Responsible AI Usage</a></li>
+                    <li><a href="/page/about/publication-ethics-policy">Publication Ethics Policy</a></li>
+                    <li><a href="/page/about/research-ethics-policy">Research Ethics Policy</a></li>
+                    <li><a href="/page/about/human-and-animal-rights">Human and Animal Rights</a></li>
+                    <li><a href="/page/about/authorship-and-contributorship">Authorship and Contributorship</a></li>
+                    <li><a href="/page/about/informed-consent-policy">Informed Consent Policy</a></li>
+                    <li><a href="/page/about/conflicts-of-interest">Conflicts of Interest</a></li>
+                    <li><a href="/page/about/data-sharing-policy">Data Sharing Policy</a></li>
+                    <li><a href="/page/about/open-access-statement">Open Access Statement</a></li>
+                    <li><a href="/page/about/content-licensing">Content Licensing</a></li>
+                    <li><a href="/page/about/copyright-and-permission">Copyright and Permission</a></li>
+                    <li><a href="/page/about/quality-control-system">Quality Control System</a></li>
+                    <li><a href="/page/about/data-and-reproducibility">Data and Reproducibility</a></li>
+                    <li><a href="/page/about/plagiarism-screening-policy">Policy of Screening for Plagiarism Process</a></li>
+                    <li><a href="/page/about/allegations-of-research-misconduct-policy">Policy of Dealing with Allegations of Research Misconduct</a></li>
+                    <li><a href="/page/about/the-process-for-handling-cases-requiring-corrections-retractions-and-editorial-expressions-of-concern">Corrections and Retractions</a></li>
+                    <li><a href="/page/about/complaints-and-appeals">Complaints and Appeals</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">Special Contents</a>
+                <ul class="clearfix" style="width: 280px;">
+                    <li><a href="/post/category/special-series">Special Series (Published)</a></li>
+                    <li><a href="/post/category/special-series-ongoing">Special Series (Ongoing)</a></li>
+                    <li><a href="https://jhmhp-zh.amegroups.cn" target="_blank">JHMHP Chinese Edition</a></li>
+                    <li><a href="/post/category/interviews-with-editorial-board-members">Interviews with Editorial Board Members</a></li>
+                                                                                                </ul>
+            </li>
+                                    <li><a href="https://jhmhp.amegroups.org/issue/archive">Archives</a></li>
+            <li><a href="https://jhmhp.amegroups.org/issue/publishAheadOfPrint">Online First</a></li>
+            <li><a href="/pages/view/article-processing-charges">Article Processing Charges</a></li>
+
+                            <li><a href="https://jhmhp.amegroups.org/announcement">News</a></li>
+            
+            
+
+            </ul>
+</nav>
+</div></header><div id="wrapper" role="main"><div class="container"><div id="breadcrumb">
+    <ul class="breadcrumb">
+        <li>
+            <a href="https://jhmhp.amegroups.org/index">Home</a>
+            <span class="divider">/</span></li>
+
+                    <li><a href="https://jhmhp.amegroups.org/issue/view/484" class="hierarchyLink">
+                                            Vol 9 (September 30, 2025)
+                    </a> <span class="divider">/</span></li>
+        
+        <li>Role of physician-nurse-patient hospital rounds on patient safety and quality of care: a review of community hospital ex...</li>
+
+    </ul>
+</div>
+<div class="row-fluid" style="min-height: 400px">
+    <div class="span9">
+        <input type="hidden" id="send_article_id" value="9753">
+        
+                <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd">
+<html><head><meta charset="utf-8"><meta name="dc.identifier" content="doi: 10.21037/jhmhp-25-13"><title>Role of physician-nurse-patient hospital rounds on patient safety and quality of care: a review of community hospital experience</title><style>
+        h2 * {
+            color: #fff
+        }
+    </style><style>
+        .highlight-box {
+            background: #ddd;
+            padding: 10px;
+        }
+    </style><style>
+        .meta.down {
+            text-align: right;
+        }
+
+        .meta.down .authors {
+            font-weight: bold;
+        }
+
+        .meta.down .affiliation {
+            font-style: italic;
+        }
+
+        .meta.down .affiliation aff country:after {
+            content: " ";
+            display: block;
+        }
+
+        .controller-article.action-view .figure.table {
+            background-color: #FFFCF0;
+            border: 1px solid #eac3af;
+            border-radius: 5px;
+            padding: 0;
+        }
+
+        .controller-article.action-view .figure.table .figure-content {
+            padding: 1.3846em;
+        }
+
+        .controller-article.action-view .figure.table .table_wrapper {
+            max-height: 80vh;
+            overflow: auto;
+        }
+
+        .controller-article.action-view .figure.table .table_wrapper table tr td img {
+            max-width: 200px;
+        }
+
+        .controller-article.action-view .figure.table .table_wrapper .tblwrap-foot {
+            font-size: .8461em;
+            margin: 1.3846em 0;
+        }
+    </style></head><body>
+    <article class="article"><header><script src="https://crossmark-cdn.crossref.org/widget/v2.0/widget.js" async></script><script src="https://cdn.amegroups.cn/static/js/mathJax/mml-svg.js?v=1.1"></script><a data-target="crossmark" style="cursor: pointer;float: right;width: 120px;"><img src="https://cdn.amegroups.cn/static/mirror/crossmark/widget/v2.0/CROSSMARK_Color_horizontal.svg" width="150"></a>
+            <div class="article-type">Brief Report</div>
+            <h1 class="title">Role of physician-nurse-patient hospital rounds on patient safety and quality of care: a review of community hospital experience</h1>
+            <div class="meta">
+                <p class="authors">Tarik Wasfie<sup>1,2,3</sup>, Autumm Heeter<sup>1</sup></p>
+                <p class="affiliation">
+                    <aff id="aff1"><sup>1</sup><institution content-type="dept">College of Medicine</institution>, <institution>Central Michigan University</institution>, <addr-line>Mount Pleasant, MI</addr-line>, <country country="us">USA</country>;
+                    </aff><aff id="aff2"><sup>2</sup><institution content-type="dept">College of Medicine</institution>, <institution>Michigan State University</institution>, <addr-line>East Lansing, MI</addr-line>, <country country="us">USA</country>;
+                    </aff><aff id="aff3"><sup>3</sup><institution>Department of Surgery, Henry Ford Genesys Hospital, Grand Blanc</institution>, <addr-line>MI</addr-line><addr-line>, <country country="us">USA</country></addr-line></aff></p>
+                <div class="correspond-author">
+                    <corresp id="cor1"><em>Correspondence to:</em> Tarik Wasfie, MD, FACS. Clinical Professor of Surgery, College of Medicine, Central Michigan University, Mount Pleasant, MI, USA; Clinical Professor of Surgery, College of Medicine, Michigan State University, East Lansing, MI, USA; Department of Surgery, Henry Ford Genesys Hospital, 1 Genesys Pkwy, Grand Blanc, MI 48438, USA. Email: <email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="twasfie@gmail.com">twasfie@gmail.com</email>.</corresp></div>
+                <hr><div id="abstract">
+                    <p><strong>Abstract: </strong>Physician-nurse-patient rounds remain one of the cornerstones of patient care and satisfaction. However, with the introduction of electronic medical records (EMR), this essential practice was pushed aside and reduced to minimal resulting in care fragmentation and unsatisfied patients. While rounding with medical student residents and allied healthcare workers focused primarily on teaching and education of the individual rounding with, it had unintentional consequences of improvement in patient satisfaction and overall care. As we continuously strive to improve patient outcome and care, perception of the patient&mdash;of the care they received during hospitalization is greatly influenced by personal attention from the first-hand caretakers, meaning physician and nurses; therefore, daily physician-nurses-patient rounding are the cornerstones of patient care and further solidified the belief we hold that personal care of our patients is worthwhile and not impossible to adapt. We carried between 2016 and 2017 a daily physician-nurse patient daily round with the aim to identify any gaps in patient care and patient perceptions of his care. Subsequent survey evaluation by the insurance institute calculated post-discharge, the patient recorded his satisfaction as high, medium, low, or none. These results were shared with the hospital. The results revealed a significant improvement in patient satisfaction post rounds. We concluded that in the day of computerized patient care, personal attention, and the physician-nurse approach to the patient care are one of the most important factors in patient satisfaction.</p>
+                </div>
+                <div id="keywords">
+                    <p><strong>Keywords:</strong> Physician-nurse round; patient satisfaction; rounding</p>
+                </div>
+                <hr><p>Received: 27 January 2025; Accepted: 27 June 2025; Published online: 03 September 2025.</p>
+                <p class="doi">doi: 10.21037/jhmhp-25-13</p>
+                <hr></div>
+        </header><section><p>In the current climate of electronic medical records (EMR), and the vast amount of information collected and stored about the patient, physicians and nurses had to keep pace with storing, analyzing, and evaluating that wealth of information. This time-consuming effort will undoubtedly take a sizeable slice of time from both physicians and nurses which is allocated to patient care, and thus daily physician-nurse rounds become the first victim.</p>
+            <p>At our community hospital, we carried out a project of rounding with our nurses during 2016/2017 and measured our patient satisfaction post-discharge. The patient received a survey from Medicare/Medicaid post-discharge. It had multiple sections related to the patient&rsquo;s satisfaction of his overall care during hospitalization (high, medium, low, none). These surveys were collected by the insurance institutes and sent later to the hospital as an indicator of how the patients rate their experience during hospitalization.</p>
+            <p>Genesys Hospital was positioned well to conduct this study:</p>
+            <ul style="list-style:upper-roman"><li>Non-profit organization with a high value for patient care, safety, and well-being.</li>
+                <li>A prior wellness program in Genesys Hospital for more than 10 years, reflecting the dedication and commitment of the institute as well as the individual personnel involved in it to improve patient-nurse-physician relationships with the ultimate aim of safe and successful patient outcomes.</li>
+                <li>The principal investigator (T.W.) has already established himself as an effective, reliable leader, educator, and researcher, having worked for more than 7 years with individual residents in collecting the data personally and participating actively in nursing education and communications. He worked closely with the institute in implementing and improving patient satisfaction with the nurses&rsquo; collaboration.</li>
+                <li>The institute had a strong commitment to nurses&rsquo; well-being as they annually celebrate Nurses Week, encourage physician-nurse-patient relationships, and recommend nurses for an award and recognition.</li>
+                <li>Advocate for physician-nurse communication regarding patient care and safety and removing any barriers between them.</li>
+                <li>Genesys had seven accredited residency programs in the following categories:
+                    <ul style="list-style:lower-roman"><li>Internal medicine: 39 residents;</li>
+                        <li>General surgery: 18 residents;</li>
+                        <li>Orthopedics: 16 residents;</li>
+                        <li>Family medicine: 37 residents;</li>
+                        <li>Podiatry: 6 residents;</li>
+                        <li>Obstetrics and gynecology: 12 residents;</li>
+                        <li>Pulmonary medicine, cardiology, oncology, and gastroenterology: 20 fellows.</li>
+                    </ul></li>
+            
+            <p>A total of 30 medical students from Michigan State University, Central Michigan University, and Kirksville College of Osteopathic Medicine (Kansas City, Kansas) had Genesys as their base hospital.</p>
+           
+                <li>Hospital statistics for fiscal year 2023 (FY-2023) as follows:
+                    <ul style="list-style:lower-roman"><li>Associates: 2,217;</li>
+                        <li>Physicians: 677;</li>
+                        <li>Licensed beds: 400;</li>
+                        <li>Discharges: 16,778;</li>
+                        <li>Emergency visits: 51,429;</li>
+                        <li>Outpatient clinics: 3,153;</li>
+                        <li>Births: 1,385.</li>
+                    </ul></li>
+            </ul><p>Patients were asked following discharge to evaluate their experience and were compared to data collected previously and it was an eye-opening experience when spending as little as 10 minutes with the nurse and patient at bedside would improve patient satisfaction and ultimately their care.</p>
+            <p>The positive result of the project came in the following areas:</p>
+            <ul style="list-style:upper-roman"><li>Strengthen the physician-nurse-patient relationship as physicians become more accessible to nurses and patients, answering their concerns and questions and laying out the plan of action (short- and long-term).</li>
+                <li>The nurses as a primary caretaker of the patient during their shift and time will be informed firsthand of patient progress, line of care, and will be given time to have all their questions answered.</li>
+                <li>The patient and the family had the opportunity to discuss the patient&rsquo;s well-being and the plan of care, which will improve patient satisfaction and reduce length of stay (<a href="#B1">1</a>).</li>
+                <li>Strengthen the bond between the physician and nurses and make it easier for the nurses to call and talk to the physician at a later time, without feeling intimidated.</li>
+                <li>The nurses will be able to answer patients&rsquo; questions and communicate with them in line with their physician&rsquo;s plan of action.</li>
+                <li>It will add great teaching opportunities to the residents, medical and nursing students, and enhance their firsthand knowledge of the patient condition as well as patient perceived notion that they are being treated compassionately by the medical team (<a href="#B2">2</a>). Furthermore, bedside teaching as compared to non-bedside teaching is valuable (<a href="#B2">2</a>).</li>
+            </ul><p>Ward rounds are an essential component of surgical and perioperative care (<a href="#B3">3</a>). They allow doctors to communicate with patients, assess their progress, and develop a treatment and management plan (<a href="#B3">3</a>). The quality of ward rounds may directly impact patient outcomes (<a href="#B4">4</a>,<a href="#B5">5</a>) with documentation being a key method of communication between clinicians (<a href="#B6">6</a>,<a href="#B7">7</a>).</p>
+            <p>Regulatory bodies have provided a standard of communication documents in doctor consult sheet (<a href="#B8">8</a>). Multiple studies have found that documentation during surgical ward rounds consistently fail to achieve these standards (<a href="#B4">4</a>,<a href="#B5">5</a>). Hospitals developed additional rounds mainly for education, interdisciplinary, unit manager round safety and quality rounds.</p>
+            <p>The question here is to construct a standardized physician-nurse round, and at the same time embrace government/hospital regulations by implementing EMR systems into the rounds. Use of software incorporated into the EMR system during the physician-nurses-patient round where the questions and answers are directly recorded at the same time as live discussion is critical for effective communication&mdash;it will embrace the EMR administrative requirements and, at the same, it will encompass the human-side of patient care by the physician, and, nurses, as well as other healthcare workers present. Therefore, the recommendation that an EMR program is developed and structured to fit into the daily rounds, where emphasis will be on the clinical changes in the patient condition, with the justification for the recommendations of the rounding physician, are all recorded on the spot in an efficient implementation.</p>
+            <p>The answer will rest on the individual physician with the support of hospital administration to develop a successful model for physician-nurse rounds by implementing the following:</p>
+            <ul style="list-style:upper-roman"><li>Always allocate a specific time for rounds acceptable to both the physicians and nurses.</li>
+                <li>Consider rounding as a part of an educational session for physicians, residents, medical students, nurses, and nursing students.</li>
+                <li>Physicians should familiarize themselves with the nurses taking care of their patients and vice-versa. This will allow more comfortable and casual conversations between them in regard to patient care.</li>
+                <li>Hospitals, medical-government agencies, and third-party payers should consider patient care and welfare as the primary goal rather than the computerized paperwork.</li>
+            </ul><p>The limitations of the study: first, it relays on patient&rsquo;s response exclusively on their satisfaction of the care they received from their care taker. It does not directly address the clinical outcome of their medical condition.</p>
+            <hr><h2 id="acknowledgments" class="section-title color-bg">Acknowledgments</h2>
+            <p>None.</p>
+            <hr><h2 id="Footnote" class="section-title color-bg">Footnote</h2>
+            <p><em>Peer Review File:</em> Available at <a href="https://jhmhp.amegroups.com/article/view/10.21037/jhmhp-25-13/prf" target="_blank">https://jhmhp.amegroups.com/article/view/10.21037/jhmhp-25-13/prf</a></p>
+            <p><em>Funding:</em> None.</p>
+            <p><em>Conflicts of Interest:</em> Both authors have completed the ICMJE uniform disclosure form (available at <a href="https://jhmhp.amegroups.com/article/view/10.21037/jhmhp-25-13/coif" target="_blank">https://jhmhp.amegroups.com/article/view/10.21037/jhmhp-25-13/coif</a>). The authors have no conflicts of interest to declare.</p>
+            <p content-type="note added in proof"><em>Ethical Statement:</em> The authors are accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved.</p>
+            <p content-type="note added in proof"><em>Open Access Statement:</em> This is an Open Access article distributed in accordance with the Creative Commons Attribution-NonCommercial-NoDerivs 4.0 International License (CC BY-NC-ND 4.0), which permits the non-commercial replication and distribution of the article with the strict proviso that no changes or edits are made and the original work is properly cited (including links to both the formal publication through the relevant DOI and the license). See: <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank">https://creativecommons.org/licenses/by-nc-nd/4.0/</a>.</p>
+            <hr><h2 id="references" class="section-title color-bg">References</h2>
+            <ol class="ref-item"><li id="B1">Dittman K, Hughes S. Increased Nursing Participation in Multidisciplinary Rounds to Enhance Communication, Patient Safety, and Parent Satisfaction. Crit Care Nurs Clin North Am 2018;30:445-455.e4. [<a href="http://dx.doi.org/10.1016/j.cnc.2018.07.002" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/30447805" target="_blank">PubMed</a>]</li>
+                <li id="B2">Reimer N, Herbener L. Round and round we go: rounding strategies to impact exemplary professional practice. Clin J Oncol Nurs 2014;18:654-60. [<a href="http://dx.doi.org/10.1188/14.CJON.18-06AP" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/25305021" target="_blank">PubMed</a>]</li>
+                <li id="B3">He R, Bhat S, Varghese C, et al. Interventions to Improve Patient Care on Surgical Ward Rounds: A Systematic Review. World J Surg 2023;47:3159-74. [<a href="http://dx.doi.org/10.1007/s00268-023-07221-z" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/37857927" target="_blank">PubMed</a>]</li>
+                <li id="B4">Krishnamohan N, Maitra I, Shetty VD. The surgical ward round checklist: improving patient safety and clinical documentation. J Multidiscip Healthc 2019;12:789-94. [<a href="http://dx.doi.org/10.2147/JMDH.S178896" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/31571896" target="_blank">PubMed</a>]</li>
+                <li id="B5">Fernando KJ, Siriwardena AK. Standards of documentation of the surgeon-patient consultation in current surgical practice. Br J Surg 2001;88:309-12. [<a href="http://dx.doi.org/10.1046/j.1365-2168.2001.01666.x" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/11167887" target="_blank">PubMed</a>]</li>
+                <li id="B6">Pucher PH, Aggarwal R, Darzi A. Surgical ward round quality and impact on variable patient outcomes. Ann Surg 2014;259:222-6. [<a href="http://dx.doi.org/10.1097/SLA.0000000000000376" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/24263319" target="_blank">PubMed</a>]</li>
+                <li id="B7">Duxbury O, Hili S, Afolayan J. Using a proforma to improve standards of documentation of an orthopaedic post-take ward round. BMJ Qual Improv Rep 2013;2:u200902.w699.</li>
+                <li id="B8">Good medical practice. the duties of a doctor registered with the General Medical Council. Med Educ 2001;35:70-8.</li>
+            </ol><div class="doi-number color-bg">doi: 10.21037/jhmhp-25-13<br><strong>Cite this article as:</strong> Wasfie T, Heeter A. Role of physician-nurse-patient hospital rounds on patient safety and quality of care: a review of community hospital experience. J Hosp Manag Health Policy 2025;9:32.</div>
+        </section></article></body></html>
+
+<input type="hidden" id="incrementArticleId" value="9753">
+<input type="hidden" id="incrementGalleryId" value="10004">
+
+    <script>
+        $(function(){
+            // ajax Increment Views
+
+            var aid = $('#incrementArticleId').val();
+            var gid = $('#incrementGalleryId').val();
+
+            var postId = '';
+
+            if( gid ) {
+                postId = aid+'/'+gid;
+            }else{
+                postId = aid;
+            }
+
+
+            if( postId ) {
+                $.ajax({
+                    url:"/article/incrementViews/"+postId,
+                    type:"POST",
+                    async:true,
+                    success: function(data) {
+                        // 处理数据
+                        console.log(data);
+                    },
+                });
+            }
+        })
+    </script>
+
+        
+            </div>
+    <div class="span3">
+        <div id="aside" class="aside">
+
+
+    <div class="galleries-block">
+        <h3 class="title">Article Options</h3>
+        <ul>
+                                        <li class="">
+                    <a class="pdf"
+                       target="_blank"
+                       href="https://jhmhp.amegroups.org/article/view/9753/pdf">
+                        <strong>
+                            PDF
+                        </strong>
+                        <input type="hidden" id="pdf"
+                               value="648">
+                        <span class="pull-right">648&nbsp;views</span>
+                    </a>
+                </li>
+                            <li class="active">
+                    <a class="full-text"
+                       target="_blank"
+                       href="https://jhmhp.amegroups.org/article/view/9753/html">
+                        <strong>
+                            Full Text
+                        </strong>
+                        <input type="hidden" id="full-text"
+                               value="1174">
+                        <span class="pull-right">1174&nbsp;views</span>
+                    </a>
+                </li>
+                            <li class="">
+                    <a class="peer-review-file"
+                       target="_blank"
+                       href="https://jhmhp.amegroups.org/article/view/9753/prf">
+                        <strong>
+                            Peer Review File
+                        </strong>
+                        <input type="hidden" id="peer-review-file"
+                               value="369">
+                        <span class="pull-right">369&nbsp;views</span>
+                    </a>
+                </li>
+                            <li class="">
+                    <a class="coi-form"
+                       target="_blank"
+                       href="https://jhmhp.amegroups.org/article/view/9753/coif">
+                        <strong>
+                            COI Form
+                        </strong>
+                        <input type="hidden" id="coi-form"
+                               value="327">
+                        <span class="pull-right">327&nbsp;views</span>
+                    </a>
+                </li>
+                        <li>
+                <a style="font: 14px arial; width:120px; background-color:transparent;" target="_blank" href="https://marketplace.copyright.com/rs-ui-web/mp/search/article/10.21037%2Fjhmhp-25-13">
+                        <img alt="Get Permission" style="margin-right:10px;margin-left:-3px;" src ="//cdn.amegroups.cn/static/image/5945e34c7a75afe40a8f7f6fa4a01e7a/get-permission-btn-big.png/w150" />
+                    </a>
+            </li>
+        </ul>
+    </div>
+
+    <div class="galleries-block">
+        <h3 class="title">Download Citation</h3>
+        <ul>
+            <li>
+                <a target="_blank" href="https://jhmhp.amegroups.org/rt/captureCite/9753/0/BibtexCitationPlugin">Bibtex</a>
+            </li>
+            <li>
+                <a target="_blank" href="https://jhmhp.amegroups.org/rt/captureCite/9753/0/EndNoteCitationPlugin">EndNote</a>
+            </li>
+            <li>
+                <a target="_blank" href="https://jhmhp.amegroups.org/rt/captureCite/9753/0/ProCiteCitationPlugin">ProCite</a>
+            </li>
+            <li>
+                <a target="_blank" href="https://jhmhp.amegroups.org/rt/captureCite/9753/0/RefManCitationPlugin">refMan</a>
+            </li>
+            <li>
+                <a target="_blank" href="https://jhmhp.amegroups.org/rt/captureCite/9753/0/RefWorksCitationPlugin">refWorks</a>
+            </li>
+        </ul>
+    </div>
+
+    <div class="galleries-block">
+        <h3 class="title">Share</h3>
+        <ul>
+            <li><a href="#"
+                   onclick="
+    window.open(
+      'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),
+      'facebook-share-dialog',
+      'width=626,height=436');
+    return false;">
+                    Share on Facebook
+                </a></li>
+            <li><a href="#"
+                   onclick="
+                           window.open(
+                           'https://twitter.com/intent/tweet?text=Role of physician-nurse-patient hospital rounds on patient safety and quality of care: a review of community hospital experience&url='+encodeURIComponent(location.href),
+                           'twitter-share-dialog',
+                           'width=626,height=436');
+                           return false;">
+                    Share on Twitter
+                </a></li>
+        </ul>
+    </div>
+    <div name="ame-ad-100195"></div>
+    
+        <script>
+            document.addEventListener("readystatechange", function () {
+                let isAddAsideEvent = false
+                if (document.readyState === "complete") {
+                    isAddAsideEvent = document.querySelector("#aside [name^='ame-ad-'] img")
+                    if (isAddAsideEvent) {
+                        document.querySelector("#aside [name^='ame-ad-']").style.display = "block"
+                        document.querySelector("#aside").classList.add("aside_ad")
+                        document.querySelector("#aside").style.top = 0
+                        document.querySelector("#aside").style.position = "relative"
+                    }else {
+                        let elem = document.querySelector("#aside [name^='ame-ad-']")
+                        if(elem){
+                          elem.style.display="none"
+                        }
+                    }
+                }
+            })
+        </script>
+    
+</div>    </div>
+</div>
+</div> <!-- .container --></div> <!-- #wrapper --><footer id="footer"><div class="footer-wrapper"><div class="container"><div class="row-fluid"><div class="span3"><h4>About</h4><p><a href="https://jhmhp.amegroups.org/about">Aims and Scope  Journal of Hospital Management and Health Policy (J Hosp Manag Health Policy; JHMHP; online ISSN 2523-2533) is an international, open access, peer-reviewed online journal for dissemin...</a></p></div><div class="span6 amepc-list"><ul class="unstyled"><h4 class="title">AME Publishing Company</h4><ul class="unstyled span6"><li><a href="https://acr.amegroups.com/" target="_blank" rel="noopener">AME Case Reports</a></li><li><a href="https://actr.amegroups.com/" target="_blank" rel="noopener">AME Clinical Trials Review</a></li><li><a href="https://amj.amegroups.org/" target="_blank" rel="noopener">AME Medical Journal</a></li><li><a href="https://asj.amegroups.com/" target="_blank" rel="noopener">AME Surgical Journal</a></li><li><a href="https://aob.amegroups.com/" target="_blank" rel="noopener">Annals of Blood</a></li><li><a href="https://abs.amegroups.org/" target="_blank" rel="noopener">Annals of Breast Surgery</a></li><li><a href="https://ace.amegroups.com/" target="_blank" rel="noopener">Annals of Cancer Epidemiology</a></li><li><a href="https://www.annalscts.com/" target="_blank" rel="noopener">Annals of Cardiothoracic Surgery</a></li><li><a href="https://aoe.amegroups.com/" target="_blank" rel="noopener">Annals of Esophagus</a></li><li><a href="https://aes.amegroups.com/" target="_blank" rel="noopener">Annals of Eye Science</a></li><li><a href="https://aoj.amegroups.org/" target="_blank" rel="noopener">Annals of Joint</a></li><li><a href="https://ales.amegroups.com/" target="_blank" rel="noopener">Annals of Laparoscopic and Endoscopic Surgery</a></li><li><a href="https://aol.amegroups.com/" target="_blank" rel="noopener">Annals of Lymphoma</a></li><li><a href="https://apm.amegroups.com/" target="_blank" rel="noopener">Annals of Palliative Medicine</a></li><li><a href="https://apc.amegroups.com/" target="_blank" rel="noopener">Annals of Pancreatic Cancer</a></li><li><a href="https://aot.amegroups.com/" target="_blank" rel="noopener">Annals of Thyroid</a></li><li><a href="https://atm.amegroups.com/" target="_blank" rel="noopener">Annals of Translational Medicine</a></li><li><a href="https://ajo.amegroups.com/" target="_blank" rel="noopener">Australian Journal of Otolaryngology</a></li><li><a href="https://bc.amegroups.org/" target="_blank" rel="noopener">Breast Communications</a></li><li><a href="https://cdt.amegroups.com/" target="_blank" rel="noopener">Cardiovascular Diagnosis and Therapy</a></li><li><a href="https://cco.amegroups.com/" target="_blank" rel="noopener">Chinese Clinical Oncology</a></li><li><a href="https://ccts.amegroups.com/" target="_blank" rel="noopener">Current Challenges in Thoracic Surgery</a></li><li><a href="https://fomm.amegroups.com/" target="_blank" rel="noopener">Frontiers of Oral and Maxillofacial Medicine</a></li><li><a href="https://gist.amegroups.com/" target="_blank" rel="noopener">Gastrointestinal Stromal Tumor</a></li><li><a href="https://gs.amegroups.com/" target="_blank" rel="noopener">Gland Surgery</a></li><li><a href="https://gpm.amegroups.com/" target="_blank" rel="noopener">Gynecology and Pelvic Medicine</a></li><li><a href="https://ht.amegroups.com/" target="_blank" rel="noopener">Health Technology</a></li><li><a href="https://hbsn.amegroups.com/" target="_blank" rel="noopener">Hepatobiliary Surgery and Nutrition</a></li></ul><ul class="unstyled span6"><li><a href="https://idea.amegroups.org/" target="_blank" rel="noopener">IDEA</a></li><li><a href="https://jeccm.amegroups.org/" target="_blank" rel="noopener">Journal of Emergency and Critical Care Medicine</a></li><li><a href="https://jgo.amegroups.com/" target="_blank" rel="noopener">Journal of Gastrointestinal Oncology</a></li><li><a href="https://jhmhp.amegroups.com/" target="_blank" rel="noopener">Journal of Hospital Management and Health Policy</a></li><li><a href="https://jlpm.amegroups.com/" target="_blank" rel="noopener">Journal of Laboratory and Precision Medicine</a></li><li><a href="https://jmai.amegroups.com/" target="_blank" rel="noopener">Journal of Medical Artificial Intelligence</a></li><li><a href="https://jni.amegroups.com/" target="_blank" rel="noopener">Journal of Neurointervention</a></li><li><a href="https://joma.amegroups.com/" target="_blank" rel="noopener">Journal of Oral and Maxillofacial Anesthesia</a></li><li><a href="https://jphe.amegroups.com/" target="_blank" rel="noopener">Journal of Public Health and Emergency</a></li><li><a href="https://jss.amegroups.com/" target="_blank" rel="noopener">Journal of Spine Surgery</a></li><li><a href="https://jtd.amegroups.com/" target="_blank" rel="noopener">Journal of Thoracic Disease</a></li><li><a href="https://jovs.amegroups.com/" target="_blank" rel="noopener">Journal of Visualized Surgery</a></li><li><a href="https://ls.amegroups.org/" target="_blank" rel="noopener">Laparoscopic Surgery</a></li><li><a href="https://med.amegroups.com/" target="_blank" rel="noopener">Mediastinum</a></li><li><a href="https://mhealth.amegroups.com/" target="_blank" rel="noopener">mHealth</a></li><li><a href="https://pm.amegroups.com/" target="_blank" rel="noopener">Pediatric Medicine</a></li><li><a href="https://qims.amegroups.com/" target="_blank" rel="noopener">Quantitative Imaging in Medicine and Surgery</a></li><li><a href="https://rx.amegroups.org/" target="_blank" rel="noopener">Radiology-X</a></li><li><a href="https://shc.amegroups.com/" target="_blank" rel="noopener">Shanghai Chest</a></li><li><a href="https://tro.amegroups.com/" target="_blank" rel="noopener">Therapeutic Radiology and Oncology</a></li><li><a href="https://tbcr.amegroups.com/" target="_blank" rel="noopener">Translational Breast Cancer Research</a></li><li><a href="https://tau.amegroups.com/" target="_blank" rel="noopener">Translational Andrology and Urology</a></li><li><a href="https://tcr.amegroups.com/" target="_blank" rel="noopener">Translational Cancer Research</a></li><li><a href="https://tgh.amegroups.com/" target="_blank" rel="noopener">Translational Gastroenterology and Hepatology</a></li><li><a href="https://tlcr.amegroups.com/" target="_blank" rel="noopener">Translational Lung Cancer Research</a></li><li><a href="https://tp.amegroups.com/" target="_blank" rel="noopener">Translational Pediatrics</a></li><li><a href="https://vats.amegroups.com/" target="_blank" rel="noopener">Video-Assisted Thoracic Surgery</a></li></ul></ul></div></div></div><div class="container" style="margin-top:20px"><p class="copyright">All content on this site: Copyright © 2026 AME Publishing Company. All rights are reserved. For all open access content, the Creative Commons licensing terms apply.</p><p class="copyright">Published by AME Publishing Company&nbsp;<br />Address: Flat/RM C 16F, Kings Wing Plaza 1, NO. 3 on Kwan Street, Shatin, NT, Hong Kong, China.<br />Email:&nbsp;<a href="mailto:jhmhp@amegroups.com">jhmhp@amegroups.com</a></p></div><div class="container"></div></div></footer></div><div id="google-analytics">
+        
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-VDXEF5FRGV"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+          
+
+            // 新总站ID
+            gtag('config', 'G-VDXEF5FRGV',{
+                'page_path': '/ojs-jhmhp/article/view/9753/html'
+            });
+
+            // 子站点ID，后台谷歌统计插件配置
+            gtag('config', 'G-FCBWYV2F15');
+        </script>
+        <!-- /Global site tag (gtag.js) - Google Analytics -->
+    
+        
+        <script>
+            var _hmt = _hmt || [];
+            (function() {
+                var hm = document.createElement("script");
+                hm.src = "https://hm.baidu.com/hm.js?010f4fb2da6192e9d5aaebff6463076e";
+                var s = document.getElementsByTagName("script")[0];
+                s.parentNode.insertBefore(hm, s);
+            })();
+        </script>
+        <script>
+            var _hmt = _hmt || [];
+            (function() {
+                var hm = document.createElement("script");
+                hm.src = "https://hm.baidu.com/hm.js?7290a7c06e9c94a3e9f8304bbe057624";
+                var s = document.getElementsByTagName("script")[0];
+                s.parentNode.insertBefore(hm, s);
+            })();
+        </script>
+    
+</div><div id="back" style="display: block;"><div id="back-to-top" class="back-to-top"><i></i></div><a class="back-to-home" href="/"><i></i></a></div><div id="footer-ame-ad" name="ame-ad-100192"></div><!-- Custom Session Timeout Modal --><div id="sessionExpiredModal" class="modal hide fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-body text-center"><h2 class="expired-title">Session Timed Out</h2><p class="expired-text">Your session has expired. Please sign in again.</p><div class="btn-group"><button class="btn btn-close" id="sessionExpired-closeBtn" data-dismiss="modal">Close</button><button class="btn btn-refresh" id="sessionExpired-reLoginBtn">Sign in</button></div></div></div></body>
+    <script>
+        document.addEventListener("readystatechange", function () {
+            if (document.readyState === "complete") {
+                if ($(window).scrollTop() > 500) {
+                    $("#back").css("display", "block");
+                } else {
+                    $("#back").css("display", "none");
+                }
+                $(window).scroll(function () {
+                    if ($(window).scrollTop() > 500) {
+                        $("#back").fadeIn(1000);
+                    } else {
+                        $("#back").fadeOut(1000);
+                    }
+                    if (!document.querySelector(".aside_ad")) {
+                        var H = $(document).height() - $(window).height() - $(window).scrollTop();
+                        var footerHeight = $("footer").height();
+                        var bot = ($("#map").outerHeight(true) + $("header").outerHeight(true) + $(".breadcrumb").outerHeight(true) - $(window).scrollTop()) + "px";
+                        var headerHeight = $("#map").outerHeight(true) + $("header").outerHeight(true) + $(".breadcrumb").outerHeight(true);
+                        var footerSh = $(window).height() - footerHeight;
+                        // var h = (200 + Math.abs(H - footerHeight)) + "px" ;
+                        var h = (-($(window).height() - H) + footerSh) + "px";
+                        if ($(window).scrollTop() > headerHeight) {
+                            $(".aside").css("top", "0px");
+                            if (H < footerHeight) {
+                                $(".aside").css("top", h);
+                            }
+                        } else {
+                            $(".aside").css("top", bot);
+                        }
+                    }
+                });
+
+                if (!document.querySelector(".aside_ad")) {
+                    if ($(window).scrollTop() > headerHeight) {
+                        var H = $(document).height() - $(window).height() - $(window).scrollTop();
+                        var footerHeight = $("footer").height();
+                        var bot = ($("#map").outerHeight(true) + $("header").outerHeight(true) + $(".breadcrumb").outerHeight(true) - $(window).scrollTop()) + "px";
+                        var headerHeight = $("#map").outerHeight(true) + $("header").outerHeight(true) + $(".breadcrumb").outerHeight(true);
+                        var footerSh = $(window).height() - footerHeight;
+                        var h = (-($(window).height() - H) + footerSh) + "px";
+                        $(".aside").css("top", "0px");
+                        if (H < footerHeight) {
+                            $(".aside").css("top", h);
+                        }
+                    } else {
+                        $(".aside").css("top", bot);
+                    }
+                }
+                $("#back-to-top").click(function () {
+                    $('body,html').animate({scrollTop: 0}, 500);
+                    return false;
+                });
+            }
+        })
+
+        function showSessionExpiredModal() {
+            $('#sessionExpiredModal').modal('show');
+        }
+
+        $.ajaxSetup({
+            statusCode: {
+                401: function(jqXHR) {// 统一处理 401
+                    showSessionExpiredModal();
+                }
+            }
+        });
+
+        $('#sessionExpired-reLoginBtn').on('click', function() {
+            gotoLogin();
+        });
+
+        $('#sessionExpired-closeBtn').on('click', function() {
+            $('#sessionExpiredModal').modal('hide');
+        });
+
+        function gotoLogin(){
+            ojsGlobalLib.deleteAllCookies();
+            const env = location.hostname.split('.').pop() === 'net' ? 'dev' : 'prod';
+            location.href = `https://auth.amegroups.${env==='dev'? 'net':'cn'}/sign-in?lang=en-US&service=${location.href}`;
+        }
+    </script>
+
+    <script type="text/javascript">
+        document.addEventListener("readystatechange", function () {
+            if (document.readyState === "complete") {
+                // 获取表单元素
+                let btns = $('.action-profile form[name=profile] input[type="submit"][value="Save"].btn, ' +
+                    '.action-edituser form[name=userForm] input[type="submit"][value="Save"].btn, ' +
+                    '.action-updateuser form[name=userForm] input[type="submit"][value="Save"].btn, ' +
+                    '.action-updateuser form[name=userForm] input[type="submit"][name="createAnother"].btn, ' +
+                    '.action-createuser form[name=userForm] input[type="submit"][value="Save"].btn, ' +
+                    '.action-createuser form[name=userForm] input[type="submit"][name="createAnother"].btn, ' +
+                    '.action-createreviewer form[name=reviewerForm] input[type="submit"][value="Save"].btn');
+                btns.click(function (event) {
+                    event.preventDefault();
+                    let form = $(this).closest("form");
+                    let flag = form.name === "reviewerForm" ? onCheckSave() : true;
+                    if (flag) {
+                        let newPmid = document.getElementById("newPmid");
+                        if (newPmid && newPmid.value) {
+                            $("#newPmid").on("ajaxComplete", function () {
+                                handleFormSubmit(form);
+                            })
+                            $('#newPmid').trigger($.Event('keydown', {which: 13}));
+                        } else {
+                            handleFormSubmit(form);
+                        }
+                    }
+                });
+            }
+        });
+        // 处理数据的函数
+        function handleProcessInterestData() {
+            let interestInput = document.getElementById('interestsKeywordInput');
+            if (interestInput && interestInput.value) {
+                // 程序触发回车事件
+                $('#interestsKeywordInput').trigger($.Event('keypress', {which: 13}));
+            }
+        }
+
+        function handleFormSubmit(form) {
+            handleProcessInterestData();
+            // 这句不能删, 因为xheditor在手动提交时,数据不会同步到textarea;
+            // 需要使用xheditor({submitID,"id")}来绑定, 或者使用手动刷新页面textaera的值
+            let biography = $('#biography').val();
+            form.submit();// 提交表单
+        }
+
+        function onCheckSave() {
+            let flag = true
+            let firstElem = null
+            let fields = document.querySelectorAll("td.label")
+            Array.prototype.forEach.call(fields, item => {
+                if (item.innerText.match(/\*$/)) {
+                    let elem = item.parentNode.querySelector('td.value input') || item.parentNode.querySelector('td.value textarea')
+                    if (elem && !elem.value) {
+                        flag = false;
+                        firstElem = firstElem ? firstElem : elem;
+                    }
+                }
+            })
+            firstElem && firstElem.focus();
+            return flag; //return true提交表单，否则不提交
+        }
+    </script>
+</body></html>

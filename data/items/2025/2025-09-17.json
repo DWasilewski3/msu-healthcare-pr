@@ -1,0 +1,154 @@
+{
+  "date": "2025-09-17",
+  "items": [
+    {
+      "id": "20250917-001",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Medical Specialties",
+      "people": [
+        "Terrie Taylor",
+        "Karl Seydel"
+      ],
+      "type": "publication",
+      "headline": "Deaths from febrile coma in African children can be reduced now – Author's reply",
+      "summary": "Terrie Taylor and colleagues in Osteopathic Medical Specialties at the College of Osteopathic Medicine published a paper in The Lancet Global Health.",
+      "sources": [
+        {
+          "name": "The Lancet Global Health",
+          "url": "https://doi.org/10.1016/s2214-109x(25)00322-5",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20250917-002",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "people": [
+        "Jinxing Li"
+      ],
+      "type": "publication",
+      "headline": "High-density soft bioelectronic fibres for multimodal sensing and stimulation",
+      "summary": "Jinxing Li in Biomedical Engineering at the College of Human Medicine published a paper in Nature.",
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://doi.org/10.1038/s41586-025-09481-2",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250917-003",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "people": [
+        "Leia Vos"
+      ],
+      "type": "publication",
+      "headline": "The Impact of Tracking Mood on Emotional Quality of Life: A Secondary Analysis of the Randomized Controlled Trial of Mood Tracker",
+      "summary": "Leia Vos in Public Health at the College of Human Medicine published a paper in Journal of Head Trauma Rehabilitation.",
+      "sources": [
+        {
+          "name": "Journal of Head Trauma Rehabilitation",
+          "url": "https://doi.org/10.1097/htr.0000000000001118",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20250917-004",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Marissa A. Solorzano",
+        "Ibukunoluwa Omole",
+        "Craig Rogers"
+      ],
+      "type": "publication",
+      "headline": "A systematic review of renal mass biopsy: what evidence supports its use (or omission)?",
+      "summary": "Marissa A. Solorzano and colleagues at the College of Human Medicine published a paper in Mini-invasive Surgery.",
+      "sources": [
+        {
+          "name": "Mini-invasive Surgery",
+          "url": "https://doi.org/10.20517/2574-1225.2025.12",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250917-005",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Paige Coyne",
+        "Ze Meng",
+        "Richard Leach",
+        "Sara Santarossa"
+      ],
+      "type": "publication",
+      "headline": "Associations Between Physical Activity and Age-Related Anti-Mullerian Hormone Decline: Insights from All of Us Research Program",
+      "summary": "Paige Coyne and colleagues at the College of Human Medicine published a paper in International Journal of Medical Students.",
+      "sources": [
+        {
+          "name": "International Journal of Medical Students",
+          "url": "https://doi.org/10.5195/ijms.2023.3083",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250917-006",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Medical Specialties",
+      "people": [
+        "Satheesh Gunaga",
+        "Kirby Swan",
+        "Fabrice Mowbray"
+      ],
+      "type": "publication",
+      "headline": "A Model for Developing Subspecialty Clinical Practice Guidelines: The Geriatric Emergency Department Guidelines 2.0",
+      "summary": "Satheesh Gunaga and colleagues in Osteopathic Medical Specialties at the College of Osteopathic Medicine published a paper in Journal of the American College of Emergency Physicians Open.",
+      "sources": [
+        {
+          "name": "Journal of the American College of Emergency Physicians Open",
+          "url": "https://doi.org/10.1016/j.acepjo.2025.100247",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

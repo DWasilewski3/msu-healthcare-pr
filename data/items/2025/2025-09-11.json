@@ -1,0 +1,30 @@
+{
+  "date": "2025-09-11",
+  "items": [
+    {
+      "id": "20250911-001",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Byran Smucker"
+      ],
+      "type": "publication",
+      "headline": "Supersaturated Designs for Main Effects and Two‐Factor Interactions",
+      "summary": "Byran Smucker in Public Health Sciences at the College of Human Medicine published a paper in Quality and Reliability Engineering International.",
+      "sources": [
+        {
+          "name": "Quality and Reliability Engineering International",
+          "url": "https://doi.org/10.1002/qre.70071",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

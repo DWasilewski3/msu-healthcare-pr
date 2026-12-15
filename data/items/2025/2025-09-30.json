@@ -1,0 +1,28 @@
+{
+  "date": "2025-09-30",
+  "items": [
+    {
+      "id": "20250930-001",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Supratik Rayamajhi",
+        "Aron Sousa"
+      ],
+      "type": "appointment",
+      "headline": "Interim dean of MSU College of Medicine announced",
+      "summary": "statenews.com announced a leadership appointment involving Supratik Rayamajhi and colleagues in Medicine at the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "statenews.com",
+          "url": "https://statenews.com/article/2025/09/interim-dean-of-msu-college-of-medicine-announced",
+          "tier": 3
+        }
+      ],
+      "score": 35,
+      "score_reason": "Source tier 3 10; type 12; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

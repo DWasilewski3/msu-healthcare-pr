@@ -1437,7 +1437,72 @@
       ]
     },
     "2025-09": {
-      "status": "pending"
+      "status": "done",
+      "started": "2026-12-14T21:50:13-05:00",
+      "finished": "2026-12-14T21:50:13-05:00",
+      "threshold": 25,
+      "candidates": 1483,
+      "merged": 921,
+      "kept": 42,
+      "dropped_low_score": 228,
+      "dropped_not_in_scope": 639,
+      "dropped_unverified": 0,
+      "by_origin": {
+        "pubmed": 464,
+        "openalex": 830,
+        "reporter": 16,
+        "biorxiv": 9,
+        "crossref": 0,
+        "nsf": 25,
+        "usaspending": 100,
+        "gdelt": 7,
+        "courtlistener": 0
+      },
+      "by_type": {
+        "publication": 39,
+        "news": 1,
+        "press-release": 1,
+        "appointment": 1
+      },
+      "by_college": {
+        "Human Medicine": 38,
+        "Osteopathic Medicine": 3,
+        "Nursing": 1
+      },
+      "risk": 0,
+      "henry_ford": 34,
+      "notes": [
+        "Carried from earlier queries: 34",
+        "OpenAlex institution I87216513",
+        "PubMed msu pmids 467",
+        "PubMed chm pmids 112",
+        "PubMed com pmids 30",
+        "PubMed nursing pmids 10",
+        "PubMed hfh pmids 52",
+        "PubMed risk pmids 1",
+        "PubMed articles parsed 464",
+        "OpenAlex works 830 institution I87216513",
+        "europepmc failed: IncompleteRead(4079630 bytes read)",
+        "NIH RePORTER records 16",
+        "bioRxiv/medRxiv records 9",
+        "Crossref risk records 0",
+        "NSF records 25",
+        "USAspending records 100",
+        "GDELT query 0 status 429",
+        "GDELT query 2 status 429",
+        "GDELT query 3 status 429",
+        "GDELT candidates 7",
+        "CourtListener status 401 (no token; public search blocked)",
+        "wayback failed: The read operation timed out",
+        "News pages confirmed 5 of 7; capped 0",
+        "Bot wall on https://doi.org/10.1002/alz.70621",
+        "Bot wall on https://doi.org/10.1002/jvc2.70091",
+        "Bot wall on https://doi.org/10.1016/j.acepjo.2025.100247",
+        "Bot wall on https://doi.org/10.1002/oby.70028",
+        "Bot wall on https://doi.org/10.1016/j.jemermed.2025.09.025",
+        "Bot wall on https://doi.org/10.1001/jamasurg.2025.3429",
+        "Re-opened 23 items; dropped 12"
+      ]
     },
     "2025-10": {
       "status": "pending"

@@ -1,0 +1,74 @@
+{
+  "date": "2025-09-26",
+  "items": [
+    {
+      "id": "20250926-001",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "people": [
+        "Sindhu V. Mannava"
+      ],
+      "type": "publication",
+      "headline": "Child and Adolescent Firearm-Related Homicide Occurring at Home",
+      "summary": "Sindhu V. Mannava in Surgery at the College of Human Medicine published a paper in JAMA Surgery.",
+      "sources": [
+        {
+          "name": "JAMA Surgery",
+          "url": "https://doi.org/10.1001/jamasurg.2025.3429",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250926-002",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Jessica Mellinger"
+      ],
+      "type": "publication",
+      "headline": "Clinical trial design, biomarkers and end points in metabolic and alcohol-related liver disease",
+      "summary": "Jessica Mellinger in Internal Medicine at the College of Human Medicine published a paper in Nature Reviews Gastroenterology & Hepatology.",
+      "sources": [
+        {
+          "name": "Nature Reviews Gastroenterology & Hepatology",
+          "url": "https://doi.org/10.1038/s41575-025-01120-5",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250926-003",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Mathew Reeves"
+      ],
+      "type": "publication",
+      "headline": "Telestroke and Timely Treatment and Outcomes in Patients With Acute Ischemic Stroke.",
+      "summary": "Mathew Reeves in Epidemiology and Biostatistics at the College of Human Medicine published a paper in JAMA network open.",
+      "sources": [
+        {
+          "name": "JAMA network open",
+          "url": "https://doi.org/10.1001/jamanetworkopen.2025.34275",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
