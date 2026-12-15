@@ -1,0 +1,104 @@
+{
+  "date": "2025-04-22",
+  "items": [
+    {
+      "id": "20250422-001",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Medical Specialties",
+      "people": [
+        "Terrie Taylor",
+        "Karl Seydel"
+      ],
+      "type": "publication",
+      "headline": "Aetiologies, neuroradiological features, and risk factors for mortality and long-term neurosequelae of febrile coma in Malawian children: a prospective cohort study.",
+      "summary": "Terrie Taylor and colleagues in Osteopathic Medical Specialties at the College of Osteopathic Medicine published a paper in The Lancet Global Health.",
+      "sources": [
+        {
+          "name": "The Lancet Global Health",
+          "url": "https://doi.org/10.1016/s2214-109x(25)00054-3",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20250422-002",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [
+        "Christopher A. Moxon",
+        "Terrie Taylor",
+        "Karl Seydel"
+      ],
+      "type": "publication",
+      "headline": "The aetiologies, mortality, and disability of non-traumatic coma in African children: a systematic review and meta-analysis.",
+      "summary": "Christopher A. Moxon and colleagues at the College of Osteopathic Medicine published a paper in The Lancet Global Health.",
+      "sources": [
+        {
+          "name": "The Lancet Global Health",
+          "url": "https://doi.org/10.1016/s2214-109x(25)00055-5",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20250422-003",
+      "college": "Osteopathic Medicine",
+      "department": "Radiation Oncology",
+      "people": [
+        "Stephen Brown",
+        "Kundan Thind"
+      ],
+      "type": "publication",
+      "headline": "Characterization and ex vivo application of flexible 2D scintillating coatings in ultra-high dose rate electron beams for FLASH radiotherapy",
+      "summary": "Stephen Brown and colleagues in Radiation Oncology at the College of Osteopathic Medicine published a paper in arXiv.",
+      "sources": [
+        {
+          "name": "arXiv",
+          "url": "https://doi.org/10.48550/arxiv.2504.15824",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250422-004",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Sara Santarossa",
+        "Amy M Loree"
+      ],
+      "type": "publication",
+      "headline": "The Art of Resiliency: Patient Stories of Maternal Mental Health Experiences.",
+      "summary": "Sara Santarossa and colleagues in Public Health Sciences at the College of Human Medicine published a paper in Journal of patient-centered research and reviews.",
+      "sources": [
+        {
+          "name": "Journal of patient-centered research and reviews",
+          "url": "https://doi.org/10.17294/2330-0698.2108",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

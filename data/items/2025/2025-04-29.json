@@ -1,0 +1,55 @@
+{
+  "date": "2025-04-29",
+  "items": [
+    {
+      "id": "20250429-001",
+      "college": "Human Medicine",
+      "department": "Translational Neuroscience",
+      "people": [
+        "Hanna Trzeciakiewicz",
+        "Kelly N. DuBois",
+        "Nicholas M. Kanaan"
+      ],
+      "type": "publication",
+      "headline": "Facile generation of drug-like conformational antibodies specific for amyloid fibrils.",
+      "summary": "Hanna Trzeciakiewicz and colleagues in Translational Neuroscience at the College of Human Medicine published a paper in Nature Chemical Biology.",
+      "sources": [
+        {
+          "name": "Nature Chemical Biology",
+          "url": "https://doi.org/10.1038/s41589-025-01881-9",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250429-002",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Alexandra R. Sitarik",
+        "Andrea E. Cassidy‐Bushrow"
+      ],
+      "type": "publication",
+      "headline": "Prenatal PFAS exposure and outcomes related to maternal gut microbiome composition in later pregnancy.",
+      "summary": "Alexandra R. Sitarik and colleagues in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Environmental Research.",
+      "sources": [
+        {
+          "name": "Environmental Research",
+          "url": "https://doi.org/10.1016/j.envres.2025.121709",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

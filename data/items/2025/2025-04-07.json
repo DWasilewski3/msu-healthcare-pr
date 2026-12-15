@@ -1,0 +1,62 @@
+{
+  "date": "2025-04-07",
+  "items": [
+    {
+      "id": "20250407-001",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Eric Adjei Boakye",
+        "Kelly Hirko",
+        "Steven Chang",
+        "Benjamin Movsas",
+        "Samantha Tam",
+        "Michael Ryan"
+      ],
+      "type": "publication",
+      "headline": "Exploratory analysis of electronic patient-reported outcomes collection: comparing online and in-clinic modalities in cancer care.",
+      "summary": "Eric Adjei Boakye and colleagues in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Quality of life research : an international journal of quality of life aspects of treatment, care and rehabilitation.",
+      "sources": [
+        {
+          "name": "Quality of life research : an international journal of quality of life aspects of treatment, care and rehabilitation",
+          "url": "https://doi.org/10.1007/s11136-025-03975-2",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250407-002",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "people": [
+        "Geoffroy Laumet",
+        "John Craig",
+        "Wamidh Alkhoory"
+      ],
+      "type": "publication",
+      "headline": "Sensory and Autonomic Fibers in Anterior Ethmoid, Posterior Nasal, Posterolateral Nasal Nerves.",
+      "summary": "Geoffroy Laumet and colleagues in Physiology at the College of Human Medicine published a paper in The Laryngoscope.",
+      "sources": [
+        {
+          "name": "The Laryngoscope",
+          "url": "https://doi.org/10.1002/lary.32164",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

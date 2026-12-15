@@ -1,0 +1,78 @@
+{
+  "date": "2025-04-11",
+  "items": [
+    {
+      "id": "20250411-001",
+      "college": "Human Medicine",
+      "department": "Pathobiology and Diagnostic Investigation",
+      "people": [
+        "Victoria E. Watson",
+        "Robert Quinn"
+      ],
+      "type": "publication",
+      "headline": "Balance between bile acid conjugation and hydrolysis activity can alter outcomes of gut inflammation.",
+      "summary": "Victoria E. Watson and colleagues in Pathobiology and Diagnostic Investigation at the College of Human Medicine published a paper in Nature Communications.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://doi.org/10.1038/s41467-025-58649-x",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250411-002",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "people": [
+        "Yu Zhang",
+        "Jianrong Wang"
+      ],
+      "type": "publication",
+      "headline": "Tensor-FLAMINGO unravels the complexity of single-cell spatial architectures of genomes at high-resolution.",
+      "summary": "Yu Zhang and colleagues in Immunology at the College of Human Medicine published a paper in Nature Communications.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://doi.org/10.1038/s41467-025-58674-w",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250411-003",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Beena Umar Ahsan",
+        "Brian Theisen",
+        "Dhananjay Chitale"
+      ],
+      "type": "publication",
+      "headline": "Comparison of fluorescence in situ hybridization and cytology for the accurate detection of malignant biliary strictures, with emphasis on unusual results.",
+      "summary": "Beena Umar Ahsan and colleagues in Medicine at the College of Human Medicine published a paper in Journal of the American Society of Cytopathology.",
+      "sources": [
+        {
+          "name": "Journal of the American Society of Cytopathology",
+          "url": "https://doi.org/10.1016/j.jasc.2025.04.001",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

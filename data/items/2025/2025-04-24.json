@@ -1,0 +1,80 @@
+{
+  "date": "2025-04-24",
+  "items": [
+    {
+      "id": "20250424-001",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Anavaleria Castro"
+      ],
+      "type": "publication",
+      "headline": "Establishment of a patient-derived 3D in vitro meningioma model in xeno-free hydrogel for clinical applications.",
+      "summary": "Anavaleria Castro in Neurosurgery at the College of Human Medicine published a paper in Acta Neuropathologica Communications.",
+      "sources": [
+        {
+          "name": "Acta Neuropathologica Communications",
+          "url": "https://doi.org/10.1186/s40478-025-02008-w",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250424-002",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Herbert Aronow"
+      ],
+      "type": "publication",
+      "headline": "Association between pre-existing Pulmonary Hypertension and COVID-19 related outcomes in inpatient and ambulatory care settings.",
+      "summary": "Herbert Aronow in Internal Medicine at the College of Human Medicine published a paper in PLoS ONE.",
+      "sources": [
+        {
+          "name": "PLoS ONE",
+          "url": "https://doi.org/10.1371/journal.pone.0321964",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250424-003",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Eric Adjei Boakye"
+      ],
+      "type": "publication",
+      "headline": "Thyroid Cancer Incidence and Trends in United States and Canadian Pediatric, Adolescent, and Young Adults.",
+      "summary": "Eric Adjei Boakye in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Cancers.",
+      "sources": [
+        {
+          "name": "Cancers",
+          "url": "https://doi.org/10.3390/cancers17091429",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

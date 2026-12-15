@@ -1,0 +1,27 @@
+{
+  "date": "2025-04-04",
+  "items": [
+    {
+      "id": "20250404-001",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Mustafa M. Turkmani"
+      ],
+      "type": "publication",
+      "headline": "Once‐Weekly Insulin Versus Once‐Daily Insulin for Type 1 Diabetes Treatment: A Systematic Review and Meta‐Analysis of Randomised Controlled Trials",
+      "summary": "Mustafa M. Turkmani in Internal Medicine at the College of Human Medicine published a paper in Endocrinology Diabetes & Metabolism.",
+      "sources": [
+        {
+          "name": "Endocrinology Diabetes & Metabolism",
+          "url": "https://doi.org/10.1002/edm2.70048",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
