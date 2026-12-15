@@ -1,0 +1,27 @@
+{
+  "date": "2025-05-19",
+  "items": [
+    {
+      "id": "20250519-001",
+      "college": "Human Medicine",
+      "department": "Pathobiology and Diagnostic Investigation",
+      "people": [
+        "Jack Harkema"
+      ],
+      "type": "risk",
+      "headline": "Correction: Central IKKβ Inhibition prevents air pollution mediated peripheral inflammation and exaggeration of type II diabetes.",
+      "summary": "A correction notice was published for work involving Jack Harkema in Pathobiology and Diagnostic Investigation at the College of Human Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Particle and fibre toxicology",
+          "url": "https://doi.org/10.1186/s12989-025-00630-z",
+          "tier": 2
+        }
+      ],
+      "score": 35,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "low"
+    }
+  ]
+}

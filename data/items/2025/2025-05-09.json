@@ -1,0 +1,83 @@
+{
+  "date": "2025-05-09",
+  "items": [
+    {
+      "id": "20250509-001",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "people": [
+        "Nigel Paneth",
+        "Madison Walsh",
+        "Breanna Kornatowski"
+      ],
+      "type": "risk",
+      "headline": "Correction to: A Brief History of Polyclonal Antibody Therapies Against Bacterial and Viral Diseases Before COVID-19.",
+      "summary": "A correction notice was published for work involving Nigel Paneth and colleagues in Pediatrics and Human Development at the College of Human Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Current topics in microbiology and immunology",
+          "url": "https://doi.org/10.1007/82_2025_295",
+          "tier": 3
+        }
+      ],
+      "score": 27,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "high"
+    },
+    {
+      "id": "20250509-002",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "George Divine",
+        "Sudhaker D. Rao",
+        "Yener Yeni"
+      ],
+      "type": "publication",
+      "headline": "Osteoporosis screening in the mammography setting via digital wrist tomosynthesis.",
+      "summary": "George Divine and colleagues in Public Health Sciences at the College of Human Medicine published a paper in Osteoporosis International.",
+      "sources": [
+        {
+          "name": "Osteoporosis International",
+          "url": "https://doi.org/10.1007/s00198-025-07516-y",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250509-003",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "people": [
+        "Maryam A Aleissa",
+        "Ernesto Raul Drelichman",
+        "Jasneet Singh Bhullar"
+      ],
+      "type": "publication",
+      "headline": "Ischemic Colitis and Small Bowel Ischemia in a Vaccinated Patient with Mild COVID-19 Infection: A Case Report",
+      "summary": "Maryam A Aleissa and colleagues in Surgery at the College of Human Medicine published a paper in Case Reports in Gastroenterology.",
+      "sources": [
+        {
+          "name": "Case Reports in Gastroenterology",
+          "url": "https://doi.org/10.1159/000545495",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

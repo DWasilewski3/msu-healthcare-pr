@@ -1,0 +1,53 @@
+{
+  "date": "2025-05-22",
+  "items": [
+    {
+      "id": "20250522-001",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "people": [
+        "Brian Gulbransen"
+      ],
+      "type": "publication",
+      "headline": "The role of the enteric nervous system in the pathogenesis of Clostridioides difficile infection.",
+      "summary": "Brian Gulbransen in Physiology at the College of Human Medicine published a paper in Nature Reviews Gastroenterology & Hepatology.",
+      "sources": [
+        {
+          "name": "Nature Reviews Gastroenterology & Hepatology",
+          "url": "https://doi.org/10.1038/s41575-025-01071-x",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250522-002",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Oudai Hassan",
+        "Khaleel I. Al‐Obaidy"
+      ],
+      "type": "publication",
+      "headline": "Genomic profiling of urological malignancies using tissue-based next generation sequencing.",
+      "summary": "Oudai Hassan and colleagues in Medicine at the College of Human Medicine published a paper in Urologic Oncology Seminars and Original Investigations.",
+      "sources": [
+        {
+          "name": "Urologic Oncology Seminars and Original Investigations",
+          "url": "https://doi.org/10.1016/j.urolonc.2025.04.011",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

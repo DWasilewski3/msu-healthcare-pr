@@ -1,0 +1,1409 @@
+	
+
+
+
+<!DOCTYPE html>
+<html lang="en-US" xml:lang="en-US">
+<head>
+
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+<script type="text/plain" async data-cookiecategory="analytics" src="https://www.googletagmanager.com/gtag/js?id=UA-65343035-1"></script>
+<script type="text/plain" data-cookiecategory="analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-65343035-1', { 'anonymize_ip': true });
+</script>
+
+
+
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>
+		 Erratum  to: Longitudinal, natural history study reveals the disease burden of idiopathic multicentric Castleman disease
+							| Haematologica
+			</title>
+	<link rel="apple-touch-icon" href="https://haematologica.org/public/journals/1/h-touch-icon-1024.png">
+
+	
+<meta name="generator" content="Open Journal Systems 3.1.2.4">
+<meta name="format-detection" content="telephone=no">
+<link rel="shortcut icon" href="/libraryFiles/downloadPublic/2/favicon.ico" type="image/x-icon" />
+<link rel="icon" href="https://haematologica.org/public/journals/1/favicon_en_US.png">
+<link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" />
+<meta name="DC.Coverage" xml:lang="en" content=""/>
+<meta name="DC.Creator.PersonalName" content="Mateo Sarmiento Bustamante"/>
+<meta name="DC.Creator.PersonalName" content="Sheila K. Pierson"/>
+<meta name="DC.Creator.PersonalName" content="Yue Ren"/>
+<meta name="DC.Creator.PersonalName" content="Adam Bagg"/>
+<meta name="DC.Creator.PersonalName" content="Joshua D. Brandstadter"/>
+<meta name="DC.Creator.PersonalName" content="Gordan Srkalovic"/>
+<meta name="DC.Creator.PersonalName" content="Natalie Mango"/>
+<meta name="DC.Creator.PersonalName" content="Daisy Alapat"/>
+<meta name="DC.Creator.PersonalName" content="Mary Jo Lechowicz"/>
+<meta name="DC.Creator.PersonalName" content="Hongzhe Li"/>
+<meta name="DC.Creator.PersonalName" content="Frits van Rhee"/>
+<meta name="DC.Creator.PersonalName" content="Megan S. Lim"/>
+<meta name="DC.Creator.PersonalName" content="David C. Fajgenbaum"/>
+<meta name="DC.Date.created" scheme="ISO8601" content="2020-06-05"/>
+<meta name="DC.Date.dateSubmitted" scheme="ISO8601" content="2020-06-05"/>
+<meta name="DC.Date.issued" scheme="ISO8601" content="2025-05-01"/>
+<meta name="DC.Date.modified" scheme="ISO8601" content="2025-05-01"/>
+<meta name="DC.Description" xml:lang="en" content=""/>
+<meta name="DC.Format" scheme="IMT" content="application/pdf"/>
+<meta name="DC.Format" scheme="IMT" content="text/xml"/>
+<meta name="DC.Identifier" content="12043"/>
+<meta name="DC.Identifier.pageNumber" content="1238-1241"/>
+<meta name="DC.Identifier.DOI" content="10.3324/haematol.2024.286500"/>
+<meta name="DC.Identifier.URI" content="https://haematologica.org/article/view/12043"/>
+<meta name="DC.Language" scheme="ISO639-1" content="en"/>
+<meta name="DC.Rights" content="Copyright (c) 2025 Ferrata Storti Foundation"/>
+<meta name="DC.Rights" content="http://creativecommons.org/licenses/by-nc/4.0/"/>
+<meta name="DC.Source" content="Haematologica"/>
+<meta name="DC.Source.ISSN" content="1592-8721"/>
+<meta name="DC.Source.Issue" content="5"/>
+<meta name="DC.Source.Volume" content="110"/>
+<meta name="DC.Source.URI" content="https://haematologica.org/"/>
+<meta name="DC.Title" content="Erratum to: Longitudinal, natural history study reveals the disease burden of idiopathic multicentric Castleman disease"/>
+<meta name="DC.Type" content="Text.Serial.Journal"/>
+<meta name="DC.Type" xml:lang="en" content=""/>
+<meta name="DC.Type.articleType" content="Erratum"/>
+<meta name="gs_meta_revision" content="1.1"/>
+<meta name="citation_journal_title" content="Haematologica"/>
+<meta name="citation_journal_abbrev" content="Haematologica"/>
+<meta name="citation_issn" content="1592-8721"/> 
+<meta name="citation_author" content="Bustamante, Mateo Sarmiento"/>
+<meta name="citation_author_institution" content="Center for Cytokine Storm Treatment and Laboratory, Department of Medicine, Perelman School of Medicine, University of Pennsylvania"/>
+<meta name="citation_author" content="Pierson, Sheila K."/>
+<meta name="citation_author_institution" content="Center for Cytokine Storm Treatment and Laboratory, Department of Medicine, Perelman School of Medicine, University of Pennsylvania"/>
+<meta name="citation_author" content="Ren, Yue"/>
+<meta name="citation_author_institution" content="Department of Biostatistics, Epidemiology, and Informatics, Perelman School of Medicine, University of Pennsylvania"/>
+<meta name="citation_author" content="Bagg, Adam"/>
+<meta name="citation_author_institution" content="Department of Pathology and Laboratory Medicine, University of Pennsylvania"/>
+<meta name="citation_author" content="Brandstadter, Joshua D."/>
+<meta name="citation_author_institution" content="Division of Hematology/Oncology, Perelman School of Medicine, University of Pennsylvania"/>
+<meta name="citation_author" content="Srkalovic, Gordan"/>
+<meta name="citation_author_institution" content="Sparrow Herbert-Herman Cancer Center, Michigan State University College of Human Medicine, Lansing, MI"/>
+<meta name="citation_author" content="Mango, Natalie"/>
+<meta name="citation_author_institution" content="Center for Cytokine Storm Treatment and Laboratory, Department of Medicine, Perelman School of Medicine, University of Pennsylvania"/>
+<meta name="citation_author" content="Alapat, Daisy"/>
+<meta name="citation_author_institution" content="Department of Pathology, College of Medicine, University of Arkansas for Medical Sciences, Little Rock, AR"/>
+<meta name="citation_author" content="Jo Lechowicz, Mary"/>
+<meta name="citation_author_institution" content="Department of Hematology and Medical Oncology, Emory University School of Medicine and Winship Cancer Institute, Atlanta, GA"/>
+<meta name="citation_author" content="Li, Hongzhe"/>
+<meta name="citation_author_institution" content="Department of Biostatistics, Epidemiology, and Informatics, Perelman School of Medicine, University of Pennsylvania"/>
+<meta name="citation_author" content="van Rhee, Frits"/>
+<meta name="citation_author_institution" content="Myeloma Center, Winthrop P. Rockefeller Cancer Institute, University of Arkansas for Medical Sciences, Little Rock, AR"/>
+<meta name="citation_author" content="Lim, Megan S."/>
+<meta name="citation_author_institution" content="Department of Pathology and Laboratory Medicine, Memorial Sloan Kettering Cancer Center, New York City, NY, USA."/>
+<meta name="citation_author" content="Fajgenbaum, David C."/>
+<meta name="citation_author_institution" content="Center for Cytokine Storm Treatment and Laboratory, Department of Medicine, Perelman School of Medicine, University of Pennsylvania"/>
+<meta name="citation_title" content="Erratum to: Longitudinal, natural history study reveals the disease burden of idiopathic multicentric Castleman disease"/>
+<meta name="citation_date" content="2025/05/01"/>
+<meta name="citation_volume" content="110"/>
+<meta name="citation_issue" content="5"/>
+<meta name="citation_firstpage" content="1238"/>
+<meta name="citation_lastpage" content="1241"/>
+<meta name="citation_doi" content="10.3324/haematol.2024.286500"/>
+<meta name="citation_abstract_html_url" content="https://haematologica.org/article/view/12043"/>
+<meta name="citation_pdf_url" content="https://haematologica.org/article/download/12043/78316"/>
+<link rel="canonical" href="https://haematologica.org/article/view/12043">
+	<link rel="stylesheet" href="https://haematologica.org/plugins/themes/haematologicaTheme/bootstrap/css/bootstrap.min.css?v=3.1.2.4" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/haematologicaTheme/css/header.css?v=26.11.26.3" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/haematologicaTheme/css/footer.css?v=26.11.26.3" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/haematologicaTheme/css/issue.css?v=26.11.26.3" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/haematologicaTheme/css/main.css?v=26.11.26.3" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/haematologicaTheme/css/index.css?v=26.11.26.3" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/haematologicaTheme/css/article.less?v=26.11.26.3" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/oldGregg/css/contact.css?v=3.1.2.4" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/oldGregg/css/announcements.css?v=3.1.2.4" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/haematologicaTheme/css/jats.min.css?v=26.11.26.3" type="text/css" /><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora" rel="stylesheet//fonts.googleapis.com/css?family=Lora" type="text/css" /><link rel="stylesheet" href="//fonts.googleapis.com/css?family=PT+Serif" type="text/css" /><link rel="stylesheet" href="//fonts.googleapis.com/css?family=Arimo" type="text/css" /><link rel="stylesheet" href="//fonts.googleapis.com/css?family=Alegreya" type="text/css" /><link rel="stylesheet" href="//fonts.googleapis.com/css?family=Play" type="text/css" /><link rel="stylesheet" href="//fonts.googleapis.com/css?family=Source+Sans+Pro" type="text/css" /><link rel="stylesheet" href="//fonts.googleapis.com/css?family=Alegreya+Sans" type="text/css" /><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/haematologicaTheme/css/sitewide-fonts.css?v=26.11.26.3" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/haematologicaTheme/css/cookieconsent.css?v=3.1.2.4" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/haematologicaTheme/css/haema-font.css?v=3.1.2.4" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/haematologicaTheme/css/haemacards.css?v=26.11.26.3" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/haematologicaTheme/css/jquery.fancybox.min.css?v=3.1.2.4" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/haematologicaTheme/css/corner-popup.min.css?v=3.1.2.4" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/themes/haematologicaTheme/css/spinner.css?v=26.11.26.3" type="text/css" /><link rel="stylesheet" href="https://haematologica.org/plugins/generic/orcidProfile/css/orcidProfile.css?v=3.1.2.4" type="text/css" />
+</head>
+
+
+
+
+    
+        <link rel="preload" href="https://pagead2.googlesyndication.com/tag/js/gpt.js" as="script">
+        <script src="https://pagead2.googlesyndication.com/tag/js/gpt.js"></script>
+    
+<script>
+    var limitedAds = "1";
+
+    window.googletag = window.googletag || {cmd: []};
+    let adSlots = [];
+    googletag.cmd.push(function() {
+        adSlots[0] = googletag
+            .defineSlot('/92990213/new_rectbottom', [300, 250], 'div-gpt-ad-1596552659620-0')
+            .setCollapseEmptyDiv(true)
+            .addService(googletag.pubads());
+        adSlots[1] = googletag
+            .defineSlot('/92990213/new_recttop', [300, 250], 'div-gpt-ad-1596552801081-0')
+            .setCollapseEmptyDiv(true)
+            .addService(googletag.pubads());
+        adSlots[2] = googletag
+            .defineSlot('/92990213/new_lbtop', [728, 90], 'div-gpt-ad-1591720508301-0')
+            .setCollapseEmptyDiv(true)
+            .addService(googletag.pubads());
+        adSlots[3] = googletag
+            .defineSlot('/92990213/new_lbbottom', [728, 90], 'div-gpt-ad-1596552221056-0')
+            .setCollapseEmptyDiv(true)
+            .addService(googletag.pubads());
+        adSlots[4] = googletag
+            .defineSlot('/92990213/new_verthome', [240, 400], 'div-gpt-ad-1596552883238-0')
+            .setCollapseEmptyDiv(true)
+            .addService(googletag.pubads());
+        adSlots[5] = googletag
+            .defineSlot('/92990213/new_lbpopup', [[320, 50], [728, 90], [320, 100]], 'div-gpt-ad-1729934989416-0')
+            .setCollapseEmptyDiv(true)
+            .addService(googletag.pubads());
+            
+        
+                        
+            
+        const mapping = googletag.sizeMapping()
+            .addSize([800, 300],  [728, 90])
+            .addSize([0, 0], [[320, 50], [320, 100]])
+            .build();
+        adSlots[5].defineSizeMapping(mapping);
+        // attiva popup solo se c'è un'inserzione
+        googletag.pubads().addEventListener("slotRenderEnded", (event) => {
+            const slot = event.slot;
+            if(slot.getSlotElementId() === 'div-gpt-ad-1729934989416-0'){
+                console.group("Slot", slot.getSlotElementId(), "finished rendering.");
+                if(event.isEmpty){
+                    //$.fn.cornerpopup.popupClose();
+                } else{$(".corner-close").show();}
+                //console.log(ad_btmpopup_json);
+                //$.fn.cornerpopup(ad_btmpopup_json);
+            }
+        });
+
+        googletag.pubads().setTargeting('livestatus', 'test');
+
+    
+        googletag.pubads().setForceSafeFrame(true);
+        //googletag.pubads().collapseEmptyDivs();
+        googletag.pubads().enableSingleRequest();
+        // solo per 'limited Ads'
+        if(limitedAds=="1"){
+            googletag.pubads().setPrivacySettings({ 'limitedAds': true });
+    }
+    // vedere prima se è non crea problemi questo parametro
+    //googletag.pubads().setTargeting(‘limitedAds’, ‘true’);
+    googletag.enableServices();
+    });
+
+
+
+
+
+</script>
+
+
+
+
+
+            <script>
+        // aggiungi alla tag di admanager la chiave relativa alla sezione
+        googletag.cmd.push(function() {
+            googletag.pubads().setTargeting('sec', 'Erratum');
+        });
+        </script>
+         
+                                                                                                                                <script>
+                // aggiungi alla tag di admanager la chiave relativa al DOI
+                    googletag.cmd.push(function() {
+                        googletag.pubads().setTargeting('anum', '286500');
+                    });
+                </script>
+                                            <body class="pkp_page_article pkp_op_view">
+    
+
+
+
+                        <div class="row leaderboard-adv text-center justify-content-center align-items-center">
+                                            <div class="col-12 leaderboard-top" data-ad-type="standard" data-ad-position="leaderboard-top">
+    <div class="leaderboard-adv-asset">
+        <!-- /92990213/new_lbtop -->
+                <div class="ad-leaderboard" id='div-gpt-ad-1591720508301-0' style="overflow:hidden;">
+            <script>
+                console.log('[HAEMA ADS] 📢 Loading STANDARD Leaderboard Top ad');
+                googletag.cmd.push(function() { googletag.display('div-gpt-ad-1591720508301-0'); });
+            </script>
+        </div>
+    </div>
+</div>                    </div>
+        <header class="site-header ">
+                        
+
+                        <div class="d-none d-print-block d-lg-block">
+                                                    <div class="journal-logo" data-sticky data-sticky-wrap='True' data-sticky-class="journal-logo-sticky">
+                                <a href="                https://haematologica.org/index
+                " class="is_img journal-name navbar-brand">
+                    <img src="https://haematologica.org/public/journals/1/pageHeaderLogoImage_en_US.png" width="1236" height="216" alt="Haematologica. Open access journal of the Ferrata-Storti Foundation, a no profit organization"  />
+                </a>
+                <div class="logo-text logo-text-desktop d-none d-lg-block">
+                Open access journal of the Ferrata-Storti Foundation, a non-profit organization
+                </div>
+
+                            </div>
+                        
+            </div>
+                        <nav class="site-navbar-wraper navbar navbar-expand-lg navbar-light bg-light">
+                <button class="navbar-toggler left-header-mobile collapsed" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                                        <div id="nav-icon3">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+                <div class="navbar-toggler journal-logo-mobile">
+                                                        <div class="journal-logo" data-sticky data-sticky-wrap='True' data-sticky-class="journal-logo-sticky">
+                                <a href="                https://haematologica.org/index
+                " class="is_img journal-name navbar-brand">
+                    <img src="https://haematologica.org/public/journals/1/pageHeaderLogoImage_en_US.png" width="1236" height="216" alt="Haematologica. Open access journal of the Ferrata-Storti Foundation, a no profit organization"  />
+                </a>
+                <div class="logo-text logo-text-desktop d-none d-lg-block">
+                Open access journal of the Ferrata-Storti Foundation, a non-profit organization
+                </div>
+
+                            </div>
+                        
+                </div>
+                <div class="navbar-toggler right-header-mobile">
+                    <a class="nav-link" href="/search/search"><i class="icon-search"></i></a>
+                </div>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                                                                                <div class="navbar-nav-scroll ">
+                        
+
+            <ul id="navigationPrimary" class="pkp_navigation_primary navbar-nav mr-auto">
+                            <li id="show-user-menu" class="show-user-menu nav-item hidden">
+                    <i class="fas fa-angle-double-up fa-lg"></i>
+                </li>
+                        
+            <li class="nav-item ">
+                <a class="nav-link" href="https://haematologica.org/index">
+                Home
+                </a>
+            </li>
+                            
+                                                                    <li class=" nav-item ">
+                                                    <a class="nav-link" href="https://haematologica.org/issue/current">Current Issue</a>
+                                            </li>
+                                            
+                                                                    <li class=" nav-item ">
+                                                    <a class="nav-link" href="https://haematologica.org/issue/view/earlyview">Early view</a>
+                                            </li>
+                                            
+                                                                    <li class=" nav-item ">
+                                                    <a class="nav-link" href="https://haematologica.org/section/view/review-series">Review Series</a>
+                                            </li>
+                                            
+                                                                    <li class=" nav-item ">
+                                                    <a class="nav-link" href="https://haematologica.org/issue/archive">Archive</a>
+                                            </li>
+                                            
+                                                                
+                    <li class=" nav-item dropdown ">
+                        <a class="nav-link dropdown-toggle" href="https://haematologica.org/about" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            About Us
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                                                                                <a class=" dropdown-item" href="https://haematologica.org/about">
+                                        About Haematologica
+                                    </a>
+                                                                                                                                <a class=" dropdown-item" href="https://haematologica.org/about/editorialTeam">
+                                        Editorial Team
+                                    </a>
+                                                                                                                                <a class=" dropdown-item" href="https://haematologica.org/our-policies">
+                                        Our Policies
+                                    </a>
+                                                                                                                                <a class=" dropdown-item" href="https://haematologica.org/advertising">
+                                        Advertising
+                                    </a>
+                                                                                                                                <a class=" dropdown-item" href="https://haematologica.org/rights-and-permissions">
+                                        Rights & Permissions
+                                    </a>
+                                                                                                                                <a class=" dropdown-item" href="https://haematologica.org/about/contact">
+                                        Contact
+                                    </a>
+                                                                                    </div>
+                    </li>
+                                            
+                                                                
+                    <li class=" nav-item dropdown ">
+                        <a class="nav-link dropdown-toggle" href="https://haematologica.org/article/view" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Haematologica Award
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                                                                                <a class=" dropdown-item" href="https://haematologica.org/youngauthors2025">
+                                        How to participate
+                                    </a>
+                                                                                                                                <a class=" dropdown-item" href="https://haematologica.org/youngauthors2025winners">
+                                        2025 Winners
+                                    </a>
+                                                                                    </div>
+                    </li>
+                                            
+                                                                
+                    <li class=" nav-item dropdown ">
+                        <a class="nav-link dropdown-toggle" href="https://haematologica.org/submit-menu" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Submit a Manuscript
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                                                                                <a class=" dropdown-item" href="https://haematologica.org/author-guidelines">
+                                        Author Guidelines
+                                    </a>
+                                                                                                                                <a class=" dropdown-item" href="https://haematologica.org/reviewer-guidelines">
+                                        Reviewer Guidelines
+                                    </a>
+                                                                                                                                <a class=" dropdown-item" href="https://www.editorialmanager.com/haematologica/default.aspx" target="_blank" rel="noopener noreferrer">
+                                        Submit and Track a Manuscript
+                                    </a>
+                                                                                    </div>
+                    </li>
+                                            
+                                                                    <li class=" nav-item ">
+                                                    <a class="nav-link" href="https://haematologica.org/search/search"><i class="icon-search"></i></a>
+                        
+                                            </li>
+                                    </ul>
+    
+                    </div>
+                    
+                </div>
+                           
+            </nav>
+            <div class="logo-text logo-text-mobile d-block d-lg-none" >
+            Open access journal of the Ferrata-Storti Foundation, a non-profit organization
+            </div>
+                                </header>
+
+        
+
+
+  
+
+<script>
+  ad_btmpopup=1;
+  
+  ad_btmpopup_json=JSON.parse('{"closeBtn":false,"active":true,"padding":0, "delay":2000, "timeOut":10000, "stickToBottom":false,"position":"center","variant": 10,"slide": true, "slideTop":true, "width":"fit-content", "bgColor":"#00000000"}');
+  //ad_btmpopup_json.afterPopup= function(){console.log('onShowPopup'); $(".corner-close").show();};  
+  
+  ad_btmpopup_json.loadContent='https://haematologica.org/plugins/themes/haematologicaTheme/popup/adpopupcontent.html';
+  
+</script>
+
+
+  <style>
+  #corner-popup{
+      border: none !important;
+      padding:0 !important ;
+  }
+  #corner-popup .p-col{
+    padding:0 !important;
+  }
+  .leaderboard-bottom{
+    padding:0;
+    margin:0;
+  }
+  #corner-popup .corner-close{
+    background-color: #fffdfd36;
+    top:-10px;
+    right:-40px;
+  }
+  #corner-popup .corner-container-2{
+    background-color: #0000001c;
+    padding:0;
+    margin:0;
+    bottom:0;
+  }
+  .leaderboard-popup{
+    padding:0;
+    margin:0;
+  }
+
+</style>
+
+
+                <div class="site-content container-fluid">	<div class="page page_article">
+				                            <article class="article_details">
+                            
+                                                            
+                                                                                                                                            
+
+                                                                <div class="row article-head-row">
+                                    <div class="head-col-left col-md-none col-xl-1 d-xl-block d-lg-none">
+                                    </div>
+                                    <div class="head-col-middle col-xl-11 col-lg-11 col-md-12">
+
+
+                                                                                
+
+                                                                                                                         
+
+<nav class="bread-nav" aria-label="breadcrumb" role="navigation">
+	<ol class="breadcrumb">
+				<li class="breadcrumb-item" aria-current="page">
+			<a href="https://haematologica.org/issue/view/442">
+				Vol. 110 No. 5 (2025): May, 2025
+			</a>
+		</li>
+		<li class="breadcrumb-item active" aria-current="page">
+									<i>Erratum</i> to: Longitudinal, natural history study…
+						</li>
+	</ol>
+</nav>
+                                                                            </div>
+                                                                    </div>                             
+                            <div class="article-container container">
+                                <div class="articleView-data row">
+
+                                                                        <div class="art-col-left col-md-none col-xl-1 d-xl-block d-lg-none">
+
+                                    </div>
+
+
+
+                                                                                                            <div class="art-col-middle col-xl-8 col-lg-8 col-md-12">
+                                        <div class="galley-article-meta row">
+                                                                                                                                                                            </div>
+                                        
+                                                                                                                                                                                                        <div class="art-section-title">
+                                            Erratum
+                                        </div>
+                                                                                <div class="row no-gutters">
+                                                                                                                                    <h1>
+                                                                                                <i>Erratum</i> to: Longitudinal, natural history study reveals the disease burden of idiopathic multicentric Castleman disease
+                                            </h1>
+                                                                                    </div>
+                                        <div class="row no-gutters">
+                                            <div class="col-12">
+                                                                                                    
+
+                                                <ul class="authors-string">
+                                                        
+                            <li><a class="jatsparser-author-string-href" href="#author-1"><span>Mateo Sarmiento Bustamante                            </span></a></li>
+                                            
+                            <li><a class="jatsparser-author-string-href" href="#author-2"><span>Sheila K. Pierson                            </span></a></li>
+                                            
+                            <li><a class="jatsparser-author-string-href" href="#author-3"><span>Yue Ren                            </span></a></li>
+                                            
+                            <li><a class="jatsparser-author-string-href" href="#author-4"><span>Adam Bagg                            </span></a></li>
+                                            
+                            <li><a class="jatsparser-author-string-href" href="#author-5"><span>Joshua D. Brandstadter                            </span></a></li>
+                                            
+                            <li><a class="jatsparser-author-string-href" href="#author-6"><span>Gordan Srkalovic                            </span></a></li>
+                                            
+                            <li><a class="jatsparser-author-string-href" href="#author-7"><span>Natalie Mango                            </span></a></li>
+                                            
+                            <li><a class="jatsparser-author-string-href" href="#author-8"><span>Daisy Alapat                            </span></a></li>
+                                            
+                            <li><a class="jatsparser-author-string-href" href="#author-9"><span>Mary Jo Lechowicz                            </span></a></li>
+                                            
+                            <li><a class="jatsparser-author-string-href" href="#author-10"><span>Hongzhe Li                            </span></a></li>
+                                            
+                            <li><a class="jatsparser-author-string-href" href="#author-11"><span>Frits van Rhee                            </span></a></li>
+                                            
+                            <li><a class="jatsparser-author-string-href" href="#author-12"><span>Megan S. Lim                            </span></a></li>
+                                            
+                            <li><a class="jatsparser-author-string-href" href="#author-13"><span>David C. Fajgenbaum                            </span></a></li>
+                            </ul>
+                                        <div class="article-details-authors">
+                                <div class="article-details-author hideAuthor" id="author-1">
+                                    <div class="article-details-author-affiliation">Center for Cytokine Storm Treatment and Laboratory, Department of Medicine, Perelman School of Medicine, University of Pennsylvania</div>
+                                
+                                            </div>
+                                <div class="article-details-author hideAuthor" id="author-2">
+                                    <div class="article-details-author-affiliation">Center for Cytokine Storm Treatment and Laboratory, Department of Medicine, Perelman School of Medicine, University of Pennsylvania</div>
+                                
+                                            </div>
+                                <div class="article-details-author hideAuthor" id="author-3">
+                                    <div class="article-details-author-affiliation">Department of Biostatistics, Epidemiology, and Informatics, Perelman School of Medicine, University of Pennsylvania</div>
+                                
+                                            </div>
+                                <div class="article-details-author hideAuthor" id="author-4">
+                                    <div class="article-details-author-affiliation">Department of Pathology and Laboratory Medicine, University of Pennsylvania</div>
+                                
+                                            </div>
+                                <div class="article-details-author hideAuthor" id="author-5">
+                                    <div class="article-details-author-affiliation">Division of Hematology/Oncology, Perelman School of Medicine, University of Pennsylvania</div>
+                                
+                                            </div>
+                                <div class="article-details-author hideAuthor" id="author-6">
+                                    <div class="article-details-author-affiliation">Sparrow Herbert-Herman Cancer Center, Michigan State University College of Human Medicine, Lansing, MI</div>
+                                
+                                            </div>
+                                <div class="article-details-author hideAuthor" id="author-7">
+                                    <div class="article-details-author-affiliation">Center for Cytokine Storm Treatment and Laboratory, Department of Medicine, Perelman School of Medicine, University of Pennsylvania</div>
+                                
+                                            </div>
+                                <div class="article-details-author hideAuthor" id="author-8">
+                                    <div class="article-details-author-affiliation">Department of Pathology, College of Medicine, University of Arkansas for Medical Sciences, Little Rock, AR</div>
+                                
+                                            </div>
+                                <div class="article-details-author hideAuthor" id="author-9">
+                                    <div class="article-details-author-affiliation">Department of Hematology and Medical Oncology, Emory University School of Medicine and Winship Cancer Institute, Atlanta, GA</div>
+                                
+                                            </div>
+                                <div class="article-details-author hideAuthor" id="author-10">
+                                    <div class="article-details-author-affiliation">Department of Biostatistics, Epidemiology, and Informatics, Perelman School of Medicine, University of Pennsylvania</div>
+                                
+                                            </div>
+                                <div class="article-details-author hideAuthor" id="author-11">
+                                    <div class="article-details-author-affiliation">Myeloma Center, Winthrop P. Rockefeller Cancer Institute, University of Arkansas for Medical Sciences, Little Rock, AR</div>
+                                
+                                            </div>
+                                <div class="article-details-author hideAuthor" id="author-12">
+                                    <div class="article-details-author-affiliation">Department of Pathology and Laboratory Medicine, Memorial Sloan Kettering Cancer Center, New York City, NY, USA.</div>
+                                
+                                            </div>
+                                <div class="article-details-author hideAuthor" id="author-13">
+                                    <div class="article-details-author-affiliation">Center for Cytokine Storm Treatment and Laboratory, Department of Medicine, Perelman School of Medicine, University of Pennsylvania</div>
+                                
+                                            </div>
+        
+
+
+        </div>
+                                                                                </div>
+
+                                            <div class="galley-meta-row no-gutters row">
+                                                <div class="col-12">
+                                                                                                                                                            <span class="galley-issue-id">
+                                                                                                                Vol. 110 No. 5 (2025): May, 2025
+                                                                                                            </span>
+                                                                                                                                                                                                                                                                                                                                                                                                                                <span class="galley-article-doi">
+                                                                                                                                                                        <span class="galley-doi-value">
+                                                            <a href="https://doi.org/10.3324/haematol.2024.286500">
+                                                                                                                                                                                                                                                                https://doi.org/10.3324/haematol.2024.286500
+                                                            </a>
+                                                        </span>
+                                                    </span>
+                                                                                                                                                                    
+                                                                                                        
+                                                                                                                                                        </div>
+                                            </div>
+
+                                                                                                                                                                                                                                                                                                                                                                    <div class="article-erratum-row row no-gutters">
+                                                <div class="col-12">
+                                                <span class="erratum-text">The
+                                                <a href="https://haematologica.org/article/view/haematol.2023.283603">Original Article</a> was published on</span><span class="erratum-date"> 2024-01-11</span>
+                                                </div>
+                                                </div>
+                                                                                    </div>
+                                        
+                                        <div id="article-panel" class="d-block d-md-none">
+                                            <div class="card card-block">
+    <ul>
+        <li data-toggle="tooltip" data-placement="auto" data-trigger="hover" title="Table of contents">
+            <a href="https://haematologica.org/issue/view/442">
+                <i class="icon-table-content"></i>
+            </a>
+        </li>
+                                                                                <li data-toggle="tooltip" data-placement="auto" data-trigger="hover" title="Download PDF">
+                            
+    
+
+        
+
+
+<a class="galley-link obj_galley_link pdf"
+   href="https://haematologica.org/article/view/12043/78316"
+   >
+
+            
+    <i class="icon-pdf"></i>
+    
+    
+    </a>
+                        </li>
+                                                                                            <li data-toggle="tooltip" data-placement="auto" data-trigger="hover" title="How to cite">
+            <button type="button" class="btn howtocite_btn" data-toggle="modal" data-target="#how_to_cite_modal">
+                <i class="icon-world"></i>
+            </button>
+        </li>
+        <li data-toggle="tooltip" data-placement="auto" data-trigger="hover" title="Share article">
+
+            <button type="button" class="btn share_btn" data-toggle="modal" data-target="#art_share_modal">
+                <i class="icon-share"></i>
+            </button>
+        </li>
+        <li data-toggle="tooltip" data-placement="auto" title="Request permissions">
+        <button type="button" class="btn permissions_btn" data-toggle="modal" data-target="#art_permission_modal">
+        <i class="icon-copyright"></i>
+    </button>
+
+
+                    </li>
+    </ul>
+</div>                                        </div>
+                                        <div class="row">
+                                            <div class="col-xl-11 col-lg-11 col-md-11" id="article-body">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <nav>
+                                                    <div class="nav nav-tabs d-flex justify-content-between" id="nav-tab" role="tablist">
+                                                        <a class="nav-item nav-link active" id="art-article-tab" data-toggle="tab" href="#art-article" role="tab" aria-controls="art-article" aria-selected="true">ARTICLE</a>
+                                                                                                                <a class="nav-item nav-link" id="art-figures-tab" data-toggle="tab" href="#art-figures" role="tab" aria-controls="art-figures" aria-selected="false" >FIGURES AND DATA</a>
+                                                                                                                <a class="nav-item nav-link" id="art-info-tab" data-toggle="tab" href="#art-info" role="tab" aria-controls="art-info" aria-selected="false">INFO AND METRICS</a>
+                                                                                                            </div>
+                                                </nav>
+
+                                                                                                                                                                                                                                                                                                    
+                                                <div class="tab-content" id="nav-tabContent">
+
+                                                    <div class="tab-pane fade show active" id="art-article" role="tabpanel" aria-labelledby="art-article-tab">
+                                                                                                                <div class="article-fulltext">
+                                                            
+                                                                                                                        
+                                                            <p>The article by Sarmiento Bustamante <i>et al</i>.,<sup><a class="bibr" href="#ref1">1</a></sup> recently published in <i>Haematologica</i>, contained severity data for patients with idiopathic multicentric Castleman disease &plusmn;90 days from diagnosis. Upon review, some NOS patients were being counted as having severe disease based on criteria outside of the 90-day window. Additionally, a number of typographical errors were identified. The authors&rsquo; interpretation of their data and findings are not changed by the corrections, listed below, of these errors.</p><h3 class="article-section-title">Point 1</h3><p>On page 2198 of the article by Sarmiento Bustamante <i>et al</i>.,<sup><a class="bibr" href="#ref1">1</a></sup> in Table 1, the numbers in the Severity at Diagnosis row should read:</p><p>iMCD</p><p>Severe: 71 (72.4)</p><p>Mild/moderate: 27 (27.6)</p><p>Data not available: 4</p><p>NOS:</p><p>Severe: 14 (37.8)</p><p>Mild/moderate: 23 (62.2)</p><p>Data not available: 4</p><p>The numbers in the TAFRO column remain unchanged.</p><h3 class="article-section-title">Point 2</h3><p>On page 2199 of the article by Sarmiento Bustamante <i>et al</i>.,<sup><a class="bibr" href="#ref1">1</a></sup> in the sentence reproduced below, the data on ages should be presented as median (interquartile range) values instead of their mean (standard deviation) values:</p><p><i>Correct sentence:</i></p><p>&ldquo;TAFRO patients tended to be more commonly male (TAFRO 62% compared to NOS 49%) and younger (median [IQR]: 31.4</p><p>[17.9-47.1] <i>vs</i>. 39.3 [31.3-50.0]) than NOS patients.&rdquo;</p><h3 class="article-section-title">Point 3</h3><p>On page 2199 of the article by Sarmiento Bustamante <i>et al</i>.,<sup><a class="bibr" href="#ref1">1</a></sup> in the sentence reproduced below, 98 patients had sufficient information to assess disease severity at presentation and 71/98 (72.4%) patients presented with severe disease, not 77/100 (77.0%).</p><p><i>Correct sentence:</i></p><p>&ldquo;Of the 98 patients with sufficient information to determine disease severity at diagnosis, 71 (72.4%) initially presented with severe disease.&rdquo;</p><h3 class="article-section-title">Point 4</h3><p>On page 2199 of the article by Sarmiento Bustamante <i>et al</i>.,<sup><a class="bibr" href="#ref1">1</a></sup> in the sentences reproduced below and <a class="fig" href="#fig001">Figure 1A</a>, the <i>P</i> value for the trend in severity between age groups is 3.1x10<sup>-5</sup>, not 5.3x10<sup>-4</sup>. Additionally, 94.4% of patients &lt;30 and 53.8% of patients between 30 and 60 years old presented with severe disease, not 94.6% and 62.2%, respectively. The legend to <a class="fig" href="#fig001">Figure 1A</a> should state that 94% of patients under the age of 30 years presented with severe disease at diagnosis, not 95%.</p><p><i>Correct sentences:</i></p><p>&ldquo;We examined severity by age range visually and observed that the majority of patients &lt;30 or &gt;60 years of age presented with severe disease (<a class="fig" href="#fig001">Figure 1A</a>). When we examined this trend statistically, we found a significant difference among the groups (<i>P</i>=3.1x10<sup>-5</sup>). Patients &lt;30 and patients &gt;60 years old were more likely to have severe disease (94.4% and 90.0%, respectively) as compared to patients between 30 and 60 years old (53.8%) (<i>Online Supplementary Table S2</i>) .&rdquo;</p><h3 class="article-section-title">Point 5</h3><p>On page 2200 of the article by Sarmiento Bustamante <i>et al</i>.,<sup><a class="bibr" href="#ref1">1</a></sup> in the sentence reproduced below, 98 patients had sufficient information to assess disease severity at presentation and 71/98 (72.4%) patients presented with severe disease, not 77/102.</p><p><i>Correct sentence:</i></p><p>&ldquo;Among the 98 patients with sufficient information to determine disease severity at diagnosis, 71 (72.4%) presented with severe disease at diagnosis, including 57 (93.4%) TAFRO</p><p>patients and 14 (37.8%) NOS patients (Table 1).&rdquo;</p><h3 class="article-section-title">Point 6</h3><p>On page 2200 of the article by Sarmiento Bustamante <i>et al</i>.,<sup><a class="bibr" href="#ref1">1</a></sup> in the legend to Figure 2, in the sentence reproduced below for part (B), TAFRO patients had a median hospitalization time of 36 days, not 35 days, in a 12-month period:</p><p><i>Correct sentence:</i></p><p>&ldquo;(B) A sample of the USA population from the 2018 National Health Information Survey (NHIS), a proxy for the general population, spent significantly less time hospitalized in a 12-month period (median [IQR]: 0 [0-0], mean [SD]: 0.24 [1.3] days) than either TAFRO patients (median [IQR]: 36 [18-61], mean [SD]: 46.0 [42.0] days; <i>P</i>&lt;2.2x10<sup>-16</sup>) or NOS patients (median [IQR]: 0 [0-4], mean [SD]:4.9 [9.0] days; <i>P</i>=8.3x10<sup>-13</sup>) spent hospitalized in the year around diagnosis.&rdquo;</p><h3 class="article-section-title">Point 7</h3><p>On page 2201 of the article by Sarmiento Bustamante <i>et al</i>.,<sup><a class="bibr" href="#ref1">1</a></sup> in the sentence reproduced below, the proportion of patients experiencing cardiovascular symptoms and laboratory abnormalities was 68 (66.7%), not 63 (61.8%):</p><figure id="fig001"><div class="figure"><img src="https://haematologica.org/article/download/12043/78317/87447"></div>
+<p class="caption"><span class="label">Figure 1.</span><span class="notes"><b>Patients with idiopathic multicentric Castleman disease demonstrate severe disease at diagnosis.</b> (A) A large proportion of patients with idiopathic multicentric Castleman disease (iMCD) across all ages had severe disease. Notably, 94% of patients under the age of 30 years presented with severe disease at diagnosis. (B) Within the cohort of 102 iMCD patients, 87 (85.3%) had anemia and 81 (79.4%) had hypoalbuminemia at diagnosis. <sup>*</sup>Lower limit of normal for hemoglobin in males (12.5 g/dL). <sup>&dagger;</sup>Lower limit of normal for hemoglobin in females (11.5 g/dL). <sup>&Dagger;</sup>Lower limit of normal for albumin (3.5 g/dL). (C) A large majority of patients presented with clinical symptoms, which ranged from mild to severe. Patients with both clinical subtypes of iMCD (TAFRO and NOS) demonstrated clinical abnormalities. TAFRO: thrombocytopenia, anasarca, fever/elevated C-reactive protein, reticulin fibro-sis/renal failure, and organomegaly; NOS: not otherwise specified.</span></p></figure><p><i>Correct sentence:</i></p><p>&ldquo;We also found large proportions of patients experiencing symptoms or laboratory abnormalities related to other organ systems, such as respiratory (N=90, 88.2%), gastrointestinal (N=86, 84.3%), hepatic (N=76, 74.5%), neurological (N=68, 66.7%), cardiovascular (N=68, 66.7%), renal (N=63, 61.8%), and ocular (N=27, 26.5%) systems (<a class="fig" href="#fig003">Figure 3A</a>, <i>Online Supplementary Tables S5</i> and <i>S6</i>) .&rdquo;</p><h3 class="article-section-title">Point 8</h3><p>On page 2202 of the article by Sarmiento Bustamante <i>et al</i>.,<sup><a class="bibr" href="#ref1">1</a></sup> in the legend to <a class="fig" href="#fig003">Figure 3</a>, in the sentence reproduced below for part (B), ventilator and dialysis and their respective numbers were flipped:</p><figure id="fig003"><div class="figure"><img src="https://haematologica.org/article/download/12043/78317/87448"></div>
+<p class="caption"><span class="label">Corrected Figure 3.</span><span class="notes"><b>Patients with idiopathic multicentric Castleman disease experience a range of organ system involvement, require various hospital interventions, and demonstrate ongoing flares.</b> (A) Organ system involvement in idiopathic multicentric Castleman disease (iMCD) ranked from most frequently observed to least frequently observed. Over 97% of the iMCD cohort experienced some hematopoietic dysfunction. Notably, both patients with TAFRO (thrombocytopenia, anasarca, fever/elevated C-reactive protein, reticulin fibrosis/renal failure, and organomegaly) and those with iMCD not otherwise specified (NOS) experienced significant organ system involvement and dysfunction. (B) The severity of organ dysfunction is reflected by the degree of healthcare intervention(s) required. Over one-quarter of patients (N=27 [26.5%]) required dialysis and 17 (16.7%) patients required the use of a ventilator. Additionally, 47 (46.0%) patients required fluid removal (paracentesis), 42 (41.1%) patients received a red blood cell transfusion, and 22 (21.6%) patients received a platelet transfusion. (C) NOS patients spent a significantly greater proportion of time in flare from presentation until last known information (median [interquartile range]: 52.3% [21.0-99.6]) compared to TAFRO patients (18.9% [10.8-52.5], W=1673; <i>P</i>=0.004). (D) Each patient is represented by a vertical bar. The bar extends the length of follow-up from the start of the first flare. NOS patients are represented on the left, and TAFRO patients are represented on the right. The blue bars represent the proportion of time NOS patients spent in flare. The red bars represent the proportion of time TAFRO patients spent in flare. The designation &lsquo;d&rsquo; indicates a deceased patient. RBC: red blood cells.</span></p></figure><p><i>Correct sentence</i></p><p>&ldquo;Over one-quarter of patients (N=27 [26.5%]) required dialysis, and 17 (16.7%) patients required the use of a ventilator.&rdquo;</p><h3 class="article-section-title">Point 9</h3><p>On page 2202 of the article by Sarmiento Bustamante <i>et al</i>.,<sup><a class="bibr" href="#ref1">1</a></sup> in <a class="fig" href="#fig003">Figure 3A</a>, the neurological involvement was 66.7%, not 48.0% as the published figure indicated, and should therefore have a bar the same length as that for Cardiovascular involvement. <i>The correct </i><i><a class="fig" href="#fig003">Figure 3</a></i><i> is provided above, together with its corrected legend (see Point 8).</i></p><h3 class="article-section-title">Point 10</h3><p>On page 2203 of the article by Sarmiento Bustamante <i>et al</i>.,<sup><a class="bibr" href="#ref1">1</a></sup> in the legend to Figure 4, in the sentence reproduced below for part (B), the number of iMCD patients developing iron deficiency anemia following diagnosis was 14 (13.7%), not 11 (10.8%):</p><p><i>Correct sentence:</i></p><p>&ldquo;(B) Following the diagnosis of iMCD, patients experienced an array of burdensome comorbidities and morbidities including acute renal failure (N=49, 48.0%), chronic kidney disease/chronic renal insufficiency (N=16, 15.7%) and iron deficiency anemia (N=14, 13.7%) among others.&rdquo;</p><h3 class="article-section-title">Point 11</h3><p>On page 2204 of the article by Sarmiento Bustamante <i>et al</i>.,<sup><a class="bibr" href="#ref1">1</a></sup></p><p>in the sentence reproduced below, 37.8% of NOS patients met criteria for severe disease at presentation, not 51.3%. <i>Correct sentence:</i></p><p>&ldquo;Although NOS patients spent significantly less time in hospital, we found that 37.8% met criteria for severe disease at presentation.&rdquo;</p><h3 class="article-section-title">Point 12</h3><p>On page 3 of the <i>Online Supplementary Appendix</i> to the article by Sarmiento Bustamante <i>et al</i>,<sup><a class="bibr" href="#ref1">1</a></sup> in <i>Online Supplementary Table S2</i>, the numbers for patients &lt;30 years old and patients 30-60 years old presenting with severe disease should be:</p><p>&lt;30 years (n=36)</p><p>Mild/moderate, n (%): 2 (5.6%)</p><p>Severe, n (%): 34 (94.4%)</p><p>30-60 years (n=52)</p><p>Mild/moderate, n (%): 24 (46.2%)</p><p>Severe, n (%): 28 (53.8%)</p><p>The numbers for patients &gt;60 years remain unchanged.</p><h3 class="article-section-title">Point 13</h3><p>On page 11 of the <i>Online Supplementary Appendix</i> to the article by Sarmiento Bustamante <i>et al.</i>,<sup><a class="bibr" href="#ref1">1</a></sup> in <i>Online Supplementary Table S7</i>, the numbers for Pneumonia (10 [9.8]) and Chronic Kidney Disease (12 [11.8]) are incorrect and should instead be Pneumonia (11 [10.7]) and Chronic Kidney Disease (16 [15.7]).</p><h2 class="article-section-title">Footnotes</h2><ul class="article-footnotes-dates">
+<li>
+<span class="footnotes-date-label">Received</span><span class="footnotes-date-value"> August 19, 2024</span>
+</li>
+<li>
+<span class="footnotes-date-label">Accepted</span><span class="footnotes-date-value"> August 19, 2024</span>
+</li>
+</ul><h4>Correspondence</h4><div class="article-section-corresp">
+<p><corresp id="cor1"><sup>*</sup>MSB and SKP contributed equally as first authors</corresp></p>
+<p><corresp id="cor2">D.C. Fajgenbaum <a href="mailto:davidfa@pennmedicine.upenn.edu">davidfa@pennmedicine.upenn.edu</a></corresp></p>
+</div><h2 class="article-section-title" id="reference-title">References</h2><ol class="references"><li id="ref1">Bustamante MS, Pierson SK, Ren Y. Longitudinal, natural history study reveals the disease burden of idiopathic multicentric Castleman disease.<i> Haematologica.</i> 2024; 109(7):2196-2206. <a href="https://doi.org/10.3324/haematol.2023.283603" target="_blank">https://doi.org/10.3324/haematol.2023.283603</a><a href="https://www.ncbi.nlm.nih.gov/pubmed/38205523" target="_blank">PubMed</a><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11217716/" target="_blank">PubMed Central</a><a class="artref-scholar-link" href="https://scholar.google.com/scholar_lookup?author=Bustamante+MS&amp;author=Pierson+SK&amp;author=Ren+Y&amp;title=Longitudinal,+natural+history+study+reveals+the+disease+burden+of+idiopathic+multicentric+Castleman+disease" target="_blank">Google Scholar</a>
+</li></ol>
+
+
+                                                                                                                    </div>
+                                                    </div>
+                                                                                                        <div class="tab-pane fade" id="art-figures" role="tabpanel" aria-labelledby="art-figures-tab">
+                                                                                                                <div id="art-figures-section">
+                                                            <h2 class="haema-art-figures-title">Figures & Tables</h2>
+                                                                                                                    </div>
+                                                    </div>
+                                                                                                                                                            <div class="tab-pane fade" id="art-info" role="tabpanel" aria-labelledby="art-info-tab">
+                                                        <div class="article_info">
+                                                            <h2 class="haema-art-figures-title">Article Information</h2>
+                                                             
+  <!-- Plum Analytics -->
+<a href="https://plu.mx/plum/a/?doi=10.3324/haematol.2024.286500" class="plumx-summary" data-hide-when-empty="false" data-orientation="horizontal" ></a>
+<!-- /Plum Analytics -->
+
+                                                                                                                        <div class="item issue ">
+                                                                <div class="sub_item clearfix">
+                                                                                                                                        <div class="value">
+                                                                                                                                                    Vol. 110 No. 5 (2025): May, 2025 : Erratum
+                                                                                                                                                </div>
+                                                                </div>
+
+
+
+
+                                                                
+                                                                <div class="sub_item clearfix">
+                                                                    <div class="value">
+                                                                        &nbsp;
+                                                                    </div>
+                                                                </div>
+                                                                                                                                                                                                <div class="sub_item clearfix">
+                                                                                                                                         <div class="label">
+                                                                        DOI
+                                                                    </div>
+                                                                    
+                                                                    <div class="value">
+                                                                        <a href="https://doi.org/10.3324/haematol.2024.286500">
+                                                                                                                                                                                                                                    https://doi.org/10.3324/haematol.2024.286500
+                                                                        </a>
+
+
+                                                                                                                                            </div>
+                                                                                                                                    </div>
+                                                            </div>
+                                                            
+                                                                                                                        
+                                                            
+
+                                                                                                                        <div class="item pubmed clearfix">
+                                                                <div class="label">
+                                                                    Pubmed
+                                                                </div>
+                                                                <div class="value">
+                                                                    <a href="https://www.ncbi.nlm.nih.gov/pubmed/40321001" target="_blank">
+                                                                        40321001
+                                                                    </a>
+                                                                </div>
+                                                            </div>
+                                                                                                                                                                                    <div class="item pubmedcentral clearfix">
+                                                                <div class="label">
+                                                                    Pubmed Central
+                                                                </div>
+                                                                <div class="value">
+                                                                    <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12050921" target="_blank">
+                                                                        PMC12050921
+                                                                    </a>
+                                                                </div>
+                                                            </div>
+                                                                                                                        <div class="sub_item clearfix">
+                                                                <div class="value">
+                                                                    &nbsp;
+                                                                </div>
+                                                            </div>
+                                                                                                                        <div class="item published clearfix">
+                                                                <div class="label">
+                                                                    Published
+                                                                </div>
+                                                                <div class="value">
+                                                                    2020-06-05
+                                                                </div>
+                                                            </div>
+                                                                                                                        
+                                                            <div class="item publisherinfo">
+                                                                <div class="sub_item clearfix">
+                                                                    <div class="label">
+                                                                        Published By
+                                                                    </div>
+
+                                                                    <div class="value">
+                                                                        Ferrata Storti Foundation, Pavia, Italy
+                                                                    </div>
+                                                                </div>
+
+                                                                <div class="sub_item clearfix">
+                                                                    <div class="label">
+                                                                        Print ISSN
+                                                                    </div>
+                                                                    <div class="value">
+                                                                        0390-6078
+                                                                    </div>
+                                                                </div>
+                                                                <div class="sub_item clearfix">
+                                                                    <div class="label">
+                                                                        Online ISSN
+                                                                    </div>
+                                                                    <div class="value">
+                                                                        1592-8721
+                                                                    </div>
+                                                                </div>
+
+                                                                                                                                
+                                                                <div class="sub_item clearfix">
+                                                                    <div class="value">
+                                                                        &nbsp;
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+
+
+
+                                                                                                                
+                                                                                                                                                                                    <div class="item copyright">
+                                                                                                                                                                                                                                                                <div class="sub_item">
+                                                                    <div class="label">
+                                                                        Copyright & Usage
+                                                                    </div>
+                                                                    <div class="value">
+                                                                        Copyright (c) 2025 Ferrata Storti Foundation
+                                                                    </div>
+                                                                </div>
+                                                                                                                                <div class="clearfix">
+                                                                </div>
+                                                                <div class="license-badge">
+                                                                    <a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/"><img alt="Creative Commons License" src="//i.creativecommons.org/l/by-nc/4.0/88x31.png" /></a><p>This work is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International License</a>.</p>
+                                                                </div>
+
+
+                                                                                                                                
+
+                                                                
+                                                            </div>
+                                                                                                                                                                                    <div class="article_usage">
+                                                                <h2 class="haema-art-figures-title">Article Usage</h2>
+                                                            </div>
+                                                            
+
+
+
+        <div class="item">
+        <div class="sub_item">
+            <div class="label">Online Views</div>
+            <div class="value">1299</div>
+        </div>
+        <div class="sub_item">
+            <div class="label">PDF Downloads</div>
+            <div class="value">644</div>
+        </div>
+    </div>
+    
+
+<script>
+(function () {
+    function ensureCrossrefLazyHandler() {
+        var buttons = document.querySelectorAll('.crossref-citedby-toggle[data-citations-url]');
+        if (!buttons || !buttons.length) {
+            return;
+        }
+
+        function appendCitationItem(listNode, item) {
+            var li = document.createElement('li');
+            li.className = 'crossref-cite-item';
+
+            var title = item.article_title || '';
+            var authors = item.authors || '';
+            var journal = item.journal_title || '';
+            var year = item.year || '';
+            var volume = item.volume || '';
+            var issue = item.issue || '';
+            var firstPage = item.first_page || '';
+            var doi = item.doi || '';
+
+            if (title) {
+                var titleSpan = document.createElement('span');
+                titleSpan.className = 'cite-title';
+                titleSpan.textContent = title;
+                li.appendChild(titleSpan);
+                li.appendChild(document.createTextNode('. '));
+            }
+
+            if (authors) {
+                var authorSpan = document.createElement('span');
+                authorSpan.className = 'cite-authors';
+                authorSpan.textContent = authors;
+                li.appendChild(authorSpan);
+                li.appendChild(document.createTextNode(' '));
+            }
+
+            if (journal) {
+                var journalEl = document.createElement('em');
+                journalEl.className = 'cite-journal';
+                journalEl.textContent = journal;
+                li.appendChild(journalEl);
+            }
+
+            var details = '';
+            if (year) {
+                details += ' ' + year;
+            }
+            if (volume) {
+                details += ';' + volume;
+            }
+            if (issue) {
+                details += '(' + issue + ')';
+            }
+            if (firstPage) {
+                details += ':' + firstPage;
+            }
+            if (details) {
+                li.appendChild(document.createTextNode(details));
+            }
+
+            if (doi) {
+                li.appendChild(document.createTextNode(' '));
+                var doiLink = document.createElement('a');
+                doiLink.className = 'cite-doi';
+                doiLink.href = 'https://doi.org/' + doi;
+                doiLink.target = '_blank';
+                doiLink.rel = 'noopener';
+                doiLink.textContent = 'DOI';
+                li.appendChild(doiLink);
+            }
+
+            listNode.appendChild(li);
+        }
+
+        buttons.forEach(function (button) {
+            button.addEventListener('click', function () {
+                var targetSelector = button.getAttribute('data-target');
+                var url = button.getAttribute('data-citations-url');
+                if (!targetSelector || !url) {
+                    return;
+                }
+                var panel = document.querySelector(targetSelector);
+                if (!panel || panel.getAttribute('data-citations-loaded') === '1') {
+                    return;
+                }
+
+                var loading = panel.querySelector('.crossref-citedby-loading');
+                var error = panel.querySelector('.crossref-citedby-error');
+                var list = panel.querySelector('.crossref-cited-articles');
+
+                if (loading) {
+                    loading.style.display = 'block';
+                }
+                if (error) {
+                    error.style.display = 'none';
+                }
+
+                fetch(url, { method: 'GET' })
+                    .then(function (response) {
+                        if (!response.ok) {
+                            throw new Error('HTTP ' + response.status);
+                        }
+                        return response.json();
+                    })
+                    .then(function (payload) {
+                        var content = payload && payload.content ? payload.content : null;
+                        var citedList = content && content.crossref_list ? content.crossref_list : [];
+
+                        if (!Array.isArray(citedList)) {
+                            citedList = [];
+                        }
+
+                        if (list) {
+                            list.innerHTML = '';
+                        }
+
+                        if (!citedList.length) {
+                            if (list) {
+                                var emptyLi = document.createElement('li');
+                                emptyLi.className = 'crossref-cite-item';
+                                emptyLi.textContent = 'No citing articles found.';
+                                list.appendChild(emptyLi);
+                            }
+                        } else {
+                            citedList.forEach(function (item) {
+                                if (list) {
+                                    appendCitationItem(list, item || {});
+                                }
+                            });
+                        }
+
+                        panel.setAttribute('data-citations-loaded', '1');
+                    })
+                    .catch(function () {
+                        if (error) {
+                            error.style.display = 'block';
+                        }
+                    })
+                    .finally(function () {
+                        if (loading) {
+                            loading.style.display = 'none';
+                        }
+                        });
+                    });
+        });
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', ensureCrossrefLazyHandler);
+    } else {
+        ensureCrossrefLazyHandler();
+    }
+})();
+</script>
+
+<div class="card card-block altmetrics-info">
+    <div class="panel-pane pane-altmetrics" >
+        <div class="pane-content">
+            <div data-badge-details="right" data-badge-type="medium-donut" data-doi=" 10.3324/haematol.2024.286500" data-hide-no-mentions="true" class="altmetric-embed">
+                No Data
+            </div>
+        </div>
+    </div>
+    <script>
+        var statsArticleID = "12043";
+    </script>
+</div>
+<script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+
+<div class="card card-block altmetrics-info">
+    <div class="panel-pane pane-altmetrics">
+        <div class="pane-content">
+            <a href="https://plu.mx/plum/a/?doi= 10.3324/haematol.2024.286500" class="plumx-details">PlumX</a>
+        </div>
+    </div>
+</div>
+
+<script type="text/javascript" src="//cdn.plu.mx/widget-details.js"></script>
+
+
+                                                            
+
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                                                                <div class="art-col-panel d-none d-sm-block col-xl-1 col-lg-1 col-md-1">
+                                                    <div id="article-panel" class="position-sticky">
+                                                        <div class="card card-block">
+    <ul>
+        <li data-toggle="tooltip" data-placement="auto" data-trigger="hover" title="Table of contents">
+            <a href="https://haematologica.org/issue/view/442">
+                <i class="icon-table-content"></i>
+            </a>
+        </li>
+                                                                                <li data-toggle="tooltip" data-placement="auto" data-trigger="hover" title="Download PDF">
+                            
+    
+
+        
+
+
+<a class="galley-link obj_galley_link pdf"
+   href="https://haematologica.org/article/view/12043/78316"
+   >
+
+            
+    <i class="icon-pdf"></i>
+    
+    
+    </a>
+                        </li>
+                                                                                            <li data-toggle="tooltip" data-placement="auto" data-trigger="hover" title="How to cite">
+            <button type="button" class="btn howtocite_btn" data-toggle="modal" data-target="#how_to_cite_modal">
+                <i class="icon-world"></i>
+            </button>
+        </li>
+        <li data-toggle="tooltip" data-placement="auto" data-trigger="hover" title="Share article">
+
+            <button type="button" class="btn share_btn" data-toggle="modal" data-target="#art_share_modal">
+                <i class="icon-share"></i>
+            </button>
+        </li>
+        <li data-toggle="tooltip" data-placement="auto" title="Request permissions">
+        <button type="button" class="btn permissions_btn" data-toggle="modal" data-target="#art_permission_modal">
+        <i class="icon-copyright"></i>
+    </button>
+
+
+                    </li>
+    </ul>
+</div>                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                                                                <div class="art-col-right col-xl-3 col-lg-3 col-md-3">
+
+
+
+                                            <div class="intraarticle-menu ad-wrapper">
+                                                <div class="art-ad-top float-right">
+                                                                                                                                            <div class="square-top" data-ad-type="standard" data-ad-position="square-top">
+                    <!-- /92990213/new_recttop -->
+                    <div id='div-gpt-ad-1596552801081-0' style='width: 300px; height: 250px;'>
+                                          
+                        <script>
+                            console.log('[HAEMA ADS] 📢 Loading STANDARD Square Top ad');
+                            googletag.cmd.push(function() { googletag.display('div-gpt-ad-1596552801081-0'); });
+                        </script>
+                        
+                    </div>
+                </div>                                                                                                    </div>
+
+                                                <div class="art-ad-bottom float-right">
+                                                                                                                                            <div class="square-bottom" data-ad-type="standard" data-ad-position="square-bottom">
+                    <div class="square-adv-asset">
+                        <!-- /92990213/new_rectbottom -->
+                        <div id='div-gpt-ad-1596552659620-0' style='width: 300px; height: 250px;'>
+                        
+                            <script>
+                                console.log('[HAEMA ADS] 📢 Loading STANDARD Square Bottom ad');
+                                googletag.cmd.push(function() { googletag.display('div-gpt-ad-1596552659620-0'); });
+                            </script>
+                        
+                        </div>
+                    </div>
+                </div>                                                                                                    </div>
+                                                <nav id="article-navbar" class="navbar navbar-light">
+                                                    <nav class="nav nav-pills flex-column" id="article-navigation-menu-items">
+                                                                                                            </nav>
+                                                </nav>
+                                                <div class="article-sidebar">
+                                                                                                        
+                                                </div>
+
+
+
+                                            </div>
+
+                                        </div>
+                                                                        </div>
+                            </div>
+                            <div class="modal fade" id="how_to_cite_modal" tabindex="-1" role="dialog" aria-labelledby="HowToCite" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">How to Cite</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+    <div class="item citation">
+        <div class="sub_item citation_display">
+                        <div class="value">
+            <div class="citation-text-div row">
+                <div id="citationOutput" role="region" aria-live="polite">
+                    <div class="csl-bib-body">
+  <div class="csl-entry"><div class="csl-left-margin">1. </div><div class="csl-right-inline">Bustamante MS, Pierson SK, Ren Y, Bagg A, Brandstadter JD, Srkalovic G, Mango N, Alapat D, Jo Lechowicz M, Li H, van Rhee F, Lim MS, Fajgenbaum DC. Erratum to: Longitudinal, natural history study reveals the disease burden of idiopathic multicentric Castleman disease. Haematologica 2025; 110(5):1238-1241; https://doi.org/10.3324/haematol.2024.286500.</div></div>
+</div>
+
+                </div>
+                </div>
+                <div class="row d-flex flex-row-reverse">
+                <button class="btn btn-outline-dark float-right" onclick="copyToClip(document.getElementById('citationOutput').innerHTML)">
+  Copy Citation
+  </button>
+  </div>
+                <div class="citation_formats">
+                <hr>
+                <div class="label">
+                <h6 class="modal-subtitle">Choose Citation Format</h6>
+                </div>
+                                        <div id="cslCitationFormats" class="citation_formats_list" aria-hidden="true">
+                        <ul class="citation_formats_styles">
+                                                        <li>
+                                <a aria-controls="citationOutput" href="https://haematologica.org/citationstylelanguage/get/chicago-author-date?submissionId=12043" data-load-citation data-json-href="https://haematologica.org/citationstylelanguage/get/chicago-author-date?submissionId=12043&amp;return=json">
+                                    Chicago
+                                </a>
+                            </li>
+                                                        <li>
+                                <a aria-controls="citationOutput" href="https://haematologica.org/citationstylelanguage/get/harvard-cite-them-right?submissionId=12043" data-load-citation data-json-href="https://haematologica.org/citationstylelanguage/get/harvard-cite-them-right?submissionId=12043&amp;return=json">
+                                    Harvard
+                                </a>
+                            </li>
+                                                        <li>
+                                <a aria-controls="citationOutput" href="https://haematologica.org/citationstylelanguage/get/vancouver?submissionId=12043" data-load-citation data-json-href="https://haematologica.org/citationstylelanguage/get/vancouver?submissionId=12043&amp;return=json">
+                                    Vancouver
+                                </a>
+                            </li>
+                                                        <li>
+                                <a aria-controls="citationOutput" href="https://haematologica.org/citationstylelanguage/get/haematologica?submissionId=12043" data-load-citation data-json-href="https://haematologica.org/citationstylelanguage/get/haematologica?submissionId=12043&amp;return=json">
+                                    Haematologica
+                                </a>
+                            </li>
+                                                    </ul>
+                                                <div class="label">
+                            <h6>Download Citation</h6>
+                        </div>
+                        <ul class="citation_formats_styles">
+                                                        <li>
+                                <a href="https://haematologica.org/citationstylelanguage/download/ris?submissionId=12043">
+                                    <span class="fa fa-download"></span>
+                                    Endnote/Zotero/Mendeley (RIS)
+                                </a>
+                            </li>
+                                                        <li>
+                                <a href="https://haematologica.org/citationstylelanguage/download/bibtex?submissionId=12043">
+                                    <span class="fa fa-download"></span>
+                                    BibTeX
+                                </a>
+                            </li>
+                                                    </ul>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+            </div>
+        </div>
+    </div>
+</div>                            <div class="modal fade d-print-none" id="art_share_modal" tabindex="-1" role="dialog" aria-labelledby="ShareArticle" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Share Article</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                
+                <div class="row share_url">
+
+                    
+                    <div class="input-group">
+                        <input type="text" class="form-control" value="https://haematologica.org/article/view/12043" placeholder="" id="copy-input">
+                        <span class="input-group-btn">
+                            <button class="btn btn-outline-dark" type="button" onclick="copyToClip(document.getElementById('copy-input').value)" title="Copy to Clipboard">
+                                Copy URL
+                            </button>
+                        </span>
+                    </div>
+                </div>
+                <div class="row share_addthis">
+                
+         <div class="share42init"></div>
+           
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+                                                                    <div class="modal fade d-print-none" id="art_permission_modal" tabindex="-1" role="dialog"
+    aria-labelledby="PermissionArticle" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Request Permissions</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                
+                <div class="row permission_info">
+                    <p>To create an adaptation, translation, or derivative of the
+                        original work, for commercial e-prints and printed articles further permission is required.
+                        <br />
+                        For information contact: <a
+                            href="mailto:marketing@haematologica.org">marketing@haematologica.org</a></p>
+
+                                        
+                    <p><strong>Other types of copyright management</strong>, can be agreed with the <a
+                            href="mailto:office@haematologica.org">Editorial office.</a></p>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>            
+                        </article>	</div><!-- .page -->
+	</div> <div class="row leaderboard-adv text-center justify-content-center align-items-center">
+
+        <div class="col-12 leaderboard-bottom" data-ad-type="standard" data-ad-position="leaderboard-bottom">
+<div class="leaderboard-adv-asset">
+
+
+<!-- /92990213/new_lbbottom -->
+<div class="ad-leaderboard" id='div-gpt-ad-1596552221056-0' style='overflow:hidden;'>
+  <script>
+    console.log('[HAEMA ADS] 📢 Loading STANDARD Leaderboard Bottom ad');
+    googletag.cmd.push(function() { googletag.display('div-gpt-ad-1596552221056-0'); });
+  </script>
+</div>
+
+</div>
+</div>
+</div>
+
+    <div class="site-footer">
+        <div class="container">
+            <div class="row">
+
+            				<div class="row">
+                                                                    
+                                
+					<div class="footer-col1 col-md-3">
+<h5>Navigate</h5>
+<ul>
+<li class="show"><a title="Home" href="https://haematologica.org/haematologica">Home</a></li>
+<li class="show"><a title="Current Issue" href="https://haematologica.org/haematologica/issue/current">Current issue</a></li>
+<li class="show"><a title="Early View" href="https://haematologica.org/haematologica/issue/view/earlyview">Early view</a></li>
+<li class="show"><a title="Archive" href="https://haematologica.org/haematologica/issue/archive">Archive</a></li>
+<li class="show"><a title="About Haematologica" href="https://haematologica.org/haematologica/about">About Haematologica</a></li>
+<li class="show"><a title="Editorial Team" href="https://haematologica.org/haematologica/about/editorialTeam">Editorial Team</a></li>
+<li class="show"><a title="Our policies" href="https://haematologica.org/haematologica/our-policies">Our policies</a></li>
+</ul>
+<ul>
+<li class="show"><a title="Contact" href="https://haematologica.org/haematologica/about/contact">Contact</a></li>
+</ul>
+</div>
+<div class="col-md-3">
+<h5>For Authors</h5>
+<ul>
+<li class="show"><a title="Author Guidelines" href="https://haematologica.org/haematologica/author-guidelines">Author Guidelines</a></li>
+<li class="show"><a title="Submit Manuscript" href="https://www.editorialmanager.com/haematologica/Default.aspx" target="_blank" rel="noopener">Submit Manuscript</a></li>
+<li class="show"><a title="Track Manuscript" href="https://haematologica.org/submitandtrack">Track Manuscript</a></li>
+</ul>
+<h5>For Reviewers</h5>
+<ul>
+<li class="show"><a title="Reviewer Guidelines" href="https://haematologica.org/haematologica/reviewer-guidelines">Reviewer Guidelines</a></li>
+<li class="show"><a title="Access Your Profile" href="https://www.editorialmanager.com/haematologica/default.aspx" target="_blank" rel="noopener">Access Your Profile</a></li>
+<li class="show"><a title="Access Your Tasks" href="https://www.editorialmanager.com/haematologica/default.aspx" target="_blank" rel="noopener">Access Your Tasks</a></li>
+</ul>
+</div>
+<div class="col-md-3">
+<h5>For Advertisers</h5>
+<ul>
+<li class="show"><a title="Advertising" href="https://haematologica.org/haematologica/advertising">Information For Advertising</a></li>
+</ul>
+<h5>Education</h5>
+<ul>
+<li class="show"><a title="Review Articles" href="https://haematologica.org/haematologica/section-review-articles">Review Articles</a></li>
+<li class="show"><a title="Guidelines Articles" href="https://haematologica.org/haematologica/section-guidelines-articles">Guidelines Articles</a></li>
+</ul>
+<h5>Privacy</h5>
+<ul>
+<li class="show"><a id="cookie-pol" title="Cookie Policy" href="https://haematologica.org/haematologica/cookie-policy">Cookie Policy</a></li>
+<li class="show"><a id="newsl-pol" title="Newsletter Privacy Policy" href="https://haematologica.org/haematologica/newsletter-privacy">Newsletter Privacy Policy</a></li>
+<li class="show"><a id="newsl-pol" title="Newsletter Privacy Policy" href="https://haematologica.org/haematologica/privacy-policy">Privacy Policy</a></li>
+</ul>
+</div>
+<div class="col-md-3">
+<h5>More</h5>
+<ul>
+<li class="show"><a title="Rights &amp; Permissions" href="https://haematologica.org/haematologica/rights-and-permissions">Rights &amp; Permissions</a><br><br></li>
+<li class="show"><a title="Web design" href="https://www.glueglue.com/" target="_blank" rel="noopener">Web design</a></li>
+<li class="show"><a title="Development" href="https://sennacomputer.it" target="_blank" rel="noopener">Development</a></li>
+</ul>
+<div class="sociallinks">
+                                <a href="https://www.facebook.com/Haematologica/">
+                                    <i class="fab fa-2x fa-facebook-f"></i>
+                                </a>
+                                <a href="https://twitter.com/haematologica">
+                                    <i class="fa-brands fa-2x fa-x-twitter"></i>
+                                </a>
+                                <a href="https://www.instagram.com/haematologica_journal/">
+                                    <i class="fab fa-2x fa-instagram"></i>
+                                </a>
+                                </div></div>
+<div class="col-md-6">Copyright © 2026 by the <a title="Ferrata Storti Foundation" href="https://ferrata-storti.org" target="_blank" rel="noopener">Ferrata Storti Foundation</a> | <a title="Web Design" href="https://www.glueglue.com/" target="_blank" rel="noopener">Web design ￫</a> | <a title="Development" href="https://sennacomputer.it">Development ￫</a></div>
+<div class="col-md-6 d-flex justify-content-end">
+<div>ISSN 0390-6078 print | ISSN 1592-8721 online
+<div>&nbsp;</div>
+</div>
+</div>
+				</div>
+			           
+            </div>
+        </div>
+    </div><!-- pkp_structure_footer_wrapper -->
+   
+
+
+<script type="text/javascript">
+
+</script>
+
+
+
+<script>
+var baseUrl="https://haematologica.org/haematologica";
+var siteUrl="https://haematologica.org";
+var themePluginUrl="https://haematologica.org//plugins/themes/haematologicaTheme";
+var themeImagesUrl="https://haematologica.org//plugins/themes/haematologicaTheme/images/";
+</script>
+<script src="https://haematologica.org/plugins/themes/oldGregg/jquery/jquery.min.js?v=3.1.2.4" type="text/javascript"></script><script src="https://haematologica.org/plugins/themes/haematologicaTheme/js/popper.min.js?v=3.1.2.4" type="text/javascript"></script><script src="https://haematologica.org/plugins/themes/oldGregg/bootstrap/js/bootstrap.min.js?v=3.1.2.4" type="text/javascript"></script><script src="https://haematologica.org/plugins/themes/haematologicaTheme/js/faw-642-all.min.js?v=3.1.2.4" type="text/javascript"></script><script src="https://haematologica.org/plugins/themes/haematologicaTheme/js/article.js?v=26.11.26.3" type="text/javascript"></script><script src="https://haematologica.org/plugins/themes/haematologicaTheme/js/jats.min.js?v=3.1.2.4" type="text/javascript"></script><script src="https://haematologica.org/plugins/themes/haematologicaTheme/js/haema.js?v=26.11.26.3" type="text/javascript"></script><script src="https://haematologica.org/plugins/themes/haematologicaTheme/js/smoothscroll.min.js?v=3.1.2.4" type="text/javascript"></script><script src="https://haematologica.org/plugins/themes/haematologicaTheme/js/masonry.pkgd.js?v=3.1.2.4" type="text/javascript"></script><script src="https://haematologica.org/plugins/themes/haematologicaTheme/js/jquery.fancybox.min.js?v=3.1.2.4" type="text/javascript"></script><script src="https://haematologica.org/plugins/themes/haematologicaTheme/js/share42/share42.js?v=26.11.26.3" type="text/javascript"></script><script src="https://haematologica.org/plugins/themes/haematologicaTheme/js/corner-popup.min.js?v=3.1.2.4" type="text/javascript"></script><script src="https://haematologica.org/plugins/themes/haematologicaTheme/js/haema-ads-debug.js?v=26.11.26.3" type="text/javascript"></script><script src="https://haematologica.org/plugins/generic/citationStyleLanguage/js/articleCitation.js?v=3.1.2.4" type="text/javascript"></script><script type="text/javascript">var orcidIconSvg = "<svg class=\"orcid_icon\" viewBox=\"0 0 256 256\" aria-hidden=\"true\">\r\n\t<style type=\"text\/css\">\r\n\t\t.st0{fill:#A6CE39;}\r\n\t\t.st1{fill:#FFFFFF;}\r\n\t<\/style>\r\n\t<path class=\"st0\" d=\"M256,128c0,70.7-57.3,128-128,128C57.3,256,0,198.7,0,128C0,57.3,57.3,0,128,0C198.7,0,256,57.3,256,128z\"\/>\r\n\t<g>\r\n\t\t<path class=\"st1\" d=\"M86.3,186.2H70.9V79.1h15.4v48.4V186.2z\"\/>\r\n\t\t<path class=\"st1\" d=\"M108.9,79.1h41.6c39.6,0,57,28.3,57,53.6c0,27.5-21.5,53.6-56.8,53.6h-41.8V79.1z M124.3,172.4h24.5\r\n\t\t\tc34.9,0,42.9-26.5,42.9-39.7c0-21.5-13.7-39.7-43.7-39.7h-23.7V172.4z\"\/>\r\n\t\t<path class=\"st1\" d=\"M88.7,56.8c0,5.5-4.5,10.1-10.1,10.1c-5.6,0-10.1-4.6-10.1-10.1c0-5.6,4.5-10.1,10.1-10.1\r\n\t\t\tC84.2,46.7,88.7,51.3,88.7,56.8z\"\/>\r\n\t<\/g>\r\n<\/svg>";</script><script type="text/javascript">var pkpUsageStats = pkpUsageStats || {};pkpUsageStats.data = pkpUsageStats.data || {};pkpUsageStats.data.PublishedArticle = pkpUsageStats.data.PublishedArticle || {};pkpUsageStats.data.PublishedArticle[12043] = {"data":{"2025":{"1":0,"2":0,"3":0,"4":0,"5":149,"6":61,"7":30,"8":26,"9":25,"10":19,"11":9,"12":17},"2026":{"1":17,"2":17,"3":22,"4":16,"5":22,"6":17,"7":15,"8":19,"9":38,"10":61,"11":44,"12":21}},"label":"All Downloads","color":"79,181,217","total":645};</script><script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.0.1/Chart.js?v=3.1.2.4" type="text/javascript"></script><script type="text/javascript">var pkpUsageStats = pkpUsageStats || {};pkpUsageStats.locale = pkpUsageStats.locale || {};pkpUsageStats.locale.months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];pkpUsageStats.config = pkpUsageStats.config || {};pkpUsageStats.config.chartType = "bar";</script><script src="https://haematologica.org/plugins/generic/usageStats/js/UsageStatsFrontendHandler.js?v=3.1.2.4" type="text/javascript"></script>
+
+
+
+<script defer src="https://haematologica.org//plugins/themes/haematologicaTheme/js/cookieconsent.js?v=13.01.19.26"></script>
+<script defer src="https://haematologica.org//plugins/themes/haematologicaTheme/js/cookieconsent-init.js?v=13.01.19.26"></script>
+
+<script>
+(function() {
+    // ESCLUDI pagine di login/callback DocCheck dal tracking
+    var currentPath = window.location.pathname;
+    var excludedPaths = ['/rsvddoclogin', '/docchecked', '/docchecktest'];
+    var isExcluded = excludedPaths.some(function(path) {
+        return currentPath.includes(path);
+    });
+    
+    if (isExcluded) {
+        console.log('[HAEMA] ⏭️  Page excluded from tracking:', currentPath);
+        return;
+    }
+    
+    // Solo per utenti NON autorizzati (evita di sovrascrivere inutilmente)
+    var isAuthorized = document.cookie.includes('haema_ad_auth=1');
+    
+    if (!isAuthorized) {
+        // Salva URL corrente in cookie, valido 1 ora
+        // Questo permette di tornare qui dopo login DocCheck
+        var currentUrl = window.location.href;
+        var cookieValue = 'haema_last_page=' + encodeURIComponent(currentUrl) + 
+                         '; path=/; max-age=3600; SameSite=Lax';
+        document.cookie = cookieValue;
+        
+        console.log('[HAEMA] 📍 Last page tracked:', currentUrl);
+    }
+})();
+</script>
+ 
+</body>
+</html>
+

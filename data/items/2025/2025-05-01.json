@@ -1,0 +1,504 @@
+{
+  "date": "2025-05-01",
+  "items": [
+    {
+      "id": "20250501-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Gordan Srkalovic"
+      ],
+      "type": "risk",
+      "headline": "Erratum to: Longitudinal, natural history study reveals the disease burden of idiopathic multicentric Castleman disease.",
+      "summary": "A correction notice was published for work involving Gordan Srkalovic at the College of Human Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Haematologica",
+          "url": "https://doi.org/10.3324/haematol.2024.286500",
+          "tier": 2
+        }
+      ],
+      "score": 35,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "high"
+    },
+    {
+      "id": "20250501-002",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Mustafa M. Turkmani"
+      ],
+      "type": "publication",
+      "headline": "Efficacy and Safety of Pioglitazone Add-On in Patients With Type 2 Diabetes Mellitus Inadequately Controlled With Metformin and Dapagliflozin: A Systematic Review and Meta-Analysis of Randomised Controlled Trials.",
+      "summary": "Mustafa M. Turkmani in Internal Medicine at the College of Human Medicine published a paper in Endocrinology Diabetes & Metabolism.",
+      "sources": [
+        {
+          "name": "Endocrinology Diabetes & Metabolism",
+          "url": "https://doi.org/10.1002/edm2.70061",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250501-003",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Jessica Leigh Mellinger"
+      ],
+      "type": "publication",
+      "headline": "An Expert Consensus Delphi Panel in Metabolic Dysfunction- and Alcohol-associated Liver Disease: Opportunities and Challenges in Clinical Practice",
+      "summary": "Jessica Leigh Mellinger in Internal Medicine at the College of Human Medicine published a paper in Clinical Gastroenterology and Hepatology.",
+      "sources": [
+        {
+          "name": "Clinical Gastroenterology and Hepatology",
+          "url": "https://doi.org/10.1016/j.cgh.2025.02.017",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-004",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Kimberly Brown"
+      ],
+      "type": "publication",
+      "headline": "Update on the Management of Cholestatic Pruritus.",
+      "summary": "Kimberly Brown in Internal Medicine at the College of Human Medicine published a paper in PubMed Central.",
+      "sources": [
+        {
+          "name": "PubMed Central",
+          "url": "https://openalex.org/W4410761161",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-005",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "A Sound Approach: Is Digital Behavioral Insomnia Therapy Accessible for the Deaf Community?",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsaf090.0585",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-006",
+      "college": "Human Medicine",
+      "department": "Radiation Oncology",
+      "people": [
+        "Humza Nusrat"
+      ],
+      "type": "publication",
+      "headline": "Advancing Education for Prostate Brachytherapy: Evaluation of a Virtual Reality Simulator and Needle Insertion Module",
+      "summary": "Humza Nusrat in Radiation Oncology at the College of Human Medicine published a paper in Journal of medical imaging and radiation sciences.",
+      "sources": [
+        {
+          "name": "Journal of medical imaging and radiation sciences",
+          "url": "https://doi.org/10.1016/j.jmir.2025.101922",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-007",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Behavioral Insomnia Treatment Accessibility in the US: A Real-World Assessment of Cost, Location, and Availability",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsaf090.0565",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-008",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Can Digital CBT-I Be as a Scalable Workplace Solution for Insomnia-Related Productivity Losses?",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsaf090.0197",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-009",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Combining Wearables with Nearables: Using a Multi-Device Machine Learning Approach Improves Sleep Tracking at Home",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsaf090.0439",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-010",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Exploring the Link Between Social Functioning and Depression Reduction in CBT-I",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsaf090.1219",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-011",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Fear of Sleep Prospectively Predicts Nightmare Severity in Acute Trauma Patients Exposed to Community Violence",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsaf090.1181",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-012",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Financial Toxicity, Racial Disparities, and Healthcare Access in Pregnant Women with Insomnia",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsaf090.0596",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-013",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Implementability of a Perinatal Sleep Clinic",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsaf090.1309",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-014",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "people": [
+        "Alan P. Baptist"
+      ],
+      "type": "publication",
+      "headline": "Study of Soy Isoflavones (SOYA) Responder Analysis Among Patients Who Have 4G4G/4G5G Serine Protease Inhibitor Family E Member 1 (SERPINE1) Genotypes",
+      "summary": "Alan P. Baptist in Immunology at the College of Human Medicine published a paper in American Journal of Respiratory and Critical Care Medicine.",
+      "sources": [
+        {
+          "name": "American Journal of Respiratory and Critical Care Medicine",
+          "url": "https://doi.org/10.1164/ajrccm.2025.211.abstracts.a1344",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-015",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Trait Mindfulness Protects Against the Harmful Effects of Nocturnal Cognitive Arousal on Insomnia and Depression Symptoms in Pregnancy and Postpartum",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsaf090.0564",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-016",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Kimberly Brown"
+      ],
+      "type": "publication",
+      "headline": "Update on the Management of Cholestatic Pruritus.",
+      "summary": "Kimberly Brown in Internal Medicine at the College of Human Medicine published a paper in Gastroenterology & hepatology.",
+      "sources": [
+        {
+          "name": "Europe PMC",
+          "url": "https://europepmc.org/article/MED/40416922",
+          "tier": 3
+        },
+        {
+          "name": "Gastroenterology & hepatology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40416922/",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-017",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Use of Apple Watch to Optimize Light Therapy and Reduce Circadian Misalignment for Night Shift Workers",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsaf090.0883",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-018",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "User Experience of a Mobile Application to Reduce Circadian Misalignment in Night Shift Workers",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsaf090.0884",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-019",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Waking up to the Role of Occupational Prestige: Does Your Job Title Affect Your Sleep?",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsaf090.0477",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250501-020",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Who Lasts Longer – Sleep Reactivity Predicts Duration of Night Shift Work",
+      "summary": "Philip Cheng in Internal Medicine at the College of Human Medicine published a paper in SLEEP.",
+      "sources": [
+        {
+          "name": "SLEEP",
+          "url": "https://doi.org/10.1093/sleep/zsaf090.0499",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -1185,7 +1185,67 @@
       ]
     },
     "2025-05": {
-      "status": "pending"
+      "status": "done",
+      "started": "2026-12-14T20:18:20-05:00",
+      "finished": "2026-12-14T20:18:20-05:00",
+      "threshold": 25,
+      "candidates": 1772,
+      "merged": 959,
+      "kept": 53,
+      "dropped_low_score": 226,
+      "dropped_not_in_scope": 670,
+      "dropped_unverified": 0,
+      "by_origin": {
+        "pubmed": 445,
+        "openalex": 838,
+        "europepmc": 300,
+        "reporter": 12,
+        "crossref": 1,
+        "nsf": 25,
+        "usaspending": 100,
+        "gdelt": 4,
+        "courtlistener": 0
+      },
+      "by_type": {
+        "publication": 50,
+        "risk": 3
+      },
+      "by_college": {
+        "Human Medicine": 51,
+        "Osteopathic Medicine": 2
+      },
+      "risk": 3,
+      "henry_ford": 42,
+      "notes": [
+        "Carried from earlier queries: 49",
+        "OpenAlex institution I87216513",
+        "PubMed msu pmids 446",
+        "PubMed chm pmids 85",
+        "PubMed com pmids 27",
+        "PubMed nursing pmids 22",
+        "PubMed hfh pmids 44",
+        "PubMed risk pmids 4",
+        "PubMed articles parsed 445",
+        "OpenAlex works 838 institution I87216513",
+        "Europe PMC records 300",
+        "NIH RePORTER records 12",
+        "biorxiv failed: The read operation timed out",
+        "Crossref risk records 1",
+        "NSF records 25",
+        "USAspending records 100",
+        "GDELT query 0 status 429",
+        "GDELT query 3 status 429",
+        "GDELT query 4 status 429",
+        "GDELT candidates 4",
+        "CourtListener status 401 (no token; public search blocked)",
+        "wayback failed: The read operation timed out",
+        "News pages confirmed 2 of 4; capped 0",
+        "Bot wall on https://doi.org/10.1093/sleep/zsaf090.1309",
+        "Bot wall on https://doi.org/10.1093/sleep/zsaf090.0596",
+        "Bot wall on https://doi.org/10.1093/sleep/zsaf090.0477",
+        "Bot wall on https://doi.org/10.1093/aje/kwaf110",
+        "Re-opened 18 items; dropped 10"
+      ]
     },
     "2025-06": {
       "status": "pending"

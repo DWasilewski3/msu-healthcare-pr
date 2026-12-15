@@ -1,0 +1,58 @@
+{
+  "date": "2025-05-15",
+  "items": [
+    {
+      "id": "20250515-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Hussein Mackie",
+        "John Craig"
+      ],
+      "type": "publication",
+      "headline": "Unilateral Clear Thin Rhinorrhea: How Often Is It a Cerebrospinal Fluid Leak?",
+      "summary": "Hussein Mackie and colleagues at the College of Human Medicine published a paper in The Annals of otology, rhinology, and laryngology.",
+      "sources": [
+        {
+          "name": "The Annals of otology, rhinology, and laryngology",
+          "url": "https://doi.org/10.1177/00034894251338895",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250515-002",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Leif R. Neitzel",
+        "Charles Hong",
+        "Charles Williams"
+      ],
+      "type": "publication",
+      "headline": "Ogremorphin inhibits GPR68 mediated MUC5AC expression.",
+      "summary": "Leif R. Neitzel and colleagues in Medicine at the College of Human Medicine published a paper in microPublication biology.",
+      "sources": [
+        {
+          "name": "microPublication biology",
+          "url": "https://doi.org/10.17912/micropub.biology.001639",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

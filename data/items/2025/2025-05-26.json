@@ -1,0 +1,27 @@
+{
+  "date": "2025-05-26",
+  "items": [
+    {
+      "id": "20250526-001",
+      "college": "Osteopathic Medicine",
+      "department": "Radiology",
+      "people": [
+        "Norman Scheel"
+      ],
+      "type": "publication",
+      "headline": "Effects of aerobic exercise and cardiorespiratory fitness on white matter free water fraction in older adults: a 1-year randomized controlled trial.",
+      "summary": "Norman Scheel in Radiology at the College of Osteopathic Medicine published a paper in GeroScience.",
+      "sources": [
+        {
+          "name": "GeroScience",
+          "url": "https://doi.org/10.1007/s11357-025-01709-3",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
