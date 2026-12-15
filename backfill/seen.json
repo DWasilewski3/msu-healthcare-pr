@@ -478,7 +478,14 @@
     "10.1155/crpu/5586947": "20260307-001",
     "10.7759/cureus.106007": "20260319-001",
     "10.1073/pnas.2525730123": "20260309-001",
-    "10.1126/sciadv.adv1236": "20260304-001"
+    "10.1126/sciadv.adv1236": "20260304-001",
+    "10.3389/fonc.2026.1855135": "20260414-001",
+    "10.3389/fsurg.2026.1850910": "20260408-002",
+    "10.1038/s41572-026-00704-y": "20260429-001",
+    "10.1186/s12987-026-00810-9": "20260428-001",
+    "10.1007/s10461-026-05137-y": "20260403-001",
+    "10.1007/s10880-026-10151-2": "20260408-001",
+    "10.1001/jamanetworkopen.2026.5014": "20260409-001"
   },
   "pmids": {
     "41661792": "20240121-002",
@@ -767,7 +774,14 @@
     "42181852": "20260307-001",
     "42051820": "20260319-001",
     "41802050": "20260309-001",
-    "41779851": "20260304-001"
+    "41779851": "20260304-001",
+    "42638859": "20260414-001",
+    "42440645": "20260408-002",
+    "42056125": "20260429-001",
+    "42050684": "20260428-001",
+    "42045639": "20260403-001",
+    "42010055": "20260408-001",
+    "41954938": "20260409-001"
   },
   "urls": {
     "https://doi.org/10.1371/journal.pmen.0000005": "20240121-002",
@@ -1274,7 +1288,15 @@
     "https://101magic.iheart.com/content/2026-03-02-glp-1s-may-increase-risk-of-osteoporosis-and-gout/": "20260302-001",
     "https://1031thebeat.iheart.com/content/2026-03-02-glp-1s-may-increase-risk-of-osteoporosis-and-gout/": "20260302-001",
     "https://939thewolf.iheart.com/content/2026-03-02-glp-1s-may-increase-risk-of-osteoporosis-and-gout/?pname=www.939thewolf.com&sc=dnsredirect": "20260302-001",
-    "https://969thekat.iheart.com/content/2026-03-02-glp-1s-may-increase-risk-of-osteoporosis-and-gout/": "20260302-001"
+    "https://969thekat.iheart.com/content/2026-03-02-glp-1s-may-increase-risk-of-osteoporosis-and-gout/": "20260302-001",
+    "https://doi.org/10.3389/fonc.2026.1855135": "20260414-001",
+    "https://doi.org/10.3389/fsurg.2026.1850910": "20260408-002",
+    "https://doi.org/10.1038/s41572-026-00704-y": "20260429-001",
+    "https://doi.org/10.1186/s12987-026-00810-9": "20260428-001",
+    "https://doi.org/10.1007/s10461-026-05137-y": "20260403-001",
+    "https://doi.org/10.1007/s10880-026-10151-2": "20260408-001",
+    "https://doi.org/10.1001/jamanetworkopen.2026.5014": "20260409-001",
+    "https://www.wkar.org/wkar-news/2026-04-10/controversial-merger-of-two-michigan-state-university-colleges-approved-in-board-of-trustees-meeting": "20260410-001"
   },
   "titles": {
     "impact mental health burden illness septicemia mortality among patients hospitalized cancer": "20240121-002",
@@ -1763,7 +1785,15 @@
     "membrane associated ubiquitin ligase marchf8 degrades mhc hpv positive head neck cancer": "20260309-001",
     "transcriptional regulation ventral hippocampus nucleus accumbens circuit excitability drives cocaine seeking": "20260304-001",
     "blocking single protein could make hidden hpv positive tumors vulnerable treatment": "20260318-001",
-    "glp may increase risk osteoporosis gout": "20260302-001"
+    "glp may increase risk osteoporosis gout": "20260302-001",
+    "self identified african ancestry pathomics derived tumor infiltrating lymphocyte scores colon rectal": "20260414-001",
+    "surgical management functional outcomes cranial infections requiring craniotomy craniectomy retrospective cohort": "20260408-002",
+    "author correction lyme borreliosis": "20260429-001",
+    "correction role cerebroventricular size surgical placement modulating catheter flow distribution": "20260428-001",
+    "hiv pre exposure prophylaxis prep initiation cascade patient experiences primary care health": "20260403-001",
+    "role psychosocial risk status relation outcomes following cognitive behavioral therapy youth abdominal": "20260408-001",
+    "survival treatment patterns stage iii inflammatory noninflammatory breast cancer": "20260409-001",
+    "controversial merger two colleges approved board trustees meeting": "20260410-001"
   },
   "awards": {}
 }

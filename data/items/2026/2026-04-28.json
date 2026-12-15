@@ -1,0 +1,30 @@
+{
+  "date": "2026-04-28",
+  "items": [
+    {
+      "id": "20260428-001",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Elise Yoon"
+      ],
+      "type": "risk",
+      "headline": "Correction: Role of cerebroventricular size and surgical placement in modulating catheter flow distribution.",
+      "summary": "A correction notice was published for work involving Elise Yoon in Neurosurgery at the College of Human Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Fluids and barriers of the CNS",
+          "url": "https://doi.org/10.1186/s12987-026-00810-9",
+          "tier": 2
+        }
+      ],
+      "score": 35,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

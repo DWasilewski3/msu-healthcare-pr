@@ -1,0 +1,31 @@
+{
+  "date": "2026-04-03",
+  "items": [
+    {
+      "id": "20260403-001",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "people": [
+        "Elizabeth Lockhart",
+        "McKenzie Berezin"
+      ],
+      "type": "publication",
+      "headline": "The HIV Pre-exposure Prophylaxis (PrEP) Initiation Cascade: Patient Experiences with Primary Care in a Health Care System Before Starting PrEP.",
+      "summary": "Elizabeth Lockhart and colleagues in Health Policy and Health Services at the College of Human Medicine published a paper in AIDS and behavior.",
+      "sources": [
+        {
+          "name": "AIDS and behavior",
+          "url": "https://doi.org/10.1007/s10461-026-05137-y",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

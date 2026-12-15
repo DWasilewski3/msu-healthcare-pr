@@ -1,0 +1,64 @@
+{
+  "date": "2026-04-08",
+  "items": [
+    {
+      "id": "20260408-001",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "people": [
+        "Thea Senger-Carpenter",
+        "Jocelyn Zuckerman",
+        "Elise Cheney-Makens",
+        "Michelle Adler",
+        "Natoshia Cunningham"
+      ],
+      "type": "publication",
+      "headline": "The Role of Psychosocial Risk Status in Relation to Outcomes Following Cognitive Behavioral Therapy for Youth with Abdominal Pain-Related Disorders of Gut-Brain Interaction.",
+      "summary": "Thea Senger-Carpenter and colleagues in Family Medicine at the College of Human Medicine published a paper in Journal of clinical psychology in medical settings.",
+      "sources": [
+        {
+          "name": "Journal of clinical psychology in medical settings",
+          "url": "https://doi.org/10.1007/s10880-026-10151-2",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260408-002",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Daniel W Griepp",
+        "Daniel A Carr",
+        "Shivum Desai",
+        "Heather Heitkotter",
+        "Rabia Ahmed",
+        "Avery Roe"
+      ],
+      "type": "publication",
+      "headline": "Surgical management and functional outcomes of cranial infections requiring craniotomy or craniectomy: a retrospective cohort study.",
+      "summary": "Daniel W Griepp and colleagues in Neurosurgery at the College of Human Medicine published a paper in Frontiers in surgery.",
+      "sources": [
+        {
+          "name": "Frontiers in surgery",
+          "url": "https://doi.org/10.3389/fsurg.2026.1850910",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

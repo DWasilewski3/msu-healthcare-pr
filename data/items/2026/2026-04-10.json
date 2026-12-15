@@ -1,0 +1,25 @@
+{
+  "date": "2026-04-10",
+  "items": [
+    {
+      "id": "20260410-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Controversial merger of two Michigan State University colleges approved in Board of Trustees meeting",
+      "summary": "wkar.org published a story involving the College of Human Medicine. People named here are those the page ties to that college.",
+      "sources": [
+        {
+          "name": "wkar.org",
+          "url": "https://www.wkar.org/wkar-news/2026-04-10/controversial-merger-of-two-michigan-state-university-colleges-approved-in-board-of-trustees-meeting",
+          "tier": 2
+        }
+      ],
+      "score": 43,
+      "score_reason": "Source tier 2 18; type 12; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
