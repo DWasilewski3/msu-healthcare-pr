@@ -80,10 +80,10 @@ def get_bytes(url: str, month: str, name: str, data: bytes | None = None, header
             except urllib.error.HTTPError as exc2:
                 status = exc2.code
                 body = exc2.read() or b""
-            except urllib.error.URLError:
+            except (urllib.error.URLError, TimeoutError, OSError):
                 status = 0
                 body = b""
-    except urllib.error.URLError:
+    except (urllib.error.URLError, TimeoutError, OSError):
         status = 0
         body = b""
     LAST_BY_HOST[host] = time.monotonic()

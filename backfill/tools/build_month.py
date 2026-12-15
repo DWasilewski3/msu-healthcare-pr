@@ -79,8 +79,33 @@ def html_to_text(raw: bytes) -> str:
     return clean(html.unescape(text))
 
 
+MONTH_NAMES = {
+    "january": 1,
+    "february": 2,
+    "march": 3,
+    "april": 4,
+    "may": 5,
+    "june": 6,
+    "july": 7,
+    "august": 8,
+    "september": 9,
+    "october": 10,
+    "november": 11,
+    "december": 12,
+}
+
+OFFICIAL_COLLEGE_HOSTS = {
+    "humanmedicine.msu.edu": "Human Medicine",
+    "osteopathicmedicine.msu.edu": "Osteopathic Medicine",
+    "nursing.msu.edu": "Nursing",
+}
+
+CAMPUS_HOSTS = ("msu.edu", "henryfordmsu.org", "eurekalert.org", "newswise.com")
+
+
 def page_date(raw: bytes) -> str | None:
     text = raw.decode("utf-8", errors="replace")
+    head = text[:8000]
     patterns = (
         r'property="article:published_time"\s+content="(\d{4}-\d{2}-\d{2})',
         r'content="(\d{4}-\d{2}-\d{2})[^"]*"\s+property="article:published_time"',
@@ -89,9 +114,51 @@ def page_date(raw: bytes) -> str | None:
         r'name="pubdate"\s+content="(\d{4}-\d{2}-\d{2})',
     )
     for pattern in patterns:
-        match = re.search(pattern, text, flags=re.I)
+        match = re.search(pattern, head, flags=re.I)
         if match and fetchers.in_window(match.group(1)):
             return match.group(1)
+    named = re.search(
+        r"\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),\s+(20\d{2})\b",
+        head,
+        flags=re.I,
+    )
+    if named:
+        try:
+            found = date(int(named.group(3)), MONTH_NAMES[named.group(1).lower()], int(named.group(2)))
+        except ValueError:
+            found = None
+        if found is not None and fetchers.in_window(found.isoformat()):
+            return found.isoformat()
+    return None
+
+
+def is_campus_source(url: str) -> bool:
+    host = scoring.host_of(url)
+    return host == "msu.edu" or any(host == suffix or host.endswith("." + suffix) for suffix in CAMPUS_HOSTS)
+
+
+def _on_msu_site(url: str) -> bool:
+    host = scoring.host_of(url)
+    return host == "msu.edu" or host.endswith(".msu.edu") or host.endswith("henryfordmsu.org")
+
+
+def _cache_month(url: str, month: str) -> str:
+    # EurekAlert's search is not limited to one month, so keep one shared copy.
+    host = scoring.host_of(url)
+    if host == "eurekalert.org" or host.endswith(".eurekalert.org"):
+        return "shared"
+    return month
+
+
+def official_college(record: dict) -> str | None:
+    urls = [record.get("url") or ""]
+    for stub in record.get("source_stubs") or []:
+        urls.append(stub.get("url") or "")
+    for url in urls:
+        host = scoring.host_of(url)
+        for domain, college in OFFICIAL_COLLEGE_HOSTS.items():
+            if host == domain or host.endswith("." + domain):
+                return college
     return None
 
 
@@ -158,7 +225,14 @@ def discover_news(month: str, notes: list[str]) -> list[dict]:
             + f"&from={start.strftime('%Y%m%d')}&to={end.strftime('%Y%m%d')}"
             + "&output=json&fl=original,timestamp,statuscode&filter=statuscode:200&collapse=urlkey&limit=80"
         )
-        status, payload = http_cache.get_json(params, month, f"v1-wayback-{index}")
+        try:
+            status, payload = http_cache.get_json(params, month, f"v1-wayback-{index}")
+            if status != 200 or not isinstance(payload, list):
+                # Timeouts are not cached. A cached 200 that is not CDX JSON is an empty or blocked body.
+                status, payload = http_cache.get_json(params, month, f"v2-wayback-{index}")
+        except Exception as exc:
+            notes.append(f"Wayback {pattern} failed: {exc}")
+            continue
         if status != 200 or not isinstance(payload, list) or len(payload) < 2:
             notes.append(f"Wayback {pattern} status {status}")
             continue
@@ -207,7 +281,18 @@ def discover_news(month: str, notes: list[str]) -> list[dict]:
     return found
 
 
-def confirm_pages(records: list[dict], month: str, notes: list[str]) -> list[dict]:
+def _blocked_page(body: bytes) -> bool:
+    head = body[:12000].decode("utf-8", errors="replace").lower()
+    return "incapsula" in head or "_incapsula_resource" in head
+
+
+def confirm_pages(
+    records: list[dict],
+    month: str,
+    notes: list[str],
+    outside_cap: int = 45,
+    campus_uncapped: bool = False,
+) -> list[dict]:
     news = [record for record in records if record.get("needs_page")]
     others = [record for record in records if not record.get("needs_page")]
     news.sort(
@@ -217,19 +302,52 @@ def confirm_pages(records: list[dict], month: str, notes: list[str]) -> list[dic
             0 if record.get("date") else 1,
         )
     )
-    cap = 45
-    dropped_cap = max(0, len(news) - cap)
+    if campus_uncapped:
+        campus = [record for record in news if is_campus_source(record.get("url") or "")]
+        outside = [record for record in news if not is_campus_source(record.get("url") or "")]
+        dropped_cap = max(0, len(outside) - outside_cap)
+        selected = campus + outside[:outside_cap]
+    else:
+        campus = []
+        outside = news
+        dropped_cap = max(0, len(news) - outside_cap)
+        selected = news[:outside_cap]
     kept_news = []
-    for record in news[:cap]:
+    blocked_hosts: set[str] = set()
+    for index, record in enumerate(selected, start=1):
+        if index == 1 or index % 25 == 0:
+            print(f"  opening page {index} of {len(selected)}", flush=True)
         url = record.get("url") or ""
         if not url.startswith("https://"):
             continue
-        status, body = http_cache.get_bytes(url, month, "v1-page-" + url)
+        status, body = http_cache.get_bytes(url, _cache_month(url, month), "v1-page-" + url)
         if status != 200 or not body:
+            continue
+        if _blocked_page(body):
+            host = scoring.host_of(url)
+            if host not in blocked_hosts:
+                blocked_hosts.add(host)
+                notes.append(f"Incapsula wall on {host}")
             continue
         text = html_to_text(body)
         lowered = text.lower()
-        if "michigan state" not in lowered and "college of human medicine" not in lowered and "henry ford" not in lowered:
+        mentions_school = (
+            "michigan state" in lowered
+            or "college of human medicine" in lowered
+            or "college of osteopathic medicine" in lowered
+            or "college of nursing" in lowered
+            or "henry ford" in lowered
+        )
+        if _on_msu_site(url):
+            if len(text) < 400 or not (mentions_school or re.search(r"\bmsu\b", lowered)):
+                continue
+        elif is_campus_source(url):
+            # EurekAlert and Newswise are not a college site. The page itself has to name MSU.
+            if "michigan state" not in lowered and re.search(r"\bmsu\b", lowered) is None:
+                continue
+        elif not mentions_school:
+            continue
+        elif "college of human medicine" not in lowered and "michigan state" not in lowered and re.search(r"\bmsu\b", lowered) is None:
             continue
         published = page_date(body) or record.get("date")
         if not published or not fetchers.in_window(published):
@@ -239,17 +357,28 @@ def confirm_pages(records: list[dict], month: str, notes: list[str]) -> list[dic
             raw = body.decode("utf-8", errors="replace")
             match = re.search(r"<title>(.*?)</title>", raw, flags=re.I | re.S)
             title = clean(match.group(1)) if match else ""
-            title = re.sub(r"\s*[|\-–—].{0,40}$", "", title).strip()
-        if not title:
+            title = re.sub(r"\s*[|\-–—].{0,80}$", "", title).strip()
+        generic_titles = {
+            "news",
+            "msutoday",
+            "michigan state university",
+            "college of human medicine",
+            "college of osteopathic medicine",
+            "college of nursing",
+        }
+        if not title or len(title) < 12 or title.lower() in generic_titles:
             continue
         record = dict(record)
         record["title"] = title
         record["date"] = published
-        record["page_text"] = text[:4000]
+        record["page_text"] = text[:8000]
         record["needs_page"] = False
         record["page_ok"] = True
         kept_news.append(record)
-    notes.append(f"News pages confirmed {len(kept_news)} of {min(len(news), cap)}; capped {dropped_cap}")
+    notes.append(
+        f"News pages confirmed {len(kept_news)} of {len(selected)}; "
+        f"campus {len(campus)} outside {min(len(outside), outside_cap)} capped {dropped_cap}"
+    )
     return others + kept_news
 
 
@@ -280,7 +409,7 @@ def merge_records(records: list[dict]) -> list[dict]:
 
 
 def _merge_group(group: list[dict]) -> dict:
-    priority = {"pubmed": 0, "europepmc": 1, "crossref": 2, "reporter": 0, "nsf": 1, "openalex": 3, "medrxiv": 4, "biorxiv": 5, "usaspending": 3, "gdelt": 4, "wayback": 5}
+    priority = {"pubmed": 0, "europepmc": 1, "crossref": 2, "reporter": 0, "nsf": 1, "openalex": 3, "medrxiv": 4, "biorxiv": 5, "usaspending": 3, "gdelt": 4, "eurekalert": 4, "wayback": 5}
     group = sorted(group, key=lambda record: priority.get(record.get("origin"), 9))
     base = dict(group[0])
     base["origins"] = []
@@ -562,7 +691,71 @@ def select_people(authors: list[dict]) -> list[dict]:
     return chosen[:6]
 
 
-def summarize(kind: str, college: str, department: str, people: list[str], journal: str, outlet: str, amount, risk: str | None) -> str:
+_SPEAKER_STOP = {
+    "michigan", "state", "university", "college", "medicine", "nursing", "health",
+    "ford", "henry", "researchers", "scientists", "officials", "study", "team",
+    "authors", "department", "school", "human", "osteopathic", "msu", "today",
+    "news", "the", "and",
+}
+_NAME = r"[A-Z][A-Za-z'’\-]{1,30}(?:\s+[A-Z][A-Za-z'’\-]{1,30}){1,3}"
+_WORDS = r"[^\"“”]{20,320}"
+_QUOTE_PATTERNS = (
+    ("words-first", re.compile(rf'[\"“]({_WORDS})[\"”]\s*,?\s*(?:said|says)\s+({_NAME})')),
+    ("name-first", re.compile(rf'({_NAME})\s+(?:said|says)\s*,?\s*[\"“]({_WORDS})[\"”]')),
+    ("according", re.compile(rf'[Aa]ccording to\s+({_NAME})\s*,?\s*[\"“]({_WORDS})[\"”]')),
+)
+
+
+def _good_speaker(name: str) -> bool:
+    parts = [part.strip(".").lower() for part in name.split() if part.strip(".")]
+    if len(parts) < 2 or len(parts) > 4:
+        return False
+    return not any(part in _SPEAKER_STOP for part in parts)
+
+
+def extract_quote(page_text: str) -> tuple[str, str] | None:
+    """One sentence that the page quotes and attributes. Nothing is filled in."""
+    text = page_text or ""
+    for kind, pattern in _QUOTE_PATTERNS:
+        for match in pattern.finditer(text):
+            if kind == "words-first":
+                words, speaker = match.group(1), match.group(2)
+            else:
+                speaker, words = match.group(1), match.group(2)
+            words = clean(words).strip(" ,;:")
+            speaker = clean(speaker)
+            if len(words) < 20 or not _good_speaker(speaker):
+                continue
+            if any(bit in words.lower() for bit in ("cookie", "javascript", "subscribe", "all rights reserved")):
+                continue
+            if words not in clean(text):
+                continue
+            return speaker, words
+    return None
+
+
+def _factual_lead(page_text: str, outlet: str, college_full: str, people: list[str]) -> str:
+    stripped = re.sub(r'[\"“][^\"“”]{0,400}[\"”]', " ", page_text or "")
+    skip_bits = ("cookie", "subscribe", "javascript", "all rights reserved", "skip to", "newsletter", "share this")
+    for sentence in re.split(r"(?<=[.!?])\s+", stripped):
+        sentence = clean(sentence)
+        if len(sentence) < 40 or len(sentence) > 320:
+            continue
+        lowered = sentence.lower()
+        if any(bit in lowered for bit in skip_bits):
+            continue
+        if "michigan state" not in lowered and "college of" not in lowered and not people:
+            continue
+        if sentence[-1] not in ".!?":
+            sentence += "."
+        return sentence
+    if people:
+        who = people[0] if len(people) == 1 else f"{people[0]} and colleagues"
+        return f"{outlet} published a story involving {who} at the {college_full}."
+    return f"{outlet} published a story involving the {college_full}."
+
+
+def summarize(kind: str, college: str, department: str, people: list[str], journal: str, outlet: str, amount, risk: str | None, page_text: str = "") -> str:
     full = reference_data.COLLEGE_FULL[college]
     if people:
         who = people[0] if len(people) == 1 else f"{people[0]} and colleagues"
@@ -584,13 +777,23 @@ def summarize(kind: str, college: str, department: str, people: list[str], journ
     if kind == "award":
         return f"{outlet} reported an honor for {who} {where}."
     if kind == "news" or kind == "press-release":
-        return f"{outlet} published a story involving the {full}. People named here are those the page ties to that college."
+        lead = _factual_lead(page_text, outlet, full, people)
+        found = extract_quote(page_text)
+        if not found:
+            return lead
+        speaker, words = found
+        attribution = f'{speaker} said "{words}"'
+        if attribution in lead:
+            return lead
+        return f"{lead} {attribution}."
     journal_name = journal or "a scholarly journal"
     return f"{who} {where} published a paper in {journal_name}."
 
 
-def passes_threshold(score: int, hfh: bool, is_risk: bool, threshold: int) -> bool:
-    return is_risk or hfh or score >= threshold
+def passes_threshold(score: int, hfh: bool, is_risk: bool, threshold: int, item_type: str = "") -> bool:
+    if is_risk or hfh or item_type in {"news", "press-release"}:
+        return True
+    return score >= threshold
 
 
 def to_item(record: dict, reference: dict, threshold: int, stats: dict) -> dict | None:
@@ -609,6 +812,8 @@ def to_item(record: dict, reference: dict, threshold: int, stats: dict) -> dict 
             department = reference_data.department_in(page, reference)
             if department and department.get("is_unit") and len(department["colleges"]) == 1:
                 college = department["colleges"][0]
+        if college is None:
+            college = official_college(record)
         if college is None:
             stats["dropped_not_in_scope"] += 1
             return None
@@ -681,7 +886,7 @@ def to_item(record: dict, reference: dict, threshold: int, stats: dict) -> dict 
         confidence = "high" if any(author.get("confidence") == "high" for author in chosen) else "medium"
         if all(author.get("confidence") == "low" for author in chosen):
             confidence = "low"
-    if confidence == "low" and not (important or risk or hfh):
+    if confidence == "low" and kind != "news" and not (important or risk or hfh):
         stats["dropped_not_in_scope"] += 1
         return None
     sources = build_sources(record, tier if kind in {"publication", "preprint", "risk"} else 3)
@@ -732,7 +937,7 @@ def to_item(record: dict, reference: dict, threshold: int, stats: dict) -> dict 
         if journal:
             best_source_tier = min(best_source_tier, tier)
     score, reason = scoring.score_parts(best_source_tier, type_points, sources, significance)
-    if not passes_threshold(score, hfh, item_type == "risk", threshold):
+    if not passes_threshold(score, hfh, item_type == "risk", threshold, item_type):
         stats["dropped_low_score"] += 1
         return None
     people = []
@@ -750,6 +955,7 @@ def to_item(record: dict, reference: dict, threshold: int, stats: dict) -> dict 
         outlet,
         record.get("amount"),
         risk if item_type == "risk" else None,
+        record.get("page_text") or "",
     )
     item = {
         "college": college,
@@ -774,6 +980,10 @@ def to_item(record: dict, reference: dict, threshold: int, stats: dict) -> dict 
             if author.get("name") and not author.get("in_reference") and author.get("confidence") != "low"
         ],
     }
+    if item_type in {"news", "press-release"}:
+        found = extract_quote(record.get("page_text") or "")
+        if found:
+            item["_quote"] = f'{found[0]} said "{found[1]}"'
     if hfh:
         item["categories"] = ["Henry Ford Health + MSU"]
     if not item["headline"] or not item["_date"]:
@@ -798,7 +1008,7 @@ def verify_items(items: list[dict], month: str, notes: list[str]) -> list[dict]:
         item = items[index]
         ok = False
         for source in item["sources"]:
-            status, body = http_cache.get_bytes(source["url"], month, "v2-verify-" + source["url"])
+            status, body = http_cache.get_bytes(source["url"], _cache_month(source["url"], month), "v2-verify-" + source["url"])
             host = scoring.host_of(source["url"])
             if status == 200 and body:
                 if item["type"] == "publication" or host in {"doi.org", "dx.doi.org"}:
@@ -806,7 +1016,13 @@ def verify_items(items: list[dict], month: str, notes: list[str]) -> list[dict]:
                     break
                 text = html_to_text(body).lower()
                 headline = item["headline"].lower()[:40]
-                if "michigan state" in text or "college of human medicine" in text or (headline and headline in text):
+                if (
+                    "michigan state" in text
+                    or "college of human medicine" in text
+                    or "college of osteopathic medicine" in text
+                    or "college of nursing" in text
+                    or (headline and headline in text)
+                ):
                     ok = True
                     break
             if host in {"doi.org", "dx.doi.org"} and status in {401, 403}:
@@ -1078,6 +1294,217 @@ def run_month(month: str, force: bool = False) -> dict:
     return progress["months"][month]
 
 
+def _gap_days(left: str, right: str) -> int | None:
+    try:
+        return abs((date.fromisoformat(left) - date.fromisoformat(right)).days)
+    except ValueError:
+        return None
+
+
+def _load_archive() -> dict[Path, dict]:
+    docs: dict[Path, dict] = {}
+    for path in sorted(DATA_ITEMS.glob("*/*.json")):
+        if path.name.endswith(".sample.json"):
+            continue
+        day = path.stem
+        if day < WINDOW_START or day > WINDOW_END:
+            continue
+        docs[path] = load_json(path, {"date": day, "items": []})
+    return docs
+
+
+def _match_existing(item: dict, docs: dict[Path, dict], types: set[str], fuzzy: bool) -> tuple[Path, dict] | None:
+    headline = item.get("headline") or ""
+    if not norm_title(headline):
+        return None
+    best: tuple[Path, dict] | None = None
+    best_score = 0.0
+    for path, document in docs.items():
+        day = document.get("date") or path.stem
+        gap = _gap_days(item.get("_date") or "", day)
+        if gap is None or gap > 60:
+            continue
+        for existing in document.get("items") or []:
+            if existing.get("type") not in types:
+                continue
+            if fuzzy:
+                score = similar(headline, existing.get("headline") or "")
+                if score >= 0.62 and score > best_score:
+                    best_score = score
+                    best = (path, existing)
+            elif norm_title(existing.get("headline") or "") == norm_title(headline):
+                return path, existing
+    return best
+
+
+def _merge_story_into(existing: dict, item: dict) -> bool:
+    changed = False
+    urls = {source.get("url") for source in existing.get("sources") or []}
+    for source in item["sources"]:
+        if source["url"] in urls or len(existing.get("sources") or []) >= 5:
+            continue
+        existing.setdefault("sources", []).append(
+            {"name": source["name"], "url": source["url"], "tier": source["tier"]}
+        )
+        urls.add(source["url"])
+        changed = True
+    quote = item.get("_quote") or ""
+    summary = existing.get("summary") or ""
+    if quote and quote not in summary:
+        existing["summary"] = summary.rstrip() + " " + quote + "."
+        changed = True
+    return changed
+
+
+def _next_id(day: str, docs: dict[Path, dict]) -> str:
+    prefix = day.replace("-", "")
+    used = set()
+    for document in docs.values():
+        for existing in document.get("items") or []:
+            item_id = existing.get("id") or ""
+            if item_id.startswith(prefix + "-"):
+                used.add(item_id)
+    number = 1
+    while f"{prefix}-{number:03d}" in used:
+        number += 1
+    return f"{prefix}-{number:03d}"
+
+
+def _remember_urls(item: dict, seen: dict, item_id: str) -> None:
+    for source in item["sources"]:
+        seen.setdefault("urls", {})[source["url"]] = item_id
+    title_key = norm_title(item.get("headline") or "")
+    if title_key:
+        seen.setdefault("titles", {})[title_key] = item_id
+
+
+def run_news_month(month: str) -> dict:
+    """Append verified news. Does not rebuild papers or rewrite existing ids."""
+    print(f"=== news {month} ===", flush=True)
+    reference = reference_data.load_reference()
+    progress = ensure_progress()
+    seen = load_json(BACKFILL / "seen.json", {})
+    for key in ("dois", "pmids", "urls", "titles", "awards"):
+        if not isinstance(seen.get(key), dict):
+            seen[key] = {}
+    people_doc = load_json(BACKFILL / "people-found-not-in-reference.json", {"people": []})
+    notes: list[str] = []
+    records: list[dict] = []
+    for label, job in (
+        ("gdelt", lambda: fetchers.fetch_gdelt(month)),
+        ("eurekalert", lambda: fetchers.fetch_eurekalert(month)),
+    ):
+        try:
+            found, job_notes = job()
+            notes.extend(job_notes)
+            records.extend(found)
+        except Exception as exc:
+            notes.append(f"{label} failed: {exc}")
+            traceback.print_exc()
+    try:
+        records.extend(discover_news(month, notes))
+    except Exception as exc:
+        notes.append(f"wayback failed: {exc}")
+        traceback.print_exc()
+    try:
+        records = confirm_pages(records, month, notes, outside_cap=80, campus_uncapped=True)
+    except Exception as exc:
+        notes.append(f"page confirm failed: {exc}")
+        traceback.print_exc()
+        records = []
+    in_window = []
+    for record in records:
+        published = record.get("date")
+        if record.get("kind") != "news" or not record.get("page_ok"):
+            continue
+        if isinstance(published, str) and fetchers.in_window(published):
+            in_window.append(record)
+    merged = merge_records(in_window)
+    threshold = int(progress["threshold_by_year"].get(month[:4], 25))
+    stats = {"dropped_low_score": 0, "dropped_not_in_scope": 0, "dropped_unverified": 0}
+    candidates = []
+    for record in merged:
+        try:
+            item = to_item(record, reference, threshold, stats)
+        except Exception as exc:
+            notes.append(f"score failed: {exc}")
+            continue
+        if item is None:
+            continue
+        if any(source["url"] in seen.get("urls", {}) for source in item["sources"]):
+            continue
+        candidates.append(item)
+    candidates = verify_items(candidates, month, notes)
+    docs = _load_archive()
+    dirty: set[Path] = set()
+    added = 0
+    merged_count = 0
+    for item in candidates:
+        day = item.get("_date") or ""
+        if not (WINDOW_START <= day <= WINDOW_END):
+            continue
+        match = _match_existing(item, docs, {"publication"}, fuzzy=True)
+        if match is None:
+            match = _match_existing(item, docs, {"news", "press-release"}, fuzzy=False)
+        if match is not None:
+            path, existing = match
+            if _merge_story_into(existing, item):
+                dirty.add(path)
+            _remember_urls(item, seen, existing["id"])
+            merged_count += 1
+            continue
+        title_key = norm_title(item["headline"])
+        if title_key and title_key in seen.get("titles", {}):
+            continue
+        path = DATA_ITEMS / day[:4] / f"{day}.json"
+        document = docs.get(path)
+        if document is None:
+            document = {"date": day, "items": []}
+            docs[path] = document
+        item["id"] = _next_id(day, docs)
+        document["items"].append(public_item(item))
+        remember(item, seen)
+        dirty.add(path)
+        added += 1
+        for author in item.get("_new_people") or []:
+            people_doc["people"].append(
+                {
+                    "name": author["name"],
+                    "college": author["college"],
+                    "department": author.get("department") or "College-level",
+                    "evidence_url": item["sources"][0]["url"],
+                    "date": item["_date"],
+                }
+            )
+    for path in sorted(dirty):
+        save_json(path, docs[path])
+    deduped = []
+    seen_people = set()
+    for person in people_doc.get("people") or []:
+        key = (person.get("name"), person.get("college"), person.get("date"))
+        if key in seen_people:
+            continue
+        seen_people.add(key)
+        deduped.append(person)
+    people_doc["people"] = deduped
+    month_record = progress["months"].setdefault(month, {})
+    month_record["news_pass"] = {
+        "finished": now_iso(),
+        "candidates": len(records),
+        "kept_new": added,
+        "merged_into_existing": merged_count,
+        "dropped_low_score": stats["dropped_low_score"],
+        "dropped_not_in_scope": stats["dropped_not_in_scope"],
+        "dropped_unverified": stats["dropped_unverified"],
+        "notes": notes,
+    }
+    save_json(BACKFILL / "seen.json", seen)
+    save_json(BACKFILL / "people-found-not-in-reference.json", people_doc)
+    save_json(BACKFILL / "progress.json", progress)
+    print(f"  news added {added} merged {merged_count}", flush=True)
+    return month_record["news_pass"]
+
+
 def score_check() -> None:
     samples = [
         ("NEJM", "A randomized trial of treatment", None),
@@ -1100,6 +1527,7 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("month", nargs="?")
     parser.add_argument("--force", action="store_true")
+    parser.add_argument("--news-only", action="store_true")
     parser.add_argument("--score-check", action="store_true")
     args = parser.parse_args()
     if args.score_check:
@@ -1107,6 +1535,11 @@ def main() -> int:
         return 0
     if not args.month:
         parser.error("give a month, for example 2024-01")
+    if args.news_only and args.force:
+        parser.error("--news-only does not rebuild papers")
+    if args.news_only:
+        run_news_month(args.month)
+        return 0
     run_month(args.month, force=args.force)
     return 0
 

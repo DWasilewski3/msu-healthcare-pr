@@ -891,6 +891,101 @@ def fetch_gdelt(month: str) -> tuple[list[dict], list[str]]:
     return records, notes
 
 
+def _eurekalert_links(raw: str) -> set[str]:
+    links = set(re.findall(r"https://www\.eurekalert\.org/news-releases/\d+", raw, flags=re.I))
+    links.update(
+        "https://www.eurekalert.org" + path
+        for path in re.findall(r'href="(/news-releases/\d+)"', raw, flags=re.I)
+    )
+    return links
+
+
+def fetch_eurekalert(month: str) -> tuple[list[dict], list[str]]:
+    """Quoted institution search. Release dates are read later from each page."""
+    queries = [
+        '"Michigan State University"',
+        '"College of Human Medicine"',
+        '"College of Osteopathic Medicine" AND "Michigan State"',
+        '"College of Nursing" AND "Michigan State"',
+    ]
+    records = []
+    notes = []
+    seen_urls: set[str] = set()
+    for index, query in enumerate(queries):
+        data = urlencode(
+            {
+                "single_line_search[keywords]": query,
+                "single_line_search[search]": "Search",
+            }
+        ).encode()
+        status, body = http_cache.get_bytes(
+            "https://www.eurekalert.org/simplesearch",
+            "shared",
+            f"v1-eurekalert-{index}",
+            data=data,
+            headers={
+                "Content-Type": "application/x-www-form-urlencoded",
+                "Referer": "https://www.eurekalert.org/news-releases/browse",
+            },
+        )
+        if status != 200 or not body:
+            notes.append(f"EurekAlert query {index} status {status}")
+            continue
+        pages = [body]
+        raw = body.decode("utf-8", errors="replace")
+        if "incapsula" in raw.lower() or "_incapsula_resource" in raw.lower():
+            notes.append(f"EurekAlert query {index} blocked")
+            continue
+        extra_paths = []
+        for path in re.findall(r'href="(/advancedSearch/\d+(?:/\d+){2,4})"', raw):
+            if path not in extra_paths:
+                extra_paths.append(path)
+        for page_index, path in enumerate(extra_paths[:12]):
+            page_status, page_body = http_cache.get_bytes(
+                "https://www.eurekalert.org" + path,
+                "shared",
+                f"v1-eurekalert-{index}-p{page_index}",
+            )
+            if page_status == 200 and page_body:
+                pages.append(page_body)
+        added = 0
+        blocked = False
+        for page in pages:
+            text = page.decode("utf-8", errors="replace")
+            if "incapsula" in text.lower():
+                blocked = True
+                continue
+            for link in sorted(_eurekalert_links(text)):
+                if link in seen_urls:
+                    continue
+                seen_urls.add(link)
+                added += 1
+                records.append(
+                    {
+                        "origin": "eurekalert",
+                        "kind": "news",
+                        "title": "",
+                        "date": None,
+                        "doi": "",
+                        "pmid": "",
+                        "journal": "",
+                        "issn": "",
+                        "authors": [],
+                        "pub_types": [],
+                        "amount": None,
+                        "award_id": "",
+                        "url": link,
+                        "source_name": "EurekAlert",
+                        "needs_page": True,
+                    }
+                )
+        if blocked:
+            notes.append(f"EurekAlert query {index} blocked")
+        notes.append(f"EurekAlert query {index} links {added}")
+    notes.append(f"EurekAlert candidates {len(records)}")
+    return records, notes
+
+
 def fetch_courtlistener(month: str) -> tuple[list[dict], list[str]]:
     start, end = month_bounds(month)
     params = urlencode(
