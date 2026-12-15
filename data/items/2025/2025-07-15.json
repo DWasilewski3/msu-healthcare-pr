@@ -1,0 +1,30 @@
+{
+  "date": "2025-07-15",
+  "items": [
+    {
+      "id": "20250715-001",
+      "college": "Human Medicine",
+      "department": "Dermatology",
+      "people": [
+        "David M. Ozog"
+      ],
+      "type": "publication",
+      "headline": "Pulsed Dye Laser Treatment is Associated With Decreased Development of Subsequent Keratinocyte Carcinoma.",
+      "summary": "David M. Ozog in Dermatology at the College of Human Medicine published a paper in Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.].",
+      "sources": [
+        {
+          "name": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+          "url": "https://doi.org/10.1097/dss.0000000000004777",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "date": "2025-07-08",
+  "items": [
+    {
+      "id": "20250708-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Amarnath Rambhatla"
+      ],
+      "type": "publication",
+      "headline": "The Effects of Varicocele Repair on Testicular Sperm Retrieval, Sperm Recovery in the Ejaculate and Clinical Pregnancy Rates in Non-Obstructive Azoospermic Men with Clinical Varicocele: A Systematic Review and Meta-Analysis.",
+      "summary": "Amarnath Rambhatla at the College of Human Medicine published a paper in The World Journal of Men s Health.",
+      "sources": [
+        {
+          "name": "The World Journal of Men s Health",
+          "url": "https://doi.org/10.5534/wjmh.250065",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250708-002",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Beena Umar Ahsan"
+      ],
+      "type": "publication",
+      "headline": "Sebaceous gland ectopia of the esophagus: A clinical, endoscopic, and pathologic study of a rare condition with literature review.",
+      "summary": "Beena Umar Ahsan in Medicine at the College of Human Medicine published a paper in Annals of Diagnostic Pathology.",
+      "sources": [
+        {
+          "name": "Annals of Diagnostic Pathology",
+          "url": "https://doi.org/10.1016/j.anndiagpath.2025.152529",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

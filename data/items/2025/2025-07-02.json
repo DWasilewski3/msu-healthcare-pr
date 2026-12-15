@@ -1,0 +1,55 @@
+{
+  "date": "2025-07-02",
+  "items": [
+    {
+      "id": "20250702-001",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "people": [
+        "Melissa Maye"
+      ],
+      "type": "publication",
+      "headline": "Naturalistic Developmental Behavioral Interventions",
+      "summary": "Melissa Maye in Health Policy and Health Services at the College of Human Medicine published a paper in Oxford University Press eBooks.",
+      "sources": [
+        {
+          "name": "Oxford University Press eBooks",
+          "url": "https://doi.org/10.1093/oso/9780197635841.003.0016",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250702-002",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Eric Adjei Boakye"
+      ],
+      "type": "publication",
+      "headline": "Psychological distress among stroke survivors in the US: An analysis of the National Health Interview Survey",
+      "summary": "Eric Adjei Boakye in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Annals of Epidemiology.",
+      "sources": [
+        {
+          "name": "Annals of Epidemiology",
+          "url": "https://doi.org/10.1016/j.annepidem.2025.06.019",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2025-07-30",
+  "items": [
+    {
+      "id": "20250730-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Howard H. Schubiner"
+      ],
+      "type": "publication",
+      "headline": "Pain Reprocessing Therapy vs Placebo and Usual Care for Patients With Chronic Back Pain: 5-Year Follow-Up of a Randomized Clinical Trial",
+      "summary": "Howard H. Schubiner at the College of Human Medicine published a paper in JAMA Psychiatry.",
+      "sources": [
+        {
+          "name": "JAMA Psychiatry",
+          "url": "https://doi.org/10.1001/jamapsychiatry.2025.1844",
+          "tier": 1
+        }
+      ],
+      "score": 78,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "high"
+    }
+  ]
+}

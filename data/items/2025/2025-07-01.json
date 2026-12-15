@@ -1,0 +1,118 @@
+{
+  "date": "2025-07-01",
+  "items": [
+    {
+      "id": "20250701-001",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "people": [
+        "Jitao Zhang"
+      ],
+      "type": "publication",
+      "headline": "Consensus statement on Brillouin light scattering microscopy of biological materials",
+      "summary": "Jitao Zhang in Biomedical Engineering at the College of Human Medicine published a paper in Nature Photonics.",
+      "sources": [
+        {
+          "name": "Nature Photonics",
+          "url": "https://doi.org/10.1038/s41566-025-01681-6",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250701-002",
+      "college": "Human Medicine",
+      "department": "Pharmacology and Toxicology",
+      "people": [
+        "Teresa Krieger-Burke"
+      ],
+      "type": "publication",
+      "headline": "Development of clinically viable non-muscle myosin II small molecule inhibitors.",
+      "summary": "Teresa Krieger-Burke in Pharmacology and Toxicology at the College of Human Medicine published a paper in Cell.",
+      "sources": [
+        {
+          "name": "Cell",
+          "url": "https://doi.org/10.1016/j.cell.2025.06.006",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low"
+    },
+    {
+      "id": "20250701-003",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Honglei Chen"
+      ],
+      "type": "publication",
+      "headline": "Genome-wide association meta-analysis of human olfactory identification discovers sex-specific and sex-differential genetic variants.",
+      "summary": "Honglei Chen in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Nature Communications.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://doi.org/10.1038/s41467-025-61330-y",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250701-004",
+      "college": "Human Medicine",
+      "department": "Biochemistry and Molecular Biology",
+      "people": [
+        "Robert Quinn"
+      ],
+      "type": "publication",
+      "headline": "Intergenerational metabolomic signatures of bleaching resistance in corals.",
+      "summary": "Robert Quinn in Biochemistry and Molecular Biology at the College of Human Medicine published a paper in Nature Communications.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://doi.org/10.1038/s41467-025-61102-8",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250701-005",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "people": [
+        "Alan P. Baptist"
+      ],
+      "type": "publication",
+      "headline": "EE238 Eosinophilic Esophagitis-Related Healthcare Resource Utilization: A Retrospective Cohort Study of US Health Insurance Claims Data",
+      "summary": "Alan P. Baptist in Immunology at the College of Human Medicine published a paper in Value in Health.",
+      "sources": [
+        {
+          "name": "Value in Health",
+          "url": "https://doi.org/10.1016/j.jval.2025.04.528",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

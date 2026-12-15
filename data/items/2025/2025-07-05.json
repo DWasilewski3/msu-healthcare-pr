@@ -1,0 +1,54 @@
+{
+  "date": "2025-07-05",
+  "items": [
+    {
+      "id": "20250705-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [
+        "Rami Barqawi"
+      ],
+      "type": "risk",
+      "headline": "Correction: New Checkbox, Now What? A Scoping Review to Guide Health Research among Middle Eastern and North African Communities",
+      "summary": "A correction notice was published for work involving Rami Barqawi at the College of Osteopathic Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Journal of Racial and Ethnic Health Disparities",
+          "url": "https://doi.org/10.1007/s40615-025-02538-y",
+          "tier": 3
+        }
+      ],
+      "score": 27,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "high"
+    },
+    {
+      "id": "20250705-002",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "people": [
+        "Andrea Cassidy-Bushrow",
+        "Jennifer Straughen",
+        "Sara Santarossa"
+      ],
+      "type": "publication",
+      "headline": "Activity tracking devices in pregnancy: Understanding the participant experience in a longitudinal birth cohort.",
+      "summary": "Andrea Cassidy-Bushrow and colleagues in Pediatrics and Human Development at the College of Human Medicine published a paper in Women's health (London, England).",
+      "sources": [
+        {
+          "name": "Women's health (London, England)",
+          "url": "https://doi.org/10.1177/17455057251344388",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

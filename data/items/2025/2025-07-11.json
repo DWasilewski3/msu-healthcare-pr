@@ -1,0 +1,57 @@
+{
+  "date": "2025-07-11",
+  "items": [
+    {
+      "id": "20250711-001",
+      "college": "Human Medicine",
+      "department": "Translational Neuroscience",
+      "people": [
+        "Jared Lamp",
+        "Irving Vega"
+      ],
+      "type": "publication",
+      "headline": "Cypin regulates K63-linked polyubiquitination to shape synaptic content.",
+      "summary": "Jared Lamp and colleagues in Translational Neuroscience at the College of Human Medicine published a paper in Science advances.",
+      "sources": [
+        {
+          "name": "Science advances",
+          "url": "https://doi.org/10.1126/sciadv.ads5467",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20250711-002",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Alexandra R. Sitarik",
+        "Ganesa Wegienka",
+        "Christine Johnson",
+        "Jennifer Straughen",
+        "Andrea E. Cassidy‐Bushrow"
+      ],
+      "type": "publication",
+      "headline": "Sex-specific associations between hypertensive disorders in pregnancy and fetal and placental weight.",
+      "summary": "Alexandra R. Sitarik and colleagues in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Pediatric Investigation.",
+      "sources": [
+        {
+          "name": "Pediatric Investigation",
+          "url": "https://doi.org/10.1002/ped4.70015",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}
