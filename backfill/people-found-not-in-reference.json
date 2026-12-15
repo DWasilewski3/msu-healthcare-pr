@@ -2652,6 +2652,20 @@
       "department": "College-level",
       "evidence_url": "https://doi.org/10.1007/s00198-025-07703-x",
       "date": "2025-09-29"
+    },
+    {
+      "name": "Tylar Dickson",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1055/a-2729-1236",
+      "date": "2025-11-13"
+    },
+    {
+      "name": "Hira Ali",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1017/s0954579425100886",
+      "date": "2025-11-12"
     }
   ]
 }
