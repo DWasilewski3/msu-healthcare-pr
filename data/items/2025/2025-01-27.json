@@ -1,0 +1,30 @@
+{
+  "date": "2025-01-27",
+  "items": [
+    {
+      "id": "20250127-001",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "people": [
+        "Joseph Miller"
+      ],
+      "type": "publication",
+      "headline": "A mixed-methods observational study of strategies for success in implementation science: overcoming emergency departments hurdles",
+      "summary": "Joseph Miller in Emergency Medicine at the College of Human Medicine published a paper in BMC Health Services Research.",
+      "sources": [
+        {
+          "name": "BMC Health Services Research",
+          "url": "https://doi.org/10.1186/s12913-024-12102-9",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

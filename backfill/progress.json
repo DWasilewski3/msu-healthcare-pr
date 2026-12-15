@@ -944,7 +944,63 @@
       ]
     },
     "2025-01": {
-      "status": "pending"
+      "status": "done",
+      "started": "2026-12-14T19:13:07-05:00",
+      "finished": "2026-12-14T19:13:07-05:00",
+      "threshold": 25,
+      "candidates": 1543,
+      "merged": 722,
+      "kept": 27,
+      "dropped_low_score": 184,
+      "dropped_not_in_scope": 507,
+      "dropped_unverified": 0,
+      "by_origin": {
+        "pubmed": 755,
+        "openalex": 606,
+        "reporter": 6,
+        "crossref": 7,
+        "nsf": 25,
+        "usaspending": 100,
+        "gdelt": 8,
+        "courtlistener": 0
+      },
+      "by_type": {
+        "publication": 26,
+        "risk": 1
+      },
+      "by_college": {
+        "Human Medicine": 23,
+        "Osteopathic Medicine": 4
+      },
+      "risk": 1,
+      "henry_ford": 22,
+      "notes": [
+        "Carried from earlier queries: 39",
+        "OpenAlex institution I87216513",
+        "PubMed msu pmids 802",
+        "PubMed chm pmids 139",
+        "PubMed com pmids 58",
+        "PubMed nursing pmids 23",
+        "PubMed hfh pmids 51",
+        "PubMed risk pmids 3",
+        "PubMed articles parsed 755",
+        "OpenAlex 2025-01-01 status 429",
+        "OpenAlex works 606 institution I87216513",
+        "europepmc failed: The read operation timed out",
+        "NIH RePORTER records 6",
+        "biorxiv failed: The read operation timed out",
+        "Crossref risk records 7",
+        "NSF records 25",
+        "USAspending records 100",
+        "GDELT query 0 status 429",
+        "GDELT query 1 status 429",
+        "GDELT candidates 8",
+        "CourtListener status 401 (no token; public search blocked)",
+        "wayback failed: The read operation timed out",
+        "News pages confirmed 5 of 8; capped 0",
+        "Bot wall on https://doi.org/10.1093/bjd/ljaf012",
+        "Re-opened 12 items; dropped 4"
+      ]
     },
     "2025-02": {
       "status": "pending"

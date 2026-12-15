@@ -769,6 +769,209 @@
       "department": "College-level",
       "evidence_url": "https://doi.org/10.3389/fsurg.2024.1550675",
       "date": "2024-12-23"
+    },
+    {
+      "name": "Paige Coyne",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1186/s44247-025-00167-3",
+      "date": "2025-01-06"
+    },
+    {
+      "name": "Meng‐Hua Tao",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1007/s00394-024-03579-5",
+      "date": "2025-01-24"
+    },
+    {
+      "name": "Johar Raza",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.1097/ju.0000000000004402",
+      "date": "2025-01-08"
+    },
+    {
+      "name": "Gabrielle J. Ezell",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.3390/reprodmed6010002",
+      "date": "2025-01-03"
+    },
+    {
+      "name": "Katherine Alaimo",
+      "college": "Human Medicine",
+      "department": "Food Science and Human Nutrition",
+      "evidence_url": "https://doi.org/10.3390/jcm14010257",
+      "date": "2025-01-04"
+    },
+    {
+      "name": "Indra Adrianto",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1093/bjd/ljaf012",
+      "date": "2025-01-08"
+    },
+    {
+      "name": "Qing‐Sheng Mi",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1093/bjd/ljaf012",
+      "date": "2025-01-08"
+    },
+    {
+      "name": "L. Adair",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1007/s10865-024-00543-w",
+      "date": "2025-01-09"
+    },
+    {
+      "name": "L. Jacobson",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1007/s10865-024-00543-w",
+      "date": "2025-01-09"
+    },
+    {
+      "name": "M. Hudak",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1007/s10865-024-00543-w",
+      "date": "2025-01-09"
+    },
+    {
+      "name": "G. Pryhuber",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1007/s10865-024-00543-w",
+      "date": "2025-01-09"
+    },
+    {
+      "name": "Sudhaker D. Rao",
+      "college": "Human Medicine",
+      "department": "Endocrinology",
+      "evidence_url": "https://doi.org/10.1016/j.ejrad.2025.111925",
+      "date": "2025-01-10"
+    },
+    {
+      "name": "Tengfei Ma",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1016/j.jaci.2025.01.006",
+      "date": "2025-01-13"
+    },
+    {
+      "name": "Alexandra R. Sitarik",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1016/j.jaci.2025.01.006",
+      "date": "2025-01-13"
+    },
+    {
+      "name": "Andrea E. Cassidy‐Bushrow",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.1016/j.jaci.2025.01.006",
+      "date": "2025-01-13"
+    },
+    {
+      "name": "Ganesa Wegeinka",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "evidence_url": "https://doi.org/10.1016/j.jaci.2025.01.006",
+      "date": "2025-01-13"
+    },
+    {
+      "name": "Erin N. Haley",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "evidence_url": "https://doi.org/10.1007/s11695-024-07633-3",
+      "date": "2025-01-16"
+    },
+    {
+      "name": "Paige Coyne",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1007/s11695-024-07633-3",
+      "date": "2025-01-16"
+    },
+    {
+      "name": "Meichun Zhang",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41467-025-56224-y",
+      "date": "2025-01-18"
+    },
+    {
+      "name": "Han Wen",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41467-025-56224-y",
+      "date": "2025-01-18"
+    },
+    {
+      "name": "Qiang Sun",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41467-025-56224-y",
+      "date": "2025-01-18"
+    },
+    {
+      "name": "Andrew Xi",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41467-025-56224-y",
+      "date": "2025-01-18"
+    },
+    {
+      "name": "Zhiyong Xi",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41467-025-56224-y",
+      "date": "2025-01-18"
+    },
+    {
+      "name": "Timothy J. Triche",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.1038/s43018-024-00900-3",
+      "date": "2025-01-24"
+    },
+    {
+      "name": "Cameron J Bixby",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.xfre.2025.01.015",
+      "date": "2025-01-28"
+    },
+    {
+      "name": "Eric T Ballard",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.arth.2025.01.047",
+      "date": "2025-01-30"
+    },
+    {
+      "name": "Keifer Bergeson",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.arth.2025.01.047",
+      "date": "2025-01-30"
+    },
+    {
+      "name": "Sahiba Singh",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.arth.2025.01.047",
+      "date": "2025-01-30"
+    },
+    {
+      "name": "Sabit Ejub",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.arth.2025.01.047",
+      "date": "2025-01-30"
     }
   ]
 }

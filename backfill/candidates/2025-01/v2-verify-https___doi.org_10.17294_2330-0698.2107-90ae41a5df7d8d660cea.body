@@ -1,0 +1,843 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><!-- inj yui3-seed: --><script type='text/javascript' src='//cdnjs.cloudflare.com/ajax/libs/yui/3.6.0/yui/yui-min.js'></script><script type='text/javascript' src='//ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js'></script><!-- Adobe Analytics --><script type='text/javascript' src='https://assets.adobedtm.com/4a848ae9611a/d0e96722185b/launch-d525bb0064d8.min.js'></script><script type='text/javascript' src=/assets/nr_browser_production.js></script>
+
+<!-- def.1 -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>
+"Beyond the Status of Health: A Collection of Stories Representing Dive" by Sara Santarossa, Ruth A. Blake et al.
+</title>
+
+
+<!-- FILE article_meta-tags.inc --><!-- FILE: /srv/sequoia/main/data/assets/site/article_meta-tags.inc -->
+<meta itemprop="name" content="Beyond the Status of Health: A Collection of Stories Representing Diverse Maternal Mental Health Perspectives">
+<meta property="og:title" content="Beyond the Status of Health: A Collection of Stories Representing Diverse Maternal Mental Health Perspectives">
+<meta name="twitter:title" content="Beyond the Status of Health: A Collection of Stories Representing Diverse Maternal Mental Health Perspectives">
+<meta property="article:author" content="Sara Santarossa">
+<meta name="author" content="Sara Santarossa">
+<meta property="article:author" content="Ruth A. Blake">
+<meta name="author" content="Ruth A. Blake">
+<meta property="article:author" content="Heather Buchanan">
+<meta name="author" content="Heather Buchanan">
+<meta property="article:author" content="Mercedes Price">
+<meta name="author" content="Mercedes Price">
+<meta property="article:author" content="Rachael Guzzardo">
+<meta name="author" content="Rachael Guzzardo">
+<meta property="article:author" content="Craig Guzzardo">
+<meta name="author" content="Craig Guzzardo">
+<meta property="article:author" content="LaKenya M. Johnson">
+<meta name="author" content="LaKenya M. Johnson">
+<meta property="article:author" content="Jacobeth M. Morshall">
+<meta name="author" content="Jacobeth M. Morshall">
+<meta property="article:author" content="Andrea Bate">
+<meta name="author" content="Andrea Bate">
+<meta property="article:author" content="Wayne Bate">
+<meta name="author" content="Wayne Bate">
+<meta property="article:author" content="Riziki Bakari">
+<meta name="author" content="Riziki Bakari">
+<meta property="article:author" content="Leah Copeland">
+<meta name="author" content="Leah Copeland">
+<meta property="article:author" content="Dana Murphy">
+<meta name="author" content="Dana Murphy">
+<meta property="article:author" content="Ashley Redding">
+<meta name="author" content="Ashley Redding">
+<meta property="article:author" content="Amy Loree">
+<meta name="author" content="Amy Loree">
+<meta name="robots" content="noodp, noydir">
+<meta name="description" content="As part of a Patient-Centered Outcomes Research Institute (PCORI) Eugene Washington Engagement Award aimed at improving capacity to address maternal mental health in research, this collection of eight stories describes the unique experiences from caregivers (N = 2), patient/caregiver dyads (N = 2), healthcare stakeholders (N = 2), and community stakeholders (N = 2). Shared here are narratives dedicated to uplifting and supporting maternal mental health through storytelling. Elevating the voices and lived experiences of these diverse perspectives helps one understand the deeper and sometimes “invisible” needs of birthing people, thus moving beyond the status quo.">
+<meta itemprop="description" content="As part of a Patient-Centered Outcomes Research Institute (PCORI) Eugene Washington Engagement Award aimed at improving capacity to address maternal mental health in research, this collection of eight stories describes the unique experiences from caregivers (N = 2), patient/caregiver dyads (N = 2), healthcare stakeholders (N = 2), and community stakeholders (N = 2). Shared here are narratives dedicated to uplifting and supporting maternal mental health through storytelling. Elevating the voices and lived experiences of these diverse perspectives helps one understand the deeper and sometimes “invisible” needs of birthing people, thus moving beyond the status quo.">
+<meta name="twitter:description" content="As part of a Patient-Centered Outcomes Research Institute (PCORI) Eugene Washington Engagement Award aimed at improving capacity to address maternal mental health in research, this collection of eight stories describes the unique experiences from caregivers (N = 2), patient/caregiver dyads (N = 2), healthcare stakeholders (N = 2), and community stakeholders (N = 2). Shared here are narratives dedicated to uplifting and supporting maternal mental health through storytelling. Elevating the voices and lived experiences of these diverse perspectives helps one understand the deeper and sometimes “invisible” needs of birthing people, thus moving beyond the status quo.">
+<meta property="og:description" content="As part of a Patient-Centered Outcomes Research Institute (PCORI) Eugene Washington Engagement Award aimed at improving capacity to address maternal mental health in research, this collection of eight stories describes the unique experiences from caregivers (N = 2), patient/caregiver dyads (N = 2), healthcare stakeholders (N = 2), and community stakeholders (N = 2). Shared here are narratives dedicated to uplifting and supporting maternal mental health through storytelling. Elevating the voices and lived experiences of these diverse perspectives helps one understand the deeper and sometimes “invisible” needs of birthing people, thus moving beyond the status quo.">
+<meta name="keywords" content="mental health, maternal health, pregnancy, patients, caregivers">
+<meta name="bepress_citation_journal_title" content="Journal of Patient-Centered Research and Reviews">
+<meta name="bepress_citation_firstpage" content="35">
+<meta name="bepress_citation_lastpage" content="49">
+<meta name="bepress_citation_author" content="Santarossa, Sara">
+<meta name="bepress_citation_author_institution" content="Henry Ford Health; Henry Ford Health + Michigan State University Health Sciences">
+<meta name="bepress_citation_author" content="Blake, Ruth A.">
+<meta name="bepress_citation_author_institution" content="Henry Ford Patient-Engaged Research Center; Nature's Playhouse">
+<meta name="bepress_citation_author" content="Buchanan, Heather">
+<meta name="bepress_citation_author_institution" content="Henry Ford Health; Henry Ford Patient-Engaged Research Center">
+<meta name="bepress_citation_author" content="Price, Mercedes">
+<meta name="bepress_citation_author_institution" content="Henry Ford Patient-Engaged Research Center">
+<meta name="bepress_citation_author" content="Guzzardo, Rachael">
+<meta name="bepress_citation_author_institution" content="Henry Ford Patient-Engaged Research Center">
+<meta name="bepress_citation_author" content="Guzzardo, Craig">
+<meta name="bepress_citation_author_institution" content="Henry Ford Patient-Engaged Research Center">
+<meta name="bepress_citation_author" content="Johnson, LaKenya M.">
+<meta name="bepress_citation_author_institution" content="Henry Ford Patient-Engaged Research Center">
+<meta name="bepress_citation_author" content="Morshall, Jacobeth M.">
+<meta name="bepress_citation_author_institution" content="Henry Ford Patient-Engaged Research Center">
+<meta name="bepress_citation_author" content="Bate, Andrea">
+<meta name="bepress_citation_author_institution" content="Henry Ford Patient-Engaged Research Center">
+<meta name="bepress_citation_author" content="Bate, Wayne">
+<meta name="bepress_citation_author_institution" content="Henry Ford Patient-Engaged Research Center">
+<meta name="bepress_citation_author" content="Bakari, Riziki">
+<meta name="bepress_citation_author_institution" content="Henry Ford Patient-Engaged Research Center">
+<meta name="bepress_citation_author" content="Copeland, Leah">
+<meta name="bepress_citation_author_institution" content="Henry Ford Health">
+<meta name="bepress_citation_author" content="Murphy, Dana">
+<meta name="bepress_citation_author_institution" content="Henry Ford Health">
+<meta name="bepress_citation_author" content="Redding, Ashley">
+<meta name="bepress_citation_author_institution" content="Henry Ford Health">
+<meta name="bepress_citation_author" content="Loree, Amy">
+<meta name="bepress_citation_author_institution" content="Henry Ford Health; Henry Ford Health + Michigan State University Health Sciences">
+<meta name="bepress_citation_title" content="Beyond the Status of Health: A Collection of Stories Representing Diverse Maternal Mental Health Perspectives">
+<meta name="bepress_citation_date" content="2025">
+<meta name="bepress_citation_volume" content="12">
+<meta name="bepress_citation_issue" content="1">
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_download_link.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/article_meta-tags.inc (cont) -->
+<meta name="bepress_citation_pdf_url" content="https://institutionalrepository.aah.org/cgi/viewcontent.cgi?article=2107&amp;context=jpcrr">
+<meta name="bepress_citation_abstract_html_url" content="https://institutionalrepository.aah.org/jpcrr/vol12/iss1/5">
+<meta name="bepress_citation_publisher" content="Aurora Health Care, Inc.">
+<meta name="bepress_citation_doi" content="10.17294/2330-0698.2107">
+<meta name="bepress_citation_issn" content="2330-0698">
+<meta name="bepress_citation_online_date" content="2025/1/27">
+<meta name="viewport" content="width=device-width">
+<!-- Additional Twitter data -->
+<meta name="twitter:card" content="summary">
+<!-- Additional Open Graph data -->
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://institutionalrepository.aah.org/jpcrr/vol12/iss1/5">
+<meta property="og:site_name" content="SHARE @ Advocate Health - Midwest">
+
+
+
+
+<!-- FILE: article_meta-tags.inc (cont) -->
+<meta name="bepress_is_article_cover_page" content="1">
+
+
+<!-- sh.1 -->
+<link rel="stylesheet" href="/jpcrr/ir-journal-style.css" type="text/css" media="screen">
+<link rel="alternate" type="application/rss+xml" title="Journal of Patient-Centered Research and Reviews Newsfeed" href="/jpcrr/recent.rss">
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+
+<link type="text/css" rel="stylesheet" href="/assets/floatbox/floatbox.css">
+<script type="text/javascript" src="/assets/jsUtilities.js"></script>
+<script type="text/javascript" src="/assets/footnoteLinks.js"></script>
+<link rel="stylesheet" href="/ir-print.css" type="text/css" media="print">
+<!--[if IE]>
+<link rel="stylesheet" href="/ir-ie.css" type="text/css" media="screen">
+<![endif]-->
+<!-- end sh.1 -->
+
+
+
+
+<script type="text/javascript">var pageData = {"page":{"environment":"prod","productName":"bpdg","language":"en","name":"ir_journal:volume:issue:article","businessUnit":"els:rp:st"},"visitor":{}};</script>
+
+</head>
+<body >
+<!-- FILE /srv/sequoia/main/data/assets/site/ir_journal/header.pregen -->
+
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/header_custom.inc --><!-- FILE: /srv/sequoia/main/data/assets/site/mobile_nav.inc --><!--[if !IE]>-->
+<script src="/assets/scripts/dc-mobile/dc-responsive-nav.js"></script>
+
+<header id="mobile-nav" class="nav-down device-fixed-height" style="visibility: hidden;">
+  
+  
+  <nav class="nav-collapse">
+    <ul>
+      <li class="menu-item active device-fixed-width"><a href="https://institutionalrepository.aah.org" title="Home" data-scroll >Home</a></li>
+      <li class="menu-item device-fixed-width"><a href="https://institutionalrepository.aah.org/do/search/advanced/" title="Search" data-scroll ><i class="icon-search"></i> Search</a></li>
+      <li class="menu-item device-fixed-width"><a href="https://institutionalrepository.aah.org/communities.html" title="Browse" data-scroll >Browse Scholarly Collections</a></li>
+      <li class="menu-item device-fixed-width"><a href="/cgi/myaccount.cgi?context=" title="My Account" data-scroll >My Account</a></li>
+      <li class="menu-item device-fixed-width"><a href="https://institutionalrepository.aah.org/about.html" title="About" data-scroll >About</a></li>
+      <li class="menu-item device-fixed-width"><a href="https://network.bepress.com" title="Digital Commons Network" data-scroll ><img width="16" height="16" alt="DC Network" style="vertical-align:top;" src="/assets/md5images/8e240588cf8cd3a028768d4294acd7d3.png"> Digital Commons Network™</a></li>
+    </ul>
+  </nav>
+</header>
+
+<script src="/assets/scripts/dc-mobile/dc-mobile-nav.js"></script>
+<!--<![endif]-->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/header_custom.inc (cont) -->
+
+
+
+<div id="jpcrr">
+	<div id="container">
+		<a href="#main" class="skiplink" accesskey="2" >Skip to main content</a>
+
+		
+			<div id="navigation">
+				<!-- FILE: /srv/sequoia/main/data/journals/institutionalrepository.aah.org/jpcrr/assets/ir_navigation.inc -->
+	<a href="https://www.advocateaurorahealth.org/" >
+		<img alt="Advocate Aurora Health" width='680' height='116' src="/assets/md5images/1c04648500acd9d70a0af4ba0cacf2c9.png">
+	</a>
+	<div id="tabs">
+		<ul>
+			</li>
+			<li id="tabthree">
+				<a href="https://institutionalrepository.aah.org" title="Institutional Repository" >
+					<span>Institutional Repository</span>
+				</a>
+			</li>
+			<li id="tabfour">
+				<a href="https://institutionalrepository.aah.org/cgi/myaccount.cgi?context=" title="My Account" >
+					<span>My Account</span>
+				</a>
+			</li>
+		</ul>
+	</div>
+
+
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/header_custom.inc (cont) -->
+			</div>			
+					
+			<div id="header">
+				<a href="https://institutionalrepository.aah.org/jpcrr" id="banner_link" title="Journal of Patient-Centered Research and Reviews" >
+					<img id="banner_image" alt="Journal of Patient-Centered Research and Reviews" width='980' height='155' src="/assets/md5images/a0802e65f0bb90ec64891844d5502238.png">
+				</a>	
+				
+			</div>
+			
+			
+		<div id="wrapper">
+			<div id="content">
+				<div id="main" class="text">					
+					<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_breadcrumb.inc -->
+	<ul id="pager">
+		<li>&nbsp;</li>
+		 
+		<li>&nbsp;</li> 
+		
+	</ul>
+
+<div class="crumbs" role="navigation" aria-label="Breadcrumb">
+	<p>
+		
+
+		
+		
+		
+			<a href="https://institutionalrepository.aah.org" class="ignore" >Home</a>
+		
+		
+		
+		
+		
+		
+		
+		
+		 <span aria-hidden="true">&gt;</span> 
+			<a href="https://institutionalrepository.aah.org/journals" class="ignore" >Journals</a>
+		
+		
+		
+		
+		
+		 <span aria-hidden="true">&gt;</span> 
+			<a href="https://institutionalrepository.aah.org/jpcrr" class="ignore" >Journal of Patient-Centered Research and Reviews</a>
+		
+		
+		
+		 <span aria-hidden="true">&gt;</span> 
+			<a href="https://institutionalrepository.aah.org/jpcrr/vol12" class="ignore" >Vol. 12 (2025)</a>
+		
+		
+		
+		
+		
+		
+		 <span aria-hidden="true">&gt;</span> 
+			<a href="https://institutionalrepository.aah.org/jpcrr/vol12/iss1" class="ignore" >Iss. 1</a>
+		
+		
+		
+		
+		
+	</p>
+</div>
+
+<div class="clear">&nbsp;</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/header_custom.inc (cont) -->
+					
+						<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/volume/issue/ir_journal_logo.inc -->
+
+
+
+
+
+ 
+
+
+
+
+
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/header_custom.inc (cont) -->
+					
+
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/header.pregen (cont) -->
+
+<script type="text/javascript" src="/assets/floatbox/floatbox.js"></script>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/article_info.inc --><!-- FILE: /srv/sequoia/main/data/assets/site/openurl.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/article_info.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_download_link.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/article_info.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_article_header.inc --><div id="sub">
+<div id="alpha"><!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/article_info.inc (cont) --><div id='title' class='element'>
+<h1><a href='https://institutionalrepository.aah.org/cgi/viewcontent.cgi?article=2107&amp;context=jpcrr'>Beyond the Status of Health: A Collection of Stories Representing Diverse Maternal Mental Health Perspectives</a></h1>
+</div>
+<div class='clear'></div>
+<div id='authors' class='element'>
+<h2 class='visually-hidden'>Authors</h2>
+<ul class="author"><li><a href='https://institutionalrepository.aah.org/do/search/?q=%28author%3A%22Sara%20Santarossa%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%229b53b90c-0085-417c-81db-7d75aaca5128%22%29&start=0&context=4972006'><strong>Sara Santarossa</strong>, <em>Henry Ford Health; Henry Ford Health + Michigan State University Health Sciences</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=NDRhZTVhZWUxOGE1NGYyYg%3D%3D&amp;institution=YmYwMmRmNTFlZGYzMmY4Yg%3D%3D&amp;format=html" data-follow-set="user:NDRhZTVhZWUxOGE1NGYyYg== institution:YmYwMmRmNTFlZGYzMmY4Yg==" title="Follow Sara Santarossa" class="btn followable">Follow</a></li>
+<li><a href='https://institutionalrepository.aah.org/do/search/?q=%28author%3A%22Ruth%20A.%20Blake%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%224226e8f1-18d1-45bb-a34e-967f71ee5823%22%29&start=0&context=4972006'><strong>Ruth A. Blake</strong>, <em>Henry Ford Patient-Engaged Research Center; Nature's Playhouse</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=MTg3MGNkZTliZmUxNjMwYQ%3D%3D&amp;institution=YmYwMmRmNTFlZGYzMmY4Yg%3D%3D&amp;format=html" data-follow-set="user:MTg3MGNkZTliZmUxNjMwYQ== institution:YmYwMmRmNTFlZGYzMmY4Yg==" title="Follow Ruth A. Blake" class="btn followable">Follow</a></li>
+<li><a href='https://institutionalrepository.aah.org/do/search/?q=%28author%3A%22Heather%20Buchanan%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%221a0993f4-e58c-48bf-bb0b-b63b5327ff43%22%29&start=0&context=4972006'><strong>Heather Buchanan</strong>, <em>Henry Ford Health; Henry Ford Patient-Engaged Research Center</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=NzFkODZhOTZlMDVlZWI0ZA%3D%3D&amp;institution=YmYwMmRmNTFlZGYzMmY4Yg%3D%3D&amp;format=html" data-follow-set="user:NzFkODZhOTZlMDVlZWI0ZA== institution:YmYwMmRmNTFlZGYzMmY4Yg==" title="Follow Heather Buchanan" class="btn followable">Follow</a></li>
+<li><a href='https://institutionalrepository.aah.org/do/search/?q=%28author%3A%22Mercedes%20Price%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%228383b2a0-778b-40c4-b5c7-3e5fe6456b5c%22%29&start=0&context=4972006'><strong>Mercedes Price</strong>, <em>Henry Ford Patient-Engaged Research Center</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=OGRjZTU0NjZkNDU5NmEzNg%3D%3D&amp;institution=YmYwMmRmNTFlZGYzMmY4Yg%3D%3D&amp;format=html" data-follow-set="user:OGRjZTU0NjZkNDU5NmEzNg== institution:YmYwMmRmNTFlZGYzMmY4Yg==" title="Follow Mercedes Price" class="btn followable">Follow</a></li>
+<li><a href='https://institutionalrepository.aah.org/do/search/?q=%28author%3A%22Rachael%20Guzzardo%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%2256d03639-57f5-4d60-ba83-3b623a659563%22%29&start=0&context=4972006'><strong>Rachael Guzzardo</strong>, <em>Henry Ford Patient-Engaged Research Center</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=YTNjODg5ZGIwYzIzYTk0YQ%3D%3D&amp;institution=YmYwMmRmNTFlZGYzMmY4Yg%3D%3D&amp;format=html" data-follow-set="user:YTNjODg5ZGIwYzIzYTk0YQ== institution:YmYwMmRmNTFlZGYzMmY4Yg==" title="Follow Rachael Guzzardo" class="btn followable">Follow</a></li>
+<li><a href='https://institutionalrepository.aah.org/do/search/?q=%28author%3A%22Craig%20Guzzardo%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%2256d03639-57f5-4d60-ba83-3b623a659563%22%29&start=0&context=4972006'><strong>Craig Guzzardo</strong>, <em>Henry Ford Patient-Engaged Research Center</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=YTNjODg5ZGIwYzIzYTk0YQ%3D%3D&amp;institution=YmYwMmRmNTFlZGYzMmY4Yg%3D%3D&amp;format=html" data-follow-set="user:YTNjODg5ZGIwYzIzYTk0YQ== institution:YmYwMmRmNTFlZGYzMmY4Yg==" title="Follow Craig Guzzardo" class="btn followable">Follow</a></li>
+<li><a href='https://institutionalrepository.aah.org/do/search/?q=%28author%3A%22LaKenya%20M.%20Johnson%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%2296f9d7f6-ab68-4a08-b5cb-5c188d0a729a%22%29&start=0&context=4972006'><strong>LaKenya M. Johnson</strong>, <em>Henry Ford Patient-Engaged Research Center</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=NzMwMjc3NTU5ZWU5NjgwYg%3D%3D&amp;institution=YmYwMmRmNTFlZGYzMmY4Yg%3D%3D&amp;format=html" data-follow-set="user:NzMwMjc3NTU5ZWU5NjgwYg== institution:YmYwMmRmNTFlZGYzMmY4Yg==" title="Follow LaKenya M. Johnson" class="btn followable">Follow</a></li>
+<li><a href='https://institutionalrepository.aah.org/do/search/?q=%28author%3A%22Jacobeth%20M.%20Morshall%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%226b5e8489-040b-461a-8df5-a9ca94601a1b%22%29&start=0&context=4972006'><strong>Jacobeth M. Morshall</strong>, <em>Henry Ford Patient-Engaged Research Center</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=YWZhYzhhZTk1NjVlYjFmZg%3D%3D&amp;institution=YmYwMmRmNTFlZGYzMmY4Yg%3D%3D&amp;format=html" data-follow-set="user:YWZhYzhhZTk1NjVlYjFmZg== institution:YmYwMmRmNTFlZGYzMmY4Yg==" title="Follow Jacobeth M. Morshall" class="btn followable">Follow</a></li>
+<li><a href='https://institutionalrepository.aah.org/do/search/?q=%28author%3A%22Andrea%20Bate%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%22e4fe2daa-6538-457a-9c38-6c862d143681%22%29&start=0&context=4972006'><strong>Andrea Bate</strong>, <em>Henry Ford Patient-Engaged Research Center</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=NjRkNzJkYTliMTBiZGY3Nw%3D%3D&amp;institution=YmYwMmRmNTFlZGYzMmY4Yg%3D%3D&amp;format=html" data-follow-set="user:NjRkNzJkYTliMTBiZGY3Nw== institution:YmYwMmRmNTFlZGYzMmY4Yg==" title="Follow Andrea Bate" class="btn followable">Follow</a></li>
+<li><a href='https://institutionalrepository.aah.org/do/search/?q=%28author%3A%22Wayne%20Bate%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%22e4fe2daa-6538-457a-9c38-6c862d143681%22%29&start=0&context=4972006'><strong>Wayne Bate</strong>, <em>Henry Ford Patient-Engaged Research Center</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=NjRkNzJkYTliMTBiZGY3Nw%3D%3D&amp;institution=YmYwMmRmNTFlZGYzMmY4Yg%3D%3D&amp;format=html" data-follow-set="user:NjRkNzJkYTliMTBiZGY3Nw== institution:YmYwMmRmNTFlZGYzMmY4Yg==" title="Follow Wayne Bate" class="btn followable">Follow</a></li>
+<li><a href='https://institutionalrepository.aah.org/do/search/?q=%28author%3A%22Riziki%20Bakari%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%22fa0c3a77-37b0-4566-9398-6fa59850706e%22%29&start=0&context=4972006'><strong>Riziki Bakari</strong>, <em>Henry Ford Patient-Engaged Research Center</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=ZjU0NmFlZDU5ZjFkMWEzMw%3D%3D&amp;institution=YmYwMmRmNTFlZGYzMmY4Yg%3D%3D&amp;format=html" data-follow-set="user:ZjU0NmFlZDU5ZjFkMWEzMw== institution:YmYwMmRmNTFlZGYzMmY4Yg==" title="Follow Riziki Bakari" class="btn followable">Follow</a></li>
+<li><a href='https://institutionalrepository.aah.org/do/search/?q=%28author%3A%22Leah%20Copeland%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%2214817686-26bf-49f7-b2a4-32c16ceabddd%22%29&start=0&context=4972006'><strong>Leah Copeland</strong>, <em>Henry Ford Health</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=MzQ5NzQzZTI1ZjU1OGE4Mw%3D%3D&amp;institution=YmYwMmRmNTFlZGYzMmY4Yg%3D%3D&amp;format=html" data-follow-set="user:MzQ5NzQzZTI1ZjU1OGE4Mw== institution:YmYwMmRmNTFlZGYzMmY4Yg==" title="Follow Leah Copeland" class="btn followable">Follow</a></li>
+<li><a href='https://institutionalrepository.aah.org/do/search/?q=%28author%3A%22Dana%20Murphy%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%222d7779ae-e9ad-4b0e-8897-c4cb3ad2d4ef%22%29&start=0&context=4972006'><strong>Dana Murphy</strong>, <em>Henry Ford Health</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=NGRmZWFjYTA0ODc3YTA4MA%3D%3D&amp;institution=YmYwMmRmNTFlZGYzMmY4Yg%3D%3D&amp;format=html" data-follow-set="user:NGRmZWFjYTA0ODc3YTA4MA== institution:YmYwMmRmNTFlZGYzMmY4Yg==" title="Follow Dana Murphy" class="btn followable">Follow</a></li>
+<li><a href='https://institutionalrepository.aah.org/do/search/?q=%28author%3A%22Ashley%20Redding%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%22da6fb284-5566-4d46-a28a-312090d348ae%22%29&start=0&context=4972006'><strong>Ashley Redding</strong>, <em>Henry Ford Health</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=OWU0YzNhNjA2ODA4ZDFmMA%3D%3D&amp;institution=YmYwMmRmNTFlZGYzMmY4Yg%3D%3D&amp;format=html" data-follow-set="user:OWU0YzNhNjA2ODA4ZDFmMA== institution:YmYwMmRmNTFlZGYzMmY4Yg==" title="Follow Ashley Redding" class="btn followable">Follow</a></li>
+<li><a href='https://institutionalrepository.aah.org/do/search/?q=%28author%3A%22Amy%20Loree%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%2265b0e66c-ab63-4d4b-9696-f849e6b6b081%22%29&start=0&context=4972006'><strong>Amy Loree</strong>, <em>Henry Ford Health; Henry Ford Health + Michigan State University Health Sciences</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=ZTZjODhlMGEzMjQ1NzYxYw%3D%3D&amp;institution=YmYwMmRmNTFlZGYzMmY4Yg%3D%3D&amp;format=html" data-follow-set="user:ZTZjODhlMGEzMjQ1NzYxYw== institution:YmYwMmRmNTFlZGYzMmY4Yg==" title="Follow Amy Loree" class="btn followable">Follow</a></li>
+</ul></div>
+<div class='clear'></div>
+<div id='publication_date' class='element'>
+<h2 class='field-heading'>Publication Date</h2>
+<p>1-28-2025</p>
+</div>
+<div class='clear'></div>
+<div id='keywords' class='element'>
+<h2 class='field-heading'>Keywords</h2>
+<p>mental health, maternal health, pregnancy, patients, caregivers</p>
+</div>
+<div class='clear'></div>
+<div id='abstract' class='element'>
+<h2 class='field-heading'>Abstract</h2>
+<p>As part of a Patient-Centered Outcomes Research Institute (PCORI) Eugene Washington Engagement Award aimed at improving capacity to address maternal mental health in research, this collection of eight stories describes the unique experiences from caregivers (N = 2), patient/caregiver dyads (N = 2), healthcare stakeholders (N = 2), and community stakeholders (N = 2). Shared here are narratives dedicated to uplifting and supporting maternal mental health through storytelling. Elevating the voices and lived experiences of these diverse perspectives helps one understand the deeper and sometimes “invisible” needs of birthing people, thus moving beyond the status quo.</p>
+</div>
+<div class='clear'></div>
+<div id='recommended_citation' class='element'>
+<h2 class='field-heading'>Recommended Citation</h2>
+<p class='citation'><p>Santarossa S, Blake RA, Buchanan H, et al. Beyond the status of health: a collection of stories representing diverse maternal mental health perspectives. J Patient Cent Res Rev. 2025;12:35-49. doi: <a href="http://dx.doi.org/10.17294/2330-0698.2107">10.17294/2330-0698.2107</a></p></p>
+</div>
+<div class='clear'></div>
+</div>
+    </div>
+    <div id='beta_7-3'>
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc --><!-- FILE: /srv/sequoia/main/data/assets/site/openurl.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_download_link.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_download_button.inc --><div class="aside download-button">
+      <a id="pdf" class="btn" href="https://institutionalrepository.aah.org/cgi/viewcontent.cgi?article=2107&amp;context=jpcrr" title="PDF (705&nbsp;KB) opens in new window" target="_blank" > 
+    	<i class="icon-download-alt" aria-hidden="true"></i>
+        Download
+      </a>
+</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_embargo.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/journals/institutionalrepository.aah.org/jpcrr/assets/info_box_custom_upper.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_openurl.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_article_metrics.inc -->
+<div id="article-stats" class="aside hidden">
+    <p class="article-downloads-wrapper hidden"><span id="article-downloads"></span> DOWNLOADS</p>
+    <p class="article-stats-date hidden">Since January 27, 2025</p>
+<script type="text/javascript">
+// magic has trouble rendering macros embedded directly in the the plumx-widget tag
+// so we have to emit the macro value into some js and let js
+// render and append the plumx-widget tag at view time
+const widget = document.createElement('plumx-widget');
+widget.setAttribute('type', 'artifact');
+widget.setAttribute('identifier-type', 'repo_url');
+widget.setAttribute('identifier', 'https://institutionalrepository.aah.org/jpcrr/vol12/iss1/5');
+widget.setAttribute('display', 'badge');
+widget.setAttribute('theme', 'bigben');
+widget.setAttribute('config', '{"hideWhenEmpty":true}');
+document.querySelector('#article-stats').appendChild(widget);
+</script>
+</div>
+<script src="https://plumx.elsevier.com/widget/plumx-widget.js" defer></script>
+<!-- Article Download Counts -->
+<script type="text/javascript" src="/assets/scripts/article-downloads.pack.js"></script>
+<script type="text/javascript">
+    insertDownloads(37213735);
+</script>
+<!-- Add border to Plum badge & download counts when visible -->
+<script>
+// bind to event when PlumX widget loads
+widget.addEventListener('plumx:load', (event) => {
+  jQuery('#article-stats').removeClass('hidden');
+  jQuery('.article-stats-date').addClass('plum-border');
+});
+// bind to event when page loads
+jQuery(window).on('load',function(e){
+// if DC downloads are visible
+  if (jQuery('#article-downloads').text().length > 0) {
+// add border to aside
+  jQuery('#article-stats').removeClass('hidden');
+  }
+});
+</script>
+<!-- Adobe Analytics: Download Click Tracker -->
+<script>
+$(function() {
+  // Download button click event tracker for PDFs
+  $(".aside.download-button").on("click", "a#pdf", function(event) {
+    pageDataTracker.trackEvent('navigationClick', {
+      link: {
+          location: 'aside download-button',
+          name: 'pdf'
+      }
+    });
+  });
+  // Download button click event tracker for native files
+  $(".aside.download-button").on("click", "a#native", function(event) {
+    pageDataTracker.trackEvent('navigationClick', {
+        link: {
+            location: 'aside download-button',
+            name: 'native'
+        }
+     });
+  });
+});
+</script>
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_disciplines.inc -->
+	<div id="beta-disciplines" class="aside">
+		<h3>Included in</h3>
+	<p>
+					<a href="https://network.bepress.com/hgg/discipline/648" title="Medicine and Health Sciences Commons" >Medicine and Health Sciences Commons</a>
+	</p>
+	</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/bookmark_widget.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_geolocate.inc --><!-- FILE: /srv/sequoia/main/data/assets/site/ir_geolocate_enabled_and_displayed.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_geolocate.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/zotero_coins.inc -->
+<span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft_id=https%3A%2F%2Finstitutionalrepository.aah.org%2Fjpcrr%2Fvol12%2Fiss1%2F5&amp;rft.atitle=Beyond%20the%20Status%20of%20Health%3A%20A%20Collection%20of%20Stories%20Representing%20Diverse%20Maternal%20Mental%20Health%20Perspectives&amp;rft.aufirst=Sara&amp;rft.aulast=Santarossa&amp;rft.au=Ruth%20Blake&amp;rft.au=Heather%20Buchanan&amp;rft.au=Mercedes%20Price&amp;rft.au=Rachael%20Guzzardo&amp;rft.au=Craig%20Guzzardo&amp;rft.au=LaKenya%20Johnson&amp;rft.au=Jacobeth%20Morshall&amp;rft.au=Andrea%20Bate&amp;rft.au=Wayne%20Bate&amp;rft.au=Riziki%20Bakari&amp;rft.au=Leah%20Copeland&amp;rft.au=Dana%20Murphy&amp;rft.au=Ashley%20Redding&amp;rft.au=Amy%20Loree&amp;rft.jtitle=Journal%20of%20Patient-Centered%20Research%20and%20Reviews&amp;rft.volume=12&amp;rft.issue=1&amp;rft.issn=2330-0698&amp;rft.spage=35&amp;rft.epage=49&amp;rft.date=2025-01-28&amp;rft_id=info:doi/10.17294%2F2330-0698.2107">COinS</span>
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_custom_lower.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/article_info.inc (cont) --></div>
+<div class='clear'>&nbsp;</div>
+<!-- FILE: /srv/sequoia/main/data/journals/institutionalrepository.aah.org/jpcrr/assets/volume/issue/article/ir_article_custom_fields.inc -->
+<div id='field_name' class='element'>
+<h4 id="submit-date">Submitted</h4>
+<p>June 19th, 2024</p>
+<h4 id="accepted-date">Accepted</h4>
+<p>September 9th, 2024</p>
+</div>
+<div class='clear'></div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/article_info.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_display_pdf.inc -->
+<div class='clear'>&nbsp;</div>
+<div id="display-pdf">
+   <object type='application/pdf' data='https://institutionalrepository.aah.org/cgi/viewcontent.cgi?article=2107&amp;context=jpcrr#toolbar=0&amp;navpanes=0&amp;scrollbar=1' width='660' height='460'>
+      <div id="message">
+<p>To view the content in your browser, please <a href="https://get.adobe.com/reader/" title="Adobe - Adobe Reader download" >download Adobe Reader</a> or, alternately, <br>
+you may <a href="https://institutionalrepository.aah.org/cgi/viewcontent.cgi?article=2107&amp;context=jpcrr" >Download</a> the file to your hard drive.</p>
+ <p> NOTE: The latest versions of Adobe Reader do not support viewing <acronym title="Portable Document Format">PDF</acronym> files within Firefox on Mac OS and if you are using a modern (Intel) Mac, there is no official plugin for viewing <acronym title="Portable Document Format">PDF</acronym> files within the browser window.  </p>
+   </object>
+</div>
+<div class='clear'>&nbsp;</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/article_info.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/volume/issue/article/index.html (cont) --> 
+
+<!-- FILE /srv/sequoia/main/data/assets/site/ir_journal/footer.pregen -->
+
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/footer_custom_7_8.inc -->				</div>
+
+<div class="verticalalign">&nbsp;</div>
+<div class="clear">&nbsp;</div>
+
+			</div>
+
+				<div id="sidebar">
+					<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc -->
+
+	<!-- FILE: /srv/sequoia/main/data/journals/institutionalrepository.aah.org/jpcrr/assets/ir_journal_sidebar_links_7_8.inc --><a href="https://institutionalrepository.aah.org/cgi/submit.cgi?context=jpcrr" >
+	<img alt="Submit Article" width='220' height='42' src="/assets/md5images/93019b31df7e2156e68e55d876ed441e.gif">
+</a>
+<ul class="sb-custom-journal">
+	<li class="sb-home">
+		<a href="https://institutionalrepository.aah.org/jpcrr" title="Journal of Patient-Centered Research and Reviews" accesskey="1" >
+				Journal Home
+		</a>
+	</li>
+		<li class="sb-about">
+			<a href="https://institutionalrepository.aah.org/jpcrr/about.html" title="About JPCRR" >
+					About JPCRR
+			</a>
+		</li>
+		<li class="sb-aims">
+			<a href="https://institutionalrepository.aah.org/jpcrr/aimsandscope.html" title="Aims and Scope" >
+					Aims & Scope
+			</a>
+		</li>
+		<li class="sb-ed-board">
+			<a href="https://institutionalrepository.aah.org/jpcrr/editorialboard.html" title="Editorial Team" >
+					Editorial Team
+			</a>
+		</li>
+	<li><a href="https://institutionalrepository.aah.org/jpcrr/peerreviewpolicy.html" >Peer Review Policy</a></li>
+		<li class="sb-ethics">
+	<a href="https://institutionalrepository.aah.org/jpcrr/jpcrr-ethics-statement.html" >Ethics Statement</a></li>
+<li><a href="https://institutionalrepository.aah.org/jpcrr/copyright_manuscript_agreement.pdf" >Copyright Transfer Agreement</a></li>
+<li><a href="https://institutionalrepository.aah.org/jpcrr/call_for_papers_jpcrr.pdf" >Call for Papers</a></li>
+		<li class="sb-news">
+			<a href="https://institutionalrepository.aah.org/jpcrr/news.html" >
+				Forthcoming Publications
+			</a>
+		</li>
+</ul>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+		<!-- FILE: /srv/sequoia/main/data/assets/site/urc_badge.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/journals/institutionalrepository.aah.org/jpcrr/assets/ir_journal_navcontainer_7_8.inc --><div id="navcontainer">
+	<ul id="navlist">
+		<!-- CUSTOM-1718 -->
+			<li class="author-instructions">
+				<a href="https://institutionalrepository.aah.org/jpcrr/author_instructions.html" title="Author Instructions" >
+				Author Instructions
+				</a>
+			</li>
+		<!-- END CUSTOM-1718 -->
+			<li class="sb-popular">
+				<a href="https://institutionalrepository.aah.org/jpcrr/topdownloads.html" title="View the top downloaded papers" >
+						Most Popular Papers
+				</a>
+			</li>
+			<li class="sb-rss">
+				<a href="https://institutionalrepository.aah.org/jpcrr/announcements.html" title="Receive notifications of new content" >
+					Receive Email Notices or RSS
+				</a>
+			</li>
+	</ul>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_special_issue_7_8.inc -->
+<!-- FILE: /srv/sequoia/main/data/journals/institutionalrepository.aah.org/jpcrr/assets/ir_journal_navcontainer_7_8.inc (cont) -->
+</div><!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/journals/institutionalrepository.aah.org/jpcrr/assets/ir_journal_sidebar_search_7_8.inc --><div class="sidebar-search">
+	<form method="post" action="https://institutionalrepository.aah.org/cgi/redirect.cgi" id="browse">
+		<label for="url">
+			<!-- CUSTOM-1343 -->
+			View past issues:
+			<!-- CUSTOM-1343 -->
+		</label>
+			<br>
+		<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_volume_issue_popup_7_8.inc --><div>
+	<span class="border">
+								<select name="url" id="url">
+							<option value="https://institutionalrepository.aah.org/jpcrr/all_issues.html">
+								All Issues
+							</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol13/iss4">
+											Vol. 13, 
+											Iss. 4
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol13/iss3">
+											Vol. 13, 
+											Iss. 3
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol13/iss2">
+											Vol. 13, 
+											Iss. 2
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol13/iss1">
+											Vol. 13, 
+											Iss. 1
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol12/iss4">
+											Vol. 12, 
+											Iss. 4
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol12/iss3">
+											Vol. 12, 
+											Iss. 3
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol12/iss2">
+											Vol. 12, 
+											Iss. 2
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol12/iss1">
+											Vol. 12, 
+											Iss. 1
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol11/iss3">
+											Vol. 11, 
+											Iss. 3
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol11/iss2">
+											Vol. 11, 
+											Iss. 2
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol11/iss1">
+											Vol. 11, 
+											Iss. 1
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol10/iss4">
+											Vol. 10, 
+											Iss. 4
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol10/iss3">
+											Vol. 10, 
+											Iss. 3
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol10/iss2">
+											Vol. 10, 
+											Iss. 2
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol10/iss1">
+											Vol. 10, 
+											Iss. 1
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol9/iss4">
+											Vol. 9, 
+											Iss. 4
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol9/iss3">
+											Vol. 9, 
+											Iss. 3
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol9/iss2">
+											Vol. 9, 
+											Iss. 2
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol9/iss1">
+											Vol. 9, 
+											Iss. 1
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol8/iss4">
+											Vol. 8, 
+											Iss. 4
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol8/iss3">
+											Vol. 8, 
+											Iss. 3
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol8/iss2">
+											Vol. 8, 
+											Iss. 2
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol8/iss1">
+											Vol. 8, 
+											Iss. 1
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol7/iss4">
+											Vol. 7, 
+											Iss. 4
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol7/iss3">
+											Vol. 7, 
+											Iss. 3
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol7/iss2">
+											Vol. 7, 
+											Iss. 2
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol7/iss1">
+											Vol. 7, 
+											Iss. 1
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol6/iss4">
+											Vol. 6, 
+											Iss. 4
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol6/iss3">
+											Vol. 6, 
+											Iss. 3
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol6/iss2">
+											Vol. 6, 
+											Iss. 2
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol6/iss1">
+											Vol. 6, 
+											Iss. 1
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol5/iss4">
+											Vol. 5, 
+											Iss. 4
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol5/iss3">
+											Vol. 5, 
+											Iss. 3
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol5/iss2">
+											Vol. 5, 
+											Iss. 2
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol5/iss1">
+											Vol. 5, 
+											Iss. 1
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol4/iss4">
+											Vol. 4, 
+											Iss. 4
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol4/iss3">
+											Vol. 4, 
+											Iss. 3
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol4/iss2">
+											Vol. 4, 
+											Iss. 2
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol4/iss1">
+											Vol. 4, 
+											Iss. 1
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol3/iss4">
+											Vol. 3, 
+											Iss. 4
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol3/iss3">
+											Vol. 3, 
+											Iss. 3
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol3/iss2">
+											Vol. 3, 
+											Iss. 2
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol3/iss1">
+											Vol. 3, 
+											Iss. 1
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol2/iss4">
+											Vol. 2, 
+											Iss. 4
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol2/iss3">
+											Vol. 2, 
+											Iss. 3
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol2/iss2">
+											Vol. 2, 
+											Iss. 2
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol2/iss1">
+											Vol. 2, 
+											Iss. 1
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol1/iss4">
+											Vol. 1, 
+											Iss. 4
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol1/iss3">
+											Vol. 1, 
+											Iss. 3
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol1/iss2">
+											Vol. 1, 
+											Iss. 2
+										</option>
+										<option value="https://institutionalrepository.aah.org/jpcrr/vol1/iss1">
+											Vol. 1, 
+											Iss. 1
+										</option>
+						</select>
+		<input type="submit" value="Browse" class="searchbutton" style="font-size:11px;">
+	</span>
+</div>
+<!-- FILE: /srv/sequoia/main/data/journals/institutionalrepository.aah.org/jpcrr/assets/ir_journal_sidebar_search_7_8.inc (cont) -->
+			<div style="clear:left;">&nbsp;</div>
+	</form>
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_sidebar_search_7_8.inc --><h2>Search</h2>
+<form method='get' action='https://institutionalrepository.aah.org/do/search/' id="sidebar-search">
+	<label for="search" accesskey="4">
+		Enter search terms:
+	</label>
+		<div>
+			<span class="border">
+				<input type="text" name='q' class="search" id="search">
+			</span> 
+			<input type="submit" value="Search" class="searchbutton" style="font-size:11px;">
+		</div>
+	<label for="context">
+		Select context to search:
+	</label> 
+		<div>
+			<span class="border">
+				<select name="fq" id="context">
+						<option value='virtual_ancestor_link:"https://institutionalrepository.aah.org/jpcrr"'>in this journal</option>
+					<option value='virtual_ancestor_link:"https://institutionalrepository.aah.org"'>in this repository</option>
+					<option value='virtual_ancestor_link:"http:/"'>across all repositories</option>
+				</select>
+			</span>
+		</div>
+</form>
+<p class="advanced">
+		<a href="https://institutionalrepository.aah.org/do/search/advanced/?fq=virtual_ancestor_link:%22https://institutionalrepository.aah.org/jpcrr%22" >
+			Advanced Search
+		</a>
+</p>
+<!-- FILE: /srv/sequoia/main/data/journals/institutionalrepository.aah.org/jpcrr/assets/ir_journal_sidebar_search_7_8.inc (cont) -->
+</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/journals/institutionalrepository.aah.org/jpcrr/assets/ir_journal_issn_7_8.inc -->
+<div id="issn">
+<p>E-ISSN: 2330-0698
+<h2>Journal Impact Factor™ (2025): 2.5<br>
+<br>
+Journal Citation Indicator™ (2025): 0.58</h2>
+</div>
+<div class="clear">&nbsp;</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_custom_lower_7_8.inc --><!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_custom_sidebar_images.inc --><div id="sidebar-images">
+				<a href="https://www.accme.org/" title="Extra Image Link" >
+					<img width='128' height='140' src="/assets/md5images/a514a136ed165614ba5a42d1c4401954.gif" alt="">
+				</a>
+</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_sidebar_geolocate.inc --><!-- FILE: /srv/sequoia/main/data/assets/site/ir_geolocate_enabled_and_displayed.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_sidebar_geolocate.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/journals/institutionalrepository.aah.org/jpcrr/assets/ir_journal_custom_lowest_7_8.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/footer_custom_7_8.inc (cont) -->
+						<div class="verticalalign">&nbsp;</div>
+				</div>
+
+		</div>
+
+			<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_footer_content.inc --><div id="footer" role="contentinfo">
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_bepress_logo.inc --><div id="bepress">
+
+<a href="https://www.elsevier.com/solutions/digital-commons" title="Elsevier - Digital Commons" >
+	<em>Elsevier - Digital Commons</em>
+</a>
+
+</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_footer_content.inc (cont) -->
+    <p>
+        <a href="https://institutionalrepository.aah.org" title="Home page" accesskey="1" >Home</a> | 
+        <a href="https://institutionalrepository.aah.org/about.html" title="About" >About</a> | 
+        <a href="https://institutionalrepository.aah.org/faq.html" title="FAQ" >FAQ</a> | 
+        <a href="/cgi/myaccount.cgi?context=" title="My Account Page" accesskey="3" >My Account</a> | 
+        <a href="https://institutionalrepository.aah.org/accessibility.html" title="Accessibility Statement" accesskey="0" >Accessibility Statement</a>
+    </p>
+    <p>
+	
+	
+		<a class="secondary-link" href="https://www.elsevier.com/legal/privacy-policy" title="Privacy Policy" >Privacy</a>
+	
+		<a class="secondary-link" href="https://www.elsevier.com/legal/elsevier-website-terms-and-conditions" title="Copyright Policy" >Copyright</a>	
+    </p> 
+</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/footer_custom_7_8.inc (cont) -->
+
+	</div>
+</div>
+
+
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_analytics.inc --><!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/footer_custom_7_8.inc (cont) -->
+
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/footer.pregen (cont) -->
+<script type='text/javascript' src='/assets/scripts/bpbootstrap-20160726.pack.js'></script><script type='text/javascript'>BPBootstrap.init({appendCookie:''})</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6a13d4b5e87b1d6',t:'MTc5NzI5MzU3NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6a13d4b5e87b1d6',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
