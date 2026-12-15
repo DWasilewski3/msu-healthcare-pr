@@ -1,0 +1,27 @@
+{
+  "date": "2024-04-30",
+  "items": [
+    {
+      "id": "20240430-001",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Dawn Goldstein"
+      ],
+      "type": "press-release",
+      "headline": "Faculty voice : Storytelling can drive meaningful change around mental health",
+      "summary": "Dawn Goldstein Over the years, I have held significant leadership and clinical roles within the United States Army Reserves, specifically within the Army Nurse Corps.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/faculty-voice-using-storytelling-to-drive-meaningful-change-mental-health-dawn-goldstein",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

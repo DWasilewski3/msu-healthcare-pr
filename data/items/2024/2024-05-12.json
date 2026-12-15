@@ -1,0 +1,25 @@
+{
+  "date": "2024-05-12",
+  "items": [
+    {
+      "id": "20240512-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Kids learn about health with their teddy bears at the Teddy Bear Health Fair",
+      "summary": "wilx.com published a story involving the College of Human Medicine. Aron Sosua said \"I think sometimes it’s a little hard to think about yourself. But kids naturally are protective of you know, they’re teddy bear or whatever their stuffed animal is and by taking care of that animal and thinking about that stuff to animal\".",
+      "sources": [
+        {
+          "name": "wilx.com",
+          "url": "https://www.wilx.com/2024/05/12/kids-learn-about-health-with-their-teddy-bears-teddy-bear-health-fair/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

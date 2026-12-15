@@ -1,0 +1,25 @@
+{
+  "date": "2024-05-17",
+  "items": [
+    {
+      "id": "20240517-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Rx Kids hosts special event to celebrate nearly 700 moms and babies in the program",
+      "summary": "The event was held at the Michigan State University College of Human Medicine on E.",
+      "sources": [
+        {
+          "name": "midmichigannow.com",
+          "url": "https://midmichigannow.com/news/local/rx-kids-hosts-special-event-to-celebrate-nearly-700-moms-and-babies-in-the-program",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

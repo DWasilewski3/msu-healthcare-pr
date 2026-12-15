@@ -1,0 +1,25 @@
+{
+  "date": "2024-05-22",
+  "items": [
+    {
+      "id": "20240522-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "MSU gets $1 million donation to study women health",
+      "summary": "(WLNS) — Michigan State University has received a million-dollar donation to study women's health issues from a couple whose daughter suffered from a variety of undiagnosed problems for years. Mari Margaret Walstrom said \"Maybe this is just one little puzzle piece, to help solve the problem thousands of women across the world are experiencing: years of horrible pain with no answers or relief\".",
+      "sources": [
+        {
+          "name": "yahoo.com",
+          "url": "https://www.yahoo.com/news/msu-gets-1-million-donation-202101638.html",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

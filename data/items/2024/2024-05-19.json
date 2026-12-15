@@ -1,0 +1,28 @@
+{
+  "date": "2024-05-19",
+  "items": [
+    {
+      "id": "20240519-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "NIH initiative to rigorously evaluate benefits , harms of evolving cancer screening technologies",
+      "summary": "healio.com published a story involving the College of Human Medicine. Lori Minasian said \"The network was started intentionally to be agnostic of the technology so that, over time, we can evaluate a variety of different technologies\".",
+      "sources": [
+        {
+          "name": "healio.com",
+          "url": "https://www.healio.com/news/hematology-oncology/20240515/nih-initiative-to-rigorously-evaluate-benefits-harms-of-evolving-cancer-screening-technologies",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

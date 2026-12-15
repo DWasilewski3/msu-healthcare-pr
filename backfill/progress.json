@@ -413,7 +413,33 @@
         "News pages confirmed 6 of 11; capped 0",
         "Bot wall on https://doi.org/10.1097/01.aog.0001012968.92718.3c",
         "Re-opened 13 items; dropped 6"
-      ]
+      ],
+      "news_pass": {
+        "finished": "2026-12-15T17:52:51-05:00",
+        "candidates": 6,
+        "kept_new": 5,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 1,
+        "dropped_unverified": 0,
+        "notes": [
+          "GDELT query 4 status 429",
+          "GDELT candidates 11",
+          "EurekAlert query 0 links 50",
+          "EurekAlert query 1 links 12",
+          "EurekAlert query 2 links 50",
+          "EurekAlert query 3 links 0",
+          "EurekAlert candidates 112",
+          "Wayback msutoday.msu.edu/news/* status 0",
+          "Wayback humanmedicine.msu.edu/news/* status 0",
+          "Wayback osteopathicmedicine.msu.edu/news* status 503",
+          "Wayback nursing.msu.edu/news* status 200",
+          "Wayback henryfordmsu.org/news* status 0",
+          "Wayback candidate URLs 0",
+          "News pages confirmed 6 of 123; campus 116 outside 7 capped 0",
+          "Re-opened 5 items; dropped 0"
+        ]
+      }
     },
     "2024-06": {
       "status": "done",
