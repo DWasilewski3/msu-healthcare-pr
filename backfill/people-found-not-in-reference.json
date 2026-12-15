@@ -2302,6 +2302,146 @@
       "department": "College-level",
       "evidence_url": "https://doi.org/10.1001/jamapsychiatry.2025.1844",
       "date": "2025-07-30"
+    },
+    {
+      "name": "Arfaat Khan",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1001/jamanetworkopen.2025.29535",
+      "date": "2025-08-28"
+    },
+    {
+      "name": "Ben J Friedman",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/dad.0000000000003095",
+      "date": "2025-08-05"
+    },
+    {
+      "name": "Nidhi Doshi",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.ajt.2025.07.1133",
+      "date": "2025-08-01"
+    },
+    {
+      "name": "Zachary J. Jarou",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.annemergmed.2025.06.610",
+      "date": "2025-08-05"
+    },
+    {
+      "name": "Liuxi Xing",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "evidence_url": "https://doi.org/10.1002/adma.202419708",
+      "date": "2025-08-11"
+    },
+    {
+      "name": "Yulu Cai",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "evidence_url": "https://doi.org/10.1002/adma.202419708",
+      "date": "2025-08-11"
+    },
+    {
+      "name": "Yapei Zhang",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "evidence_url": "https://doi.org/10.1002/adma.202419708",
+      "date": "2025-08-11"
+    },
+    {
+      "name": "Kevin Mozel",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "evidence_url": "https://doi.org/10.1002/adma.202419708",
+      "date": "2025-08-11"
+    },
+    {
+      "name": "Wan‐Ting Su",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1097/gme.0000000000002606",
+      "date": "2025-08-12"
+    },
+    {
+      "name": "Charles S. Day",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jhsg.2025.100802",
+      "date": "2025-08-13"
+    },
+    {
+      "name": "Steven K. Huprich",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/s10880-025-10090-4",
+      "date": "2025-08-14"
+    },
+    {
+      "name": "Sreenidhi Srinivasan",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1186/s12889-025-23776-z",
+      "date": "2025-08-14"
+    },
+    {
+      "name": "Heather Heitkotter",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1016/j.xops.2025.100916",
+      "date": "2025-08-18"
+    },
+    {
+      "name": "Adriana L. Ponton-Almodovar",
+      "college": "Human Medicine",
+      "department": "Pharmacology and Toxicology",
+      "evidence_url": "https://doi.org/10.1038/s41598-025-15707-0",
+      "date": "2025-08-20"
+    },
+    {
+      "name": "Vrinda Khullar",
+      "college": "Human Medicine",
+      "department": "Pharmacology and Toxicology",
+      "evidence_url": "https://doi.org/10.1038/s41598-025-15707-0",
+      "date": "2025-08-20"
+    },
+    {
+      "name": "Charles S. Day",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jhsg.2025.100735",
+      "date": "2025-08-20"
+    },
+    {
+      "name": "Benjamin J. Best",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/bot.0000000000003057",
+      "date": "2025-08-21"
+    },
+    {
+      "name": "Satheesh Gunaga",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.annemergmed.2026.03.011",
+      "date": "2025-08-22"
+    },
+    {
+      "name": "Allen Chehimi",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.22541/au.175613781.12234500/v1",
+      "date": "2025-08-25"
+    },
+    {
+      "name": "Brian R. Lane",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/s11701-025-02518-8",
+      "date": "2025-08-30"
     }
   ]
 }

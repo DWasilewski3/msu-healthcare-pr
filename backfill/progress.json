@@ -1374,7 +1374,67 @@
       ]
     },
     "2025-08": {
-      "status": "pending"
+      "status": "done",
+      "started": "2026-12-14T21:16:24-05:00",
+      "finished": "2026-12-14T21:16:24-05:00",
+      "threshold": 25,
+      "candidates": 1646,
+      "merged": 857,
+      "kept": 31,
+      "dropped_low_score": 170,
+      "dropped_not_in_scope": 643,
+      "dropped_unverified": 0,
+      "by_origin": {
+        "pubmed": 419,
+        "openalex": 723,
+        "europepmc": 277,
+        "reporter": 17,
+        "biorxiv": 13,
+        "crossref": 5,
+        "nsf": 25,
+        "usaspending": 100,
+        "gdelt": 45,
+        "courtlistener": 0
+      },
+      "by_type": {
+        "publication": 30,
+        "risk": 1
+      },
+      "by_college": {
+        "Human Medicine": 28,
+        "Osteopathic Medicine": 3
+      },
+      "risk": 1,
+      "henry_ford": 25,
+      "notes": [
+        "Carried from earlier queries: 64",
+        "OpenAlex institution I87216513",
+        "PubMed msu pmids 423",
+        "PubMed chm pmids 82",
+        "PubMed com pmids 19",
+        "PubMed nursing pmids 15",
+        "PubMed hfh pmids 47",
+        "PubMed risk pmids 0",
+        "PubMed articles parsed 419",
+        "OpenAlex works 723 institution I87216513",
+        "Europe PMC records 277",
+        "NIH RePORTER records 17",
+        "bioRxiv/medRxiv records 13",
+        "Crossref risk records 5",
+        "NSF records 25",
+        "USAspending records 100",
+        "GDELT query 0 status 429",
+        "GDELT query 1 status 429",
+        "GDELT query 2 status 429",
+        "GDELT query 4 status 429",
+        "GDELT candidates 45",
+        "CourtListener status 401 (no token; public search blocked)",
+        "wayback failed: The read operation timed out",
+        "News pages confirmed 16 of 45; capped 13",
+        "Bot wall on https://doi.org/10.1097/gme.0000000000002606",
+        "Bot wall on https://doi.org/10.1016/j.cej.2025.167391",
+        "Re-opened 19 items; dropped 13"
+      ]
     },
     "2025-09": {
       "status": "pending"

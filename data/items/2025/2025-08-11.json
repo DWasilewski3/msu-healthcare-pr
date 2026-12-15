@@ -1,0 +1,57 @@
+{
+  "date": "2025-08-11",
+  "items": [
+    {
+      "id": "20250811-001",
+      "college": "Human Medicine",
+      "department": "Psychology",
+      "people": [
+        "Ted Schwaba"
+      ],
+      "type": "publication",
+      "headline": "Personality Genomics.",
+      "summary": "Ted Schwaba in Psychology at the College of Human Medicine published a paper in Annual review of psychology.",
+      "sources": [
+        {
+          "name": "Annual review of psychology",
+          "url": "https://doi.org/10.1146/annurev-psych-013125-042402",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250811-002",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "people": [
+        "Liuxi Xing",
+        "Jinxing Li",
+        "Tavarekere N. Nagaraja",
+        "Yulu Cai",
+        "Yapei Zhang",
+        "Kevin Mozel"
+      ],
+      "type": "publication",
+      "headline": "TriMag Microrobots: 3D-Printed Microrobots for Magnetic Actuation, Imaging, and Hyperthermia.",
+      "summary": "Liuxi Xing and colleagues in Biomedical Engineering at the College of Human Medicine published a paper in Advanced Materials.",
+      "sources": [
+        {
+          "name": "Advanced Materials",
+          "url": "https://doi.org/10.1002/adma.202419708",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

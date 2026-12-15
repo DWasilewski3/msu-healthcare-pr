@@ -1,0 +1,52 @@
+{
+  "date": "2025-08-21",
+  "items": [
+    {
+      "id": "20250821-001",
+      "college": "Osteopathic Medicine",
+      "department": "Biochemistry and Molecular Biology",
+      "people": [
+        "Erich Grotewold"
+      ],
+      "type": "publication",
+      "headline": "Flavonoid pathway intermediates implicate UVR8 in functions beyond canonical UV-B signaling.",
+      "summary": "Erich Grotewold in Biochemistry and Molecular Biology at the College of Osteopathic Medicine published a paper in Nature Communications.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://doi.org/10.1038/s41467-025-63010-3",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low"
+    },
+    {
+      "id": "20250821-002",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [
+        "Benjamin J. Best"
+      ],
+      "type": "publication",
+      "headline": "Letter to the Editor on “Elevated Risk of Infection and Reoperation in Low-Energy Gunshot Tibial Fractures: A Comparative Analysis”",
+      "summary": "Benjamin J. Best at the College of Osteopathic Medicine published a paper in Journal of Orthopaedic Trauma.",
+      "sources": [
+        {
+          "name": "Journal of Orthopaedic Trauma",
+          "url": "https://doi.org/10.1097/bot.0000000000003057",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

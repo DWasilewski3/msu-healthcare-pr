@@ -1,0 +1,27 @@
+{
+  "date": "2025-08-02",
+  "items": [
+    {
+      "id": "20250802-001",
+      "college": "Human Medicine",
+      "department": "Statistics and Probability",
+      "people": [
+        "Yuehua Cui"
+      ],
+      "type": "publication",
+      "headline": "Rotation-invariance is essential for accurate detection of spatially variable genes in spatial transcriptomics.",
+      "summary": "Yuehua Cui in Statistics and Probability at the College of Human Medicine published a paper in Nature Communications.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://doi.org/10.1038/s41467-025-62574-4",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

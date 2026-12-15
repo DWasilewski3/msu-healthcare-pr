@@ -1,0 +1,57 @@
+{
+  "date": "2025-08-13",
+  "items": [
+    {
+      "id": "20250813-001",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "people": [
+        "David Kalmbach"
+      ],
+      "type": "publication",
+      "headline": "Prenatal Insomnia and Mental Health: Characterizing the Role of Nocturnal Cognitive Arousal in Depression, Anxiety, and Suicidality",
+      "summary": "David Kalmbach in Obstetrics, Gynecology and Reproductive Biology at the College of Human Medicine published a paper in Springer eBooks.",
+      "sources": [
+        {
+          "name": "Springer eBooks",
+          "url": "https://doi.org/10.1007/978-3-031-95948-6_3",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250813-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Charles S. Day",
+        "Geoffrey Kahn",
+        "Hsueh-Han Yeh"
+      ],
+      "type": "publication",
+      "headline": "\"Patient-Specific\" Cost and Quality Value Comparison of Endoscopic Carpal Tunnel Release in Two Surgical Settings.",
+      "summary": "Charles S. Day and colleagues at the College of Human Medicine published a paper in Journal of Hand Surgery Global Online.",
+      "sources": [
+        {
+          "name": "Journal of Hand Surgery Global Online",
+          "url": "https://doi.org/10.1016/j.jhsg.2025.100802",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}
