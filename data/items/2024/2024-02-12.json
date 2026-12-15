@@ -1,0 +1,25 @@
+{
+  "date": "2024-02-12",
+  "items": [
+    {
+      "id": "20240212-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "MSU plans to observe tragic shooting , victims a year later",
+      "summary": "MSU and groups like the United Resiliency Center are distributing 25,000 luminaries around East Lansing as MSU alumni chapters across the U.S.",
+      "sources": [
+        {
+          "name": "wnem.com",
+          "url": "https://www.wnem.com/2024/02/12/msus-plans-observe-tragic-shooting-victims-year-later/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

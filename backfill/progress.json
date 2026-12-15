@@ -158,7 +158,33 @@
         "Bot wall on https://doi.org/10.1093/jbmr/zjae018",
         "Bot wall on https://doi.org/10.1016/j.ajcnut.2024.02.022",
         "Re-opened 14 items; dropped 6"
-      ]
+      ],
+      "news_pass": {
+        "finished": "2026-12-15T17:37:24-05:00",
+        "candidates": 12,
+        "kept_new": 3,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 6,
+        "dropped_unverified": 0,
+        "notes": [
+          "GDELT query 1 status 429",
+          "GDELT query 4 status 429",
+          "GDELT candidates 26",
+          "EurekAlert query 0 links 50",
+          "EurekAlert query 1 links 12",
+          "EurekAlert query 2 links 50",
+          "EurekAlert query 3 links 0",
+          "EurekAlert candidates 112",
+          "Wayback nursing.msu.edu/news* status 200",
+          "Wayback henryfordmsu.org/news* status 0",
+          "Wayback candidate URLs 27",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "News pages confirmed 12 of 165; campus 143 outside 22 capped 0",
+          "Re-opened 5 items; dropped 2"
+        ]
+      }
     },
     "2024-03": {
       "status": "done",

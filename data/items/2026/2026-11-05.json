@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-05",
+  "items": [
+    {
+      "id": "20261105-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Inflammation : Types , Causes , Signs and Treatment",
+      "summary": "goodhousekeeping.com published a story involving the College of Human Medicine. Robert Dolansky said \"Inflammation is your body's immune response to infection or injury\".",
+      "sources": [
+        {
+          "name": "goodhousekeeping.com",
+          "url": "https://www.goodhousekeeping.com/health/a46912290/signs-of-inflammation/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
