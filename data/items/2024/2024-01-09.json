@@ -50,6 +50,26 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20240109-003",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Survey to assess physical , mental , and social health and wellbeing of MSU students , faculty , and staff",
+      "summary": "The purpose of this assessment is for UHW to gain a deeper understanding of issues impacting MSU students, faculty, and staff as it relates to physical health, mental health, and social wellbeing.",
+      "sources": [
+        {
+          "name": "wkar.org",
+          "url": "https://www.wkar.org/show/msu-today-with-russ-white/2024-01-09/survey-to-assess-physical-mental-and-social-health-and-wellbeing-of-msu-students-faculty-and-staff",
+          "tier": 2
+        }
+      ],
+      "score": 43,
+      "score_reason": "Source tier 2 18; type 12; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

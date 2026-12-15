@@ -357,7 +357,7 @@ def confirm_pages(
             raw = body.decode("utf-8", errors="replace")
             match = re.search(r"<title>(.*?)</title>", raw, flags=re.I | re.S)
             title = clean(match.group(1)) if match else ""
-            title = re.sub(r"\s*[|\-–—].{0,80}$", "", title).strip()
+        title = re.sub(r"\s*\|[^|]{0,80}$", "", title).strip()
         generic_titles = {
             "news",
             "msutoday",
@@ -697,46 +697,102 @@ _SPEAKER_STOP = {
     "authors", "department", "school", "human", "osteopathic", "msu", "today",
     "news", "the", "and",
 }
+_ROLE_WORDS = {
+    "administrator", "programs", "program", "student", "students", "director",
+    "professor", "campus", "clinical", "upper", "peninsula", "manager",
+    "coordinator", "officer", "president", "dean", "chair", "doctor", "dr",
+    "ceo", "assistant", "associate", "medical", "society", "honor", "chief",
+    "executive", "spokesperson", "representative", "contact", "information",
+}
 _NAME = r"[A-Z][A-Za-z'’\-]{1,30}(?:\s+[A-Z][A-Za-z'’\-]{1,30}){1,3}"
 _WORDS = r"[^\"“”]{20,320}"
-_QUOTE_PATTERNS = (
-    ("words-first", re.compile(rf'[\"“]({_WORDS})[\"”]\s*,?\s*(?:said|says)\s+({_NAME})')),
-    ("name-first", re.compile(rf'({_NAME})\s+(?:said|says)\s*,?\s*[\"“]({_WORDS})[\"”]')),
-    ("according", re.compile(rf'[Aa]ccording to\s+({_NAME})\s*,?\s*[\"“]({_WORDS})[\"”]')),
-)
 
 
 def _good_speaker(name: str) -> bool:
     parts = [part.strip(".").lower() for part in name.split() if part.strip(".")]
     if len(parts) < 2 or len(parts) > 4:
         return False
-    return not any(part in _SPEAKER_STOP for part in parts)
+    if any(part in _SPEAKER_STOP or part in _ROLE_WORDS for part in parts):
+        return False
+    return True
+
+
+def _person_name(span: str) -> str | None:
+    """Last personal name in an attribution, after a job title."""
+    found = []
+    for match in re.finditer(_NAME, span or ""):
+        candidate = clean(match.group(0))
+        if _good_speaker(candidate):
+            found.append(candidate)
+    return found[-1] if found else None
+
+
+def _resolve_speaker(span: str, page_text: str) -> str | None:
+    named = _person_name(span)
+    if named:
+        return named
+    tokens = re.findall(r"\b[A-Z][a-z'’\-]{2,}\b", span or "")
+    if not tokens:
+        return None
+    last = tokens[-1]
+    if last.lower() in _SPEAKER_STOP or last.lower() in _ROLE_WORDS:
+        return None
+    full = set(re.findall(rf"\b([A-Z][a-z'’\-]+ {re.escape(last)})\b", page_text or ""))
+    if len(full) != 1:
+        return None
+    candidate = next(iter(full))
+    if _good_speaker(candidate):
+        return candidate
+    return None
+
+
+def _accept_quote(words: str, speaker: str | None, text: str) -> tuple[str, str] | None:
+    words = clean(words).strip(" ,;:")
+    if not speaker or len(words) < 20 or words not in clean(text):
+        return None
+    if any(bit in words.lower() for bit in ("cookie", "javascript", "subscribe", "all rights reserved")):
+        return None
+    return speaker, words
 
 
 def extract_quote(page_text: str) -> tuple[str, str] | None:
-    """One sentence that the page quotes and attributes. Nothing is filled in."""
+    """The earliest sentence that the page quotes and attributes. Nothing is filled in."""
     text = page_text or ""
-    for kind, pattern in _QUOTE_PATTERNS:
+    patterns = (
+        (re.compile(r'[\"“”]([^\"“”]{20,320})[\"“”]\s*,?\s*(?:said|says)\s+([^\"“”.]{2,180})'), 1, 2),
+        (re.compile(r'[\"“”]([^\"“”]{20,320})[\"“”]\s*,?\s*([A-Z][^\"“”.]{1,80}?)\s+(?:said|says)\b'), 1, 2),
+        (re.compile(rf'({_NAME})\s+(?:said|says)\s*,?\s*[\"“”]({_WORDS})[\"“”]'), 2, 1),
+        (re.compile(rf'[Aa]ccording to\s+({_NAME})\s*,?\s*[\"“”]({_WORDS})[\"“”]'), 2, 1),
+    )
+    found = []
+    for pattern, words_group, speaker_group in patterns:
         for match in pattern.finditer(text):
-            if kind == "words-first":
-                words, speaker = match.group(1), match.group(2)
-            else:
-                speaker, words = match.group(1), match.group(2)
-            words = clean(words).strip(" ,;:")
-            speaker = clean(speaker)
-            if len(words) < 20 or not _good_speaker(speaker):
-                continue
-            if any(bit in words.lower() for bit in ("cookie", "javascript", "subscribe", "all rights reserved")):
-                continue
-            if words not in clean(text):
-                continue
-            return speaker, words
-    return None
+            accepted = _accept_quote(
+                match.group(words_group),
+                _resolve_speaker(match.group(speaker_group), text),
+                text,
+            )
+            if accepted:
+                found.append((match.start(), accepted))
+    if not found:
+        return None
+    found.sort(key=lambda item: item[0])
+    return found[0][1]
 
 
 def _factual_lead(page_text: str, outlet: str, college_full: str, people: list[str]) -> str:
     stripped = re.sub(r'[\"“][^\"“”]{0,400}[\"”]', " ", page_text or "")
-    skip_bits = ("cookie", "subscribe", "javascript", "all rights reserved", "skip to", "newsletter", "share this")
+    skip_bits = (
+        "cookie", "subscribe", "javascript", "all rights reserved", "skip to",
+        "newsletter", "share this", "trinity audio", "published:", "updated:",
+        "for more information", "all rights", "sign up", "privacy policy",
+    )
+    verbs = (
+        " is ", " are ", " was ", " were ", " has ", " have ", " had ", " will ",
+        " said ", " says ", " announced ", " found ", " reported ", " launched ",
+        " named ", " received ", " offers ", " showed ", " shows ", " developed ",
+        " plans ", " encouraged ", " describes ", " described ",
+    )
     for sentence in re.split(r"(?<=[.!?])\s+", stripped):
         sentence = clean(sentence)
         if len(sentence) < 40 or len(sentence) > 320:
@@ -744,7 +800,18 @@ def _factual_lead(page_text: str, outlet: str, college_full: str, people: list[s
         lowered = sentence.lower()
         if any(bit in lowered for bit in skip_bits):
             continue
-        if "michigan state" not in lowered and "college of" not in lowered and not people:
+        if " said " in f" {lowered} " or " says " in f" {lowered} ":
+            continue
+        if not any(verb in f" {lowered} " for verb in verbs):
+            continue
+        last_names = [person.split()[-1].lower() for person in people if person.split()]
+        mentioned = (
+            "michigan state" in lowered
+            or "college of" in lowered
+            or re.search(r"\bmsu\b", lowered) is not None
+            or any(re.search(rf"\b{re.escape(name)}\b", lowered) for name in last_names)
+        )
+        if not mentioned:
             continue
         if sentence[-1] not in ".!?":
             sentence += "."

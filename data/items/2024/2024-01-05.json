@@ -1,0 +1,25 @@
+{
+  "date": "2024-01-05",
+  "items": [
+    {
+      "id": "20240105-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Newly inducted members of Alpha Omega Alpha Honor Medical Society",
+      "summary": "miningjournal.net published a story involving the College of Human Medicine. Susan Tincknell said \"Membership into this society offers a distinction that many aspire to\".",
+      "sources": [
+        {
+          "name": "miningjournal.net",
+          "url": "https://www.miningjournal.net/news/spotlight/2024/01/newly-inducted-members-of-alpha-omega-alpha-honor-medical-society/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
