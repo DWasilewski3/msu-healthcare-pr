@@ -26,6 +26,29 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250318-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "GERD : Navigating a Diagnostic Dilemma",
+      "summary": "medscape.com published a story involving the College of Human Medicine. Common Comorbidities GERD said \"reflux contributes to increased inflammation in the larynx or airways through vagally mediated or neurologic airway reactions.\".",
+      "sources": [
+        {
+          "name": "medscape.com",
+          "url": "https://www.medscape.com/viewarticle/gerd-navigating-diagnostic-dilemma-2025a10006fw",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

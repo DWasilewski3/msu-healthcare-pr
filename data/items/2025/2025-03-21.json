@@ -1,0 +1,27 @@
+{
+  "date": "2025-03-21",
+  "items": [
+    {
+      "id": "20250321-001",
+      "college": "Human Medicine",
+      "department": "Office of Medical Education Research and Development (OMERAD)",
+      "people": [
+        "Angela Thompson-Busch"
+      ],
+      "type": "news",
+      "headline": "MSU medical students find out residency matches today",
+      "summary": "Michigan State University College of Human Medicine find out where they have been matched for residency programs. Avery Sena said \"A radiologist is the doctor who reads the MRI results and the CT. They look at the imaging and they tell you what they see on it, so they can diagnose tumors, cancer and also benign things\".",
+      "sources": [
+        {
+          "name": "yahoo.com",
+          "url": "https://www.yahoo.com/news/msu-medical-students-residency-matches-141623123.html",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

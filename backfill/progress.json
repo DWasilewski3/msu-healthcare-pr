@@ -1475,7 +1475,33 @@
         "Bot wall on https://doi.org/10.1289/ehp15218",
         "Bot wall on https://doi.org/10.1161/jaha.124.038120",
         "Re-opened 14 items; dropped 9"
-      ]
+      ],
+      "news_pass": {
+        "finished": "2026-12-15T18:47:55-05:00",
+        "candidates": 2,
+        "kept_new": 2,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 0,
+        "dropped_unverified": 0,
+        "notes": [
+          "GDELT query 1 status 429",
+          "GDELT query 3 status 0",
+          "GDELT candidates 6",
+          "EurekAlert query 0 links 50",
+          "EurekAlert query 1 links 12",
+          "EurekAlert query 2 links 50",
+          "EurekAlert query 3 links 0",
+          "EurekAlert candidates 112",
+          "Wayback msutoday.msu.edu/news/* status 0",
+          "Wayback nursing.msu.edu/news* status 200",
+          "Wayback candidate URLs 57",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "News pages confirmed 2 of 175; campus 169 outside 6 capped 0",
+          "Re-opened 2 items; dropped 0"
+        ]
+      }
     },
     "2025-04": {
       "status": "done",
