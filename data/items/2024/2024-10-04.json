@@ -1,0 +1,25 @@
+{
+  "date": "2024-10-04",
+  "items": [
+    {
+      "id": "20241004-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Open Letter From American Healthcare Workers Who Volunteered in Gaza",
+      "summary": "antiwar.com published a story involving the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "antiwar.com",
+          "url": "https://www.antiwar.com/blog/2024/10/03/open-letter-from-american-healthcare-workers-who-volunteered-in-gaza/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

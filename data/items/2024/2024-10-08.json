@@ -1,0 +1,25 @@
+{
+  "date": "2024-10-08",
+  "items": [
+    {
+      "id": "20241008-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Biden - Harris Administration Issues Final Rule Requiring Replacement of Lead Pipes Within 10 Years , Announces Funding to Provide Clean Water to Schools and Homes",
+      "summary": "urbanmilwaukee.com published a story involving the College of Human Medicine. Milwaukee Mayor Cavalier Johnson said \"There is no higher priority than safety, and this announcement advances the safety of drinking water all across the country\".",
+      "sources": [
+        {
+          "name": "urbanmilwaukee.com",
+          "url": "https://urbanmilwaukee.com/pressrelease/biden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

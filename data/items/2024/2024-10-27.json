@@ -1,0 +1,25 @@
+{
+  "date": "2024-10-27",
+  "items": [
+    {
+      "id": "20241027-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Groundbreaking Study To Examine Structural Racism In America",
+      "summary": "In a first-of-its-kind study, researchers at Michigan State University and Rutgers University will lead a nationally funded study that will inspect the effects of structural racism on housing, aging, and health.",
+      "sources": [
+        {
+          "name": "blackenterprise.com",
+          "url": "https://www.blackenterprise.com/study-examine-structural-racism-america/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

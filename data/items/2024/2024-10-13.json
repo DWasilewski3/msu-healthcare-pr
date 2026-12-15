@@ -1,0 +1,25 @@
+{
+  "date": "2024-10-13",
+  "items": [
+    {
+      "id": "20241013-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Biden - Harris EPA Rules All Lead Water Pipes Gone in 10 Years",
+      "summary": "ens-newswire.com published a story involving the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "ens-newswire.com",
+          "url": "https://ens-newswire.com/usa-to-replace-all-lead-water-pipes-within-10-years/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

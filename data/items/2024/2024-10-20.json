@@ -1,0 +1,25 @@
+{
+  "date": "2024-10-20",
+  "items": [
+    {
+      "id": "20241020-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "MSU researchers call for an end to daylight saving time to protect people who have diabetes",
+      "summary": "wkar.org published a story involving the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "wkar.org",
+          "url": "https://www.wkar.org/show/msu-today-with-russ-white/2024-10-20/msu-researchers-call-for-an-end-to-daylight-saving-time-to-protect-people-who-have-diabetes",
+          "tier": 2
+        }
+      ],
+      "score": 43,
+      "score_reason": "Source tier 2 18; type 12; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

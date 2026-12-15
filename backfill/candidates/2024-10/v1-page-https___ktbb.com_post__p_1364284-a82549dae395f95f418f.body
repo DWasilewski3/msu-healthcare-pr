@@ -1,0 +1,420 @@
+<!-- Revised  6/21 Foundation 5.5.3-->
+<!DOCTYPE HTML>
+<html class="no-js" lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KTBB News Weather Talk ">
+    <meta name="dcterms.dateCopyrighted" content="2021">
+    <meta name="dcterms.rightsHolder" content="Paul Gleiser - Gleiser Communications LLC">
+    <meta name="apple-mobile-web-app-title" content="KTBB 97.5 FM">
+
+    <title>404 - Not Found - KTBB.com - News Weather Talk</title>
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css" integrity="sha384-oS3vJWv+0UjzBfQzYUhtDYW+Pj2yciDJxpsK1OYPAYjqT085Qq/1cq5FLXAZQ7Ay"
+        crossorigin="anonymous">
+    <link rel="shortcut icon" type="image/x-icon" href="https://www.ktbb.com/favicon.ico">
+
+    <link rel="stylesheet" href="https://ktbb.com/css/foundation.css">
+    <link rel="stylesheet" href="https://ktbb.com/css/tweak.css">
+    <link rel="stylesheet" href="https://ktbb.com/css/weather-magnet.css">
+
+    <!--[if lt IE 9]>
+		  <script src="https://ktbb.com/js/html5shiv.min.js"></script>
+	     <![endif]-->
+
+    <script src="https://ktbb.com/js/jquery.js"></script>
+    <script src="https://ktbb.com/js/foundation.min.js"></script>
+
+    <style>
+        /* Sets alignment to center for mobile */
+        @media only screen and (max-width: 600px) {
+            h1 {
+                text-align: center;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- @@@@@@@@@@@@@@@@@@@@@@@@@@  Blue Bar Topper  @@@@@@@@@@@@@@@@@@@@@@@@@@@ -->
+
+        <div class="blue-topper">
+
+        <div class="row centered">
+
+            <!-- Date -->
+            <div class="large-6 columns date">
+
+                Today is
+                Tuesday December 15, 2026
+            </div>
+
+            <!-- Social -->
+            <div class="large-6 columns social-icons">
+
+                <a href="/skeds.php"><i class="fas fa-clock"></i> Program Schedules&nbsp;&nbsp;</a>
+                <a href="https://www.facebook.com/ktbbeasttexas"><img src="/images/facebook.png" alt="facebook icon" 
+                title="Follow us on Facebook"></a>&nbsp;
+                <a href="https://twitter.com/KTBBRadio"><img src="/images/x.png" alt="twitter-X icon" title="Follow us on X"></a>&nbsp;
+                <a href="https://www.youtube.com/@KTBBKRWR"><img src="/images/youtubeicon.png" alt="youtube icon" title="Check us out on YouTube"></a>&nbsp;
+                <a href="/liveaudio/" class="listenbutton"><i class="fas fa-volume-up"></i>&nbsp;Listen Live!</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- @@@@@@@@@@@@@@@@@@@@@@@@@@  END Blue Bar Topper  @@@@@@@@@@@@@@@@@@@@@@@ -->
+
+
+    <!-- @@@@@@@@@@@@@@@@@@@@@@@@@@  Header  @@@@@@@@@@@@@@@@@@@@@@@ -->
+
+    <div class="header">
+
+        <div class="row">
+
+            <!-- Logo -->
+            <div class="large-3 columns">
+
+                <a href="https://www.ktbb.com" title="KTBB 97.5FM News Weather Talk"><img src="https://www.ktbb.com/images/logo.png" 
+                alt="ktbb logo"></a>
+
+            </div>
+
+            <!-- Weather magnet -->
+            <div class="large-3 columns hide-for-medium-down centered">
+
+                <iframe class="magnet" src="https://templates.customweather.com/host/KTBB/wx_tile_03.jsp?city=31235&bgcolor=FFFFFF&metric=false" scrolling="no"></iframe>
+
+            </div>
+
+            <div class="large-6 columns menu-bar">
+
+                <nav class="top-bar" data-topbar>
+                    <ul class="title-area">
+                        <li class="name"> </li>
+                        <li class="toggle-topbar menu-icon"><a href="#">Menu <img src="/images/hamburgericon.png" alt="menu icon" 
+                        title="click to expand menu"></a></li>
+                    </ul>
+
+                    <section class="top-bar-section">
+                        <!-- Right Nav Section -->
+                        <ul class="left">
+
+                            <li class="has-dropdown">
+                                <a href="https://www.ktbb.com/news/">News</a>
+                                <ul class="dropdown">
+                                    <li><a href="https://www.ktbb.com/news/local.php">Local News</a></li>
+                                    <li><a href="https://www.ktbb.com/news/state.php">State News</a></li>
+                                    <li><a href="https://www.ktbb.com/news/us.php">National News</a></li>
+                                    <li><a href="https://www.ktbb.com/news/world.php">World News</a></li>
+                                    <li><a href="https://www.ktbb.com/news/business.php">Business News</a></li>
+                                    <li><a href="https://www.ktbb.com/news/political.php">Political News</a></li>
+                                    <li><a href="https://www.ktbb.com/news/health.php">Health News</a></li>
+                                    <li><a href="https://www.ktbb.com/news/showbiz.php">Show Biz News</a></li>
+                                    <li><a href="https://www.ktbb.com/news/sports.php">Sports News</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-dropdown">
+                                <a href="https://www.ktbb.com/weather/">Weather</a>
+                                <ul class="dropdown">
+                                    <li><a href="https://www.ktbb.com/weather/forecast.php">Forecast</a></li>
+                                    <li><a href="https://www.ktbb.com/weather/doppler.php">Doppler Radar</a></li>
+                                    <li><a href="https://www.ktbb.com/weather/satellite.php">Satellite Radar</a></li>
+                                    <li><a href="https://www.ktbb.com/weather/current.php">Current Radar</a></li>
+                                    <li><a href="https://www.ktbb.com/weather/forecast.php">Forecast Radar</a></li>
+                                    <li><a href="https://www.ktbb.com/weather/future.php">Future Radar</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-dropdown">
+                                <a href="#">Sports</a>
+                                <ul class="dropdown">
+                                    <li><a href="https://www.ktbb.com/scores/">High School Scores</a></li>
+                                    <li><a href="https://www.ktbb.com/news/sports.php">Headlines</a></li>
+                                    <li><a href="https://www.ktbb.com/sportssked.php">Broadcast Schedule</a></li>
+                                    <li><a href="https://www.antlersn.com/">Antler Sports Network</a>
+                                    <li><a href="https://www.ktbb.com/scholasticallstars/index.php">Scholastic All Stars</a></li>
+                                    <li><a href="https://westwoodonesports.com">Westwood One Sports</a></li>
+                                </ul>
+                            </li>
+
+                            <li><a href="http://ktbb.com/mediakit/">Media Kit</a></li>
+
+                            <li class="has-dropdown">
+                                <a href="#">More</a>
+                                <ul class="dropdown">
+                                    <li><a href="https://www.ktbb.com/appoftheday/index.php">App of the Day</a></li>
+                                    <li><a href="https://www.ktbb.com/constitution/">Constitution Minute</a></li>
+                                    <li><a href="https://www.ktbb.com/thisamericanminute/"> American Minute</a></li>
+                                    <li><a href="https://www.youtellmetexas.com">You Tell Me Texas</a></li>
+                                    <li><a href="https://www.ktbb.com/infocus/">In Focus</a></li>
+                                    <li><a href="https://www.ktbb.com/faq.php">Station FAQ</a></li>
+                                    <li><a href="https://www.ktbb.com/12strays/">Strays of Christmas</a></li>
+                                    <li><a href="https://www.ktbb.com/contestrules.php">Contest Rules</a></li>
+                                    <li><a href="https://www.ktbb.com/worldtour/">World Tour</a></li>
+                                    <li><a href="https://www.ktbb.com/personalities.php">Our Personalities</a></li>
+                                    <li><a href="https://www.ktbb.com/audio/">Podcasts</a></li>
+                                    <li><a href="https://www.ktbb.com/apps/">Streaming Apps</a></li>
+                                    <li><a href="https://www.ktbb.com/alexa.php">Alexa</a></li>
+                                    <li><a href="https://www.ktbb.com/trivia/">Trivia Quiz </a></li>
+                                    <li><a href="https://www.ktbb.com/specialcoverage/">Special Coverage</a></li>
+                                </ul>
+                            </li>
+
+                        </ul>
+
+                    </section>
+                </nav>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- @@@@@@@@@@@@@@@@@@@@@@@@@@  END Header  @@@@@@@@@@@@@@@@@@@@@@@ -->
+    <!-- @@@@@@@@@@@@@@@@@@@@@@@@@@  Blue Bar Topper  @@@@@@@@@@@@@@@@@@@@@@@@@@@ -->
+
+
+    <!-- Content container -->
+    <div class="content">
+
+        <!-- Leaderboard Row -->
+        <div class="row">
+
+            <div class="large-12 columns">
+
+                <section class="centered hidden-for-medium-down">
+                    <span class="small-ad">Advertisement</span>
+                    <!-- Home Super Leaderboard FULL -->
+                    <script>
+                        var m3_u = (location.protocol == 'https:' ? 'https://ktbb.com/455/www/delivery/ajs.php' : 'http://ktbb.com/455/www/delivery/ajs.php');
+                        var m3_r = Math.floor(Math.random() * 99999999999);
+                        if (!document.MAX_used) document.MAX_used = ',';
+                        document.write("<scr" + "ipt src='" + m3_u);
+                        document.write("?zoneid=31");
+                        document.write('&amp;cb=' + m3_r);
+                        if (document.MAX_used != ',') document.write("&amp;exclude=" + document.MAX_used);
+                        document.write(document.charset ? '&amp;charset=' + document.charset : (document.characterSet ? '&amp;charset=' + document.characterSet : ''));
+                        document.write("&amp;loc=" + escape(window.location));
+                        if (document.referrer) document.write("&amp;referer=" + escape(document.referrer));
+                        if (document.context) document.write("&context=" + escape(document.context));
+                        if (document.mmm_fo) document.write("&amp;mmm_fo=1");
+                        document.write("'><\/scr" + "ipt>");
+                    </script>
+
+                </section>
+
+
+                <section class="show-for-medium-down centered">
+                    <!-- Home 3:1 Rectangle RESP Mobile -->
+                    <script>
+                        var m3_u = (location.protocol == 'https:' ? 'https://ktbb.com/455/www/delivery/ajs.php' : 'http://ktbb.com/455/www/delivery/ajs.php');
+                        var m3_r = Math.floor(Math.random() * 99999999999);
+                        if (!document.MAX_used) document.MAX_used = ',';
+                        document.write("<scr" + "ipt src='" + m3_u);
+                        document.write("?zoneid=32");
+                        document.write('&amp;cb=' + m3_r);
+                        if (document.MAX_used != ',') document.write("&amp;exclude=" + document.MAX_used);
+                        document.write(document.charset ? '&amp;charset=' + document.charset : (document.characterSet ? '&amp;charset=' + document.characterSet : ''));
+                        document.write("&amp;loc=" + escape(window.location));
+                        if (document.referrer) document.write("&amp;referer=" + escape(document.referrer));
+                        if (document.context) document.write("&context=" + escape(document.context));
+                        if (document.mmm_fo) document.write("&amp;mmm_fo=1");
+                        document.write("'><\/scr" + "ipt>");
+                    </script>
+
+                </section>
+
+            </div>
+
+        </div>
+        <!-- End Leaderboard Row -->
+
+        <br>
+        <br>
+
+        <!-- Error row -->
+        <div class="row">
+
+            <div class="large-3 columns centered">
+
+                <img src="https://ktbb.com/images/error.jpg" alt="oops!" title="Error">
+
+            </div>
+
+            <div class="large-9 columns">
+
+                <h1>404 PAGE NOT FOUND </h1>
+
+                <h2>The web page can not be found by the server. </h2>
+
+                <p>Please use our <a href="https://www.ktbb.com/sitemap/">Sitemap</a> to help you find the page you were looking for. Or use our <a
+                        href="https://www.ktbb.com/contact/">Contact Page</a> if
+                    you need help finding or accessing a page on our site.</p>
+
+            </div>
+
+        </div>
+        <!-- End Error Row -->
+
+        <br>
+
+        <hr class="divider">
+
+        <br>
+
+        <div class="row centered">
+            <!-- Promo Ad Ad Row -->
+
+            <div class="large-4 columns">
+
+                <section>
+                    <!-- Home 3:1 Rectangle 300x100 TOP -->
+                    <span class="small-ad">&nbsp;</span>
+                    <script>
+                        var m3_u = (location.protocol == 'https:' ? 'https://ktbb.com/455/www/delivery/ajs.php' : 'http://ktbb.com/455/www/delivery/ajs.php');
+                        var m3_r = Math.floor(Math.random() * 99999999999);
+                        if (!document.MAX_used) document.MAX_used = ',';
+                        document.write("<scr" + "ipt src='" + m3_u);
+                        document.write("?zoneid=36");
+                        document.write('&amp;cb=' + m3_r);
+                        if (document.MAX_used != ',') document.write("&amp;exclude=" + document.MAX_used);
+                        document.write(document.charset ? '&amp;charset=' + document.charset : (document.characterSet ? '&amp;charset=' + document.characterSet : ''));
+                        document.write("&amp;loc=" + escape(window.location));
+                        if (document.referrer) document.write("&amp;referer=" + escape(document.referrer));
+                        if (document.context) document.write("&context=" + escape(document.context));
+                        if (document.mmm_fo) document.write("&amp;mmm_fo=1");
+                        document.write("'><\/scr" + "ipt>");
+                    </script>
+
+                </section>
+
+            </div>
+
+
+            <div class="large-4 columns">
+
+                <section>
+                    <!-- Home 3:1 Rectangle 300x100 TOP -->
+                    <span class="small-ad">Advertisement</span>
+                    <script>
+                        var m3_u = (location.protocol == 'https:' ? 'https://ktbb.com/455/www/delivery/ajs.php' : 'http://ktbb.com/455/www/delivery/ajs.php');
+                        var m3_r = Math.floor(Math.random() * 99999999999);
+                        if (!document.MAX_used) document.MAX_used = ',';
+                        document.write("<scr" + "ipt src='" + m3_u);
+                        document.write("?zoneid=56");
+                        document.write('&amp;cb=' + m3_r);
+                        if (document.MAX_used != ',') document.write("&amp;exclude=" + document.MAX_used);
+                        document.write(document.charset ? '&amp;charset=' + document.charset : (document.characterSet ? '&amp;charset=' + document.characterSet : ''));
+                        document.write("&amp;loc=" + escape(window.location));
+                        if (document.referrer) document.write("&amp;referer=" + escape(document.referrer));
+                        if (document.context) document.write("&context=" + escape(document.context));
+                        if (document.mmm_fo) document.write("&amp;mmm_fo=1");
+                        document.write("'><\/scr" + "ipt>");
+                    </script>
+
+                </section>
+
+            </div>
+
+            <div class="large-4 columns">
+
+                <section>
+                    <!-- Home 3:1 Rectangle 300x100 BOTTOM -->
+                    <span class="small-ad">Advertisement</span>
+                    <script>
+                        var m3_u = (location.protocol == 'https:' ? 'https://ktbb.com/455/www/delivery/ajs.php' : 'http://ktbb.com/455/www/delivery/ajs.php');
+                        var m3_r = Math.floor(Math.random() * 99999999999);
+                        if (!document.MAX_used) document.MAX_used = ',';
+                        document.write("<scr" + "ipt src='" + m3_u);
+                        document.write("?zoneid=57");
+                        document.write('&amp;cb=' + m3_r);
+                        if (document.MAX_used != ',') document.write("&amp;exclude=" + document.MAX_used);
+                        document.write(document.charset ? '&amp;charset=' + document.charset : (document.characterSet ? '&amp;charset=' + document.characterSet : ''));
+                        document.write("&amp;loc=" + escape(window.location));
+                        if (document.referrer) document.write("&amp;referer=" + escape(document.referrer));
+                        if (document.context) document.write("&context=" + escape(document.context));
+                        if (document.mmm_fo) document.write("&amp;mmm_fo=1");
+                        document.write("'><\/scr" + "ipt>");
+                    </script>
+
+                </section>
+
+            </div>
+
+        </div>
+        <!-- End Promo Ad Ad Row -->
+
+    </div> <!-- @@@@@@@@@@@@@@@@ END Content container @@@@@@@@@@@@@@@@@@@@ -->
+
+    <!-- @@@@@@@@@@@@@@@@@ Start Footer @@@@@@@@@@@@@@@ -->
+
+        <div class="blue-footer centered">
+
+        <!-- Footer Links -->
+        <a href="/news/">News</a> <a href="/weather/">Weather</a> <a href="/mediakit/">Media Kit</a> <a href="https://ktbb.com/skeds.php">Program Schedule</a> <a href="/contact/">Contact Us</a> <a href="/privacy.php">Privacy Policy</a> <a href="/logos/">Station Logos</a> <a href="/sitemap/">Site Map</a>
+
+    </div>
+
+    <div class="row footer">
+
+        <div class="columns large-4 centered">
+
+            <a href="https://www.atwcreative.com/"><img src="/images/atwcreative.png" alt="ktbb logo"></a>
+
+        </div>
+
+        <div class="columns large-4 centered">
+
+            <h3>Contact Us</h3>
+            1001 ESE Loop 323, Suite 455<br>
+            Tyler, Texas 75701<br>
+            <strong>Office: </strong>903-593-2519<br>
+            <a href="https://www.ktbb.com/contact/index.php" class="hidden-for-medium-down">E-Mail Us</a>
+            <a href="https://www.ktbb.com/contact/mobilecontact.php" class="show-for-medium-down">E-Mail Us</a>
+
+        </div>
+
+        <div class="columns large-4 centered">
+
+            <h3>Resources</h3>
+            <a href="https://www.ktbb.com/eeo/">Employment</a><br>
+            <a href="https://www.ktbb.com/eeo/EEO PUBLIC FILE REPORT 2025.pdf">EEO Report</a>
+            <br>
+            <a href="https://www.ktbb.com/publicfiles.php">Public Inspection Files</a><br>
+            <a href="https://www.ktbb.com/terms/">Terms of Use</a><br>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="footercopy">
+
+        <div class="columns large-12 centered">
+
+            &copy; 1999 - 2026 Copyright <a href="https://www.atwcreative.com/">ATW Media, LLC</a>
+
+        </div>
+
+        </div>
+    <!-- @@@@@@@@@@@@@@@@@ End Footer @@@@@@@@@@@@@@@ -->
+
+    <script>
+        $(document).ready(function () {
+            $(document).foundation();
+        })
+    </script>
+
+</body>
+
+</html>

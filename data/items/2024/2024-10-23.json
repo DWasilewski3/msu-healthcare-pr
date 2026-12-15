@@ -1,0 +1,27 @@
+{
+  "date": "2024-10-23",
+  "items": [
+    {
+      "id": "20241023-001",
+      "college": "Human Medicine",
+      "department": "MSU-Hurley Children's Hospital Pediatric Public Health Initiative",
+      "people": [
+        "Dick Sadler"
+      ],
+      "type": "news",
+      "headline": "First - of - its - kind study on structural racism to be led by Michigan State , Rutgers",
+      "summary": "First-of-its-kind study on structural racism to be led by Michigan State, Rutgers - ABC News ABC News Live Video Local News Shows Good Morning America ShopGMA Interest Successfully Added We'll notify you here with news about Turn on desktop notifications for breaking stories about interest?",
+      "sources": [
+        {
+          "name": "abcnews.go.com",
+          "url": "https://abcnews.go.com/US/michigan-state-rutgers-lead-us-funded-study-racism/story?id=115062329",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

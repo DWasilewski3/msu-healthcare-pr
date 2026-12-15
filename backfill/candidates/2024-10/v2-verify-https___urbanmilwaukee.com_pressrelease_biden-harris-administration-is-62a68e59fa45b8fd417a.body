@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<!--[if lt IE 7 ]><html class="ie ie6" lang="en"> <![endif]-->
+<!--[if IE 7 ]><html class="ie ie7" lang="en"> <![endif]-->
+<!--[if IE 8 ]><html class="ie ie8" lang="en"> <![endif]-->
+<!--[if (gte IE 9)|!(IE)]><!--><html lang="en"> <!--<![endif]-->
+<head>
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-8SX88D8NQX"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-8SX88D8NQX');
+	</script>
+	
+		<script>
+		(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-KB7B8MV7');
+	</script>
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	<link rel="shortcut icon" href="https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/images/um_favicon.ico" />
+			<script src="https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/js/prebid11.3.0.js"></script>
+		<script type='text/javascript'>
+			//prebid
+			var pbjs = pbjs || {};
+			pbjs.que = pbjs.que || [];
+
+			pbjs.setConfig({
+			  priceGranularity: {
+			    buckets: [
+			      { min: 0, max: 2, increment: 0.1 },
+			      { min: 2, max: 5, increment: 0.5 },
+			      { min: 5, max: 10, increment: 1 }
+			    ]
+			  },
+			  enableTIDs: true
+			});
+
+			var adUnits = [{
+			  code: 'div-gpt-ad-1597238472710-0',
+			  mediaTypes: {
+			    banner: {
+			      sizes: [[300, 250]]
+			    }
+			  },
+			  bids: [{
+			    bidder: 'sovrn',
+			    params: {
+			      tagid: '759648'
+			    }
+			  }]
+			}];
+
+			pbjs.que.push(function() {
+			  pbjs.addAdUnits(adUnits);
+			  pbjs.requestBids({
+			    timeout: 1500,
+			    bidsBackHandler: function() {
+			      console.log('Prebid bids back');
+			      console.log(pbjs.getBidResponses());
+			    }
+			  });
+			});
+
+			//adsense
+			var target = '';
+			var googletag = googletag || {};
+			googletag.cmd = googletag.cmd || [];
+			(function()
+			{
+				var gads = document.createElement('script');
+				gads.async = true;
+				gads.type = 'text/javascript';
+				var useSSL = 'https:' == document.location.protocol;
+				gads.src = (useSSL ? 'https:' : 'http:') + '//www.googletagservices.com/tag/js/gpt.js';
+				var node = document.getElementsByTagName('script')[0];
+				node.parentNode.insertBefore(gads, node);
+			})();
+			googletag.cmd.push(function() {
+				var takeover = googletag.sizeMapping().
+					addSize([1024, 200], [900, 750]).
+					addSize([768, 100], [600, 500]).
+					addSize([467, 100], [336,280]).
+					addSize([0, 0], [300, 250]).
+				build();
+				var leaderboard = googletag.sizeMapping().
+					addSize([980, 200], [728, 90]).
+					addSize([641, 200], [468, 60]).
+					addSize([100, 100], [320,50]).
+					addSize([0, 0], [320, 50]).
+				build();
+				var banner = googletag.sizeMapping().
+					addSize([530, 200], [468, 60]).
+					addSize([0, 0], [320, 50]).
+				build();
+				var superleaderboard = googletag.sizeMapping()
+				  .addSize([1175, 200], [[970, 250], [970, 90], [728, 90], [1175, 120]])
+				  .addSize([980, 200], [[970, 90], [728, 90]])
+				  .addSize([740, 200], [[728, 90], [468, 60]])
+				  .addSize([0, 0], [[320, 100], [320, 50]])
+				  .build();
+
+
+				var stream = googletag.sizeMapping().
+					addSize([980,200],[728, 90]).
+					addSize([641,200], [468,60]).
+					addSize([0, 0], [320, 50]).
+				build();
+
+				var larger_banner = googletag.sizeMapping().
+					addSize([980,200],[728, 90]).
+					addSize([641,200], [468,60]).
+					addSize([0, 0], [320, 100]).
+				build();
+
+				var large_banner = googletag.sizeMapping().
+					addSize([980,400],[970, 250]).
+					addSize([980,200],[970, 90]).
+					addSize([980,200],[728, 90]).
+					addSize([641,200], [468,60]).
+					addSize([0, 0], [320, 100]).
+				build();
+
+				var in_article = googletag.sizeMapping()
+				  .addSize([1024, 200], [[300, 600], [336, 280], [300, 250]])
+				  .addSize([768, 100], [[336, 280], [300, 250]])
+				  .addSize([467, 100], [[336, 280], [300, 250]])
+				  .addSize([0, 0], [[300, 250]])
+				  .build();
+									
+					googletag.defineSlot('/1039691/UM-Takeover', [900, 750], 'div-gpt-ad-1527650473590-0').defineSizeMapping(takeover).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Leaderboard-All', [728, 90], 'div-gpt-ad-1420573742567-0').defineSizeMapping(leaderboard).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Section-Stream-1', [728, 90], 'div-gpt-ad-1576427873594-0').defineSizeMapping(stream).setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Section-Stream-2', [728, 90], 'div-gpt-ad-1576431522264-0').defineSizeMapping(stream).setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Section-Stream-3', [728, 90], 'div-gpt-ad-1583032938894-0').defineSizeMapping(stream).setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Super-Leaderboard', [[970, 250], [970, 90], [728, 90], [468, 60], [1175, 120], [320, 100], [320, 50]], 'div-gpt-ad-1441831947393-0').defineSizeMapping(superleaderboard).setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Bottom-Home', [468, 60], 'div-gpt-ad-1420576007798-0').defineSizeMapping(banner).setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Bottom-Single', [728, 90], 'div-gpt-ad-1420576007798-1').defineSizeMapping(larger_banner).setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-In-Article', [300, 250], 'div-gpt-ad-1420576007798-2').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/Um-In-Article-2', [300, 250], 'div-gpt-ad-1420576007798-3').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-In-Article-3',[[300, 600], [336, 280], [300, 250]],'div-gpt-ad-1775688914854-0').defineSizeMapping(in_article).setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/Um-In-Article-4', [300, 250], 'div-gpt-ad-1597238472710-0').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/Um-In-Article-5', [300, 250], 'div-gpt-ad-1780316260722-0').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/Um-In-Article-6', [300, 250], 'div-gpt-ad-1780316612974-0').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-In-Article-7', [300, 250], 'div-gpt-ad-1780576041894-0').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-In-Article-8', [300, 250], 'div-gpt-ad-1780576088554-0').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-In-Article-9', [300, 250], 'div-gpt-ad-1780576103427-0').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-In-Article-10', [300, 250], 'div-gpt-ad-1780576134917-0').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-In-Bike-Czar', [300, 250], 'div-gpt-ad-1420576007798-4').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-In-Eyes-On-Milwaukee', [300, 250], 'div-gpt-ad-1420576007798-5').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-In-Home', [300, 250], 'div-gpt-ad-1420576007798-6').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-In-House-Confidential', [300, 250], 'div-gpt-ad-1420576007798-7').addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-In-Murphys-Law', [300, 250], 'div-gpt-ad-1420576007798-8').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-In-Streetsblog', [300, 250], 'div-gpt-ad-1420576007798-9').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Pushdown-Hom', [970, 60], 'div-gpt-ad-1420576007798-11').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Right-Home-1', [300, 250], 'div-gpt-ad-1420576007798-12').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Right-Home-2', [300, 250], 'div-gpt-ad-1420576007798-13').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Right-Home-3', [300, 250], 'div-gpt-ad-1420576007798-14').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Right-Home-4', [300, 250], 'div-gpt-ad-1420576007798-15').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Right-Home-5', [300, 250], 'div-gpt-ad-1420576007798-16').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Right-Sidebar-1', [300, 250], 'div-gpt-ad-1420576007798-17').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Right-Sidebar-2', [300, 250], 'div-gpt-ad-1420576007798-18').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Right-Sidebar-3', [300, 250], 'div-gpt-ad-1420576007798-19').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Right-Sidebar-4', [300, 250], 'div-gpt-ad-1420576007798-20').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Right-Sidebar-5', [300, 250], 'div-gpt-ad-1420576007798-21').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-Top-Single', [728, 90], 'div-gpt-ad-1420576007798-22').defineSizeMapping(larger_banner).setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-In-Now-Serving', [300, 250], 'div-gpt-ad-1435800096215-0').setCollapseEmptyDiv(true).addService(googletag.pubads());
+					googletag.defineSlot('/1039691/UM-In-Plats-And-Parcels', [300, 250], 'div-gpt-ad-1435806732281-0').setCollapseEmptyDiv(true).addService(googletag.pubads());				
+					googletag.defineSlot('/1039691/UM-In-Newaukeean-of-the-Week', [300, 250], 'div-gpt-ad-1436126213759-0').setCollapseEmptyDiv(true).addService(googletag.pubads());
+									googletag.enableServices();
+			});
+		</script>
+		<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+		<script>
+		 (adsbygoogle = window.adsbygoogle || []).push({
+		   google_ad_client: "ca-pub-7058557957533957",
+		   enable_page_level_ads: true
+		 });
+		</script>
+				<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+		<title>Biden-Harris Administration Issues Final Rule Requiring Replacement of Lead Pipes Within 10 Years, Announces Funding to Provide Clean Water to Schools and Homes  &raquo; Urban Milwaukee</title>	<meta name='description' content="EPA announces new final regulations and $2.6 Billion under the Biden-Harris Administration’s Investing in America agenda for clean drinking water">
+<meta name='author' content='Urban Milwaukee'>	<meta property="fb:app_id" content="142344658820" />		
+	<meta property="og:site_name" content="Urban Milwaukee"/>
+	<meta property="og:description" content="EPA announces new final regulations and $2.6 Billion under the Biden-Harris Administration’s Investing in America agenda for clean drinking water"/>
+			<meta property="og:title" content="Biden-Harris Administration Issues Final Rule Requiring Replacement of Lead Pipes Within 10 Years, Announces Funding to Provide Clean Water to Schools and Homes"/>
+			<meta property="og:url" content="https://urbanmilwaukee.com/pressrelease/biden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes/" />
+					<meta property="og:image" content="https://urbanmilwaukee.com/wp-content/uploads/2022/08/Environmental-Protection-Agency.png" />
+		<meta property="og:image:width" content="300" />
+		<meta property="og:image:height" content="300" />	
+					<meta property="og:type" content="article"/>
+			<meta name="twitter:card" content="summary_large_image" />
+			<meta name="twitter:site" content="@urbanmilwaukee" />
+			<meta name="twitter:creator" content="@EPA" />
+				<meta name='robots' content='max-image-preview:large' />
+<link rel='dns-prefetch' href='//unpkg.com' />
+<link rel="alternate" type="application/rss+xml" title="Urban Milwaukee &raquo; Biden-Harris Administration Issues Final Rule Requiring Replacement of Lead Pipes Within 10 Years, Announces Funding to Provide Clean Water to Schools and Homes Comments Feed" href="https://urbanmilwaukee.com/pressrelease/biden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://urbanmilwaukee.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Furbanmilwaukee.com%2Fpressrelease%2Fbiden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://urbanmilwaukee.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Furbanmilwaukee.com%2Fpressrelease%2Fbiden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='dashicons-css' href='https://urbanmilwaukee.com/wp-includes/css/dashicons.min.css?ver=4bca8baf09157ce4b2426050045e950c' media='all' />
+<link rel='stylesheet' id='thickbox-css' href='https://urbanmilwaukee.com/wp-includes/js/thickbox/thickbox.css?ver=4bca8baf09157ce4b2426050045e950c' media='all' />
+<link rel='stylesheet' id='jquery-fancybox-css' href='https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/css/jquery.fancybox.min.css?ver=4bca8baf09157ce4b2426050045e950c' media='all' />
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+/*wp_block_styles_on_demand_placeholder:6b21cc066ff82*/
+/*# sourceURL=wp-block-library-inline-css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='pmpro_frontend_base-css' href='https://urbanmilwaukee.com/wp-content/plugins/paid-memberships-pro/css/frontend/base.css?ver=3.9.3' media='all' />
+<link rel='stylesheet' id='pmpro_frontend_variation_1-css' href='https://urbanmilwaukee.com/wp-content/plugins/paid-memberships-pro/css/frontend/variation_1.css?ver=3.9.3' media='all' />
+<link rel='stylesheet' id='woocommerce-layout-css' href='https://urbanmilwaukee.com/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=11.2.1' media='all' />
+<link rel='stylesheet' id='woocommerce-smallscreen-css' href='https://urbanmilwaukee.com/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=11.2.1' media='only screen and (max-width: 768px)' />
+<link rel='stylesheet' id='woocommerce-general-css' href='https://urbanmilwaukee.com/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=11.2.1' media='all' />
+<style id="woocommerce-inline-inline-css">
+.woocommerce form .form-row .required { visibility: visible; }
+/*# sourceURL=woocommerce-inline-inline-css */
+</style>
+<link rel='stylesheet' id='leaflet-css' href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css?ver=1.9.4' media='all' />
+<link rel='stylesheet' id='leaflet-cluster-css' href='https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css?ver=1.5.3' media='all' />
+<link rel='stylesheet' id='leaflet-cluster-default-css' href='https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css?ver=1.5.3' media='all' />
+<link rel='stylesheet' id='retr-css' href='https://urbanmilwaukee.com/wp-content/plugins/um-retr/assets/css/retr.css?ver=1.6.9' media='all' />
+<link rel='stylesheet' id='wp-paginate-css' href='https://urbanmilwaukee.com/wp-content/plugins/wp-paginate/wp-paginate.css?ver=1.3.1' media='screen' />
+<script id="jquery-core-js" src="https://urbanmilwaukee.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://urbanmilwaukee.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="pmprogroupacct-checkout-js" src="https://urbanmilwaukee.com/wp-content/plugins/pmpro-group-accounts/js/pmprogroupacct-checkout.js?ver=1.5.1"></script>
+<script data-wp-strategy="defer" defer id="wc-jquery-blockui-js" src="https://urbanmilwaukee.com/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.2.1"></script>
+<script id="wc-add-to-cart-js-extra">
+var wc_add_to_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_view_cart":"View cart","cart_url":"https://urbanmilwaukee.com/cart/","is_cart":"","cart_redirect_after_add":"no"};
+//# sourceURL=wc-add-to-cart-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="wc-add-to-cart-js" src="https://urbanmilwaukee.com/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=11.2.1"></script>
+<script data-wp-strategy="defer" defer id="wc-js-cookie-js" src="https://urbanmilwaukee.com/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.2.1"></script>
+<script id="woocommerce-js-extra">
+var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_password_show":"Show password","i18n_password_hide":"Hide password"};
+//# sourceURL=woocommerce-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="woocommerce-js" src="https://urbanmilwaukee.com/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.2.1"></script>
+<link rel="https://api.w.org/" href="https://urbanmilwaukee.com/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://urbanmilwaukee.com/xmlrpc.php?rsd" />
+
+<link rel="canonical" href="https://urbanmilwaukee.com/pressrelease/biden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes/" />
+<link rel='shortlink' href='https://urbanmilwaukee.com/?p=814647' />
+<style id="pmpro_colors">:root {
+	--pmpro--color--base: #ffffff;
+	--pmpro--color--contrast: #222222;
+	--pmpro--color--accent: #0c3d54;
+	--pmpro--color--accent--variation: hsl( 199,75%,28.5% );
+	--pmpro--color--border--variation: hsl( 0,0%,91% );
+}</style><meta name="tec-api-version" content="v1"><meta name="tec-api-origin" content="https://urbanmilwaukee.com"><link rel="alternate" href="https://urbanmilwaukee.com/wp-json/tribe/events/v1/" />	<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+		
+	<link rel="stylesheet" href="https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/style.css?1792599111" type="text/css"/>
+	
+		<link rel="alternate" type="application/rss+xml" title="Urban Milwaukee RSS Feed" href="http://feeds.feedburner.com/UrbanMilwaukee" />
+	<link rel="pingback" href="https://urbanmilwaukee.com/xmlrpc.php" />
+			<script type="text/javascript">
+		
+		  var _gaq = _gaq || [];
+		  _gaq.push(['_setAccount', 'UA-257540-11']);
+		  
+		    
+		  _gaq.push(['_trackPageview']);
+		
+		  (function() {
+		    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+		  })();
+		
+		</script>
+		<link rel='stylesheet' id='dashicons-css' href='https://urbanmilwaukee.com/wp-includes/css/dashicons.min.css?ver=4bca8baf09157ce4b2426050045e950c' media='all' />
+<link rel='stylesheet' id='thickbox-css' href='https://urbanmilwaukee.com/wp-includes/js/thickbox/thickbox.css?ver=4bca8baf09157ce4b2426050045e950c' media='all' />
+<link rel='stylesheet' id='jquery-fancybox-css' href='https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/css/jquery.fancybox.min.css?ver=4bca8baf09157ce4b2426050045e950c' media='all' />
+
+</head>
+<body class="custom " >
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KB7B8MV7" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<div class='container clearfloat' id="page">
+			<div class='columns sixteen' id='super-leaderboard'>
+			<div id='div-gpt-ad-1441831947393-0'>
+				<script type="text/javascript">
+					googletag.cmd.push(function() { googletag.display('div-gpt-ad-1441831947393-0'); });
+				</script>
+			</div>
+		</div>
+			<div class='columns sixteen' id='header-bar'>
+		<div id='header-top-links' class='twelve columns'>
+			<a href='https://urbanmilwaukee.com/membership-account/membership-levels/' data-google-vignette='false'>Become a Member - </a><a rel='nofollow' href='https://urbanmilwaukee.com/login/?redirect_to=https%3A%2F%2Furbanmilwaukee.com%2Fpressrelease%2Fbiden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes%2F'>Member Log In</a>		</div>
+		<div id='header-bar-search' class='four columns'>
+						
+		</div>
+	</div>		<div id='logo' class="columns four clearfloat">
+			<a onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Home']);"  href='https://urbanmilwaukee.com'><img src="https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/images/urbanmilwaukee-logo.png" alt='Urban Milwaukee Logo'></a>
+	  	</div>	
+		<div id='div-gpt-ad-1420573742567-0' class='header-ad columns twelve'>
+			<script type="text/javascript">
+				googletag.cmd.push(function() { googletag.display('div-gpt-ad-1420573742567-0'); });
+			</script>
+		</div>
+			<div class='sixteen columns' id='nav-responsive'>
+		<span>Show Menu</span>
+	</div>
+	<div class='sixteen columns' id="nav"> 
+		<ul>
+						<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Real Estate']);" class='nav-item'><a href='https://urbanmilwaukee.com/real-estate/'>Real Estate</a>
+				<ul>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Listings']);"><a href='https://urbanmilwaukee.com/category/series/listing-of-the-week/'>Listings</a></li>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Add a Listing']);"><a href='https://docs.google.com/forms/d/e/1FAIpQLSdJKwc5sBFyA5hVSkpyJvXN9ULU9nXJmKaHCH7lYBoSRjif4A/viewform'>Add a Listing</a></li>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Real Estate Press Releases']);"><a href='https://urbanmilwaukee.com/pressrelease/?cat=3952'>Press Releases</a></li>
+				</ul>
+			</li>
+			<li class='nav-item'>
+				<a onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Politics']);" href='https://urbanmilwaukee.com/politics/'>Politics</a>
+				<ul>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'PCT']);"><a href='https://urbanmilwaukee.com/pct'>Political Contributions Tracker</a></li>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Bruce Murphy Author Page']);"><a href='https://urbanmilwaukee.com/author/bruce'>Bruce Murphy</a></li>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Political Press Releases']);"><a href='https://urbanmilwaukee.com/pressrelease/?cat=3953'>Press Releases</a></li>
+				</ul>
+			</li>
+			<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Food & Drink']);" class='nav-item'><a href='https://urbanmilwaukee.com/food-drink/'>Food & Drink</a>
+				<ul><li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Food & Drink Press Releases']);"><a href='https://urbanmilwaukee.com/pressrelease/?cat=9080'>Press Releases</a></li></ul>
+			</li>
+			<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'A&E']);" class='nav-item nav-big'>
+				<a href='https://urbanmilwaukee.com/arts-entertainment/'>A&E</a>
+				<ul>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Theater']);"><a href='https://urbanmilwaukee.com/category/series/theater/'>Theater</a></li>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Events']);"><a href='https://urbanmilwaukee.com/events/'>Events</a></li>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'A&E Press Releases']);"><a href='https://urbanmilwaukee.com/pressrelease/?cat=8471'>Press Releases</a></li>
+				</ul>
+			</li>
+			<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'A&E']);" class='nav-item nav-small'>
+				<a href='https://urbanmilwaukee.com/arts-entertainment/'>A&E</a>
+				<ul>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Visual Art']);"><a href='https://urbanmilwaukee.com/category/series/art/'>Visual Art</a></li>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Theater']);"><a href='https://urbanmilwaukee.com/category/series/theater/'>Theater</a></li>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Events']);"><a href='https://urbanmilwaukee.com/events/'>Events</a></li>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'A&E Press Releases']);"><a href='https://urbanmilwaukee.com/pressrelease/?cat=8471'>Press Releases</a></li>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Food & Drink']);"><a href='https://urbanmilwaukee.com/food-drink/'>Food & Drink</a></li>
+				</ul>
+			</li>
+						<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Membership']);" class='nav-item last'><a href='https://urbanmilwaukee.com/membership-account/' data-google-vignette='false'>Membership</a>
+				<ul>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Become a Member']);"><a href='https://urbanmilwaukee.com/membership-account/' data-google-vignette='false'>Become a Member</a></li>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Become a Member']);"><a href='https://urbanmilwaukee.com/product/gift-membership/'>Buy a Gift Membership</a></li>
+					<li onClick="_gaq.push(['_trackEvent', 'Header Navigation', 'Giveaways']);"><a href='https://urbanmilwaukee.com/member-giveaways/'>Giveaways + Events</a></li>
+				</ul>
+			</li>
+		</ul>
+	</div>
+	<div id="content" class='ten columns'>		<div class="post" id="post-814647">
+		  	<div id='div-gpt-ad-1420576007798-22' class='content-ad'>
+				<script type='text/javascript'>
+					googletag.cmd.push(function() { googletag.display('div-gpt-ad-1420576007798-22'); });
+				</script>
+			</div>
+			<div class='headline-wrapper'>
+			
+<div class='overflow-auto title-wrapper'>
+<div id='author-photo' class='columns three'><img src="https://urbanmilwaukee.com/wp-content/uploads/userphoto/epa.jpg" alt="U.S. Environmental Protection Agency" width="150" height="148" class="photo" />
+</div>
+<div class='columns thirteen'>
+<div class='column-title'>Press Release</div>
+<h1>Biden-Harris Administration Issues Final Rule Requiring Replacement of Lead Pipes Within 10 Years, Announces Funding to Provide Clean Water to Schools and Homes</h1>
+<p class='subtitle'>EPA announces new final regulations and $2.6 Billion under the Biden-Harris Administration’s Investing in America agenda for clean drinking water</p>
+</div></div>    
+			    <div class='author-block'>
+				    By 
+				    <a href="https://urbanmilwaukee.com/author/epa/" rel="author">U.S. Environmental Protection Agency</a>				    - Oct 8th, 2024 04:00 am				</div>
+				
+<script type='text/javascript'>
+	_gaq.push(['_trackEvent', 'Author Tracking', 'U.S. Environmental Protection Agency']);
+</script>			</div>   	
+		    <div class="entry">
+		    	<p><strong>WASHINGTON</strong> – Today, October 8, the Biden-Harris Administration issued a final rule requiring drinking water systems across the country to identify and replace lead pipes within 10 years. The Lead and Copper Rule Improvements (LCRI) also require more rigorous testing of drinking water and a lower threshold requiring communities to take action to protect people from lead exposure in water. In addition, the final rule improves communication within communities so that families are better informed about the risk of lead in drinking water, the location of lead pipes, and plans for replacing them. This final rule is part of the President’s commitment to replace every lead pipe in the country within a decade, making sure that all communities can turn on the tap and drink clean water.</p>
+<p><div class='in-article-ad-wrap'><div id='div-gpt-ad-1420576007798-2' class='in-article-ad lazy-ad' data-ad-slot='div-gpt-ad-1420576007798-2'>
+	</div></div>Alongside the Lead and Copper Rule Improvements, EPA is announcing $2.6 billion in newly available drinking water infrastructure funding through the Bipartisan Infrastructure Law. This funding will flow through the drinking water state revolving funds (DWSRFs) and is available to support lead pipe replacement and inventory projects. Additionally, 49% of the funding must be provided to disadvantaged communities as grant funding or principal forgiveness that does not have to be repaid. EPA is also announcing the availability of $35 million in competitive <a href="https://grants.gov/search-results-detail/356508">grant funding</a> for reducing lead in drinking water. Communities are invited to apply directly for grant funding through this program. Additional federal funding is available to support lead pipe replacement projects and EPA has developed a <a href="https://www.epa.gov/ground-water-and-drinking-water/identifying-funding-sources-lead-service-line-replacement"> website identifying available funding sources</a>.</p>
+<p>EPA estimates that up to 9 million homes are served through legacy lead pipes across the country, many of which are in lower-income communities and communities of color, creating disproportionate lead exposure burden for these families. Eliminating lead exposure from the air people breathe, the water people drink, and the homes people live in is a crucial component of the Biden-Harris Administration’s historic commitment to advancing environmental justice.</p>
+<p>The Lead and Copper Rule Improvements establish achievable, common-sense practices which have been implemented by several states and cities. The public health and economic benefits of the final rule are estimated to be up to 13 times greater than the costs, and together with new funding announced today under Biden-Harris Administration’s Bipartisan Infrastructure Law, water systems will be able to accelerate removal of lead pipes and create good-paying local jobs in the process.</p>
+<p>“We’ve known for decades that lead exposure has serious long-term impacts for children’s health. And yet, millions of lead service lines are still delivering drinking water to homes,” <strong>said EPA Administrator Michael S. Regan</strong>. “President Biden is putting an end to this generational public health problem. With the Lead and Copper Rule Improvements and historic investments in lead pipe replacement, the Biden-Harris Administration is fulfilling its commitment that no community, regardless of race, geography, or wealth, should have to worry about lead-contaminated water in their homes.”</p>
+<p><div class='in-article-ad-wrap'><div id='div-gpt-ad-1420576007798-3' class='in-article-ad lazy-ad' data-ad-slot='div-gpt-ad-1420576007798-3'>
+	</div></div>“There is no higher priority than safety, and this announcement advances the safety of drinking water all across the country,” <strong>said Milwaukee Mayor <strong><a href="https://urbanmilwaukee.com/people/cavalier-johnson">Cavalier Johnson</a></strong></strong>. “We are making progress through partnerships. And I am so pleased President <strong><a href="https://urbanmilwaukee.com/people/joe-biden">Joe Biden</a></strong> and the <a href="https://urbanmilwaukee.com/government/environmental-protection-agency">Environmental Protection Agency</a> are working with local governments to speed the replacement of lead pipes that carry drinking water into homes.”</p>
+<p>“The EPA’s new lead rule will begin to reverse the massive public health disaster of lead-contaminated tap water that has affected generations of our children. Every person has a right to safe and affordable drinking water, no matter their race, income, or zip code,” <strong>said Manish Bapna, president and CEO of NRDC (Natural Resources Defense Council)</strong>. “NRDC has had the privilege of working with residents of Flint, Newark, Chicago and beyond to help secure this meaningful rule and stop the flow of toxic lead from the tap into water glasses in homes across the nation.”</p>
+<p>“A game changer for kids and communities, EPA&#8217;s finalized lead and copper rule improvements will ensure that we will never again see the preventable tragedy of a city, or a child, poisoned by their lead pipes,” <strong>said Mona Hanna, Flint, Michigan pediatrician and Associate Dean for Public Health at Michigan State University College of Human Medicine</strong>. “I commend the Biden-Harris administration for their steadfast efforts to finally update this ancient rule, and I am thrilled that this rule proactively centers our children and their potential. The children win!”</p>
+<p>The science is clear: Lead is a potent neurotoxin and there is no safe level of lead exposure, particularly for children. In children, lead can severely harm mental and physical development, slow down learning, and irreversibly damage the brain. In adults, lead can cause increased blood pressure, heart disease, decreased kidney function, and cancer. If someone is impacted by lead exposure, there is no known antidote, according to the <a href="https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=1203&amp;toxid=22#:~:text=There%20is%20no%20antidote%20for,higher%20than%2045%20%C2%B5g%2FdL.">Centers for Disease Control and Prevention</a>. The Lead and Copper Rule Improvements strengthen nationwide requirements to protect children and adults from these significant and irreversible health effects from lead in drinking water.</p>
+<p>Communities across the country have already begun to tackle lead pipes.</p>
+<ul>
+<li><a href="https://urbanmilwaukee.com/government/milwaukee-water-works">Milwaukee Water Works</a> is on track to replace all remaining lead pipes within the EPA’s ten-year timeframe. In 2024 alone, Milwaukee received approximately $30 million in Bipartisan Infrastructure Law funding to replace 3,400 lead service lines.</li>
+<li>The Detroit Water and Sewerage Department has received $90 million from the Administration and will replace more than 8,000 lead service lines this year, putting the city on track to replace all lead pipes in 10 years.</li>
+<li>The Erie, Pennsylvania Water Works has received $49 million from EPA to enable the city to replace all lead pipes within 5 years instead of 25 years.</li>
+<li>Denver Water has accelerated its efforts through $76 million from the Bipartisan Infrastructure Law, allowing the city to be on track to replace all lead pipes within a decade.</li>
+</ul>
+<p>The Lead and Copper Rule Improvements will help protect millions of Americans from exposure to lead in drinking water. EPA estimates that on average, every year after the LCRI is issued it will:</p>
+<ul>
+<li>protect up to 900,000 infants from having low birthweight.</li>
+<li>prevent Attention-Deficit Hyperactivity Disorder (ADHD) in up to 2,600 children.</li>
+<li>reduce up to 1,500 cases of premature death from heart disease.</li>
+<li>prevent up to 200,000 IQ points lost in children.</li>
+</ul>
+<p>Investments in identifying lead pipes, planning for their removal, and replacing them will create jobs in local communities while strengthening the foundation of safe drinking water that supports economic opportunity.</p>
+<p>For more information about the final rule, including a pre-publication version of the federal register notice and fact sheets, visit the <a href="https://www.epa.gov/ground-water-and-drinking-water/lead-and-copper-rule-improvements">rule webpage</a>.</p>
+<p><strong>Background</strong></p>
+<p>EPA is taking a comprehensive approach to getting the lead out, including:</p>
+<ul>
+<li><strong>Regulatory Framework: </strong>EPA’s final <a href="https://www.epa.gov/ground-water-and-drinking-water/lead-and-copper-rule-improvementsfollow">Lead and Copper Rule Improvements</a><strong> </strong>follow the science and EPA’s authority under the <a href="https://www.epa.gov/sdwa">Safe Drinking Water Act</a> to strengthen regulatory requirements to address lead in drinking water.</li>
+</ul>
+<ul>
+<li><strong>Funding: </strong>The Bipartisan Infrastructure Law provides $50 billion to support upgrades to the nation’s drinking water and wastewater infrastructure. This includes $15 billion over five years dedicated to lead service line replacement and $11.7 billion of general Drinking Water State Revolving Funds that can also be used for lead service line replacement. There are a number of additional pathways for systems to receive <a href="https://www.epa.gov/ground-water-and-drinking-water/identifying-funding-sources-lead-service-line-replacement#Additional">financial support for lead service line replacement</a>. These include billions available as low- to no-cost financing through annual funding provided through the Drinking Water State Revolving Fund (DWSRF) program and low-cost financing from the Water Infrastructure Finance and Innovation Act (WIFIA) program. Funding may also be available from other federal agencies, state, and local governments. These efforts also advance the Biden-Harris Administration’s <a href="https://www.whitehouse.gov/environmentaljustice/justice40/">Justice40 Initiative</a>, which sets the goal that 40% of the overall benefits of certain Federal investments flow to disadvantaged communities that are marginalized by underinvestment and overburdened by pollution.</li>
+</ul>
+<ul>
+<li><strong>Technical Assistance:</strong> EPA’s <a href="https://www.epa.gov/water-infrastructure/water-technical-assistance-waterta">water technical assistance</a> (WaterTA), including the <a href="https://www.epa.gov/water-infrastructure/lead-service-line-replacement-accelerators">LSLR Accelerators</a> and the <a href="https://www.epa.gov/water-infrastructure/get-lead-out-initiative">Get the Lead Out Initiative</a>, helps communities identify lead services lines, develop replacement plans, and apply for funding, including DWSRF funding, to get the lead out.</li>
+<li><strong>Practical Implementation Tools: </strong>Through training, tools, webinars, and case studies, EPA provides support to drinking water systems to reduce lead exposure.</li>
+</ul>
+<p><i>NOTE: This press release was submitted to Urban Milwaukee and was not written by an Urban Milwaukee writer. While it is believed to be reliable, Urban Milwaukee does not guarantee its accuracy or completeness.</i></p>
+<div id='topic-list'>
+<h3><a href="https://urbanmilwaukee.com/topic/lead-crisis/">More about the Lead Crisis</a></h3>
+<p></p>
+<ul>
+<li><a onClick="_gaq.push(['_trackEvent', 'Topic  Click', 'Sherman Park Home Showcases City’s Growing Lead Hazard Crackdown - Click']);" href='https://urbanmilwaukee.com/2026/11/20/sherman-park-home-showcases-citys-growing-lead-hazard-crackdown/'>Sherman Park Home Showcases City’s Growing Lead Hazard Crackdown</a> - Graham Kilmer - Nov 20th, 2026
+</li>
+<li><a onClick="_gaq.push(['_trackEvent', 'Topic  Click', 'DNR Lead Service Line Replacement Outreach Grant Program Finishes Strong - Click']);" href='https://urbanmilwaukee.com/pressrelease/dnr-lead-service-line-replacement-outreach-grant-program-finishes-strong/'>DNR Lead Service Line Replacement Outreach Grant Program Finishes Strong</a> - Wisconsin Department of Natural Resources - Sep 15th, 2026
+</li>
+<li><a onClick="_gaq.push(['_trackEvent', 'Topic  Click', 'Why Milwaukee’s Lead Pipe Program Is Cheaper, Faster — And Still At Risk - Click']);" href='https://urbanmilwaukee.com/2026/06/01/why-milwaukees-lead-pipe-program-is-cheaper-faster-and-still-at-risk/'>Why Milwaukee’s Lead Pipe Program Is Cheaper, Faster — And Still At Risk</a> - Jeramey Jannene - Jun 1st, 2026
+</li>
+<li><a onClick="_gaq.push(['_trackEvent', 'Topic  Click', 'EPA Announces $94 Million for Wisconsin to Replace Lead Pipes - Click']);" href='https://urbanmilwaukee.com/2026/05/20/epa-announces-94-million-for-wisconsin-to-replace-lead-pipes/'>EPA Announces $94 Million for Wisconsin to Replace Lead Pipes</a> - Danielle Kaeding - May 20th, 2026
+</li>
+<li><a onClick="_gaq.push(['_trackEvent', 'Topic  Click', 'New Documentary Exposes Federal Funding Cliff at the End of 2026, Wisconsins Push to Replace All Lead Pipes - Click']);" href='https://urbanmilwaukee.com/pressrelease/new-documentary-exposes-federal-funding-cliff-at-the-end-of-2026-wisconsins-push-to-replace-all-lead-pipes/'>New Documentary Exposes Federal Funding Cliff at the End of 2026, Wisconsins Push to Replace All Lead Pipes</a> - Wisconsin Conservation Voters - May 5th, 2026
+</li>
+<li><a onClick="_gaq.push(['_trackEvent', 'Topic  Click', 'Gov. Evers Signs New PFAS, Lead Regulations - Click']);" href='https://urbanmilwaukee.com/2026/03/02/gov-evers-signs-new-pfas-lead-regulations/'>Gov. Evers Signs New PFAS, Lead Regulations</a> - Danielle Kaeding - Mar 2nd, 2026
+</li>
+<li><a onClick="_gaq.push(['_trackEvent', 'Topic  Click', 'City Receives $400,000 Grant For Lead Screening - Click']);" href='https://urbanmilwaukee.com/2026/02/24/city-receives-40000-grant-for-lead-screening/'>City Receives $400,000 Grant For Lead Screening</a> - Sophie Bolich - Feb 24th, 2026
+</li>
+<li><a onClick="_gaq.push(['_trackEvent', 'Topic  Click', 'Rep. Madison Proposes Restoring Local Control Over Lead Inspections - Click']);" href='https://urbanmilwaukee.com/pressrelease/rep-madison-proposes-restoring-local-control-over-lead-inspections/'>Rep. Madison Proposes Restoring Local Control Over Lead Inspections</a> - State Rep. Darrin Madison - Jan 6th, 2026
+</li>
+<li><a onClick="_gaq.push(['_trackEvent', 'Topic  Click', '$43 Million Later, MPS Says Classrooms Are Safe From Lead Dust - Click']);" href='https://urbanmilwaukee.com/2025/12/18/43-million-later-mps-says-classrooms-are-safe-from-lead-dust/'>$43 Million Later, MPS Says Classrooms Are Safe From Lead Dust</a> - Corrinne Hess - Dec 18th, 2025
+</li>
+<li><a onClick="_gaq.push(['_trackEvent', 'Topic  Click', 'MPS Buildings Cleared of Lead-Paint Risks after 10-Plus Months of Work - Click']);" href='https://urbanmilwaukee.com/pressrelease/mps-buildings-cleared-of-lead-paint-risks-after-10-plus-months-of-work/'>MPS Buildings Cleared of Lead-Paint Risks after 10-Plus Months of Work</a> - Milwaukee Public Schools - Dec 17th, 2025
+</li>
+</ul><p>Read more about <a href="https://urbanmilwaukee.com/topic/lead-crisis/#item-10">Lead Crisis here</a></p>
+</div>						<div id='in-this-release'>
+							<h3>Mentioned in This Press Release</h3>
+							<div class='category-item-list'><span class="category-label">People</span>: <a href="https://urbanmilwaukee.com/people/cavalier-johnson/" rel="tag">Cavalier Johnson</a>, <a href="https://urbanmilwaukee.com/people/joe-biden/" rel="tag">Joe Biden</a></div>						</div>
+				<div class='social-share-bar'>
+					<ul>
+						<li><a href='https://www.facebook.com/sharer/sharer.php?u=http://urbanmilwaukee.com%2Fpressrelease%2Fbiden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes%2F'><img src='https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/images/icons/facebook.svg' alt='Share on Facebook'></a></li>
+						<li><a href='http://www.linkedin.com/shareArticle?mini=true&amp;url=http://urbanmilwaukee.com%2Fpressrelease%2Fbiden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes%2F&amp;title=Biden-Harris+Administration+Issues+Final+Rule+Requiring+Replacement+of+Lead+Pipes+Within+10+Years%2C+Announces+Funding+to+Provide+Clean+Water+to+Schools+and+Homes&amp;summary=EPA+announces+new+final+regulations+and+%242.6+Billion+under+the+Biden-Harris+Administration%E2%80%99s+Investing+in+America+agenda+for+clean+drinking+water'><img alt='Share on LinkedIn' src='https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/images/icons/linkedin.svg'></a></li>
+						<li><a href='http://www.reddit.com/submit?url=http://urbanmilwaukee.com%2Fpressrelease%2Fbiden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes%2F'><img src='https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/images/icons/reddit.svg' alt='Share on Reddit'></a></li>
+						<li><a href='https://x.com/intent/tweet?text=Biden-Harris+Administration+Issues+Final+Rule+Requiring+Replacement+of+Lead+Pipes+Within+10+Years%2C+Announces+Funding+to+Provide+Clean+Water+to+Schools+and+Homes&url=http://urbanmilwaukee.com%2Fpressrelease%2Fbiden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes%2F'><img src='https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/images/icons/x.svg' alt='Share on X'></a></li>
+						<li><a href='https://bsky.app/intent/compose?text=Biden-Harris+Administration+Issues+Final+Rule+Requiring+Replacement+of+Lead+Pipes+Within+10+Years%2C+Announces+Funding+to+Provide+Clean+Water+to+Schools+and+Homes+https%3A%2F%2Furbanmilwaukee.com%2Fpressrelease%2Fbiden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes%2F'><img src='https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/images/icons/bluesky.svg' alt='Share on Bluesky'></a></li>
+					</ul>
+				</div>		
+
+				<div>
+					<div id="revcontent_ad"><style> .rc-text-bottom.rc-text-right.rc-branding.rc-bl-ads-by-revcontent {width:10%;}</style><div id="rcjsload_58c68d"></div><script type="text/javascript">(function() {var referer="";try{if(referer=document.referrer,"undefined"==typeof referer||""==referer)throw"undefined"}catch(exception){referer=document.location.href,(""==referer||"undefined"==typeof referer)&&(referer=document.URL)}referer=referer.substr(0,700);var rcds = document.getElementById("rcjsload_58c68d");var rcel = document.createElement("script");rcel.id = 'rc_' + Math.floor(Math.random() * 1000);rcel.type = 'text/javascript';rcel.src = "https://trends.revcontent.com/serve.js.php?w=96355&t="+rcel.id+"&c="+(new Date()).getTime()+"&width="+(window.outerWidth || document.documentElement.clientWidth)+"&referer="+referer;rcel.async = true;rcds.appendChild(rcel);})();</script></div>				</div>
+				
+	<div class='articles press-release-list'>
+	<h3>Recent Press Releases by U.S. Environmental Protection Agency</h3>			<div class='sixteen wide-story-block columns 923161'>
+				<div class='max-width three columns no-margin-left'>
+					<a href="https://urbanmilwaukee.com/pressrelease/epa-announces-3-billion-in-new-funding-for-states-to-reduce-lead-in-drinking-water/" rel="bookmark" title="Permanent Link to EPA Announces $3 Billion in New Funding for States to Reduce Lead in Drinking Water">								<img src='https://urbanmilwaukee.com/wp-content/uploads/2022/08/Environmental-Protection-Agency.png' alt='EPA Announces $3 Billion in New Funding for States to Reduce Lead in Drinking Water'>
+								</a>				</div>
+				<div class='thirteen columns'>
+    				<h3><a href='https://urbanmilwaukee.com/pressrelease/epa-announces-3-billion-in-new-funding-for-states-to-reduce-lead-in-drinking-water/'>EPA Announces $3 Billion in New Funding for States to Reduce Lead in Drinking Water</a></h3>
+					<span class='post-info'>Nov 25th, 2025 by <a href="https://urbanmilwaukee.com/author/epa/" rel="author">U.S. Environmental Protection Agency</a></span>
+					<p>Additionally, $1.1 Billion of Unused Funding Redistributed for States</p>
+				</div>
+			</div>
+						<div class='sixteen wide-story-block columns 835220'>
+				<div class='max-width three columns no-margin-left'>
+					<a href="https://urbanmilwaukee.com/pressrelease/epa-adds-nine-additional-pfas-to-the-toxics-release-inventory/" rel="bookmark" title="Permanent Link to EPA Adds Nine Additional PFAS to the Toxics Release Inventory">								<img src='https://urbanmilwaukee.com/wp-content/uploads/2022/08/Environmental-Protection-Agency.png' alt='EPA Adds Nine Additional PFAS to the Toxics Release Inventory'>
+								</a>				</div>
+				<div class='thirteen columns'>
+    				<h3><a href='https://urbanmilwaukee.com/pressrelease/epa-adds-nine-additional-pfas-to-the-toxics-release-inventory/'>EPA Adds Nine Additional PFAS to the Toxics Release Inventory</a></h3>
+					<span class='post-info'>Jan 3rd, 2025 by <a href="https://urbanmilwaukee.com/author/epa/" rel="author">U.S. Environmental Protection Agency</a></span>
+					<p>&nbsp;</p>
+				</div>
+			</div>
+						<div class='sixteen wide-story-block columns 828130'>
+				<div class='max-width three columns no-margin-left'>
+					<a href="https://urbanmilwaukee.com/pressrelease/epa-releases-draft-health-based-recommendations-for-pfas-levels-in-bodies-of-water/" rel="bookmark" title="Permanent Link to EPA Releases Draft Health-Based Recommendations for PFAS Levels in Bodies of Water">								<img src='https://urbanmilwaukee.com/wp-content/uploads/2022/08/Environmental-Protection-Agency.png' alt='EPA Releases Draft Health-Based Recommendations for PFAS Levels in Bodies of Water'>
+								</a>				</div>
+				<div class='thirteen columns'>
+    				<h3><a href='https://urbanmilwaukee.com/pressrelease/epa-releases-draft-health-based-recommendations-for-pfas-levels-in-bodies-of-water/'>EPA Releases Draft Health-Based Recommendations for PFAS Levels in Bodies of Water</a></h3>
+					<span class='post-info'>Dec 19th, 2024 by <a href="https://urbanmilwaukee.com/author/epa/" rel="author">U.S. Environmental Protection Agency</a></span>
+					<p>Criteria can be used to inform water quality standards to protect people from exposure to PFAS</p>
+				</div>
+			</div>
+			
+	</div>			</div>		  	<div id='div-gpt-ad-1420576007798-1' class='content-ad padding-top-10 lazy-ad'></div>
+		</div>
+<div id="comments" class="comments-area">
+
+	<div id='respond' class='comment-respond'><h3 id='reply-title' class='comment-reply-title'>Leave a Reply</h3><p>You must be an Urban Milwaukee member to leave a comment. Membership, which includes a host of perks, including an ad-free website, tickets to marquee events like Summerfest, the Wisconsin State Fair and the Florentine Opera, a better photo browser and access to members-only, behind-the-scenes tours, <a href='https://urbanmilwaukee.com/membership-account/' data-google-vignette='false'>starts at $9/month</a>. <a href='https://urbanmilwaukee.com/membership-account/' data-google-vignette='false'>Learn more</a>.</p><p><a href='https://urbanmilwaukee.com/membership-account' data-google-vignette='false'>Join now and cancel anytime</a>.</p><p>If you are an existing member, <a href='https://urbanmilwaukee.com/wp-login.php'>sign-in</a> to leave a comment.</p>
+						<p>Have questions? Need to report an error? <a href='https://urbanmilwaukee.com/about/contact/'>Contact Us</a></p></div>			</div></div><div id='sidebar' class="six columns">
+	<div id='div-gpt-ad-1420576007798-17' class="ad lazy-ad" data-ad-slot="div-gpt-ad-1420576007798-17"></div>
+	<div id='latest-articles'>
+		<h3 class='title'>Latest Articles & Columns</h3>
+		<div class='latest-articles-wrapper sidebar-block-wrapper'>
+			<div class='item 1253917'>
+				<div class='four columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Latest Articles', 'Photo Position: 1']);" href='https://urbanmilwaukee.com/2026/12/15/shooting-stars-and-a-supermoon-light-up-wisconsins-skies/' rel="bookmark" class="display-block">
+						<img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2026/12/39018441532_9e9d1f1950_k-150x150.jpg" alt='Shooting Stars and a Supermoon Light Up Wisconsin’s Skies'>
+					</a>
+				</div>
+				<div class='twelve columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Latest Articles', 'Position: 1']);" href="https://urbanmilwaukee.com/2026/12/15/shooting-stars-and-a-supermoon-light-up-wisconsins-skies/" rel="bookmark" class="item-title display-block">Shooting Stars and a Supermoon Light Up Wisconsin’s Skies</a>
+					<span> by Robin Washington</span>
+				</div>
+			</div>
+			<div class='item 1241556'>
+				<div class='four columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Latest Articles', 'Photo Position: 2']);" href='https://urbanmilwaukee.com/2026/12/15/what-awaits-inside-the-hive/' rel="bookmark" class="display-block">
+						<img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2026/12/PC140011-150x150.jpg" alt='What Awaits Inside The Hive?'>
+					</a>
+				</div>
+				<div class='twelve columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Latest Articles', 'Position: 2']);" href="https://urbanmilwaukee.com/2026/12/15/what-awaits-inside-the-hive/" rel="bookmark" class="item-title display-block">What Awaits Inside The Hive?</a>
+					<span> by Lauren Hafeman</span>
+				</div>
+			</div>
+			<div class='item 1254071'>
+				<div class='four columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Latest Articles', 'Photo Position: 3']);" href='https://urbanmilwaukee.com/2026/12/15/beans-barley-will-become-a-bank/' rel="bookmark" class="display-block">
+						<img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2023/08/IMG_8329-150x150.jpeg" alt='Beans &#038; Barley Will Become A Bank'>
+					</a>
+				</div>
+				<div class='twelve columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Latest Articles', 'Position: 3']);" href="https://urbanmilwaukee.com/2026/12/15/beans-barley-will-become-a-bank/" rel="bookmark" class="item-title display-block">Beans &#038; Barley Will Become A Bank</a>
+					<span> by Jeramey Jannene</span>
+				</div>
+			</div>
+			<div class='item 1253943'>
+				<div class='four columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Latest Articles', 'Photo Position: 4']);" href='https://urbanmilwaukee.com/2026/12/15/op-ed-wisconsin-constitutional-amendment-threatens-efforts-to-address-inequality/' rel="bookmark" class="display-block">
+						<img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2025/06/1211-150x150.jpg" alt='Op Ed: New WI Constitutional Amendment Threatens Efforts to Address Inequality'>
+					</a>
+				</div>
+				<div class='twelve columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Latest Articles', 'Position: 4']);" href="https://urbanmilwaukee.com/2026/12/15/op-ed-wisconsin-constitutional-amendment-threatens-efforts-to-address-inequality/" rel="bookmark" class="item-title display-block">Op Ed: New WI Constitutional Amendment Threatens Efforts to Address Inequality</a>
+					<span> by Joan Schwarz</span>
+				</div>
+			</div>
+			<div class='item last 1254020'>
+				<div class='four columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Latest Articles', 'Photo Position: 5']);" href='https://urbanmilwaukee.com/2026/12/15/council-wants-review-of-i-794-reconstruction-plan/' rel="bookmark" class="display-block">
+						<img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2025/05/0991-150x150.jpg" alt='Council Wants Review of I-794 Reconstruction Plan'>
+					</a>
+				</div>
+				<div class='twelve columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Latest Articles', 'Position: 5']);" href="https://urbanmilwaukee.com/2026/12/15/council-wants-review-of-i-794-reconstruction-plan/" rel="bookmark" class="item-title display-block">Council Wants Review of I-794 Reconstruction Plan</a>
+					<span> by Jeramey Jannene</span>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id='div-gpt-ad-1420576007798-18' class="ad lazy-ad" data-ad-slot="div-gpt-ad-1420576007798-18"></div>
+	<div class='widget'>
+		<h3 class='title'><a onClick="_gaq.push(['_trackEvent', 'Member Click', 'Become a Member Click']);" href="/membership-account/membership-levels/" rel="bookmark" class="display-block" data-google-vignette="false">Become a Member</a></h3>
+	<ul><li>Get behind the paywall, support independent media in the city you love.</li></ul><p style='text-align:center;''><a class='button' nClick="_gaq.push(['_trackEvent', 'Member Click', 'Join Today']);" href="/membership-account/membership-levels/" rel="bookmark" class="display-block" data-google-vignette="false">Join Today</a></p><p><a href=https://urbanmilwaukee.com'/product/gift-membership/'>Buy a Gift Membership</a></p></div>
+	<div class='press-releases sixteen columns'>
+		<h3 class='title'><a onClick="_gaq.push(['_trackEvent', 'Press Releases Click', 'Press Releases Click - Top']);" href='https://urbanmilwaukee.com/pressrelease/'>Press Releases</a></h3>
+		<div class='press-releases-wrapper sidebar-block-wrapper'>
+			<div class='item 1254170'>
+					<div class='four columns'>
+							<a onClick="_gaq.push(['_trackEvent', 'Press Releases Click', 'Press Releases Click - 1']);" href="https://urbanmilwaukee.com/pressrelease/attorney-general-kaul-announces-5-million-multistate-settlement-with-hr-block-over-tax-filing-practices/" rel="bookmark" class="display-block"><img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2020/08/doj-color-web-largej-150x150.jpg" alt="Attorney General Kaul Announces $5 Million Multistate Settlement With H&amp;R Block Over Tax-Filing Practices"></a>
+					</div>
+					<div class='twelve columns'>
+						<a onClick="_gaq.push(['_trackEvent', 'Press Releases Click', 'Press Releases Click - 1']);" href="https://urbanmilwaukee.com/pressrelease/attorney-general-kaul-announces-5-million-multistate-settlement-with-hr-block-over-tax-filing-practices/" rel="bookmark" class="item-title">Attorney General Kaul Announces $5 Million Multistate Settlement With H&amp;R Block Over Tax-Filing Practices</a>
+						<span> by Wisconsin Department of Justice</span>
+					</div>
+				</div>
+			<div class='item 1254144'>
+					<div class='four columns'>
+							<a onClick="_gaq.push(['_trackEvent', 'Press Releases Click', 'Press Releases Click - 2']);" href="https://urbanmilwaukee.com/pressrelease/packers-announce-roster-moves-47/" rel="bookmark" class="display-block"><img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2025/10/Green_Bay_Packers_logoj-1-150x150.jpg" alt="Packers Announce Roster Moves"></a>
+					</div>
+					<div class='twelve columns'>
+						<a onClick="_gaq.push(['_trackEvent', 'Press Releases Click', 'Press Releases Click - 2']);" href="https://urbanmilwaukee.com/pressrelease/packers-announce-roster-moves-47/" rel="bookmark" class="item-title">Packers Announce Roster Moves</a>
+						<span> by Green Bay Packers</span>
+					</div>
+				</div>
+			<div class='item last 1254105'>
+					<div class='four columns'>
+							<a onClick="_gaq.push(['_trackEvent', 'Press Releases Click', 'Press Releases Click - 3']);" href="https://urbanmilwaukee.com/pressrelease/baldwin-colleagues-warn-proposed-17-billion-doordash-instacart-merger-could-drive-up-grocery-costs-and-cut-worker-pay/" rel="bookmark" class="display-block"><img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2015/09/officialportraitsentammybaldwin-150x150.jpg" alt="Baldwin, Colleagues Warn Proposed $17 Billion DoorDash-Instacart Merger Could Drive Up Grocery Costs and Cut Worker Pay"></a>
+					</div>
+					<div class='twelve columns'>
+						<a onClick="_gaq.push(['_trackEvent', 'Press Releases Click', 'Press Releases Click - 3']);" href="https://urbanmilwaukee.com/pressrelease/baldwin-colleagues-warn-proposed-17-billion-doordash-instacart-merger-could-drive-up-grocery-costs-and-cut-worker-pay/" rel="bookmark" class="item-title">Baldwin, Colleagues Warn Proposed $17 Billion DoorDash-Instacart Merger Could Drive Up Grocery Costs and Cut Worker Pay</a>
+						<span> by U.S. Sen. Tammy Baldwin</span>
+					</div>
+				</div>
+			<p class='item-title'><a onClick="_gaq.push(['_trackEvent', 'Press Releases Click', 'Press Releases Click - More']);" href='https://urbanmilwaukee.com/pressrelease/'>Read more Press Releases</a></p>
+		</div>
+	</div>
+	<div id='div-gpt-ad-1420576007798-19' class="ad lazy-ad" data-ad-slot="div-gpt-ad-1420576007798-19"></div>
+	<div id='latest-articles'>
+		<h3 class='title'>3 Most Popular</h3>
+		<div class='latest-articles-wrapper sidebar-block-wrapper'>
+			<div class='item 1250515'>
+				<div class='four columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Most Popular', 'Photo Position: 1']);" href='https://urbanmilwaukee.com/2026/12/08/before-moving-to-milwaukee-former-racine-company-sells-for-14-5-billion/' rel="bookmark" class="display-block">
+						<img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2026/08/052_5-150x150.jpg" alt='Racine Company Planning Move to Milwaukee Sold for $14.5 Billion'>
+					</a>
+				</div>
+				<div class='twelve columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Most Popular', 'Position: 1']);" href="https://urbanmilwaukee.com/2026/12/08/before-moving-to-milwaukee-former-racine-company-sells-for-14-5-billion/" rel="bookmark" class="item-title display-block">Racine Company Planning Move to Milwaukee Sold for $14.5 Billion</a>
+					<span> by Jeramey Jannene</span>
+				</div>
+			</div>
+			<div class='item 1253174'>
+				<div class='four columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Most Popular', 'Photo Position: 2']);" href='https://urbanmilwaukee.com/2026/12/14/wantable-laying-off-all-but-one-employee/' rel="bookmark" class="display-block">
+						<img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2026/04/034-150x150.jpg" alt='Wantable Laying Off All But One Employee'>
+					</a>
+				</div>
+				<div class='twelve columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Most Popular', 'Position: 2']);" href="https://urbanmilwaukee.com/2026/12/14/wantable-laying-off-all-but-one-employee/" rel="bookmark" class="item-title display-block">Wantable Laying Off All But One Employee</a>
+					<span> by Jeramey Jannene</span>
+				</div>
+			</div>
+			<div class='item last 1251093'>
+				<div class='four columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Most Popular', 'Photo Position: 3']);" href='https://urbanmilwaukee.com/2026/12/09/has-milwaukee-found-a-model-for-big-box-redevelopment/' rel="bookmark" class="display-block">
+						<img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2026/06/IMG_0374-150x150.jpeg" alt='Has Milwaukee Found a Model For Big Box Redevelopment?'>
+					</a>
+				</div>
+				<div class='twelve columns'>
+					<a onClick="_gaq.push(['_trackEvent', 'Most Popular', 'Position: 3']);" href="https://urbanmilwaukee.com/2026/12/09/has-milwaukee-found-a-model-for-big-box-redevelopment/" rel="bookmark" class="item-title display-block">Has Milwaukee Found a Model For Big Box Redevelopment?</a>
+					<span> by Jeramey Jannene</span>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id='div-gpt-ad-1420576007798-20' class="ad lazy-ad" data-ad-slot="div-gpt-ad-1420576007798-20"></div>
+	<iframe src="//www.facebook.com/plugins/likebox.php?href=http%3A%2F%2Fwww.facebook.com%2Furbanmilwaukee&amp;width=300&amp;height=258&amp;colorscheme=dark&amp;show_faces=true&amp;header=false&amp;stream=false&amp;show_border=false&amp;appId=142344658820" style="border:none; overflow:hidden; width:300px; height:258px;"></iframe>
+	<div id='div-gpt-ad-1420576007798-21' class="ad lazy-ad" data-ad-slot="div-gpt-ad-1420576007798-21"></div>
+	<div class='widget'>
+		<h3 class='title'>Recent Comments</h3>
+		<ul>
+			<li>Fella With A Bike on <a onClick="_gaq.push(['_trackEvent', 'Recent Comments', 'Recent Comments']);" href='https://urbanmilwaukee.com/2026/12/15/beans-barley-will-become-a-bank/#comment-1671962'>Beans &#038; Barley Will Become A Bank</a></li>
+			<li>Duane on <a onClick="_gaq.push(['_trackEvent', 'Recent Comments', 'Recent Comments']);" href='https://urbanmilwaukee.com/2026/12/14/microsoft-to-slash-number-of-diesel-generators-for-mt-pleasant-data-centers/#comment-1671961'>Microsoft to Slash Number of Diesel Generators for Mt Pleasant Data Centers</a></li>
+			<li>Cindy Loo on <a onClick="_gaq.push(['_trackEvent', 'Recent Comments', 'Recent Comments']);" href='https://urbanmilwaukee.com/2026/12/15/state-of-rural-wisconsin-report-finds-childcare-housing-healthcare-issues/#comment-1671960'>&#8216;State of Rural Wisconsin&#8217; Report Finds Childcare, Housing, Healthcare Issues</a></li>
+			<li>KWH on <a onClick="_gaq.push(['_trackEvent', 'Recent Comments', 'Recent Comments']);" href='https://urbanmilwaukee.com/2026/12/14/microsoft-to-slash-number-of-diesel-generators-for-mt-pleasant-data-centers/#comment-1671959'>Microsoft to Slash Number of Diesel Generators for Mt Pleasant Data Centers</a></li>
+			<li>KWH on <a onClick="_gaq.push(['_trackEvent', 'Recent Comments', 'Recent Comments']);" href='https://urbanmilwaukee.com/2026/12/14/murphys-law-the-hateful-rhetoric-of-jake-lang/#comment-1671958'>Murphy’s Law: The Hateful Rhetoric of Jake Lang</a></li>
+		</ul>
+	</div>
+	<div class='press-releases sixteen columns'>
+		<h3 class='title'><a onClick="_gaq.push(['_trackEvent', 'New Faces Click', 'New Faces Click - Top']);" href='https://urbanmilwaukee.com/category/people/?post_type=pressrelease'>New Faces</a></h3>
+		<div class='press-releases-wrapper sidebar-block-wrapper'>
+			<div class='item 1251198'>
+					<div class='four columns'>
+							<a onClick="_gaq.push(['_trackEvent', 'New Faces Click', 'New Faces Click - 1']);" href="https://urbanmilwaukee.com/pressrelease/samir-datta-to-lead-wheda-finance-team-as-new-chief-financial-officer-cfo/" rel="bookmark" class="display-block"><img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2026/12/samir-datta-1-1-150x150.jpg" alt="Samir Datta to Lead WHEDA Finance Team as New Chief Financial Officer (CFO)"></a>
+					</div>
+					<div class='twelve columns'>
+						<a onClick="_gaq.push(['_trackEvent', 'New Faces Click', 'New Faces Click - 1']);" href="https://urbanmilwaukee.com/pressrelease/samir-datta-to-lead-wheda-finance-team-as-new-chief-financial-officer-cfo/" rel="bookmark" class="item-title">Samir Datta to Lead WHEDA Finance Team as New Chief Financial Officer (CFO)</a>
+					</div>
+				</div>
+			<div class='item 1250483'>
+					<div class='four columns'>
+							<a onClick="_gaq.push(['_trackEvent', 'New Faces Click', 'New Faces Click - 2']);" href="https://urbanmilwaukee.com/pressrelease/gov-evers-appoints-katherine-seifert-to-the-outagamie-county-circuit-court/" rel="bookmark" class="display-block"><img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2026/12/Seifert-Katej-150x150.jpg" alt="Gov. Evers Appoints Katherine Seifert to the Outagamie County Circuit Court"></a>
+					</div>
+					<div class='twelve columns'>
+						<a onClick="_gaq.push(['_trackEvent', 'New Faces Click', 'New Faces Click - 2']);" href="https://urbanmilwaukee.com/pressrelease/gov-evers-appoints-katherine-seifert-to-the-outagamie-county-circuit-court/" rel="bookmark" class="item-title">Gov. Evers Appoints Katherine Seifert to the Outagamie County Circuit Court</a>
+					</div>
+				</div>
+			<div class='item last 1250324'>
+					<div class='four columns'>
+							<a onClick="_gaq.push(['_trackEvent', 'New Faces Click', 'New Faces Click - 3']);" href="https://urbanmilwaukee.com/pressrelease/imran-andrabi-md-named-to-modern-healthcares-100-most-influential-people-in-healthcare-2026-list/" rel="bookmark" class="display-block"><img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2026/12/DR.-IMRAN-ANDRABI-PHOTOj-150x150.jpg" alt="Imran Andrabi, MD, Named to Modern Healthcare&#8217;s 100 Most Influential People in Healthcare 2026 List"></a>
+					</div>
+					<div class='twelve columns'>
+						<a onClick="_gaq.push(['_trackEvent', 'New Faces Click', 'New Faces Click - 3']);" href="https://urbanmilwaukee.com/pressrelease/imran-andrabi-md-named-to-modern-healthcares-100-most-influential-people-in-healthcare-2026-list/" rel="bookmark" class="item-title">Imran Andrabi, MD, Named to Modern Healthcare&#8217;s 100 Most Influential People in Healthcare 2026 List</a>
+					</div>
+				</div>
+			<p class='item-title'><a onClick="_gaq.push(['_trackEvent', 'New Faces Click', 'New Faces Click - More']);" href='https://urbanmilwaukee.com/category/people/?post_type=pressrelease'>More New Faces</a></p>
+		</div>
+	</div><div class='press-releases'><h3 class='title'>Upcoming Events</h3>
+		<div class='press-releases-wrapper sidebar-block-wrapper'><div class='item'>
+					<div class='three columns'>
+							<a href="https://urbanmilwaukee.com/event/a-christmas-carol-119/" rel="bookmark" class="display-block"><img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2026/11/unnamed-7-150x150.png" alt="A Christmas Carol"></a>
+					</div>
+					<div class='thirteen columns'>
+						<a href="https://urbanmilwaukee.com/event/a-christmas-carol-119/" rel="bookmark" class="item-title">A Christmas Carol</a><div class='event-time'>Tue, Dec 15 - 7:00 pm</div>
+					</div>
+				</div><div class='item'>
+					<div class='three columns'>
+							<a href="https://urbanmilwaukee.com/event/the-boys-from-baraboo-12/" rel="bookmark" class="display-block"><img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2026/08/Baraboo-Web-Size-150x150.jpg" alt="The Boys from Baraboo"></a>
+					</div>
+					<div class='thirteen columns'>
+						<a href="https://urbanmilwaukee.com/event/the-boys-from-baraboo-12/" rel="bookmark" class="item-title">The Boys from Baraboo</a><div class='event-time'>Wed, Dec 16 - 1:30 pm</div>
+					</div>
+				</div><div class='item'>
+					<div class='three columns'>
+							<a href="https://urbanmilwaukee.com/event/a-christmas-carol-120/" rel="bookmark" class="display-block"><img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2026/11/unnamed-7-150x150.png" alt="A Christmas Carol"></a>
+					</div>
+					<div class='thirteen columns'>
+						<a href="https://urbanmilwaukee.com/event/a-christmas-carol-120/" rel="bookmark" class="item-title">A Christmas Carol</a><div class='event-time'>Wed, Dec 16 - 7:00 pm</div>
+					</div>
+				</div><div class='item'>
+					<div class='three columns'>
+							<a href="https://urbanmilwaukee.com/event/meet-me-in-st-louis-11/" rel="bookmark" class="display-block"><img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2026/11/Meet-Me-150x150.png" alt="Meet Me in St. Louis"></a>
+					</div>
+					<div class='thirteen columns'>
+						<a href="https://urbanmilwaukee.com/event/meet-me-in-st-louis-11/" rel="bookmark" class="item-title">Meet Me in St. Louis</a><div class='event-time'>Wed, Dec 16 - 7:30 pm</div>
+					</div>
+				</div><div class='item last'>
+					<div class='three columns'>
+							<a href="https://urbanmilwaukee.com/event/chris-isaak-on-tour-for-the-holidays/" rel="bookmark" class="display-block"><img class="lazy" data-original="https://urbanmilwaukee.com/wp-content/uploads/2026/10/Chris-Isaak-–-On-Tour-For-The-Holidays-150x150.jpg" alt="Chris Isaak – On Tour For The Holidays"></a>
+					</div>
+					<div class='thirteen columns'>
+						<a href="https://urbanmilwaukee.com/event/chris-isaak-on-tour-for-the-holidays/" rel="bookmark" class="item-title">Chris Isaak – On Tour For The Holidays</a><div class='event-time'>Wed, Dec 16 - 7:30 pm</div>
+					</div>
+				</div>
+		</div><a class='see-more-link' href='https://urbanmilwaukee.com/events/'>See the full calendar</a></div>
+</div>	<div class='columns sixteen' id="footer"> 
+		<div class='five columns'> 
+			<h3>Information</h3>
+			<ul>
+				<li><a href='/membership-account/' data-google-vignette='false'>Become a Member</a></li>
+				<li><a href='/about/'>About</a></li>
+				<li><a href='/about/advertise/'>Advertise</a></li>
+    			<li><a href='/about/contact/'>Contact</a></li>
+    			<li><a href='/about/privacy-policy/'>Privacy Policy</a></li>
+				<li><a href='/about/submit-a-press-release'>Submit a Press Release</a></li>
+			</ul>
+			<hr>
+			<h3>Follow Us</h3>
+			<div>
+				<ul id="social-link-system_social_link-1" class="social-link-wrapper skins-default">
+					<li class="social-facebook social-link">
+						<a href="http://www.facebook.com/pages/Urban-Milwaukee/10150094598100361" class="social-link social-link-facebook"><span class="social-icon social-icon-facebook"></span>Facebook</a>
+					</li>
+					<li class="social-x social-link">
+						<a href="http://twitter.com/urbanmilwaukee" class="social-link social-link-x"><span class="social-icon social-icon-x"></span>X</a>
+					</li>
+					<li class="social-linkedIn social-link">
+						<a href="http://www.linkedin.com/company/urban-milwaukee-inc-/" class="social-link social-link-linkedIn"><span class="social-icon social-icon-linkedIn"></span>LinkedIn</a>
+					</li>
+					<li class="social-bluesky social-link">
+						<a href="https://bsky.app/profile/urbanmilwaukee.com" class="social-link social-link-bluesky"><span class="social-icon social-icon-bluesky"></span>Bluesky</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<div class='columns five' id='email-subscribe'>
+			<h3>Subscribe</h3>
+						<h4>Daily Email Update</h4>
+			<div id="mc_embed_signup"  class='mail-chimp-signup'>
+				<form action="https://urbanmilwaukee.us5.list-manage.com/subscribe/post?u=47fecf5ef8bf9b1436043c330&amp;id=fa7240869f" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
+				    <div id="mc_embed_signup_scroll">
+						<input type="email" value="" name="EMAIL" class="email" id="mce-EMAIL" placeholder="email address" required>
+					    <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+					    <div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text" name="b_47fecf5ef8bf9b1436043c330_fa7240869f" tabindex="-1" value=""></div>
+					    <div class="clear"><input type="submit" value="Subscribe" name="subscribe" id="mc-embedded-subscribe" class="button"></div>
+				    </div>
+				</form>
+			</div>
+			<p><a href='https://urbanmilwaukee.com/membership-account/membership-levels/' data-google-vignette='false'>Take the next step, become a member.</a><br>
+			<a href='https://urbanmilwaukee.com/membership-account/membership-levels/' data-google-vignette='false'>Ditch the ads, get free stuff</a></p>
+					</div>
+		<div class='columns six'>
+			<h3><a href='https://UrbanMilwaukeeTheStore.com'>Urban Milwaukee: The Store</a></h3>
+			The place for Milwaukee and Wisconsin gifts<br />
+			<a href='https://UrbanMilwaukeeTheStore.com'>
+			<img class='map' src='https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/images/store.jpg' alt='Gifts at Urban Milwaukee: The Store' /></a><br />
+			Visit the shop downtown at 755 N. Milwaukee St.<br/>
+			<a href='https://UrbanMilwaukeeTheStore.com'>Or shop online (Hours, Directions, Products)</a><br />
+			
+		</div>
+	</div>
+	<div id='copyright' class='sixteen columns'> 
+		&#169; 2026, Urban Milwaukee, Inc.  All rights reserved.
+	</div>
+</div>
+<div id='membership-notice' style='display:none;'>
+	<span>We're pretty sure you're a member and you're definitely not signed in. Sign-in to take full advantage of your membership, including an ad-free website and improved browsing experience. <a onClick='_gaq.push(["_trackEvent", "Click", "Membership Sign In Prompt"]);' href='https://urbanmilwaukee.com/login/?redirect_to=https%3A%2F%2Furbanmilwaukee.com%2Fpressrelease%2Fbiden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes%2F'>Sign in</a></span>
+</div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/urbanmilwaukee_responsive/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+		<!-- Memberships powered by Paid Memberships Pro v3.9.3. -->
+			<script>
+		( function ( body ) {
+			'use strict';
+			body.className = body.className.replace( /\btribe-no-js\b/, 'tribe-js' );
+		} )( document.body );
+		</script>
+		<script> /* <![CDATA[ */var tribe_l10n_datatables = {"aria":{"sort_ascending":": activate to sort column ascending","sort_descending":": activate to sort column descending"},"length_menu":"Show _MENU_ entries","empty_table":"No data available in table","info":"Showing _START_ to _END_ of _TOTAL_ entries","info_empty":"Showing 0 to 0 of 0 entries","info_filtered":"(filtered from _MAX_ total entries)","zero_records":"No matching records found","search":"Search:","all_selected_text":"All items on this page were selected. ","select_all_link":"Select all pages","clear_selection":"Clear Selection.","pagination":{"all":"All","next":"Next","previous":"Previous"},"select":{"rows":{"0":"","_":": Selected %d rows","1":": Selected 1 row"}},"datepicker":{"dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["S","M","T","W","T","F","S"],"monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesMin":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"nextText":"Next","prevText":"Prev","currentText":"Today","closeText":"Done","today":"Today","clear":"Clear"}};/* ]]> */ </script><script id="jquery-core-js" src="https://urbanmilwaukee.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://urbanmilwaukee.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="thickbox-js-extra">
+var thickboxL10n = {"next":"Next \u003E","prev":"\u003C Prev","image":"Image","of":"of","close":"Close","noiframes":"This feature requires inline frames. You have iframes disabled or your browser does not support them.","loadingAnimation":"https://urbanmilwaukee.com/wp-includes/js/thickbox/loadingAnimation.gif"};
+//# sourceURL=thickbox-js-extra
+</script>
+<script id="thickbox-js" src="https://urbanmilwaukee.com/wp-includes/js/thickbox/thickbox.js?ver=3.1-20121105"></script>
+<script id="jquery-effects-core-js" src="https://urbanmilwaukee.com/wp-includes/js/jquery/ui/effect.min.js?ver=1.14.2"></script>
+<script id="jquery-fancybox-js" src="https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/js/jquery.fancybox.min.js?ver=1.1.0"></script>
+<script id="um-theme-plugins-js" src="https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/js/plugins.js?ver=1.0.0"></script>
+<script id="jquery-cookie-js" src="https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/js/jquery.cookie.js?ver=1.0.0"></script>
+<script id="jquery-bpopup-js" src="https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/js/jquery.bpopup.js?ver=1.0.0"></script>
+<script id="jquery-caroufredsel-js" src="https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/js/jquery.carouFredSel-6.2.1-packed.js?ver=1.0.0"></script>
+<script id="lazyLoad-js" src="https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/js/jquery.lazyload.min.js?ver=1.1.0"></script>
+<script id="um-theme-functions-js-extra">
+var um_ajax_comment_params = {"ajaxurl":"https://urbanmilwaukee.com/wp-admin/admin-ajax.php"};
+//# sourceURL=um-theme-functions-js-extra
+</script>
+<script id="um-theme-functions-js" src="https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/js/functions.js?ver=1.3.0"></script>
+<script id="showads-js" src="https://urbanmilwaukee.com/wp-content/themes/urbanmilwaukee_responsive/js/prebid-ads.js?ver=2.0"></script>
+<noscript>
+	<div style="display:none;">
+		<img src="//pixel.quantserve.com/pixel/p-d8Fh9eDru8-7x.gif" height="1" width="1" alt="Quantcast"/>
+	</div>
+</noscript>
+	<script type='text/javascript'>
+		var article = "814647";
+		var author = "384";
+		var url = "https://urbanmilwaukee.com/pressrelease/biden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes/";
+
+		jQuery(document).ready(function($) {
+			$.post("https://urbanmilwaukee.com" + "/wp-admin/admin-ajax.php",  
+		    {
+		    	action : "um_record_view",
+				article: article,
+				author: author,
+				url: url,
+							        user_id : "0"
+			    		  	},
+			function(data)
+			{
+				//console.log(data);
+			});
+
+					});
+	</script>
+	<script type='text/javascript'>
+	var filter_categories = new Array();//global variable for endless scroll
+	jQuery(document).ready(function($)
+	{
+					// Blitz Mode: Replace email-signup forms with promotional content
+			function um_blitz_replace_email_signups()
+			{
+				// Check if there are any email-signup elements on the page
+				if($('.email-signup').length > 0)
+				{
+					$.ajax({
+						url: "https://urbanmilwaukee.com/wp-admin/admin-ajax.php",
+						type: "GET",
+						dataType: "json",
+						cache: true, // Allow browser caching
+						data: {
+							action: "um_get_blitz_in_article"
+						},
+						success: function(response) {
+							if(response && response.enabled && response.content) {
+								// Replace all email-signup elements with promotional content
+								$('.email-signup').each(function() {
+									$(this).replaceWith(response.content);
+								});
+							}
+						},
+						error: function(xhr, status, error) {
+							// Silently fail - don't break the page if AJAX fails
+							console.log('Blitz mode AJAX error:', error);
+						}
+					});
+				}
+			}
+			um_blitz_replace_email_signups();
+						function findGetParameter(parameterName)
+			{
+			    var result = null,
+			        tmp = [];
+			    var items = location.search.substr(1).split("&");
+			    for (var index = 0; index < items.length; index++) {
+			        tmp = items[index].split("=");
+			        if (tmp[0] === parameterName) result = decodeURIComponent(tmp[1]);
+			    }
+			    return result;
+			}
+			var email_campaign = findGetParameter('fme');
+			if(email_campaign == '5fb59e1e03')
+			{
+				jQuery('#membership-notice').show();
+			}
+			
+		//navigation
+		$('#nav li:has(ul)').doubleTapToGo();
+
+		//lazyload
+		$("img.lazy").lazyload({
+		    effect : "fadeIn"
+		});
+		$("#sidebar img.lazy").lazyload({
+		    effect : "fadeIn"
+		});
+
+		//lazy-load sidebar ads
+		if ('IntersectionObserver' in window) {
+			var adObserver = new IntersectionObserver(function(entries) {
+				entries.forEach(function(entry) {
+					if (entry.isIntersecting) {
+						var slot = entry.target.getAttribute('data-ad-slot');
+						googletag.cmd.push(function() { googletag.display(slot); });
+						adObserver.unobserve(entry.target);
+					}
+				});
+			}, { rootMargin: '200px 0px' });
+			document.querySelectorAll('.lazy-ad[data-ad-slot]').forEach(function(el) {
+				adObserver.observe(el);
+			});
+		} else {
+			document.querySelectorAll('.lazy-ad[data-ad-slot]').forEach(function(el) {
+				var slot = el.getAttribute('data-ad-slot');
+				googletag.cmd.push(function() { googletag.display(slot); });
+			});
+		}
+
+		//record ad blocker display
+		function recordAdBlockerTrigger()
+		{
+			if(document.getElementById('adblocker-alert'))
+			{
+				var url = encodeURIComponent("https://urbanmilwaukee.com/pressrelease/biden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes");
+				$.post("https://urbanmilwaukee.com" + "/wp-admin/admin-ajax.php",
+			    {
+			    	action : "um_adblocker_display",
+					url : url
+			  	},
+				function(data)
+				{
+					//console.log(data);
+				});
+			}
+		}
+		recordAdBlockerTrigger();
+	});
+</script>
+<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>		<script>
+			function removeElement(elementId) {
+			    // Removes an element from the document
+			    var element = document.getElementById(elementId);
+			    element.parentNode.removeChild(element);
+			}
+			function insertAfter(newNode, referenceNode) {
+			    referenceNode.parentNode.insertBefore(newNode, referenceNode.nextSibling);
+			}
+			//adblocker blocker
+			//if(window.canRunAds === undefined || !window.hasOwnProperty('google_render_ad') || window.google_render_ad === undefined)
+			if(window.abb_setup === undefined)
+			{
+									removeElement('content');
+										removeElement('sidebar');
+					var newItem = document.createElement("div");  
+					newItem.className += " columns";
+					newItem.className += " sixteen";
+					newItem.id = 'adblocker-alert';
+					newItem.innerHTML = "<h3>We Are Blocking Your Ad Blocker</h3>";
+					newItem.innerHTML += "<p>We respect that you don't want to see ads, so we have a solution - <a href='https://urbanmilwaukee.com/membership-account/' data-google-vignette='false'>Become a Member</a>.</p>";
+					newItem.innerHTML += "<p>You'll get access to an ad-free website with a faster photo browser, the chance to claim free tickets to a host of events (including everything from Summerfest to the Milwaukee Film Festival), access to members-only tours, and a host of other benefits.</p>";
+					newItem.innerHTML += "<p>But most importantly, you will be helping to sustain an independent, local news publication in an era of corporate mega mergers, declining ad revenue and political attacks on the freedom of the press.</p>";
+					newItem.innerHTML += "<p>You are seeing this message because you have an ad blocker enabled.</p>";
+					newItem.innerHTML += "<p><a class='bigger' href='https://urbanmilwaukee.com/membership-account/' data-google-vignette='false'>Join Today</a> or <a class='bigger' href='https://urbanmilwaukee.com/login/?redirect_to=https%3A%2F%2Furbanmilwaukee.com%2Fpressrelease%2Fbiden-harris-administration-issues-final-rule-requiring-replacement-of-lead-pipes-within-10-years-announces-funding-to-provide-clean-water-to-schools-and-homes%2F'>sign in</a></p>"
+
+					var list = document.getElementById("nav");
+					insertAfter(newItem,list);
+									
+			}
+			//pop-up
+			jQuery(document).ready(function($)
+			{
+				function findGetParameter(parameterName)
+				{
+				    var result = null,
+				        tmp = [];
+				    var items = location.search.substr(1).split("&");
+				    for (var index = 0; index < items.length; index++) {
+				        tmp = items[index].split("=");
+				        if (tmp[0] === parameterName) result = decodeURIComponent(tmp[1]);
+				    }
+				    return result;
+				}
+
+
+				var takeoverShown = $.cookie('takeover-ad') || 'false';
+				var email_campaign = findGetParameter('fme');
+
+				if(takeoverShown == 'false' && email_campaign != '5fb59e1e03')
+				{
+					$.fancybox.open({
+						src  : '#takeover-ad',
+						type : 'inline',
+						opts : {
+							afterShow : function( instance, current ) {
+								console.info( 'done!' );
+								setTimeout( function() {$.fancybox.close(); },15000);
+							},
+							clickSlide: false,
+							clickOutside: false,
+							smallBtn: false,
+							dblclickContent: false,
+	    					dblclickSlide: false,
+	    					dblclickOutside: false,
+						}
+					});
+					$.cookie('takeover-ad', 1, {expires: 1, path: '/' });
+				}
+			});
+			//funnel system
+			jQuery(document).ready(function($)
+			{
+				var funnelActive = $.cookie('funnel-active') || 'false';
+				if(funnelActive == 'false')
+				{
+					$.cookie('funnel-active', 1, {expires: 30, path: '/' });
+					$.cookie('funnel-steps', 1,{expires: 30,path:'/'});
+				}
+				else
+				{
+					var funnelSteps = $.cookie('funnel-steps');
+					funnelSteps++;
+					$.cookie('funnel-steps', funnelSteps,{path:'/'});
+					if(funnelSteps > 3)
+					{
+						$('.email-text').html("Get a daily rundown of the top Milwaukee stories.");
+						$('.email-signup-form').attr('action', 'https://us5.list-manage.com/subscribe?u=47fecf5ef8bf9b1436043c330&id=fa7240869f');
+						$('#membership_footnote').append("<em>Not ready to make the jump? Start by <a onClick='_gaq.push([\"_trackEvent\", \"Funnel Click\", \"Membership Footnote\"]);' href='https://urbanmilwaukee.com/about/subscribe/'>subscribing to our daily email</a>.</em>");
+					}
+				}
+			});
+		</script>
+		<div style='display:none;' id='takeover-ad'>
+			<p>This ad will close automatically in 15 seconds.</p>
+			<div id='div-gpt-ad-1527650473590-0'>
+				<script>
+					googletag.cmd.push(function() { googletag.display('div-gpt-ad-1527650473590-0'); });
+				</script>
+			</div>
+			<p>Tired of seeing banner ads on Urban Milwaukee? <a onClick='_gaq.push(["_trackEvent", "Membership Click", "Takeover Ad Link"]);' href='https://urbanmilwaukee.com/membership-account/' data-google-vignette='false'>Become a member for $9/month</a>.</p>
+		</div>
+		</body>
+</html>
