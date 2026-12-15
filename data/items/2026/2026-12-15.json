@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "id": "20261215-001",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "people": [
+        "Jeffrey MacKeigan"
+      ],
+      "type": "appointment",
+      "headline": "Jeffrey MacKeigan recommended as MSU's first vice provost for One Team, One Health",
+      "summary": "MSU announced that MacKeigan, a College of Human Medicine pediatrics professor, will be recommended to the Board of Trustees for a three-year term starting Jan. 1. He would lead the unification of MSU Medicine and creation of a new College of Health Sciences.",
+      "sources": [
+        {
+          "name": "MSUToday",
+          "url": "https://msutoday.msu.edu/news/2026/12/vice-provost-otoh",
+          "tier": 3
+        }
+      ],
+      "score": 62,
+      "score_reason": "University news site (tier 3, about 12 of 40), major leadership appointment affecting the health colleges (20 of 25), 1 outlet (3 of 15), high significance (13 of 15), published Dec 14 (4 of 5).",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261215-002",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "people": [
+        "Jed Magen"
+      ],
+      "type": "award",
+      "headline": "NBOME honors Jed G. Magen with its Clark Award for Patient Advocacy",
+      "summary": "The National Board of Osteopathic Medical Examiners presented the award at its Board of Directors Gala on Dec. 12. NBOME describes Magen as associate professor and chair of Psychiatry at the MSU College of Human Medicine.",
+      "sources": [
+        {
+          "name": "NBOME",
+          "url": "https://www.nbome.org/news/nbome-honors-msu-coms-jed-g-magen-do-ms-with-patient-advocacy-award/",
+          "tier": 3
+        }
+      ],
+      "score": 48,
+      "score_reason": "Professional body press release (tier 3, about 12 of 40), national award (15 of 25), 1 outlet (3 of 15), moderate interest (14 of 15 reduced to 14), published Dec 14 (4 of 5). Source calls him chair at CHM while roster lists Osteopathic Medicine; college set per source.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261215-003",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "people": [
+        "David J Hoogstra"
+      ],
+      "type": "publication",
+      "headline": "Review covers management of ALK+ anaplastic large cell lymphoma and other peripheral T-cell lymphoma in young patients",
+      "summary": "A Frontiers in Oncology article reviews management and evolving treatment landscapes of ALK-positive anaplastic large cell lymphoma and other peripheral T-cell lymphomas in children, adolescents and young adults. Hoogstra lists Pediatric Hematology/Oncology at Helen DeVos Children's Hospital and MSU College of Human Medicine.",
+      "sources": [
+        {
+          "name": "Frontiers in Oncology (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43189779/",
+          "tier": 2
+        }
+      ],
+      "score": 38,
+      "score_reason": "Specialty journal (tier 2, about 20 of 40), review (6 of 25), 1 outlet (3 of 15), pediatric oncology interest (6 of 15), recent (3 of 5). Author not found in current roster; matched on stated MSU affiliation.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261215-004",
+      "college": "Human Medicine",
+      "department": "Neurology and Ophthalmology",
+      "people": [
+        "Aiesha Ahmed"
+      ],
+      "type": "publication",
+      "headline": "Medical neighborhood model proposed to improve healthcare transitions for people with intellectual and developmental disabilities",
+      "summary": "An article in Health Care Transitions describes a medical neighborhood model for transitions of care for individuals with intellectual and/or developmental disabilities. Ahmed lists Corewell Health West and the MSU College of Human Medicine Department of Neurology and Ophthalmology.",
+      "sources": [
+        {
+          "name": "Health Care Transitions (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43189327/",
+          "tier": 3
+        }
+      ],
+      "score": 32,
+      "score_reason": "Specialty journal (tier 3, about 12 of 40), 1 outlet (3 of 15), health access interest (8 of 15), article type (5 of 25), recent (4 of 5). Author not found in current roster; matched on stated MSU affiliation.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261215-005",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "people": [
+        "Frank Müller"
+      ],
+      "type": "publication",
+      "headline": "Study protocol 'U-WaTCH' uses wearables to predict post-exertional crashes in post-COVID syndrome and inflammatory rheumatic disease",
+      "summary": "A BMC Medical Informatics and Decision Making protocol describes a prospective observational study using wearable technology to characterize and predict post-exertional crashes. Müller lists the University Medical Center Göttingen and the MSU College of Human Medicine Department of Family Medicine.",
+      "sources": [
+        {
+          "name": "BMC Medical Informatics and Decision Making (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43188192/",
+          "tier": 2
+        }
+      ],
+      "score": 30,
+      "score_reason": "Specialty journal (tier 2, about 20 of 40), protocol (3 of 25), 1 outlet (3 of 15), post-COVID interest (1 of 15), recent (3 of 5). Author not found in current roster; MSU is a secondary affiliation.",
+      "flag": "none",
+      "confidence": "low"
+    }
+  ]
+}
