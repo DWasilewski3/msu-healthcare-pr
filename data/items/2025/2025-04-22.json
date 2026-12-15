@@ -99,6 +99,48 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250422-005",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Clinical Time in Medical School : How to Make the Most of It",
+      "summary": "medscape.com published a story involving the College of Human Medicine. Year Curriculum said \"This time is important because you need to understand what the day-to-day life of a physician is actually like\".",
+      "sources": [
+        {
+          "name": "medscape.com",
+          "url": "https://www.medscape.com/viewarticle/clinical-time-medical-school-how-make-most-it-2025a10009lr",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250422-006",
+      "college": "Human Medicine",
+      "department": "Pharmacology and Toxicology",
+      "people": [
+        "Jamie Alan"
+      ],
+      "type": "news",
+      "headline": "What to know about GLP - 1 supplements for weight loss",
+      "summary": "Ashwagandha and green tea extract are among the natural ingredients that have been recycled in diet products for decades, Alan said. Jamie Alan said \"If you can buy it without a prescription, it’s not an actual GLP-1 drug\".",
+      "sources": [
+        {
+          "name": "nbcnews.com",
+          "url": "https://www.nbcnews.com/health/health-news/glp-1-supplements-weight-loss-science-what-know-rcna201921",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

@@ -50,6 +50,66 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250402-003",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "ACOFP : American College of Osteopathic Family Physicians Announces 2025 - 2026 Board of Governors",
+      "summary": "ACOFP: American College of Osteopathic Family Physicians Announces 2025-2026 Board of Governors Anzeige ❌ Mehr » Ad hoc -Mitteilungen : Mittwoch, 16.12.2026 - Börsentäglich über 12.000 News Praktiker wird Chef: Was macht er aus rund 40 Mio.",
+      "sources": [
+        {
+          "name": "finanznachrichten.de",
+          "url": "https://www.finanznachrichten.de/nachrichten-2025-04/65012406-acofp-american-college-of-osteopathic-family-physicians-announces-2025-2026-board-of-governors-200.htm",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250402-004",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Gautam J . Desai , DO , FACOFP dist ., Named 2025 - 2026 President of the American College of Osteopathic Family Physicians",
+      "summary": "Desai, DO, FACOFP dist., Named 2025-2026 President of the American College of Osteopathic Family Physicians Anzeige ❌ Mehr » Ad hoc -Mitteilungen : Mittwoch, 16.12.2026 - Börsentäglich über 12.000 News Praktiker wird Chef: Was macht er aus rund 40 Mio.",
+      "sources": [
+        {
+          "name": "finanznachrichten.de",
+          "url": "https://www.finanznachrichten.de/nachrichten-2025-04/65012407-gautam-j-desai-do-facofp-dist-named-2025-2026-president-of-the-american-college-of-osteopathic-family-physicians-200.htm",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250402-005",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "American College of Osteopathic Family Physicians Announces 2025 - 2026 ...",
+      "summary": "Desai received his Doctor of Osteopathic Medicine at Michigan State University College of Osteopathic Medicine and completed his Residency as well as an Internship in Osteopathic Family Medicine at Riverside Osteopathic Hospital.",
+      "sources": [
+        {
+          "name": "pr-inside.com",
+          "url": "https://www.pr-inside.com/american-college-of-osteopathic-family-physicians-announces-r5089452.htm",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

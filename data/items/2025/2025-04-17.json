@@ -152,6 +152,26 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250417-007",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Running and IVF : Can I Still Train During Fertility Treatments ?",
+      "summary": "runnersworld.com published a story involving the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "runnersworld.com",
+          "url": "https://www.runnersworld.com/health-injuries/a64163618/running-and-ivf/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

@@ -1562,7 +1562,34 @@
         "News pages confirmed 3 of 8; capped 0",
         "Bot wall on https://doi.org/10.1002/pbc.31685",
         "Re-opened 13 items; dropped 6"
-      ]
+      ],
+      "news_pass": {
+        "finished": "2026-12-15T18:54:55-05:00",
+        "candidates": 11,
+        "kept_new": 8,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 2,
+        "dropped_unverified": 0,
+        "notes": [
+          "GDELT query 2 status 429",
+          "GDELT query 4 status 429",
+          "GDELT candidates 19",
+          "EurekAlert query 0 links 50",
+          "EurekAlert query 1 links 12",
+          "EurekAlert query 2 links 50",
+          "EurekAlert query 3 links 0",
+          "EurekAlert candidates 112",
+          "Wayback msutoday.msu.edu/news/* status 0",
+          "Wayback humanmedicine.msu.edu/news/* status 0",
+          "Wayback nursing.msu.edu/news* status 200",
+          "Wayback candidate URLs 42",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "News pages confirmed 11 of 173; campus 156 outside 17 capped 0",
+          "Re-opened 8 items; dropped 0"
+        ]
+      }
     },
     "2025-05": {
       "status": "done",
