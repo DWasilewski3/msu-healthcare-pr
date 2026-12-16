@@ -1,0 +1,28 @@
+{
+  "date": "2026-05-14",
+  "items": [
+    {
+      "id": "20260514-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Henry Ford Health tops out 20 - story tower in Detroit expansion",
+      "summary": "WXYZ-TV The hospital expansion is also part of a larger development effort involving the Detroit Pistons and Michigan State University, which will bring mixed-income housing and a new medical research center to the area. Steven Kalkanis said \"This is Destination Grand, it's hope for the future, it's hope for our city, this is state-of-the-art healthcare that's come to life\".",
+      "sources": [
+        {
+          "name": "wxyz.com",
+          "url": "https://www.wxyz.com/news/region/detroit/henry-ford-health-marks-major-milestone-in-2-2b-detroit-campus-expansion-project",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

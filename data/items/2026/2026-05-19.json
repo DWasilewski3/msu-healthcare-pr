@@ -1,0 +1,25 @@
+{
+  "date": "2026-05-19",
+  "items": [
+    {
+      "id": "20260519-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "CRHC welcomes back family practice physician",
+      "summary": "Board-certified by the American College of Osteopathic Family Physicians and Osteopathic Manipulative Treatment, CRHC officials say Sporleder has cared for patients in a wide variety of healthcare settings, including family practice clinics, emergency departments, hospice services, and healthcare leadership roles.",
+      "sources": [
+        {
+          "name": "kmaland.com",
+          "url": "https://www.kmaland.com/news/crhc-welcomes-back-family-practice-physician/article_9c2f10b5-c0cb-4a00-b3f8-61253552a9de.html",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

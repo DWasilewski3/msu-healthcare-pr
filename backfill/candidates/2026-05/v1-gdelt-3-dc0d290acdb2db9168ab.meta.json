@@ -1,0 +1,4 @@
+{
+  "status": 200,
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Henry+Ford%22+%22Michigan+State%22+%28medicine+OR+nursing+OR+health%29&mode=artlist&format=json&startdatetime=20260501000000&enddatetime=20260531235959&maxrecords=75&sourcelang=english"
+}

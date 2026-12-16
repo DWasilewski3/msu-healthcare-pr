@@ -1,0 +1,25 @@
+{
+  "date": "2026-05-09",
+  "items": [
+    {
+      "id": "20260509-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Healing Art Garden installations scheduled",
+      "summary": "The initiative is also helping advance Michigan State University's broader Culture of Care efforts and Age-Friendly University goals through AgeAlive, reinforcing the importance of intergenerational connection, inclusion, mental wellness and caregiving support across communities.",
+      "sources": [
+        {
+          "name": "miningjournal.net",
+          "url": "https://www.miningjournal.net/news/local/2026/05/healing-art-garden-installations-scheduled/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
