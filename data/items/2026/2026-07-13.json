@@ -1,0 +1,25 @@
+{
+  "date": "2026-07-13",
+  "items": [
+    {
+      "id": "20260713-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Century - Old Michigan Hospital Closes , Highlighting Rural Health Care Crisis",
+      "summary": "wowo.com published a story involving the College of Human Medicine. Sturgis Hospital said \"Despite extensive efforts by hospital leadership and the Board of Directors to secure the hospital’s future, including pursuing potential acquisition opportunities and partnerships, a sustainable path forward could not be achieved\".",
+      "sources": [
+        {
+          "name": "wowo.com",
+          "url": "https://wowo.com/century-old-michigan-hospital-closes-highlighting-rural-health-care-crisis/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

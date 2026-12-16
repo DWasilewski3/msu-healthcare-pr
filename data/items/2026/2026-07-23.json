@@ -1,0 +1,27 @@
+{
+  "date": "2026-07-23",
+  "items": [
+    {
+      "id": "20260723-001",
+      "college": "Human Medicine",
+      "department": "MSU-Hurley Children's Hospital Pediatric Public Health Initiative",
+      "people": [
+        "Mona Hanna"
+      ],
+      "type": "news",
+      "headline": "Dr . Mona Hanna , Dr . Raymond Gist getting Keys to City of Flint",
+      "summary": "Mona Hanna Facebook Twitter WhatsApp SMS Email Print Copy article link Save Flint Mayor Sheldon Neeley will present the Key to the City to two leaders in medicine and public health, Dr. Sheldon Neeley said \"Dr. Raymond Gist and Dr. Mona Hanna have dedicated their lives to improving the health and well-being of others\".",
+      "sources": [
+        {
+          "name": "abc12.com",
+          "url": "https://www.abc12.com/news/local/dr-mona-hanna-dr-raymond-gist-getting-keys-to-city-of-flint/article_12dffa50-5d79-4136-95ac-60431b1aebe9.html",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

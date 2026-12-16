@@ -1,0 +1,25 @@
+{
+  "date": "2026-07-15",
+  "items": [
+    {
+      "id": "20260715-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Unlearn Your Pain : Harnessing the Power of Neuroplasticity - A Conversation With Howard Schubiner",
+      "summary": "Schubiner is an internist and a clinical professor at the Michigan State University College of Human Medicine and has authored more than 100 publications in scientific journals.",
+      "sources": [
+        {
+          "name": "madinamerica.com",
+          "url": "https://www.madinamerica.com/2026/07/unlearn-your-pain-howard-schubiner/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

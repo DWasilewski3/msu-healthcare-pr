@@ -26,6 +26,28 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20260709-002",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "people": [
+        "Suzanne Clark"
+      ],
+      "type": "news",
+      "headline": "Marquette Family Medicine Residency Program celebrates graduates , welcomes new class",
+      "summary": "miningjournal.net published a story involving Suzanne Clark at the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "miningjournal.net",
+          "url": "https://www.miningjournal.net/news/local/2026/07/marquette-family-medicine-residency-program-celebrates-graduates-welcomes-new-class/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

@@ -1,0 +1,345 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-2629679-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-2629679-2');
+</script>
+
+	<title>Targeted News Service</title>
+	<meta http-equiv="Content-Type" content="application/xhtml+xml; charset=utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Targeted News Service provides Washington Bureau coverage, federal contract and contracting information for awards and for subcontracting opportunities, a congressional vote chart, federal and congressional press releases." />
+<meta name="distribution" content="Global" />
+<meta name="document-distribution" content="Global" />
+<meta name="document-rating" content="General" />
+<meta name="document-rights" content="Copywritten work" />
+<meta name="keywords" content="news service, washington bureau, voting records, Congress, federal press release, congressional press release, reporting, journalism, news research, subcontracting opportunities, federal contract awards, contract solicitations, targeted news, GSA, consultant, federal contracts, Washington dc, government contract, government business, GSA Schedules, government consultant, MAS, FAR, CFR, MOBIS, 8a, sba, subcontracting, vote charts" />
+	<meta name="robots" content="index, follow" />
+	<link rel="canonical" href="https://targetednews.com/pr_display.php?pr_id=9694680" />
+	<link rel="shortcut icon" href="/tns_favicon.ico" type="image/x-icon" />
+	<link rel="stylesheet" type="text/css" href="css/3col.css?v=12" media="screen" />
+	<link href="/superfish/css/superfish.css?v=2" rel="stylesheet" media="screen" />
+	<link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.10.1/themes/start/jquery-ui.css" type="text/css" media="all" />
+
+
+	<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.js"></script>
+	<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.10.3/jquery-ui.js"></script>
+	<script type="text/javascript" src="https://malsup.github.com/jquery.cycle.all.js"></script>
+	<script src="/superfish/js/superfish.js"></script>
+	<script type="text/javascript" src="/datatables/js/jquery.dataTables.min.js"></script>
+        <script type="text/javascript" src="/datatables/js/jquery.formatted_numbers.js"></script>
+
+
+		
+<script type="text/javascript">
+$(function() {
+	$('ul.sf-menu').superfish();
+	$('#mobile-menu-toggle').on('click', function() {
+		$('.menubar').toggleClass('mobile-menu-open');
+		$(this).attr('aria-expanded', $('.menubar').hasClass('mobile-menu-open'));
+	});
+	$('.sf-menu a').not('.sf-with-ul').on('click', function() {
+		if ($(window).width() <= 768) {
+			$('.menubar').removeClass('mobile-menu-open');
+			$('#mobile-menu-toggle').attr('aria-expanded', 'false');
+		}
+	});
+
+        
+        $(":text:visible:enabled:first").not("div .dialog input").focus();
+
+});
+</script>
+
+
+<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/jaxon-php/jaxon-js@4.0.7/dist/jaxon.core.min.js"  charset="UTF-8"></script>
+
+<script type="text/javascript"  charset="UTF-8">
+/* <![CDATA[ */
+try {
+    if(typeof jaxon.config == undefined)
+        jaxon.config = {};
+}
+catch(e) {
+    jaxon = {};
+    jaxon.config = {};
+};
+
+jaxon.config.requestURI = "jaxon.server.php";
+jaxon.config.statusMessages = false;
+jaxon.config.waitCursor = true;
+jaxon.config.version = "Jaxon 4.x";
+jaxon.config.defaultMode = "asynchronous";
+jaxon.config.defaultMethod = "POST";
+jaxon.config.responseType = "JSON";
+
+xajax_get_sample_story = function() {
+    return jaxon.request({ jxnfun: 'get_sample_story' }, { parameters: arguments });
+};
+xajax_show_request_info_form = function() {
+    return jaxon.request({ jxnfun: 'show_request_info_form' }, { parameters: arguments });
+};
+xajax_process_request_info = function() {
+    return jaxon.request({ jxnfun: 'process_request_info' }, { parameters: arguments });
+};
+
+jaxon.dialogs = {};
+
+jaxon.dom.ready(function() {
+jaxon.command.handler.register("jquery", (args) => jaxon.cmd.script.execute(args));
+
+jaxon.command.handler.register("bags.set", (args) => {
+        for (const bag in args.data) {
+            jaxon.ajax.parameters.bags[bag] = args.data[bag];
+        }
+    });
+});
+
+    jaxon.command.handler.register("rd", (command) => {
+        const { data: sUrl, delay: nDelay } = command;
+        if (nDelay <= 0) {
+            window.location = sUrl;
+            return true;
+        }
+        window.setTimeout(() => window.location = sUrl, nDelay * 1000);
+        return true;
+    });
+
+/* ]]> */
+</script>
+
+
+</head>
+
+<body>
+
+<div id="header">
+    <a href="https://targetednews.com"><img alt="Targeted News Service logo" src="/images/tns_logo_365x80_transparent.png" /></a>
+    <button id="mobile-menu-toggle" class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+    </button>
+    <div class="menubar">
+        <ul class="sf-menu">
+            <li><a href="new_home.php">Home</a></li>
+            <li><a href="team.php">About Us</a>
+                <ul>
+                    <li class="current"><a href="team.php">Our Team</a></li>
+                    <li><a href="media.php">News Media Tipoffs</a></li>
+                                    </ul>
+            </li>
+            <li><a href="products.php">Congressional</a>
+                <ul>
+                    <li><a href="daily_news.php?page=6">&nbsp;- Bill Intros/House</a></li>
+                    <li><a href="daily_news.php?page=7">&nbsp;- Bill Intros/Senate</a></li>
+                    <li><a href="daily_news.php?page=13">&nbsp;- Congress</a></li>
+                    <li><a href="daily_news.php?page=43">&nbsp;- Congressional Hearings</a></li>
+                    <li><a href="daily_news.php?page=42">&nbsp;- Congressional Testimony</a></li>
+                    <li><a href="daily_news.php?page=34">&nbsp;- Congressional Votes</a></li>
+                    <li><a href="daily_news.php?page=27">&nbsp;- GAO Bid Protests</a></li>
+                    <li><a href="daily_news.php?page=41">&nbsp;- GAO Reports</a></li>
+                </ul>
+            </li>
+
+            <li><a href="products.php">Federal</a>
+                <ul>
+                    <li><a href="daily_news.php?page=4">&nbsp;- Federal Grant Opportunities</a></li>
+                    <li><a href="daily_news.php?page=14">&nbsp;- Federal Agencies </a></li>
+                    <li><a href="daily_news.php?page=30">&nbsp;- Federal Regulatory Agencies </a></li>
+                    <li><a href="daily_news.php?page=33">&nbsp;- Federal Independent Agencies</a></li>
+                    <li><a href="daily_news.php?page=44">&nbsp;- Federal Register</a></li>
+                    <li><a href="daily_news.php?page=57">&nbsp;- Public Comment on Proposed Federal Rules</a></li>
+                                    </ul>
+            </li>
+
+            <li><a href="products.php">States</a>
+                <ul>
+                    <li><a href="daily_news.php?page=22">&nbsp;- States, Cities and Counties</a></li>
+                    <li><a href="daily_news.php?page=46">&nbsp;- Attorney General</a></li>
+                    <li><a href="daily_news.php?page=58">&nbsp;- State Govenors</a></li>
+                </ul>
+            </li>
+
+            <li><a href="products.php">Public Policy Groups</a>
+                <ul>
+                    <li><a href="daily_news.php?page=15">&nbsp;- Foundations</a></li>
+                    <li><a href="daily_news.php?page=17">&nbsp;- Public Policy & NGO</a></li>
+                    <li><a href="daily_news.php?page=19">&nbsp;- Trade Associations</a></li>
+                    <li><a href="daily_news.php?page=47">&nbsp;- Think Tanks</a></li>
+                </ul>
+            </li>
+
+            <li><a href="products.php">Businesses</a>
+                <ul>
+                    <li><a href="daily_news.php?page=21">&nbsp;- Businesses</a></li>
+                    <li><a href="daily_news.php?page=48">&nbsp;- Law/Legal</a></li>
+                </ul>
+            </li>
+
+            <li><a href="products.php">Special Interest</a>
+                <ul>
+                    <li><a href="daily_news.php?page=12">&nbsp;- Politics, Parties, Candidates</a></li>
+                    <li><a href="daily_news.php?page=23">&nbsp;- Education (Colleges & Universities)</a></li>
+                    <li><a href="daily_news.php?page=49">&nbsp;- Sports</a></li>
+                    <li><a href="daily_news.php?page=50">&nbsp;- Unions</a></li>
+                </ul>
+            </li>
+
+            <li><a href="newsletter_list.php">Newsletters</a>
+                <ul>
+                    <li><a href="newsletter_list.php">Our Newsletters</a></li>
+                    <li><a href="newsletter_list.php?cat=8">&nbsp; - Contract Awards Newsletters</a></li>
+                    <li><a href="newsletter_list.php?cat=6">&nbsp; - Grant Newsletters</a></li>
+                    <li><a href="newsletter_list.php?cat=11">&nbsp; - Patent Awards Newsletters</a></li>
+                    <li><a href="newsletter_list.php?cat=9">&nbsp; - Public Comments Newsletters</a></li>
+                    <li><a href="newsletter_list.php?cat=12">&nbsp; - Research Newsletters</a></li>
+                    <li><a href="newsletter_list.php?cat=2">&nbsp; - State Newsletters</a></li>
+                    <li><a href="newsletter_list.php?cat=3">&nbsp; - Topical Newsletters</a></li>
+                                    </ul>
+            </li>
+
+            
+            <li><a href="contact_us.php">Contact Us</a></li>
+            <li><a href="tns_distribute.php">TNS Distribute!</a></li>
+                        
+        </ul>
+    </div>
+    </div>
+<div id="right_ear">
+    Tuesday - December 15, 2026
+</div>
+
+    <button id="login_button" onclick="$('#login_form').dialog({ modal: true,
+          position: { 
+            my: 'top',
+            at: 'top',
+            of: $('#login_button')
+          }
+        });">Login</button>
+
+<div id="login_form" style="display:none">
+    <form action="check_login.php" method="post">
+        <div>
+            <h3 class="txtC">Existing Customer Login</h3>
+            <input type="hidden" name="orig_path" value="https://targetednews.com/new_home.php" />
+            <input type="hidden" name="query_str" value="" />
+            Name: <input type="text" name="puserid" size="8" maxlength="20" /><br />
+            Password:<input type="password" name="ppw" size="8" maxlength="20" />
+            <br />
+            <input type="submit" value="Login" />
+        </div>
+    </form>
+</div>
+
+<div id="colmask">
+	<div id="content" style="overflow: auto;">
+		<SCRIPT LANGUAGE="JavaScript">
+<!--  Beginning of Script
+function newWindow(url) {
+        msgWindow = window.open(url, 'msgWindow', 'resizable=yes,scrollbars=yes,width=800,height=600');
+        msgWindow.focus();
+}
+// End of Javascript - -->
+</SCRIPT>
+
+<div id="container">
+<span class="subtitle">Henry Ford + MSU Innovation Fund Announces First Investments</span><br>
+<span class="smalltext">July 31, 2026</span>
+
+<div class=story_body>
+EAST LANSING, Michigan, July 31 -- The Michigan State University Research Foundation issued the following news release:<br />
+<br />
+* * *<br />
+<br />
+Henry Ford + MSU Innovation Fund Announces First Investments<br />
+<br />
+LightHearted AI and M3D are the first companies to receive investment from the healthcare-focused venture fund backed by Henry Ford Health, Michigan State University, and the MSU Research Foundation.<br />
+<br />
+-<br />
+<br />
+Henry Ford Health + Michigan State University  . . .
+<div class="info_form">
+<div class=infobox>
+<fieldset class="request-form-fieldset">
+<h3 align="center">Targeted News Service Document Request Form</h3>
+<p>This document is available to you by e-mail if you complete the form below with relevant information. There may be a fee for this article or ongoing service of similar materials. We will be in touch shortly.</p>
+<form name="reqform" id="reqform" action="#" onSubmit="return false;">
+<div style="position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden;" aria-hidden="true"><label for="sg_website">Leave this field empty</label><input type="text" name="website" id="sg_website" value="" tabindex="-1" autocomplete="off"></div><input type="hidden" name="sg_ts" value="1797384714.79d9502c535efc4c39437631953cafbc862d9f20073ab71fb42ccd5cea3bc81f">
+<input type="hidden" name="pageurl" value="/pr_disp.php?pr_id=9694680">
+<input type="hidden" name="pagehead" value="Henry Ford + MSU Innovation Fund Announces First Investments">
+<div class="request-form-fields">
+<div class="request-form-row">
+	<label class="request-form-label">Name:</label>
+	<div class="request-form-input"><input type="text" name="name" maxlength="100"></div>
+</div>
+<div class="request-form-row">
+	<label class="request-form-label">What's your Affiliation</label>
+	<div class="request-form-input request-form-radios">
+		<label><input type="radio" name="affiliation" value="1"> Government</label>
+		<label><input type="radio" name="affiliation" value="2"> Newspaper / Media</label>
+		<label><input type="radio" name="affiliation" value="3"> Business</label>
+		<label><input type="radio" name="affiliation" value="4"> Public Policy</label>
+		<label><input type="radio" name="affiliation" value="5"> Individual / Student</label>
+		<label><input type="radio" name="affiliation" value="7"> Educators</label>
+	</div>
+</div>
+<div class="request-form-row">
+	<label class="request-form-label">Email:</label>
+	<div class="request-form-input"><input type="text" name="email" maxlength="100"></div>
+</div>
+<div class="request-form-row">
+	<label class="request-form-label">Phone:</label>
+	<div class="request-form-input"><input type="text" name="phone" maxlength="100"></div>
+</div>
+<div class="request-form-row">
+	<label class="request-form-label">Organization, if any:</label>
+	<div class="request-form-input"><input type="text" name="company" maxlength="100"></div>
+</div>
+<div class="request-form-row">
+	<label class="request-form-label">State/Country you are in:</label>
+	<div class="request-form-input"><input type="text" name="state" maxlength="2" style="max-width: 80px;"></div>
+</div>
+<div class="request-form-row">
+	<label class="request-form-label">Additional questions or comments:</label>
+	<div class="request-form-input"><textarea name="comment" rows="5"></textarea></div>
+</div>
+</div>
+
+
+<div class="request-form-actions">
+<button onclick="xajax_process_request_info(jaxon.getFormValues('reqform'));">Submit Form</button>
+<a class="button" target="_NEW" href="/products.php">Click here for more information about our products</a>
+</div>
+</form>
+</fieldset>
+</div>
+</div>
+<script>$('button,.button').button();</script>
+<p><a class=bl href=products.php>Click here for more information about our products</a>
+</div>
+</div>
+<div id=footer>Copyright Targeted News Service 2026 </div>
+<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<!-- 728x90, created 3/16/10 -->
+<ins class="adsbygoogle"
+     style="display:inline-block;width:728px;height:90px"
+     data-ad-client="ca-pub-6359582739669067"
+     data-ad-slot="9025162436"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+
+	</div>
+</div>
+<div id="footer">
+  <p>Copyright &copy;  2003-2026 Targeted News Service. All Rights Reserved.  For additional information contact the <a href="mailto:editor@targetednews.com">editor@targetednews.com</a>, 703/304-1897.</p>
+</div>
+</body>
+</html>

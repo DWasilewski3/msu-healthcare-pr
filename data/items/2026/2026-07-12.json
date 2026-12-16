@@ -1,0 +1,25 @@
+{
+  "date": "2026-07-12",
+  "items": [
+    {
+      "id": "20260712-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Sturgis closure may be first of more for Michigan rural hospitals",
+      "summary": "wsbt.com published a story involving the College of Human Medicine. Ryan Banaszak said \"What was once approximately a 2-mile transport for patients has now become closer to 25 miles, which takes ambulance personnel and equipment out of service for a much longer period of time\".",
+      "sources": [
+        {
+          "name": "wsbt.com",
+          "url": "https://wsbt.com/news/regional/sturgis-closure-may-be-first-of-more-for-michigan-rural-hospitals",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

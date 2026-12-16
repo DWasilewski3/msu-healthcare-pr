@@ -1,0 +1,30 @@
+{
+  "date": "2026-07-17",
+  "items": [
+    {
+      "id": "20260717-001",
+      "college": "Nursing",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Local students receive more than $211 , 000 in scholarships from Community Foundation",
+      "summary": "Medical Education Scholarship and will study nursing at Blessing-Rieman College of Nursing. Community Foundation said \"Each of these scholarships tells a story, but the common thread is an investment into the future\".",
+      "sources": [
+        {
+          "name": "hannibal.net",
+          "url": "https://hannibal.net/2026/07/17/local-students-receive-more-than-211000-in-scholarships-from-community-foundation/",
+          "tier": 3
+        },
+        {
+          "name": "whig.com",
+          "url": "https://whig.com/2026/07/17/local-students-receive-more-than-211000-in-scholarships-from-community-foundation/",
+          "tier": 3
+        }
+      ],
+      "score": 26,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 8; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
