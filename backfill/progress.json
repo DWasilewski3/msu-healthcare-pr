@@ -1742,7 +1742,32 @@
         "Bot wall on https://doi.org/10.35712/aig.v6.i1.106149",
         "Bot wall on https://doi.org/10.5534/wjmh.250039",
         "Re-opened 15 items; dropped 9"
-      ]
+      ],
+      "news_pass": {
+        "finished": "2026-12-15T19:07:43-05:00",
+        "candidates": 1,
+        "kept_new": 0,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 1,
+        "dropped_unverified": 0,
+        "notes": [
+          "GDELT query 2 status 429",
+          "GDELT query 3 status 429",
+          "GDELT query 4 status 429",
+          "GDELT candidates 0",
+          "EurekAlert query 0 links 50",
+          "EurekAlert query 1 links 12",
+          "EurekAlert query 2 links 50",
+          "EurekAlert query 3 links 0",
+          "EurekAlert candidates 112",
+          "Wayback nursing.msu.edu/news* status 0",
+          "Wayback candidate URLs 59",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "News pages confirmed 1 of 171; campus 171 outside 0 capped 0"
+        ]
+      }
     },
     "2025-07": {
       "status": "done",
