@@ -27,15 +27,22 @@
       "id": "20240410-002",
       "college": "Human Medicine",
       "department": "College-level",
-      "people": [],
+      "people": [
+        "Aron Sousa"
+      ],
       "type": "news",
       "headline": "MSU College of Human Medicine hosts inaugural Remembrance Conference to address gun violence",
-      "summary": "wkar.org published a story involving the College of Human Medicine. People named here are those the page ties to that college.",
+      "summary": "The 2024 inaugural conference was held at the Kellogg Hotel and Conference Center from Feb. 11 to 13. The goal of the conference was to develop teams of medical students and faculty to engage in conversations, curriculum and programming that employs a public health approach to reduce firearm injuries and fatalities. Aron Sousa said \"We realized that if our two medical schools were going to get together, it would be more powerful and more interesting to invite other schools to be with us\".",
       "sources": [
         {
           "name": "wkar.org",
           "url": "https://www.wkar.org/show/msu-today-with-russ-white/2024-04-10/msu-college-of-human-medicine-hosts-inaugural-remembrance-conference-to-address-gun-violence",
           "tier": 2
+        },
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/02/msu-college-of-human-medicine-hosts-inaugural-remembrance-conference-to-address-gun-violence",
+          "tier": 3
         }
       ],
       "score": 43,

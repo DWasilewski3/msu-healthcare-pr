@@ -1,0 +1,28 @@
+{
+  "date": "2024-06-18",
+  "items": [
+    {
+      "id": "20240618-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Henry Ford Health + Michigan State University Break Ground on $335M Research Facility - Detroit Regional Chamber",
+      "summary": "This research center is part of a larger development, Future of Health: Detroit, being supported by a $3 billion investment from Henry Ford Health , the Detroit Pistons , and Michigan State University . Developments like this contribute to expanding the Detroit Region’s innovation landscape, including the Innovate Michigan initiative announced by the Chamber and the University of Michigan at the 2024 Mackinac Policy Conference.",
+      "sources": [
+        {
+          "name": "www.detroitchamber.com",
+          "url": "https://www.detroitchamber.com/henry-ford-health-michigan-state-university-break-ground-on-335m-research-facility/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

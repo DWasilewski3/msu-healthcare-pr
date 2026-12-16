@@ -1,0 +1,28 @@
+{
+  "date": "2024-10-21",
+  "items": [
+    {
+      "id": "20241021-001",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "people": [
+        "Xiaopeng Li",
+        "Caryl Sortwell"
+      ],
+      "type": "press-release",
+      "headline": "From research to real-world health: The power of strategic partnerships | MSUToday",
+      "summary": "That was the vision in the early 2000s when Michigan State University and Grand Rapids leaders began discussing the possibilities of bringing a four-year medical school to Grand Rapids. Marsha D. Rappley said \"Leaders in Grand Rapids were interested in what a medical school could bring to the community\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/10/from-research-to-real-world-health-the-power-of-strategic-partnerships",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

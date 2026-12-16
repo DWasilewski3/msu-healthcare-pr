@@ -93,6 +93,35 @@
           "News pages confirmed 24 of 214; campus 165 outside 49 capped 0",
           "Re-opened 4 items; dropped 1"
         ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:22:56-05:00",
+        "candidates": 38,
+        "kept_new": 1,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 3,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 38",
+          "Query: \"MSU College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu/news/2024 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Nursing\" 2024",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine OR nursing OR partnership 2024",
+          "Query: henryfordmsu.org/news 2024",
+          "Query: site:msutoday.msu.edu \"Rx Kids\" 2024",
+          "Query: site:freep.com \"College of Human Medicine\" 2024",
+          "Query: site:wkar.org \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:detroitnews.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:crainsdetroit.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Search URLs already archived 0",
+          "News pages confirmed 30 of 38; campus 29 outside 9 capped 0",
+          "Re-opened 27 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
       }
     },
     "2024-02": {
@@ -184,6 +213,35 @@
           "News pages confirmed 12 of 165; campus 143 outside 22 capped 0",
           "Re-opened 5 items; dropped 2"
         ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:22:56-05:00",
+        "candidates": 38,
+        "kept_new": 0,
+        "merged_into_existing": 1,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 3,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 38",
+          "Query: \"MSU College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu/news/2024 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Nursing\" 2024",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine OR nursing OR partnership 2024",
+          "Query: henryfordmsu.org/news 2024",
+          "Query: site:msutoday.msu.edu \"Rx Kids\" 2024",
+          "Query: site:freep.com \"College of Human Medicine\" 2024",
+          "Query: site:wkar.org \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:detroitnews.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:crainsdetroit.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Search URLs already archived 0",
+          "News pages confirmed 30 of 38; campus 29 outside 9 capped 0",
+          "Re-opened 27 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
       }
     },
     "2024-03": {
@@ -266,6 +324,35 @@
           "Incapsula wall on osteopathicmedicine.msu.edu",
           "News pages confirmed 14 of 144; campus 122 outside 22 capped 0",
           "Re-opened 6 items; dropped 0"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:22:56-05:00",
+        "candidates": 38,
+        "kept_new": 0,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 3,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 38",
+          "Query: \"MSU College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu/news/2024 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Nursing\" 2024",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine OR nursing OR partnership 2024",
+          "Query: henryfordmsu.org/news 2024",
+          "Query: site:msutoday.msu.edu \"Rx Kids\" 2024",
+          "Query: site:freep.com \"College of Human Medicine\" 2024",
+          "Query: site:wkar.org \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:detroitnews.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:crainsdetroit.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Search URLs already archived 0",
+          "News pages confirmed 30 of 38; campus 29 outside 9 capped 0",
+          "Re-opened 27 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
         ]
       }
     },
@@ -355,6 +442,35 @@
           "News pages confirmed 25 of 197; campus 141 outside 56 capped 0",
           "Re-opened 9 items; dropped 0"
         ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:22:56-05:00",
+        "candidates": 38,
+        "kept_new": 1,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 3,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 38",
+          "Query: \"MSU College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu/news/2024 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Nursing\" 2024",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine OR nursing OR partnership 2024",
+          "Query: henryfordmsu.org/news 2024",
+          "Query: site:msutoday.msu.edu \"Rx Kids\" 2024",
+          "Query: site:freep.com \"College of Human Medicine\" 2024",
+          "Query: site:wkar.org \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:detroitnews.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:crainsdetroit.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Search URLs already archived 0",
+          "News pages confirmed 30 of 38; campus 29 outside 9 capped 0",
+          "Re-opened 27 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
       }
     },
     "2024-05": {
@@ -438,6 +554,35 @@
           "Wayback candidate URLs 0",
           "News pages confirmed 6 of 123; campus 116 outside 7 capped 0",
           "Re-opened 5 items; dropped 0"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:22:56-05:00",
+        "candidates": 38,
+        "kept_new": 4,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 3,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 38",
+          "Query: \"MSU College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu/news/2024 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Nursing\" 2024",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine OR nursing OR partnership 2024",
+          "Query: henryfordmsu.org/news 2024",
+          "Query: site:msutoday.msu.edu \"Rx Kids\" 2024",
+          "Query: site:freep.com \"College of Human Medicine\" 2024",
+          "Query: site:wkar.org \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:detroitnews.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:crainsdetroit.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Search URLs already archived 0",
+          "News pages confirmed 30 of 38; campus 29 outside 9 capped 0",
+          "Re-opened 27 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
         ]
       }
     },
@@ -554,6 +699,47 @@
           "News pages confirmed 7 of 161; campus 150 outside 11 capped 0",
           "Re-opened 4 items; dropped 0"
         ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T22:03:09-05:00",
+        "works": 79,
+        "kept_new": 0,
+        "stopped": true,
+        "notes": [
+          "OpenAlex 2024-06-03 status 429",
+          "OpenAlex stopped at 2024-06-03 status 429",
+          "OpenAlex works 79 institution I87216513",
+          "OpenAlex kept 0 dropped_low 19 out_of_scope 58"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:22:56-05:00",
+        "candidates": 38,
+        "kept_new": 3,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 3,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 38",
+          "Query: \"MSU College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu/news/2024 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Nursing\" 2024",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine OR nursing OR partnership 2024",
+          "Query: henryfordmsu.org/news 2024",
+          "Query: site:msutoday.msu.edu \"Rx Kids\" 2024",
+          "Query: site:freep.com \"College of Human Medicine\" 2024",
+          "Query: site:wkar.org \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:detroitnews.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:crainsdetroit.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Search URLs already archived 0",
+          "News pages confirmed 30 of 38; campus 29 outside 9 capped 0",
+          "Re-opened 27 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
       }
     },
     "2024-07": {
@@ -667,6 +853,45 @@
           "Wayback candidate URLs 7",
           "News pages confirmed 6 of 130; campus 119 outside 11 capped 0",
           "Re-opened 6 items; dropped 0"
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T22:03:09-05:00",
+        "works": 0,
+        "kept_new": 0,
+        "stopped": true,
+        "notes": [
+          "OpenAlex stopped at 2024-06-03 status 429",
+          "OpenAlex not started; daily limit already hit"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:22:56-05:00",
+        "candidates": 38,
+        "kept_new": 4,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 3,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 38",
+          "Query: \"MSU College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu/news/2024 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Nursing\" 2024",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine OR nursing OR partnership 2024",
+          "Query: henryfordmsu.org/news 2024",
+          "Query: site:msutoday.msu.edu \"Rx Kids\" 2024",
+          "Query: site:freep.com \"College of Human Medicine\" 2024",
+          "Query: site:wkar.org \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:detroitnews.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:crainsdetroit.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Search URLs already archived 0",
+          "News pages confirmed 30 of 38; campus 29 outside 9 capped 0",
+          "Re-opened 27 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
         ]
       }
     },
@@ -783,6 +1008,45 @@
           "News pages confirmed 5 of 147; campus 139 outside 8 capped 0",
           "Re-opened 4 items; dropped 0"
         ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T22:03:09-05:00",
+        "works": 0,
+        "kept_new": 0,
+        "stopped": true,
+        "notes": [
+          "OpenAlex stopped at 2024-06-03 status 429",
+          "OpenAlex not started; daily limit already hit"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:22:56-05:00",
+        "candidates": 38,
+        "kept_new": 3,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 3,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 38",
+          "Query: \"MSU College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu/news/2024 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Nursing\" 2024",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine OR nursing OR partnership 2024",
+          "Query: henryfordmsu.org/news 2024",
+          "Query: site:msutoday.msu.edu \"Rx Kids\" 2024",
+          "Query: site:freep.com \"College of Human Medicine\" 2024",
+          "Query: site:wkar.org \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:detroitnews.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:crainsdetroit.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Search URLs already archived 0",
+          "News pages confirmed 30 of 38; campus 29 outside 9 capped 0",
+          "Re-opened 27 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
       }
     },
     "2024-09": {
@@ -896,6 +1160,45 @@
           "Incapsula wall on osteopathicmedicine.msu.edu",
           "News pages confirmed 12 of 179; campus 159 outside 20 capped 0",
           "Re-opened 6 items; dropped 1"
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T22:03:09-05:00",
+        "works": 0,
+        "kept_new": 0,
+        "stopped": true,
+        "notes": [
+          "OpenAlex stopped at 2024-06-03 status 429",
+          "OpenAlex not started; daily limit already hit"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:22:56-05:00",
+        "candidates": 38,
+        "kept_new": 0,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 3,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 38",
+          "Query: \"MSU College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu/news/2024 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Nursing\" 2024",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine OR nursing OR partnership 2024",
+          "Query: henryfordmsu.org/news 2024",
+          "Query: site:msutoday.msu.edu \"Rx Kids\" 2024",
+          "Query: site:freep.com \"College of Human Medicine\" 2024",
+          "Query: site:wkar.org \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:detroitnews.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:crainsdetroit.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Search URLs already archived 0",
+          "News pages confirmed 30 of 38; campus 29 outside 9 capped 0",
+          "Re-opened 27 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
         ]
       }
     },
@@ -1016,6 +1319,45 @@
           "News pages confirmed 7 of 212; campus 176 outside 36 capped 0",
           "Re-opened 6 items; dropped 0"
         ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T22:03:09-05:00",
+        "works": 0,
+        "kept_new": 0,
+        "stopped": true,
+        "notes": [
+          "OpenAlex stopped at 2024-06-03 status 429",
+          "OpenAlex not started; daily limit already hit"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:22:56-05:00",
+        "candidates": 38,
+        "kept_new": 2,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 3,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 38",
+          "Query: \"MSU College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu/news/2024 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Nursing\" 2024",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine OR nursing OR partnership 2024",
+          "Query: henryfordmsu.org/news 2024",
+          "Query: site:msutoday.msu.edu \"Rx Kids\" 2024",
+          "Query: site:freep.com \"College of Human Medicine\" 2024",
+          "Query: site:wkar.org \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:detroitnews.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:crainsdetroit.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Search URLs already archived 0",
+          "News pages confirmed 30 of 38; campus 29 outside 9 capped 0",
+          "Re-opened 27 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
       }
     },
     "2024-11": {
@@ -1125,6 +1467,45 @@
           "Wayback candidate URLs 26",
           "Incapsula wall on osteopathicmedicine.msu.edu",
           "News pages confirmed 5 of 147; campus 138 outside 9 capped 0"
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T22:03:09-05:00",
+        "works": 0,
+        "kept_new": 0,
+        "stopped": true,
+        "notes": [
+          "OpenAlex stopped at 2024-06-03 status 429",
+          "OpenAlex not started; daily limit already hit"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:22:56-05:00",
+        "candidates": 38,
+        "kept_new": 3,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 3,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 38",
+          "Query: \"MSU College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu/news/2024 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Nursing\" 2024",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine OR nursing OR partnership 2024",
+          "Query: henryfordmsu.org/news 2024",
+          "Query: site:msutoday.msu.edu \"Rx Kids\" 2024",
+          "Query: site:freep.com \"College of Human Medicine\" 2024",
+          "Query: site:wkar.org \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:detroitnews.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:crainsdetroit.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Search URLs already archived 0",
+          "News pages confirmed 30 of 38; campus 29 outside 9 capped 0",
+          "Re-opened 27 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
         ]
       }
     },
@@ -1243,6 +1624,45 @@
           "Incapsula wall on osteopathicmedicine.msu.edu",
           "News pages confirmed 1 of 130; campus 129 outside 1 capped 0",
           "Re-opened 1 items; dropped 0"
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T22:03:09-05:00",
+        "works": 0,
+        "kept_new": 0,
+        "stopped": true,
+        "notes": [
+          "OpenAlex stopped at 2024-06-03 status 429",
+          "OpenAlex not started; daily limit already hit"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:22:56-05:00",
+        "candidates": 38,
+        "kept_new": 5,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 3,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 38",
+          "Query: \"MSU College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Human Medicine\" 2024",
+          "Query: site:msutoday.msu.edu/news/2024 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"Osteopathic Medicine\" 2024",
+          "Query: site:msutoday.msu.edu \"College of Nursing\" 2024",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine OR nursing OR partnership 2024",
+          "Query: henryfordmsu.org/news 2024",
+          "Query: site:msutoday.msu.edu \"Rx Kids\" 2024",
+          "Query: site:freep.com \"College of Human Medicine\" 2024",
+          "Query: site:wkar.org \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:detroitnews.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Query: site:crainsdetroit.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Search URLs already archived 0",
+          "News pages confirmed 30 of 38; campus 29 outside 9 capped 0",
+          "Re-opened 27 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
         ]
       }
     },
@@ -2148,6 +2568,16 @@
           "News pages confirmed 10 of 182; campus 169 outside 13 capped 0",
           "Re-opened 5 items; dropped 0"
         ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T22:03:09-05:00",
+        "works": 0,
+        "kept_new": 0,
+        "stopped": true,
+        "notes": [
+          "OpenAlex stopped at 2024-06-03 status 429",
+          "OpenAlex not started; daily limit already hit"
+        ]
       }
     },
     "2025-11": {
@@ -2261,6 +2691,16 @@
           "Incapsula wall on osteopathicmedicine.msu.edu",
           "News pages confirmed 13 of 193; campus 180 outside 13 capped 0",
           "Re-opened 5 items; dropped 0"
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T22:03:09-05:00",
+        "works": 0,
+        "kept_new": 0,
+        "stopped": true,
+        "notes": [
+          "OpenAlex stopped at 2024-06-03 status 429",
+          "OpenAlex not started; daily limit already hit"
         ]
       }
     },
@@ -2411,6 +2851,16 @@
           "News pages confirmed 25 of 47; campus 31 outside 16 capped 0",
           "Re-opened 21 items; dropped 0",
           "Drop counts are for the whole search, not this month alone."
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T22:03:09-05:00",
+        "works": 0,
+        "kept_new": 0,
+        "stopped": true,
+        "notes": [
+          "OpenAlex stopped at 2024-06-03 status 429",
+          "OpenAlex not started; daily limit already hit"
         ]
       }
     },

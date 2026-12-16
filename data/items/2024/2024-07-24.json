@@ -1,0 +1,50 @@
+{
+  "date": "2024-07-24",
+  "items": [
+    {
+      "id": "20240724-001",
+      "college": "Osteopathic Medicine",
+      "department": "Communications",
+      "people": [
+        "Terri Hughes-Lazzell",
+        "Joyce deJong"
+      ],
+      "type": "press-release",
+      "headline": "MSU College of Osteopathic Medicine No. 1 in graduates practicing in areas facing health professional shortages | MSUToday",
+      "summary": "As of 2024, the MSU College of Osteopathic Medicine has graduated about 7,900 D.O. physicians and, of those, 83 are physician-scientists, graduating with a D.O.-Ph.D. The college will graduate its first PA class in August.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/07/osteopathic-med-ranking-1",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20240724-002",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Medical Specialties",
+      "people": [
+        "Terrie Taylor"
+      ],
+      "type": "press-release",
+      "headline": "MSU expert: How malaria affects children | MSUToday",
+      "summary": "Taylor, a University Distinguished Professor of Tropical Medicine in the College of Osteopathic Medicine and an MSU Research Foundation Professor, is widely recognized for nearly 40 years of research and clinical service for patients with malaria.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/07/msu-expert-how-malaria-affects-children",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

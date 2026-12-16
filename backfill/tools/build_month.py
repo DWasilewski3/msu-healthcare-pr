@@ -1804,9 +1804,9 @@ def run_from_urls(path: Path) -> dict:
     return {"added": result["added"], "merged": result["merged"], "notes": notes}
 
 
-def run_openalex_2026() -> dict:
-    """Append 2026 OpenAlex papers until the free daily limit answers 429. Does not use --force."""
-    print("=== openalex 2026 ===", flush=True)
+def run_openalex_months(months: list[str], label: str) -> dict:
+    """Append OpenAlex papers for these months until the free daily limit answers 429. Does not use --force."""
+    print(f"=== openalex {label} ===", flush=True)
     reference = reference_data.load_reference()
     progress = ensure_progress()
     seen = load_json(BACKFILL / "seen.json", {})
@@ -1814,15 +1814,14 @@ def run_openalex_2026() -> dict:
         if not isinstance(seen.get(key), dict):
             seen[key] = {}
     people_doc = load_json(BACKFILL / "people-found-not-in-reference.json", {"people": []})
-    institution = fetchers.openalex_institution("2026-01")
+    institution = fetchers.openalex_institution(months[0])
     notes_by_month: dict[str, list[str]] = {}
     works_by_month: dict[str, int] = {}
     added_by_month: dict[str, int] = {}
     stopped = False
     stop_note = ""
     docs = _load_archive()
-    for index in range(1, 13):
-        month = f"2026-{index:02d}"
+    for month in months:
         if stopped:
             notes_by_month[month] = [stop_note, "OpenAlex not started; daily limit already hit"]
             works_by_month[month] = 0
@@ -1834,7 +1833,7 @@ def run_openalex_2026() -> dict:
         if any(note.startswith("OpenAlex stopped") for note in notes):
             stopped = True
             stop_note = next(note for note in notes if note.startswith("OpenAlex stopped"))
-        threshold = int(progress["threshold_by_year"].get("2026", 25))
+        threshold = int(progress["threshold_by_year"].get(month[:4], 25))
         stats = {"dropped_low_score": 0, "dropped_not_in_scope": 0, "dropped_unverified": 0}
         items = []
         for record in merge_records(found):
@@ -1854,7 +1853,6 @@ def run_openalex_2026() -> dict:
         added_by_month[month] = result["added"]
         notes.append(f"OpenAlex kept {result['added']} dropped_low {stats['dropped_low_score']} out_of_scope {stats['dropped_not_in_scope']}")
         print(f"  {month}: kept {result['added']}", flush=True)
-    year_months = [f"2026-{index:02d}" for index in range(1, 13)]
 
     def payload_for(month: str) -> dict:
         return {
@@ -1865,7 +1863,7 @@ def run_openalex_2026() -> dict:
             "notes": notes_by_month.get(month, []),
         }
 
-    _record_pass(progress, "openalex_pass", year_months, payload_for)
+    _record_pass(progress, "openalex_pass", months, payload_for)
     save_json(BACKFILL / "seen.json", seen)
     save_json(BACKFILL / "people-found-not-in-reference.json", people_doc)
     save_json(BACKFILL / "progress.json", progress)
@@ -1873,6 +1871,17 @@ def run_openalex_2026() -> dict:
     kept = sum(added_by_month.values())
     print(f"  openalex added {kept} stopped {stopped}", flush=True)
     return {"added": kept, "stopped": stopped, "stop_note": stop_note}
+
+
+def run_openalex_2026() -> dict:
+    months = [f"2026-{index:02d}" for index in range(1, 13)]
+    return run_openalex_months(months, "2026")
+
+
+def run_openalex_gaps() -> dict:
+    """Fill the 2024 and 2025 months that stopped on a rate limit. Leaves finished months alone."""
+    months = [f"2024-{index:02d}" for index in range(6, 13)] + [f"2025-{index:02d}" for index in range(10, 13)]
+    return run_openalex_months(months, "2024-2025 gaps")
 
 
 def run_news_month(month: str) -> dict:
@@ -1980,17 +1989,21 @@ def main() -> int:
     parser.add_argument("--score-check", action="store_true")
     parser.add_argument("--from-urls", default="")
     parser.add_argument("--openalex-2026", action="store_true")
+    parser.add_argument("--openalex-gaps", action="store_true")
     args = parser.parse_args()
     if args.score_check:
         score_check()
         return 0
-    if args.force and (args.news_only or args.from_urls or args.openalex_2026):
+    if args.force and (args.news_only or args.from_urls or args.openalex_2026 or args.openalex_gaps):
         parser.error("this pass appends items and does not rebuild papers")
     if args.from_urls:
         run_from_urls(Path(args.from_urls))
         return 0
     if args.openalex_2026:
         run_openalex_2026()
+        return 0
+    if args.openalex_gaps:
+        run_openalex_gaps()
         return 0
     if not args.month:
         parser.error("give a month, for example 2024-01")

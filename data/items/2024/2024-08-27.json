@@ -1,0 +1,27 @@
+{
+  "date": "2024-08-27",
+  "items": [
+    {
+      "id": "20240827-001",
+      "college": "Human Medicine",
+      "department": "MSU-Hurley Children's Hospital Pediatric Public Health Initiative",
+      "people": [
+        "Mona Hanna"
+      ],
+      "type": "press-release",
+      "headline": "Kalamazoo announces groundbreaking prescription cash program for expectant mothers and birthing individuals, launching 2025 | MSUToday",
+      "summary": "Kalamazoo Rx Kids, the city of Kalamazoo’s first-ever cash prescription program for expectant mothers and infants, will launch in 2025. Mona Hanna said \"Rx Kids boldly reimagines how we support our families and babies\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/08/kalamazoo-rx-kids-groundbreaking-2025",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

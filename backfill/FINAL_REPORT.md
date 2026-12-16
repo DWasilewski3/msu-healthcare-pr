@@ -4,7 +4,7 @@ Window: 2024-01-01 through 2026-12-13. Threshold stayed at 25 for publications. 
 
 | Year | HTML size |
 | --- | ---: |
-| 2024 | 399 KB |
+| 2024 | 456 KB |
 | 2025 | 735 KB |
 | 2026 | 1,036 KB |
 
@@ -12,11 +12,11 @@ Kept items are the scored records in `data/items/`. Dropped counts are `dropped_
 
 ## Totals
 
-1,108 items kept. Publication scoring dropped 6,236 items under the score threshold. Of those, 2,229 are 2026 OpenAlex papers under the floor. The news pass did not add to that drop count.
+1,134 items kept. Publication scoring dropped 6,236 items under the score threshold. Of those, 2,229 are 2026 OpenAlex papers under the floor. The news pass did not add to that drop count.
 
 | Year | Kept | Dropped under 25 | Risk | Henry Ford Health + MSU |
 | --- | ---: | ---: | ---: | ---: |
-| 2024 | 196 | 1,512 | 12 | 112 |
+| 2024 | 222 | 1,512 | 12 | 114 |
 | 2025 | 382 | 1,848 | 9 | 263 |
 | 2026 | 530 | 2,876 | 11 | 394 |
 
@@ -26,7 +26,7 @@ Kept items are the scored records in `data/items/`. Dropped counts are `dropped_
 
 | Year | Publication | Risk | News | Press release | Appointment |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 2024 | 129 | 12 | 48 | 7 | 0 |
+| 2024 | 129 | 12 | 49 | 32 | 0 |
 | 2025 | 320 | 9 | 46 | 5 | 2 |
 | 2026 | 471 | 11 | 22 | 25 | 1 |
 
@@ -36,7 +36,7 @@ No kept item has type grant, award, conference, or social.
 
 | Year | Human Medicine | Osteopathic Medicine | Nursing |
 | --- | ---: | ---: | ---: |
-| 2024 | 161 | 31 | 4 |
+| 2024 | 173 | 41 | 8 |
 | 2025 | 340 | 37 | 5 |
 | 2026 | 468 | 41 | 21 |
 
@@ -103,11 +103,11 @@ Official social accounts were left uncovered. Collection would have required a l
 
 Pediatrics, Surgery, and Emergency Medicine remain thin. The reference list already records those directories as gaps, and a bare department name was not assigned to a college when Human Medicine and Osteopathic Medicine both use it.
 
-Nursing is 4 items in 2024, 5 in 2025, and 21 in 2026. PubMed was queried for the College of Nursing. Almost all of those papers scored under 25. The news pass added the 2024 nursing items. The web search added the interim-dean notes, the research-funding ranking, and the U.S. News climb. The OpenAlex refill added the rest of the 2026 nursing papers.
+Nursing is 8 items in 2024, 5 in 2025, and 21 in 2026. PubMed was queried for the College of Nursing. Almost all of those papers scored under 25. The news pass added the 2024 nursing items. The web search added the interim-dean notes, the research-funding ranking, and the U.S. News climb. The OpenAlex refill added the rest of the 2026 nursing papers.
 
 Grants were queried through NIH RePORTER, NSF, and the first page of USAspending. Non-competing NIH awards under $1 million were omitted. No kept item has type grant or award. Many health-college awards could not be tied to one of the three colleges from the agency text.
 
-OpenAlex uses institution `I87216513`, one day at a time. The free daily budget for this IP is 1,000 requests. After that, OpenAlex returned 429. These months have no OpenAlex works: 2024-07 through 2024-12, and 2025-10 through 2025-12. 2024-06 is partial (79 works, then 429 from 3 June). 2026-01 through 2026-11 were read on 16 December 2026. The first request for 2026-12-01 returned 429, so 1-13 December 2026 still has no OpenAlex works. PubMed and Europe PMC still ran in the earlier empty months. No OpenAlex API key was requested.
+OpenAlex uses institution `I87216513`, one day at a time. The free daily budget for this IP is 1,000 requests. After that, OpenAlex returned 429. These months have no OpenAlex works: 2024-07 through 2024-12, and 2025-10 through 2025-12. 2024-06 is partial (79 works, then 429 from 3 June). 2026-01 through 2026-11 were read on 16 December 2026. The first request for 2026-12-01 returned 429, so 1-13 December 2026 still has no OpenAlex works. A later probe for the 2024 and 2025 gaps stopped again at 2024-06-03 with status 429, before July 2024 or October 2025 was requested. PubMed and Europe PMC still ran in the earlier empty months. No OpenAlex API key was requested.
 
 CourtListener returned 401 because the public search requires a token. A few months timed out instead. No court records were added.
 
@@ -158,9 +158,15 @@ Incapsula blocked healthcare.msu.edu, humanmedicine.msu.edu, osteopathicmedicine
 
 OpenAlex was probed again after the daily budget reset. Requests for 2026-01 through 2026-11 returned 200: 11,356 works from institution `I87216513`. After merging duplicates, 431 new items were appended. 2,229 other works scored under 25. 8,646 did not map to one of the three colleges. Henry Ford Health + MSU items and risk items stayed in under 25, which is the existing keep rule. The first request for 2026-12-01 returned 429, and the refill stopped there. No API key was requested. December 1-13 remains empty.
 
+## 2024 web search
+
+The same search pass was run for 2024 after the 2026 refill. OpenAlex was still rate-limited, so no new papers were appended. 38 new https URLs were opened. 30 confirmed, 26 stories were added, and 1 was merged into the existing Remembrance Conference item. The new stories include Rx Kids in Flint and Kalamazoo, the Henry Ford Health and Michigan State research-center groundbreaking, the College of Osteopathic Medicine shortage-area ranking and first physician-assistant class, the College of Nursing faculty honors and nurse-practitioner clinic, the Indigenous health pathway, and the Corewell Health alliance grant.
+
+Incapsula hosts were not requested again. MLive, Lansing State Journal, Michigan Public, STAT, and president.msu.edu did not return a 2024 story that could be opened. Hits that did not confirm were not filed. Day files 2026-12-14 and 2026-12-15 were not edited.
+
 ## Validation and push
 
-`python scripts/validate.py` reported `Validated 548 data files.` `python scripts/build_site.py` wrote `site/2024/index.html` (408,745 bytes), `site/2025/index.html` (752,428 bytes), and `site/2026/index.html` (1,061,342 bytes). The year selector lists 2026, 2025, and 2024. `site/2026/index.html` is under the 15 MB stop.
+`python scripts/validate.py` reported `Validated 565 data files.` `python scripts/build_site.py` wrote `site/2024/index.html` (466,858 bytes), `site/2025/index.html` (752,428 bytes), and `site/2026/index.html` (1,061,342 bytes). The year selector lists 2026, 2025, and 2024. `site/2026/index.html` is under the 15 MB stop.
 
 Publication months were committed as `Backfill YYYY-MM`. News months were committed as `Backfill news YYYY-MM` and pushed to `origin/main`. The search and OpenAlex refill is committed with this report. Day files dated 2026-12-14 and 2026-12-15 belong to the daily bot and were left in place. No item id collides. `data/state.json` is set to `last_run` `2026-12-14T00:00:00-05:00`, `last_item_date` `2026-11-30`, and `cursor` `backfill-complete-2026-12-13`. `last_item_date` was not moved, because no new backfill day after 2026-11-30 falls on or before 2026-12-13.
 

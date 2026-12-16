@@ -1,0 +1,25 @@
+{
+  "date": "2024-10-31",
+  "items": [
+    {
+      "id": "20241031-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "College of Human Medicine collaboration with Indigenous communities brings tribal health training to medical students | MSUToday",
+      "summary": "While applying to medical schools, fourth-year MSU College of Human Medicine student Eneka Lamb sought out programs that had partnerships with Indigenous communities. The College of Human Medicine is one of few nationwide to offer Indigenous health training opportunities during medical school. Frank Animikwam said \"It’s amazing how much you can do in two weeks; you can really impact a patient\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/10/human-medicine-collaboration-with-indigenous-communities-brings-tribal-health-training-med-students",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

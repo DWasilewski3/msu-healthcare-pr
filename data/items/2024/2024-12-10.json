@@ -1,0 +1,27 @@
+{
+  "date": "2024-12-10",
+  "items": [
+    {
+      "id": "20241210-001",
+      "college": "Osteopathic Medicine",
+      "department": "Clerkship Program",
+      "people": [
+        "Kim Pfotenhauer"
+      ],
+      "type": "press-release",
+      "headline": "Ask the expert: How is MSU changing the discussion about obesity? | MSUToday",
+      "summary": "By: Dalin Clark A team of leaders from the MSU College of Osteopathic Medicine is evaluating ways to change the conversation about obesity — one doctor at a time.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/12/ask-the-expert-msu-changing-discussion-about-obesity",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

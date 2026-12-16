@@ -1,0 +1,33 @@
+{
+  "date": "2024-08-28",
+  "items": [
+    {
+      "id": "20240828-001",
+      "college": "Osteopathic Medicine",
+      "department": "Communications",
+      "people": [
+        "Terri Hughes-Lazzell",
+        "Joyce deJong",
+        "John McGinnity",
+        "Scott Carlson"
+      ],
+      "type": "press-release",
+      "headline": "The first class of physician assistants from MSU will help address state’s health care worker shortage | MSUToday",
+      "summary": "The MSU College of Osteopathic Medicine was recently named No.1 in the nation by U.S. News & World Report for having the most graduates practicing in health professional shortage areas.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/08/first-class-spartan-physicians-assistants",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

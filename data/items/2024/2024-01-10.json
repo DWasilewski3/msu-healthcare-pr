@@ -92,6 +92,30 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20240110-005",
+      "college": "Human Medicine",
+      "department": "MSU-Hurley Children's Hospital Pediatric Public Health Initiative",
+      "people": [
+        "Jill Vondrasek",
+        "Mona Hanna",
+        "Aron Sousa"
+      ],
+      "type": "press-release",
+      "headline": "City of Flint pregnant people and newborns begin enrolling in Rx Kids | MSUToday",
+      "summary": "Rx Kids is led by Mona Hanna-Attisha, associate dean for public health in the College of Human Medicine and director of the Michigan State University-Hurley Children’s Hospital Pediatric Public Health Initiative. said Hanna-Attisha. said College of Human Medicine Dean Aron Sousa said. Aron Sousa said \"This collaborative effort will provide Flint’s babies with an extraordinary start to their lives and a remarkable example of what a community, philanthropy, and a medical school can do in partnership\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/01/city-of-flint-rx-kids",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

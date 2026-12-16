@@ -1,0 +1,49 @@
+{
+  "date": "2024-05-08",
+  "items": [
+    {
+      "id": "20240508-001",
+      "college": "Human Medicine",
+      "department": "Office of Medical Education Research and Development (OMERAD)",
+      "people": [
+        "Aron Sousa"
+      ],
+      "type": "press-release",
+      "headline": "Becoming Spartan MDs: Class of 2024 embarks on next chapter of medicine | MSUToday",
+      "summary": "Both Tran and Burton are new graduates from the College of Human Medicine and, motivated in part by personal experience, plan on careers helping patients and families dealing with cancer.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/05/becoming-spartan-mds-class-of-2024-embarks-on-next-chapter-of-medicine",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20240508-002",
+      "college": "Osteopathic Medicine",
+      "department": "Communications",
+      "people": [
+        "Terri Hughes-Lazzell"
+      ],
+      "type": "press-release",
+      "headline": "Ask the expert: Osteopathic medicine and its holistic approach to care | MSUToday",
+      "summary": "Physicians with D.O. degrees practice osteopathic medicine, while allopathic medicine is practiced by physicians with M.D. degrees.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/05/ask-the-expert-osteopathic-medicine-and-its-holistic-approach-to-care",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

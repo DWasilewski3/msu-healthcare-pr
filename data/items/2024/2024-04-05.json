@@ -1,0 +1,30 @@
+{
+  "date": "2024-04-05",
+  "items": [
+    {
+      "id": "20240405-001",
+      "college": "Human Medicine",
+      "department": "Communication",
+      "people": [
+        "Maria Lapinski",
+        "Mona Hanna",
+        "Nicole Jones",
+        "Kenyetta Dotson"
+      ],
+      "type": "press-release",
+      "headline": "10 years later... MSU experts are available to comment on what’s next for Flint | MSUToday",
+      "summary": "Over 300 students from the colleges of Human Medicine, Osteopathic Medicine and Nursing are engaged in Flint, along with faculty, staff and researchers.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/04/10-years-later-flint-expert-advisory",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

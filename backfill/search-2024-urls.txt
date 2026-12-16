@@ -1,0 +1,63 @@
+# Query: "MSU College of Human Medicine" 2024
+https://msutoday.msu.edu/news/2024/10/human-medicine-collaboration-with-indigenous-communities-brings-tribal-health-training-med-students
+https://msutoday.msu.edu/news/2024/10/from-research-to-real-world-health-the-power-of-strategic-partnerships
+https://msutoday.msu.edu/news/2024/12/msu-chm-occ-sign-early-admission-agreement
+https://www.oaklandcc.edu/news/press-releases/occmsu
+
+# Query: site:msutoday.msu.edu "College of Human Medicine" 2024
+https://msutoday.msu.edu/news/2024/01/msu-researchers-find-early-promising-glioblastoma-treatment
+https://msutoday.msu.edu/news/2024/02/msu-college-of-human-medicine-hosts-inaugural-remembrance-conference-to-address-gun-violence
+https://msutoday.msu.edu/news/2024/05/becoming-spartan-mds-class-of-2024-embarks-on-next-chapter-of-medicine
+https://msutoday.msu.edu/news/2024/06/traverse-city-street-medicine-offers-vital-care-to-unhoused-patients
+https://msutoday.msu.edu/news/2024/08/msu-advances-rural-health-care-through-education-innovation
+https://msutoday.msu.edu/news/2024/11/msu-corewell-mark-17-year-partnership
+
+# Query: site:msutoday.msu.edu/news/2024 "College of Human Medicine" OR "College of Nursing" OR "Osteopathic Medicine"
+https://msutoday.msu.edu/news/2024/11/long-serving-msu-faculty-staff-honored-for-decades-of-service
+
+# Query: "Michigan State" "College of Osteopathic Medicine" 2024
+https://msutoday.msu.edu/news/2024/07/osteopathic-med-ranking-1
+https://www.aacom.org/news-reports/news/2024/07/24/osteopathic-medical-schools-lead-the-nation-in-primary-care-and-rural-health-rankings
+
+# Query: site:msutoday.msu.edu "Osteopathic Medicine" 2024
+https://msutoday.msu.edu/news/2024/05/ask-the-expert-osteopathic-medicine-and-its-holistic-approach-to-care
+https://msutoday.msu.edu/news/2024/05/new-osteopathic-physicians-in-us-and-africa
+https://msutoday.msu.edu/news/2024/05/womens-health-month-experts
+https://msutoday.msu.edu/news/2024/06/omm-hands-on-approach
+https://msutoday.msu.edu/news/2024/07/msu-expert-how-malaria-affects-children
+https://msutoday.msu.edu/news/2024/08/first-class-spartan-physicians-assistants
+https://msutoday.msu.edu/news/2024/12/ask-the-expert-msu-changing-discussion-about-obesity
+https://msutoday.msu.edu/news/2024/12/graduate-voice-the-benefits-of-being-an-msu-educated-physician-serving-michigan-residents
+https://msutoday.msu.edu/news/2024/12/msucom-professors-international-work-brings-together-osteopathic-medicine
+https://msutoday.msu.edu/news/2024/12/student-view-bridging-medicine-and-motorsports-my-journey-from-medical-school-to-the-race-track
+
+# Query: site:msutoday.msu.edu "College of Nursing" 2024
+https://msutoday.msu.edu/news/2024/07/nurse-practitioner-clinic-provides-education-training
+https://msutoday.msu.edu/news/2024/11/aan-honors-msu-nursing-faculty
+https://msutoday.msu.edu/news/2024/11/three-faculty-honored-contributions-nursing-education
+
+# Query: "Henry Ford" "Michigan State" medicine OR nursing OR partnership 2024
+https://www.henryford.com/news/2024/06/henry-ford-msu-groundbreaking
+https://www.detroitchamber.com/henry-ford-health-michigan-state-university-break-ground-on-335m-research-facility/
+
+# Query: henryfordmsu.org/news 2024
+https://henryfordmsu.org/news-and-events/news/2024/11/msu-research-foundation-announces-second-cohort-of-conquer-accelerator-in-detroit
+
+# Query: site:msutoday.msu.edu "Rx Kids" 2024
+https://msutoday.msu.edu/news/2024/01/city-of-flint-rx-kids
+https://msutoday.msu.edu/news/2024/04/10-years-later-flint-expert-advisory
+https://msutoday.msu.edu/news/2024/07/msu-to-receive-32m-in-state-funding-for-academic-research-and-community-programming
+https://msutoday.msu.edu/news/2024/08/kalamazoo-rx-kids-groundbreaking-2025
+
+# Query: site:freep.com "College of Human Medicine" 2024
+https://www.freep.com/story/news/local/michigan/2024/12/28/random-shooting-spree-oxford-psychologist-teacher-barbara-wolf/77293647007/
+
+# Query: site:wkar.org "Henry Ford" "Michigan State" 2024
+https://www.wkar.org/show/msu-today-with-russ-white/2024-06-17/a-catalyst-for-change-henry-ford-health-michigan-state-university-celebrate-groundbreaking-of-research-center-in-detroit
+
+# Query: site:detroitnews.com "Henry Ford" "Michigan State" 2024
+https://www.detroitnews.com/story/news/local/michigan/2024/06/17/officials-groundbreaking-detroit-research-center/74125718007/
+https://www.detroitnews.com/story/news/local/detroit-city/2024/10/01/hospital-merger-ascension-michigan-henry-ford-health/75450771007/
+
+# Query: site:crainsdetroit.com "Henry Ford" "Michigan State" 2024
+https://www.crainsdetroit.com/health-care/henry-ford-health-msu-gilberts-break-ground-new-center

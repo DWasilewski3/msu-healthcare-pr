@@ -1,0 +1,25 @@
+{
+  "date": "2024-06-14",
+  "items": [
+    {
+      "id": "20240614-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "Osteopathic Manipulative Medicine — a hands-on approach to patient care | MSUToday",
+      "summary": "Today, more than 11% of physicians are osteopathic doctors and 25% of all medical students in the U.S. study osteopathic medicine.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2024/06/omm-hands-on-approach",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
