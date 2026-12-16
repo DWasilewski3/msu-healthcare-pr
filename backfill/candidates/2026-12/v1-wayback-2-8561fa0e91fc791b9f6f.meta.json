@@ -1,0 +1,4 @@
+{
+  "status": 200,
+  "url": "https://web.archive.org/cdx/search/cdx?url=osteopathicmedicine.msu.edu/news*&from=20261201&to=20261213&output=json&fl=original,timestamp,statuscode&filter=statuscode:200&collapse=urlkey&limit=80"
+}
