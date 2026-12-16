@@ -1743,7 +1743,7 @@ def run_from_urls(path: Path) -> dict:
     fresh = [url for url in urls if url not in known]
     notes.append(f"Search URLs already archived {len(urls) - len(fresh)}")
     records = [_search_record(url) for url in fresh]
-    cache_month = "search-2026"
+    cache_month = path.stem[:-5] if path.stem.endswith("-urls") else path.stem
     try:
         records = confirm_pages(records, cache_month, notes, outside_cap=max(len(records), 1), campus_uncapped=True)
     except Exception as exc:
@@ -1779,7 +1779,9 @@ def run_from_urls(path: Path) -> dict:
     docs = _load_archive()
     result = _commit_news_items(candidates, docs, seen, people_doc)
     touched = sorted(set(result["added_by_month"]) | set(result["merged_by_month"]))
-    year_months = [f"2026-{index:02d}" for index in range(1, 13)]
+    years = re.findall(r"20\d\d", path.stem)
+    year_months = [f"{year}-{index:02d}" for year in years for index in range(1, 13)]
+    record_key = "search_pass" if path.stem == "search-2026-urls" else "search_pass_refill"
 
     def payload_for(month: str) -> dict:
         return {
@@ -1793,7 +1795,7 @@ def run_from_urls(path: Path) -> dict:
             "notes": notes + ["Drop counts are for the whole search, not this month alone."],
         }
 
-    _record_pass(progress, "search_pass", year_months + [month for month in touched if month not in year_months], payload_for)
+    _record_pass(progress, record_key, list(dict.fromkeys(year_months + touched)), payload_for)
     save_json(BACKFILL / "seen.json", seen)
     save_json(BACKFILL / "people-found-not-in-reference.json", people_doc)
     save_json(BACKFILL / "progress.json", progress)
