@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-22",
+  "items": [
+    {
+      "id": "20261022-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "BODYWELLE Dr . Alonso Martin Explains the Benefits of Botox for Facial ...",
+      "summary": "After receiving his MD from Michigan State University College of Human Medicine, he trained in family medicine at UC Irvine Medical Center and was nominated there for Resident of the Year.",
+      "sources": [
+        {
+          "name": "pr-inside.com",
+          "url": "https://www.pr-inside.com/bodywelle-s-dr-alonso-martin-explains-the-benefits-of-botox-for-facial-r5236235.htm",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

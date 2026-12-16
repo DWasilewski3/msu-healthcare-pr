@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-16",
+  "items": [
+    {
+      "id": "20261016-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "Spartan Bus Tour heads to southern Michigan to strengthen community connections",
+      "summary": "Along the way, participants will visit farms, research facilities, healthcare organizations, businesses and historic sites that reflect the region’s industries, communities and connections to MSU. De Schaaf said \"If you think of Michigan as the United States, our part of the state is California\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2026/10/spartan-bus-tour-southern-michigan",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
