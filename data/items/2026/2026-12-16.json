@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "id": "20261216-001",
+      "college": "Human Medicine",
+      "department": "Psychology",
+      "people": [
+        "Kelly Klump"
+      ],
+      "type": "news",
+      "headline": "WILX: MSU researchers study why some women develop psychotic symptoms during perimenopause",
+      "summary": "WILX reported on a study co-led by MSU professor Kelly Klump into why some women may experience psychotic symptoms during perimenopause. The story says the project builds on research that tracked hormone levels and symptoms in 750 women ages 40 to 61, and that researchers will use MSU Twin Registry data to look at genetic differences.",
+      "sources": [
+        {
+          "name": "WILX News 10",
+          "url": "https://www.wilx.com/2026/12/16/msu-researchers-study-psychotic-symptoms-during-perimenopause/",
+          "tier": 3
+        },
+        {
+          "name": "WILX News 10 (video)",
+          "url": "https://www.wilx.com/video/2026/12/15/msu-researchers-explore-psychosis-perimenopause/",
+          "tier": 3
+        }
+      ],
+      "score": 46,
+      "score_reason": "Local TV news (tier 3, about 12 of 40), TV news feature on a $3.7 million NIMH-funded study (12 of 25), 1 outlet with a companion video segment (5 of 15), women's mental health interest (12 of 15), aired Dec 15 evening (5 of 5). Klump is listed in the Henry Ford Health + MSU researcher directory under Psychology in Human Medicine; the story does not mention Henry Ford Health.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261216-002",
+      "college": "Human Medicine",
+      "department": "Otolaryngology",
+      "people": [
+        "John Craig",
+        "Pedro Bonilla"
+      ],
+      "type": "publication",
+      "headline": "Cadaver study traces the trigeminal origins of the anterior nasal nerves",
+      "summary": "A cadaveric dissection study in the International Forum of Allergy & Rhinology reports that horizontal anterior nasal nerves originated from the infraorbital nerve (V2), vertical anterior nasal nerves likely originated from the anterior ethmoidal nerve (V1), and the anterolateral nasal wall most commonly represents a V1/V2 watershed region. Craig lists Henry Ford Health and the MSU College of Human Medicine; Bonilla lists the MSU College of Human Medicine.",
+      "sources": [
+        {
+          "name": "International Forum of Allergy & Rhinology (DOI)",
+          "url": "https://doi.org/10.1002/alr.70326",
+          "tier": 2
+        }
+      ],
+      "score": 38,
+      "score_reason": "Respected specialty journal (tier 2, about 20 of 40), anatomical dissection study (6 of 25), 1 outlet (3 of 15), rhinology interest (5 of 15), published online Dec 16 (4 of 5). Henry Ford Health employee Craig is credited because he lists an MSU College of Human Medicine affiliation; Bonilla is not on the current roster and is matched on stated MSU affiliation.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261216-003",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Nigel Paneth",
+        "Jean M Kerver"
+      ],
+      "type": "publication",
+      "headline": "Placental fetal vascular malperfusion linked to higher risk of inflammatory skin conditions in infants",
+      "summary": "A study in Placenta using the Michigan Archive for Research on Child Health cohort found that placental fetal vascular malperfusion was associated with an increased risk of atopic or seborrheic dermatitis in infants in a severity-dependent manner. Placental transcriptomic analysis identified shared pathway changes between the placental finding and infant skin disorders.",
+      "sources": [
+        {
+          "name": "Placenta (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192300/",
+          "tier": 2
+        }
+      ],
+      "score": 36,
+      "score_reason": "Specialty journal (tier 2, about 20 of 40), original cohort study (8 of 25), 1 outlet (3 of 15), infant health interest (3 of 15), indexed Dec 15 (2 of 5).",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261216-004",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "people": [
+        "Jeremy Prokop"
+      ],
+      "type": "publication",
+      "headline": "Review describes hyperinflammatory sepsis in adults and children",
+      "summary": "A review in Seminars in Respiratory and Critical Care Medicine describes hyperinflammatory sepsis, including macrophage activation-like syndrome, and treatments such as interleukin-1 receptor antagonist protein and blood purification. Prokop lists the MSU College of Human Medicine Department of Pediatrics in Grand Rapids.",
+      "sources": [
+        {
+          "name": "Seminars in Respiratory and Critical Care Medicine (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192827/",
+          "tier": 2
+        },
+        {
+          "name": "Seminars in Respiratory and Critical Care Medicine (Thieme)",
+          "url": "https://www.thieme-connect.de/products/ejournals/abstract/10.1055/a-3009-1460",
+          "tier": 2
+        }
+      ],
+      "score": 34,
+      "score_reason": "Specialty journal (tier 2, about 20 of 40), review article (6 of 25), 1 outlet (3 of 15), sepsis care interest (3 of 15), indexed Dec 15 (2 of 5). Roster lists Prokop in Pharmacology and Toxicology; department set per the paper's stated affiliation.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261216-005",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "John D Maskill",
+        "Donald R Bohay"
+      ],
+      "type": "publication",
+      "headline": "Case report describes diaphyseal engaging tibial component for revision total ankle arthroplasty with bone loss",
+      "summary": "A JBJS Case Connector report describes two cases of revision total ankle arthroplasty with metaphyseal bone loss treated with a diaphyseal engaging tibial component. Maskill and Bohay list the Grand Rapids Orthopaedic Foot and Ankle Fellowship and the Michigan State College of Human Medicine in Grand Rapids.",
+      "sources": [
+        {
+          "name": "JBJS Case Connector (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43194359/",
+          "tier": 2
+        }
+      ],
+      "score": 26,
+      "score_reason": "Specialty case-report journal (tier 2, about 16 of 40), two-case report (3 of 25), 1 outlet (3 of 15), limited public interest (2 of 15), indexed Dec 16 (2 of 5). Authors not found in current roster; matched on stated MSU affiliation.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
