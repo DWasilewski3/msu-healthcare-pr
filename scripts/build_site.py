@@ -87,6 +87,9 @@ def esc(value: object) -> str:
     return html.escape(str(value), quote=True)
 
 
+DAILY_START = "2026-12-14"
+
+
 def display_date(iso: str) -> str:
     parsed = datetime.strptime(iso, "%Y-%m-%d")
     return f"{parsed.strftime('%B')} {parsed.day}, {parsed.year}"
@@ -441,6 +444,11 @@ def render_page(
         closed = '<p class="banner">Closed year. This is the final archive page for the year.</p>'
     elif year > utc_year:
         closed = '<p class="banner">This year is open. Items appear after the bot commits them.</p>'
+    started = display_date(DAILY_START)
+    accuracy = (
+        f'<p class="accuracy">Daily runs started <time datetime="{esc(DAILY_START)}">{esc(started)}</time>. '
+        "The record is more accurate from that date on.</p>"
+    )
 
     date_values = sorted(content_dates)
     min_attr = f' min="{esc(date_values[0])}"' if date_values else ""
@@ -460,6 +468,7 @@ def render_page(
             "UPDATED_ISO": esc(updated),
             "UPDATED_DISPLAY": esc(display_date(updated)),
             "CLOSED_NOTE": closed,
+            "ACCURACY_NOTE": accuracy,
             "YEAR_NAV": year_nav(years, year, prefix),
             "SUMMARY": render_summary(items, changes),
             "COLLEGE_OPTIONS": option_list([(college, college) for college in COLLEGES]),

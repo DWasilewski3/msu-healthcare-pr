@@ -87,11 +87,13 @@ h1 {
 
 .lede,
 .updated,
+.accuracy,
 .banner {
   margin: 0.45rem 0 0;
 }
 
-.lede {
+.lede,
+.accuracy {
   max-width: 40rem;
 }
 
