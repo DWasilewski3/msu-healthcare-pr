@@ -50,6 +50,26 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250910-003",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Hackel : New animal shelter should be in more visible location",
+      "summary": "Hackel had also suggested Michigan State University’s veterinarian program could get involved. But MCC said \"They have an incredible program there. The tech program is a very sought-after program.\".",
+      "sources": [
+        {
+          "name": "macombdaily.com",
+          "url": "https://www.macombdaily.com/2025/09/10/hackel-new-animal-shelter-should-be-in-more-visible-location/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

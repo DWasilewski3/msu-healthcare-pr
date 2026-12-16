@@ -2013,7 +2013,34 @@
         "Bot wall on https://doi.org/10.1016/j.jemermed.2025.09.025",
         "Bot wall on https://doi.org/10.1001/jamasurg.2025.3429",
         "Re-opened 23 items; dropped 12"
-      ]
+      ],
+      "news_pass": {
+        "finished": "2026-12-15T19:27:51-05:00",
+        "candidates": 5,
+        "kept_new": 1,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 1,
+        "dropped_unverified": 0,
+        "notes": [
+          "GDELT query 0 status 429",
+          "GDELT query 3 status 429",
+          "GDELT candidates 9",
+          "EurekAlert query 0 links 50",
+          "EurekAlert query 1 links 12",
+          "EurekAlert query 2 links 50",
+          "EurekAlert query 3 links 0",
+          "EurekAlert candidates 112",
+          "Wayback msutoday.msu.edu/news/* status 0",
+          "Wayback humanmedicine.msu.edu/news/* status 0",
+          "Wayback nursing.msu.edu/news* status 200",
+          "Wayback henryfordmsu.org/news* status 503",
+          "Wayback candidate URLs 25",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "News pages confirmed 5 of 146; campus 139 outside 7 capped 0",
+          "Re-opened 1 items; dropped 0"
+        ]
+      }
     },
     "2025-10": {
       "status": "done",
