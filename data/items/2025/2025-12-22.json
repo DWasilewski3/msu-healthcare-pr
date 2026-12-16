@@ -1,0 +1,25 @@
+{
+  "date": "2025-12-22",
+  "items": [
+    {
+      "id": "20251222-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Two transformational brownfield projects approved in West Michigan , here what to expect",
+      "summary": "Bliss is now assistant dean of external relations at Michigan State University College of Human Medicine but th. Jamie McCarthy said \"This plan reflects years of collaboration and a shared commitment to reinvesting in Kalamazoo’s core\".",
+      "sources": [
+        {
+          "name": "wwmt.com",
+          "url": "https://wwmt.com/news/local/two-transformational-brownfield-projects-approved-kalamazoo-west-michigan-grand-rapids-kalamazoo-wwmt",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
