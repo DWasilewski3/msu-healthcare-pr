@@ -1,34 +1,34 @@
 # Backfill final report
 
-Window: 2024-01-01 through 2026-12-13. Threshold stayed at 25 for publications. A later news pass kept verified campus headlines, press releases, and outside coverage even when the score was under 25. Year pages are under the 15 MB limit, so nothing was dropped to shrink them.
+Window: 2024-01-01 through 2026-12-13. Threshold stayed at 25 for publications. A later news pass kept verified campus headlines, press releases, and outside coverage even when the score was under 25. A 16 December 2026 pass opened web-search results and appended 2026 OpenAlex papers at the same floor. Year pages are under the 15 MB limit, so nothing was dropped to shrink them.
 
 | Year | HTML size |
 | --- | ---: |
 | 2024 | 399 KB |
-| 2025 | 731 KB |
-| 2026 | 209 KB |
+| 2025 | 735 KB |
+| 2026 | 1,036 KB |
 
 Kept items are the scored records in `data/items/`. Dropped counts are `dropped_low_score` from the publication pass in `backfill/progress.json`. Risk items, Henry Ford Health + MSU items, and verified news and press releases were kept even when the score was under 25.
 
 ## Totals
 
-658 items kept. The publication pass dropped 4,007 items under the score threshold. The news pass did not add to that drop count.
+1,108 items kept. Publication scoring dropped 6,236 items under the score threshold. Of those, 2,229 are 2026 OpenAlex papers under the floor. The news pass did not add to that drop count.
 
 | Year | Kept | Dropped under 25 | Risk | Henry Ford Health + MSU |
 | --- | ---: | ---: | ---: | ---: |
 | 2024 | 196 | 1,512 | 12 | 112 |
-| 2025 | 381 | 1,848 | 9 | 263 |
-| 2026 | 81 | 647 | 7 | 42 |
+| 2025 | 382 | 1,848 | 9 | 263 |
+| 2026 | 530 | 2,876 | 11 | 394 |
 
-2026 covers January through 13 December. The newest backfill day file is 2026-11-30. December 1-13 2026 produced no kept items.
+2026 covers January through 13 December. The newest backfill day file is 2026-11-30. December 1-13 2026 produced no kept items. OpenAlex stopped on 1 December 2026 with status 429, before any December day was read.
 
 ### By type
 
 | Year | Publication | Risk | News | Press release | Appointment |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 2024 | 129 | 12 | 48 | 7 | 0 |
-| 2025 | 320 | 9 | 46 | 5 | 1 |
-| 2026 | 44 | 7 | 22 | 8 | 0 |
+| 2025 | 320 | 9 | 46 | 5 | 2 |
+| 2026 | 471 | 11 | 22 | 25 | 1 |
 
 No kept item has type grant, award, conference, or social.
 
@@ -37,8 +37,8 @@ No kept item has type grant, award, conference, or social.
 | Year | Human Medicine | Osteopathic Medicine | Nursing |
 | --- | ---: | ---: | ---: |
 | 2024 | 161 | 31 | 4 |
-| 2025 | 340 | 37 | 4 |
-| 2026 | 70 | 6 | 5 |
+| 2025 | 340 | 37 | 5 |
+| 2026 | 468 | 41 | 21 |
 
 ## Top 10 scores by year
 
@@ -72,16 +72,16 @@ Ties at 70 are ordered by headline.
 
 ### 2026
 
-1. 78, 2026-06-11, Human Medicine, publication. Remote Monitoring Approaches to Reduce Readmissions After Infection and Sepsis: A Randomized Clinical Trial.
-2. 70, 2026-08-21, Human Medicine, publication. Adherence to Sedative Weaning Opportunities and Length of Stay for Critically Ill Children.
-3. 70, 2026-06-24, Human Medicine, publication. Clinical Implications of Minipuberty.
-4. 70, 2026-09-22, Osteopathic Medicine, publication. Decision Moments and Pulmonary Embolism Diagnostic Quality in the Emergency Department.
-5. 70, 2026-06-17, Human Medicine, publication. Gestational Exposure to 10 Classes of Priority Chemicals and Birth Outcomes in the ECHO Cohort.
-6. 70, 2026-09-16, Human Medicine, publication. Microbiota-derived indole limits Campylobacter jejuni colonization by inhibiting respiration and metabolism.
-7. 70, 2026-06-03, Human Medicine, publication. Obexelimab for the Treatment of IgG4-Related Disease.
-8. 70, 2026-02-16, Human Medicine, publication. One Health horsepower in hemostasis: SEL1Lecting stable platelet adhesion.
-9. 70, 2026-09-08, Human Medicine, publication. Residential Lead Service Lines and Child Blood Lead Levels in Flint, Michigan, 2010-2019.
-10. 70, 2026-04-09, Human Medicine, publication. Survival and Treatment Patterns in Stage III Inflammatory and Noninflammatory Breast Cancer.
+1. 78, 2026-03-23, Osteopathic Medicine, publication. Effects of Exercise and Intensive Vascular Risk Reduction on Cognitive Function in Older Adults: A Randomized Clinical Trial.
+2. 78, 2026-10-30, Human Medicine, publication. Performance of 0/1 h versus 0/3 h pathways in patients with suspected myocardial infarction: a systematic review and individual participant data meta-analysis of randomised controlled trials.
+3. 78, 2026-06-11, Human Medicine, publication. Remote Monitoring Approaches to Reduce Readmissions After Infection and Sepsis: A Randomized Clinical Trial.
+4. 78, 2026-02-20, Osteopathic Medicine, publication. The 201 Trial: a placebo-controlled randomized phase 2 study of safety and tolerance of the c-Abl kinase inhibitor risvodetinib in untreated Parkinson’s disease.
+5. 70, 2026-01-09, Human Medicine, publication. 3D organotypic skin models recapitulate autoantibody-driven pemphigus pathomechanisms and targeted therapeutic response.
+6. 70, 2026-07-27, Human Medicine, publication. A Call to Center the Individual in Cardiovascular Prevention—Different Systems, Similar Outcomes.
+7. 70, 2026-09-28, Osteopathic Medicine, publication. A SUPER Way to Avoid the Lost Decades of Care After Anterior Cruciate Ligament Reconstruction.
+8. 70, 2026-06-23, Human Medicine, publication. A dynamic RNA hub facilitates activation-induced cytidine deaminase recruitment to the immunoglobulin heavy-chain locus.
+9. 70, 2026-06-01, Human Medicine, publication. A human model of progressive pancreatic neoplasia and cancer.
+10. 70, 2026-09-24, Human Medicine, publication. A knockin Ntsr1Flp driver enables intersectional and systemic targeting of heterogeneous midbrain dopamine circuits.
 
 ## Source tiers
 
@@ -95,7 +95,7 @@ The scorer treats Nature Communications and Cell Reports as tier 1. The written 
 
 ## People outside the reference list
 
-451 people appear on kept items and are absent from `data/researchers.json`. They are listed in `backfill/people-found-not-in-reference.json` and were not added to the reference file.
+931 people appear on kept items and are absent from `data/researchers.json`. They are listed in `backfill/people-found-not-in-reference.json` and were not added to the reference file.
 
 ## Coverage gaps
 
@@ -103,11 +103,11 @@ Official social accounts were left uncovered. Collection would have required a l
 
 Pediatrics, Surgery, and Emergency Medicine remain thin. The reference list already records those directories as gaps, and a bare department name was not assigned to a college when Human Medicine and Osteopathic Medicine both use it.
 
-Nursing is 4 items in 2024, 4 in 2025, and 5 in 2026. PubMed was queried for the College of Nursing. Almost all of those papers scored under 25. The news pass added the 2024 nursing items and three of the 2026 items.
+Nursing is 4 items in 2024, 5 in 2025, and 21 in 2026. PubMed was queried for the College of Nursing. Almost all of those papers scored under 25. The news pass added the 2024 nursing items. The web search added the interim-dean notes, the research-funding ranking, and the U.S. News climb. The OpenAlex refill added the rest of the 2026 nursing papers.
 
 Grants were queried through NIH RePORTER, NSF, and the first page of USAspending. Non-competing NIH awards under $1 million were omitted. No kept item has type grant or award. Many health-college awards could not be tied to one of the three colleges from the agency text.
 
-OpenAlex uses institution `I87216513`, one day at a time. The free daily budget for this IP is 1,000 requests. After that, OpenAlex returned 429. These months have no OpenAlex works: 2024-07 through 2024-12, and 2025-10 through 2026-12. 2024-06 is partial (79 works, then 429 from 3 June). PubMed and Europe PMC still ran in those months. No OpenAlex API key was requested.
+OpenAlex uses institution `I87216513`, one day at a time. The free daily budget for this IP is 1,000 requests. After that, OpenAlex returned 429. These months have no OpenAlex works: 2024-07 through 2024-12, and 2025-10 through 2025-12. 2024-06 is partial (79 works, then 429 from 3 June). 2026-01 through 2026-11 were read on 16 December 2026. The first request for 2026-12-01 returned 429, so 1-13 December 2026 still has no OpenAlex works. PubMed and Europe PMC still ran in the earlier empty months. No OpenAlex API key was requested.
 
 CourtListener returned 401 because the public search requires a token. A few months timed out instead. No court records were added.
 
@@ -127,18 +127,49 @@ A quote is copied into `summary` only when the opened page contains the sentence
 
 Official college hosts supply the college when the article text does not name one: `humanmedicine.msu.edu` is Human Medicine, `osteopathicmedicine.msu.edu` is Osteopathic Medicine, and `nursing.msu.edu` is Nursing. MSU Today, Henry Ford Health + MSU, and outside outlets still need a college phrase or a single health-unit department in the page text.
 
+## 2026 web search and OpenAlex refill
+
+The 2026 year page had 81 items because OpenAlex had returned 429 for every day of 2026 and the college newsrooms were blocked or empty. This pass did not rebuild earlier months and did not use `--force`. The publication floor stayed at 25.
+
+Web search used these queries:
+
+- "MSU College of Human Medicine" 2026
+- "College of Osteopathic Medicine" "Michigan State" 2026
+- "College of Nursing" "Michigan State University" 2026
+- "Henry Ford" "Michigan State" medicine 2026
+- msutoday.msu.edu "College of Human Medicine" 2026
+- "College of Human Medicine" "Detroit Free Press" 2026
+- "College of Human Medicine" OR "College of Osteopathic Medicine" MLive 2026 Michigan State
+- "Michigan State" "College of Human Medicine" "Lansing State Journal" 2026
+- "Michigan State" "College of Human Medicine" 2026 "Detroit News" OR "Bridge Michigan"
+- "College of Human Medicine" 2026 WKAR OR "Michigan Public" OR Crain's OR STAT
+- "College of Nursing" "Michigan State" 2026 appointed OR grant OR award OR dean OR ranking
+- "College of Osteopathic Medicine" Michigan State 2026 dean OR match OR commencement OR grant OR appointed
+- msutoday.msu.edu/news/2026 "College of Human Medicine" OR "College of Nursing" OR "Osteopathic Medicine"
+- henryfordmsu.org/news 2026 Michigan State
+- "Rx Kids" OR "College of Human Medicine" 2026 "Bridge Michigan" OR STAT "Michigan State"
+- "College of Human Medicine" 2026 July OR August OR November OR December Michigan State
+- "Magrath Community Engagement Award" MSU "College of Human Medicine" 2026
+- msutoday.msu.edu/news/2026/01 OR msutoday.msu.edu/news/2026/07 OR msutoday.msu.edu/news/2026/12 "College of Human Medicine" OR "College of Nursing"
+
+49 https URLs were listed. 2 were already archived. Each remaining page was opened. 25 of 47 confirmed. The pass added 19 stories and merged 2 duplicates into existing items. One new story is filed on 2025-12-18: Linda Weglicki recommended as interim dean of the College of Nursing. The 2026 stories include the presidential One Health update, Match Day, the Henry Ford Health match, the trustee release on unifying the two medical colleges, the College of Nursing research ranking and U.S. News climb, the interim dean's first note, the five-year Henry Ford Health + MSU partnership note, the NIH women's health award, the Magrath finalist and winner notes, and the 20 November presidential letter on that award.
+
+Incapsula blocked healthcare.msu.edu, humanmedicine.msu.edu, osteopathicmedicine.msu.edu, and publichealth.msu.edu. Those walls were not bypassed. A page was kept only when it returned HTTP 200, named Michigan State or one of the three colleges, and had a publication date from 2024-01-01 through 2026-12-13. Detroit Free Press, MLive, Lansing State Journal, Detroit News, Bridge Michigan, Crain's Detroit, STAT, WKAR, and Michigan Public were in the queries. Hits that did not confirm were not filed. Archive.org snapshots were not used as sources. Day files 2026-12-14 and 2026-12-15 were not edited.
+
+OpenAlex was probed again after the daily budget reset. Requests for 2026-01 through 2026-11 returned 200: 11,356 works from institution `I87216513`. After merging duplicates, 431 new items were appended. 2,229 other works scored under 25. 8,646 did not map to one of the three colleges. Henry Ford Health + MSU items and risk items stayed in under 25, which is the existing keep rule. The first request for 2026-12-01 returned 429, and the refill stopped there. No API key was requested. December 1-13 remains empty.
+
 ## Validation and push
 
-`python scripts/validate.py` reported `Validated 387 data files.` `python scripts/build_site.py` wrote `site/2024/index.html` (408,745 bytes), `site/2025/index.html` (748,998 bytes), and `site/2026/index.html` (213,962 bytes). The year selector lists 2026, 2025, and 2024.
+`python scripts/validate.py` reported `Validated 548 data files.` `python scripts/build_site.py` wrote `site/2024/index.html` (408,745 bytes), `site/2025/index.html` (752,428 bytes), and `site/2026/index.html` (1,061,342 bytes). The year selector lists 2026, 2025, and 2024. `site/2026/index.html` is under the 15 MB stop.
 
-Publication months were committed as `Backfill YYYY-MM`. News months were committed as `Backfill news YYYY-MM` and pushed to `origin/main`. Day files dated 2026-12-14 and 2026-12-15 belong to the daily bot and were left in place. No item id collides. `data/state.json` is set to `last_run` `2026-12-14T00:00:00-05:00`, `last_item_date` `2026-11-30`, and `cursor` `backfill-complete-2026-12-13`.
+Publication months were committed as `Backfill YYYY-MM`. News months were committed as `Backfill news YYYY-MM` and pushed to `origin/main`. The search and OpenAlex refill is committed with this report. Day files dated 2026-12-14 and 2026-12-15 belong to the daily bot and were left in place. No item id collides. `data/state.json` is set to `last_run` `2026-12-14T00:00:00-05:00`, `last_item_date` `2026-11-30`, and `cursor` `backfill-complete-2026-12-13`. `last_item_date` was not moved, because no new backfill day after 2026-11-30 falls on or before 2026-12-13.
 
 ## For David to review
 
 - The daily bot has already written 2026-12-14 and 2026-12-15. `last_item_date` is the newest backfill day, 2026-11-30. Before the next daily run, decide whether the bot should start after 2026-12-15 so it does not rewrite November and December.
-- 451 names in `backfill/people-found-not-in-reference.json` are on kept items and are absent from `data/researchers.json`.
+- 931 names in `backfill/people-found-not-in-reference.json` are on kept items and are absent from `data/researchers.json`.
 - Several score-70 papers are weak PR stories that stayed because the reference lists an author in a health college and the paper shows Michigan State. Examples include the nanoparticle protein-corona paper, the genome-wide association paper, and "Adaptability to climate change is difficult to predict."
 - The author correction on cerebral palsy scored 70 because it sits in a flagship journal.
 - Nature Communications and Cell Reports are tier 1 in `backfill/tools/scoring.py` and are described differently in `backfill/source-tier-list.json`.
-- OpenAlex from July 2024 through December 2024, and from October 2025 through December 2026, can be rerun on later days once the free daily budget resets. One day covers roughly six months of day-by-day queries.
+- OpenAlex from July 2024 through December 2024, from October 2025 through December 2025, and from 1 December 2026 through 13 December 2026, can be rerun on a later day once the free daily budget resets. The 16 December 2026 refill filled January through November 2026 and stopped on the first December request.
 - GitHub secret scanning found Google API keys inside cached copies of Frontiers, Hearst, and WJR pages. Those keys belong to the publishers. They were removed from git history, later cache writes redact the same pattern, and the three alerts were closed as false positives. GitHub can keep the old commit ids reachable until it garbage-collects the repository.
