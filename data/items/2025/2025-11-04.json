@@ -1,0 +1,25 @@
+{
+  "date": "2025-11-04",
+  "items": [
+    {
+      "id": "20251104-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "AACE : Obesity - Based Disease Care More Than Weight Reduction",
+      "summary": "The term adiposity-based chronic disease (ABCD) was introduced by the AACE in 2017 to identify obesity as a chronic condition, lead author Karl Nadolsky, DO, an endocrinologist at Michigan State University College of Human Medicine in East Lansing, Michigan, and colleagues wrote in the statement. Salt Lake City said \"Nearly a decade has passed since the previous Weight Bias Internalization Scale, during which obesity has been reframed from a behavioral challenge to a complex, chronic, relapsing disease\".",
+      "sources": [
+        {
+          "name": "medscape.com",
+          "url": "https://www.medscape.com/viewarticle/aace-obesity-based-disease-care-more-than-weight-reduction-2025a1000uac",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

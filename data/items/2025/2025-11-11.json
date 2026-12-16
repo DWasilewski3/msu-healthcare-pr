@@ -1,0 +1,45 @@
+{
+  "date": "2025-11-11",
+  "items": [
+    {
+      "id": "20251111-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Artificial food dyes on the chopping block : A health win or pricey change ?",
+      "summary": "fox17online.com published a story involving the College of Human Medicine. Virginia Tech said \"I think those large companies want to keep their customer happy and they think that this move is going to do that\".",
+      "sources": [
+        {
+          "name": "fox17online.com",
+          "url": "https://www.fox17online.com/life/food-and-drink/artificial-food-dyes-on-the-chopping-block-a-health-win-or-pricey-change",
+          "tier": 3
+        },
+        {
+          "name": "kbzk.com",
+          "url": "https://www.kbzk.com/life/food-and-drink/artificial-food-dyes-on-the-chopping-block-a-health-win-or-pricey-change",
+          "tier": 3
+        },
+        {
+          "name": "kpax.com",
+          "url": "https://www.kpax.com/life/food-and-drink/artificial-food-dyes-on-the-chopping-block-a-health-win-or-pricey-change",
+          "tier": 3
+        },
+        {
+          "name": "ktvq.com",
+          "url": "https://www.ktvq.com/life/food-and-drink/artificial-food-dyes-on-the-chopping-block-a-health-win-or-pricey-change",
+          "tier": 3
+        },
+        {
+          "name": "turnto23.com",
+          "url": "https://www.turnto23.com/life/food-and-drink/artificial-food-dyes-on-the-chopping-block-a-health-win-or-pricey-change",
+          "tier": 3
+        }
+      ],
+      "score": 33,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 15; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

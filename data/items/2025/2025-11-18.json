@@ -1,0 +1,25 @@
+{
+  "date": "2025-11-18",
+  "items": [
+    {
+      "id": "20251118-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "MSU mobilizes to address mounting food insecurity",
+      "summary": "In a strong show of support, over 30 campus units at Michigan State University are organizing to support various food and item collection efforts.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/11/msu-mobilizes-to-address-mounting-food-insecurity",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

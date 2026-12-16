@@ -2236,7 +2236,33 @@
         "wayback failed: The read operation timed out",
         "News pages confirmed 1 of 1; capped 0",
         "Re-opened 5 items; dropped 3"
-      ]
+      ],
+      "news_pass": {
+        "finished": "2026-12-15T19:40:05-05:00",
+        "candidates": 13,
+        "kept_new": 5,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 1,
+        "dropped_unverified": 0,
+        "notes": [
+          "GDELT query 2 status 429",
+          "GDELT candidates 15",
+          "EurekAlert query 0 links 50",
+          "EurekAlert query 1 links 12",
+          "EurekAlert query 2 links 50",
+          "EurekAlert query 3 links 0",
+          "EurekAlert candidates 112",
+          "Wayback msutoday.msu.edu/news/* status 0",
+          "Wayback nursing.msu.edu/news* status 200",
+          "Wayback henryfordmsu.org/news* status 0",
+          "Wayback candidate URLs 66",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "News pages confirmed 13 of 193; campus 180 outside 13 capped 0",
+          "Re-opened 5 items; dropped 0"
+        ]
+      }
     },
     "2025-12": {
       "status": "done",

@@ -1489,7 +1489,16 @@
     "https://msutoday.msu.edu/news/2025/10/michigan-makes-historic-investment-in-families-through-rx-kids": "20251008-001",
     "https://www.wnem.com/2025/10/08/michigan-invests-270m-rx-kids-program/": "20251008-002",
     "https://wrif.com/2025/10/08/state-boosts-rx-kids-cash-aid-for-new-mothers-and-infants/": "20251008-003",
-    "https://www.packers.com/news/packers-announce-updates-to-medical-staff-oct-9-2025": "20251009-001"
+    "https://www.packers.com/news/packers-announce-updates-to-medical-staff-oct-9-2025": "20251009-001",
+    "https://msutoday.msu.edu/news/2025/11/msu-mobilizes-to-address-mounting-food-insecurity": "20251118-001",
+    "https://www.medscape.com/viewarticle/aace-obesity-based-disease-care-more-than-weight-reduction-2025a1000uac": "20251104-001",
+    "https://www.thetimes-tribune.com/2025/11/16/people-on-the-move-november-16-2025/": "20251116-001",
+    "https://upnorthlive.com/news/local/msu-expands-rural-health-education-with-new-site-in-cadillac": "20251117-001",
+    "https://www.fox17online.com/life/food-and-drink/artificial-food-dyes-on-the-chopping-block-a-health-win-or-pricey-change": "20251111-001",
+    "https://www.kbzk.com/life/food-and-drink/artificial-food-dyes-on-the-chopping-block-a-health-win-or-pricey-change": "20251111-001",
+    "https://www.kpax.com/life/food-and-drink/artificial-food-dyes-on-the-chopping-block-a-health-win-or-pricey-change": "20251111-001",
+    "https://www.ktvq.com/life/food-and-drink/artificial-food-dyes-on-the-chopping-block-a-health-win-or-pricey-change": "20251111-001",
+    "https://www.turnto23.com/life/food-and-drink/artificial-food-dyes-on-the-chopping-block-a-health-win-or-pricey-change": "20251111-001"
   },
   "titles": {
     "impact mental health burden illness septicemia mortality among patients hospitalized cancer": "20240121-002",
@@ -2109,7 +2118,12 @@
     "makes historic investment families through kids": "20251008-001",
     "invests 270m kids program": "20251008-002",
     "boosts kids cash aid mothers infants": "20251008-003",
-    "packers announce updates medical staff": "20251009-001"
+    "packers announce updates medical staff": "20251009-001",
+    "mobilizes address mounting food insecurity": "20251118-001",
+    "aace obesity based disease care more than weight reduction": "20251104-001",
+    "people move november 2025": "20251116-001",
+    "expands rural health education site cadillac": "20251117-001",
+    "artificial food dyes chopping block health win pricey change": "20251111-001"
   },
   "awards": {}
 }

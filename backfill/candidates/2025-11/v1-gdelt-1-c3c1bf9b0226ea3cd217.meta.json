@@ -1,0 +1,4 @@
+{
+  "status": 200,
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22College+of+Osteopathic+Medicine%22+%22Michigan+State%22&mode=artlist&format=json&startdatetime=20251101000000&enddatetime=20251130235959&maxrecords=75&sourcelang=english"
+}

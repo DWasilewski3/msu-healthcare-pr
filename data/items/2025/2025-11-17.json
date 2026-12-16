@@ -1,0 +1,27 @@
+{
+  "date": "2025-11-17",
+  "items": [
+    {
+      "id": "20251117-001",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "people": [
+        "David Klee"
+      ],
+      "type": "news",
+      "headline": "MSU expands rural health education with new site in Cadillac",
+      "summary": "(WPBN/WGTU) - - Michigan State University's College of Human Medicine is extending its educational reach into northern Michigan with the launch of a new rural community health education site at Cadillac Hospital.",
+      "sources": [
+        {
+          "name": "upnorthlive.com",
+          "url": "https://upnorthlive.com/news/local/msu-expands-rural-health-education-with-new-site-in-cadillac",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

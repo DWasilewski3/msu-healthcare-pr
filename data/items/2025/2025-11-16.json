@@ -1,0 +1,25 @@
+{
+  "date": "2025-11-16",
+  "items": [
+    {
+      "id": "20251116-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "People on the Move , November 16 , 2025",
+      "summary": "thetimes-tribune.com published a story involving the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "thetimes-tribune.com",
+          "url": "https://www.thetimes-tribune.com/2025/11/16/people-on-the-move-november-16-2025/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
