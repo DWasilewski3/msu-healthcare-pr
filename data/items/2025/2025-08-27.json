@@ -1,0 +1,49 @@
+{
+  "date": "2025-08-27",
+  "items": [
+    {
+      "id": "20250827-001",
+      "college": "Human Medicine",
+      "department": "Office of Medical Education Research and Development (OMERAD)",
+      "people": [
+        "Aron Sousa"
+      ],
+      "type": "news",
+      "headline": "MSU expands public health research facility in Flint",
+      "summary": "wnem.com published a story involving Aron Sousa at the College of Human Medicine. Bishop Bernadel Jefferson said \"Yes, Flint had the problem before the water crisis, but our community has worked together with staff with the university. We are one\".",
+      "sources": [
+        {
+          "name": "wnem.com",
+          "url": "https://www.wnem.com/2025/08/27/msu-expands-public-health-research-facility-flint/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250827-002",
+      "college": "Human Medicine",
+      "department": "Office of Medical Education Research and Development (OMERAD)",
+      "people": [
+        "Aron Sousa"
+      ],
+      "type": "news",
+      "headline": "Michigan State University officially opens new Flint facility",
+      "summary": "abc12.com published a story involving Aron Sousa at the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "abc12.com",
+          "url": "https://www.abc12.com/news/education/michigan-state-university-officially-opens-new-flint-facility/article_0e08ba88-3da6-4322-ae64-fdfe9e242297.html",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
