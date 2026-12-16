@@ -1,0 +1,28 @@
+{
+  "date": "2026-09-23",
+  "items": [
+    {
+      "id": "20260923-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Beneath the Surface : How red light therapy works with David Ozog , MD",
+      "summary": "Ozog, MD, FAAD, FACMS, is chair of the department of dermatology at Michigan State University College of Human Medicine and the C.S. David Ozog said \"In your mind’s eye, most people can picture a rainbow which starts at blue on the lower end and goes to red at the top\".",
+      "sources": [
+        {
+          "name": "healio.com",
+          "url": "https://www.healio.com/news/dermatology/20260923/beneath-the-surface-how-red-light-therapy-works-with-david-ozog-md",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}
