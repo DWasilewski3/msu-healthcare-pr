@@ -30,6 +30,58 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20260309-002",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "people": [
+        "Herbert Aronow"
+      ],
+      "type": "publication",
+      "headline": "Intensive blood pressure control in heart failure with preserved ejection fraction: a symptom-modifying strategy",
+      "summary": "Herbert Aronow in Cardiovascular Medicine at the College of Human Medicine published a paper in Heart Failure Reviews.",
+      "sources": [
+        {
+          "name": "Heart Failure Reviews",
+          "url": "https://doi.org/10.1007/s10741-026-10600-y",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260309-003",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Dawit Worku",
+        "Alehegn E Gelaye",
+        "Sara Gezahegn"
+      ],
+      "type": "publication",
+      "headline": "Gemcitabine-Induced Lung Injury Masquerading as ARDS in a Patient With Metastatic Renal Medullary Carcinoma: A Case Report",
+      "summary": "Dawit Worku and colleagues at the College of Human Medicine published a paper in Cureus.",
+      "sources": [
+        {
+          "name": "Cureus",
+          "url": "https://doi.org/10.7759/cureus.104939",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

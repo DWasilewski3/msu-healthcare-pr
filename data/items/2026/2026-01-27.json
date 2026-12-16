@@ -1,0 +1,30 @@
+{
+  "date": "2026-01-27",
+  "items": [
+    {
+      "id": "20260127-001",
+      "college": "Human Medicine",
+      "department": "Infectious Diseases",
+      "people": [
+        "Marcus Zervos"
+      ],
+      "type": "publication",
+      "headline": "Guiding principles for implementing ESCMID clinical practice guidelines",
+      "summary": "Marcus Zervos in Infectious Diseases at the College of Human Medicine published a paper in Clinical Microbiology and Infection.",
+      "sources": [
+        {
+          "name": "Clinical Microbiology and Infection",
+          "url": "https://doi.org/10.1016/j.cmi.2026.01.012",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

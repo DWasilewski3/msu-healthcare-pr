@@ -1,0 +1,365 @@
+{
+  "date": "2026-11-01",
+  "items": [
+    {
+      "id": "20261101-001",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "people": [
+        "David A. Moore",
+        "Philip Cheng"
+      ],
+      "type": "publication",
+      "headline": "Sleep reactivity as a vulnerability to posttraumatic stress disorder: Identifying patients at risk of acute insomnia within the immediate aftermath of trauma.",
+      "summary": "David A. Moore and colleagues in Psychiatry at the College of Human Medicine published a paper in Psychological Trauma Theory Research Practice and Policy.",
+      "sources": [
+        {
+          "name": "Psychological Trauma Theory Research Practice and Policy",
+          "url": "https://doi.org/10.1037/tra0002073",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261101-002",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "people": [
+        "Stuart C. Gordon"
+      ],
+      "type": "publication",
+      "headline": "Seladelpar for alkaline phosphatase normalization in primary biliary cholangitis: The IDEAL phase III randomized controlled trial",
+      "summary": "Stuart C. Gordon in Health Policy and Health Services at the College of Human Medicine published a paper in Journal of Hepatology.",
+      "sources": [
+        {
+          "name": "Journal of Hepatology",
+          "url": "https://doi.org/10.1016/j.jhep.2026.10.021",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261101-003",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Caleb R. Weissman",
+        "Melissa Clark"
+      ],
+      "type": "publication",
+      "headline": "Statewide Trends in Morbidity and Mortality in Octogenarians Undergoing Isolated Coronary Artery Bypass Grafting",
+      "summary": "Caleb R. Weissman and colleagues at the College of Human Medicine published a paper in The Annals of Thoracic Surgery.",
+      "sources": [
+        {
+          "name": "The Annals of Thoracic Surgery",
+          "url": "https://doi.org/10.1016/j.athoracsur.2026.10.016",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261101-004",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "people": [
+        "Yi Zhang",
+        "Michael Chopp"
+      ],
+      "type": "publication",
+      "headline": "Extracellular Vesicles Enhance The Coupling of Neurogenesis and Angiogenesis and Neurological Recovery By Transfer of Micrornas After Stroke",
+      "summary": "Yi Zhang and colleagues in Physiology at the College of Human Medicine published a paper in Journal of Extracellular Biology.",
+      "sources": [
+        {
+          "name": "Journal of Extracellular Biology",
+          "url": "https://doi.org/10.1002/jex2.70196",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261101-005",
+      "college": "Human Medicine",
+      "department": "Hematology/Oncology",
+      "people": [
+        "Haythem Ali"
+      ],
+      "type": "publication",
+      "headline": "A rare neurological adverse event of palbociclib: a chronic inflammatory demyelinating polyneuropathy (CIDP) mimic",
+      "summary": "Haythem Ali in Hematology/Oncology at the College of Human Medicine published a paper in Breast Cancer Research and Treatment.",
+      "sources": [
+        {
+          "name": "Breast Cancer Research and Treatment",
+          "url": "https://doi.org/10.1007/s10549-026-08081-6",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261101-006",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Fabrice Mowbray",
+        "James Lee"
+      ],
+      "type": "publication",
+      "headline": "Geriatric Emergency Management Programs and Days at Home Among People Living With Dementia in Ontario",
+      "summary": "Fabrice Mowbray and colleagues in Nursing at the College of Nursing published a paper in Academic Emergency Medicine.",
+      "sources": [
+        {
+          "name": "Academic Emergency Medicine",
+          "url": "https://doi.org/10.1111/acem.70437",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261101-007",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Alireza Meysami"
+      ],
+      "type": "publication",
+      "headline": "The IgG4ward! Foundation guidelines on the treatment of IgG4-related disease",
+      "summary": "Alireza Meysami in Internal Medicine at the College of Human Medicine published a paper in The Lancet Rheumatology.",
+      "sources": [
+        {
+          "name": "The Lancet Rheumatology",
+          "url": "https://doi.org/10.1016/s2665-9913(26)00312-7",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261101-008",
+      "college": "Human Medicine",
+      "department": "Neurology",
+      "people": [
+        "James Snyder"
+      ],
+      "type": "publication",
+      "headline": "DDEL-08 CTCAE-graded feasibility and safety of concurrent vorasidenib and FOLFOX in progressive IDH-mutant astrocytoma in the setting of dual active malignancies",
+      "summary": "James Snyder in Neurology at the College of Human Medicine published a paper in Neuro-Oncology.",
+      "sources": [
+        {
+          "name": "Neuro-Oncology",
+          "url": "https://doi.org/10.1093/neuonc/noag189.448",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261101-009",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Ian Lee",
+        "Tavarekere N. Nagaraja"
+      ],
+      "type": "publication",
+      "headline": "Potential drug targets identified by characterizing the transcriptomic recurrence signatures of glioblastoma following laser interstitial thermal therapy",
+      "summary": "Ian Lee and colleagues in Neurosurgery at the College of Human Medicine published a paper in Neuro-Oncology.",
+      "sources": [
+        {
+          "name": "Neuro-Oncology",
+          "url": "https://doi.org/10.1093/neuonc/noag189.1022",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261101-010",
+      "college": "Human Medicine",
+      "department": "Radiation Oncology",
+      "people": [
+        "Eric A. Mellon"
+      ],
+      "type": "publication",
+      "headline": "Initial Report of the Pilot Trial SPECTRA-GBM: SPECTroscopic MRI and Proton Therapy with Avastin for Recurrent Glioblastoma",
+      "summary": "Eric A. Mellon in Radiation Oncology at the College of Human Medicine published a paper in Neuro-Oncology.",
+      "sources": [
+        {
+          "name": "Neuro-Oncology",
+          "url": "https://doi.org/10.1093/neuonc/noag189.307",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261101-011",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Christopher Powell",
+        "Anavaleria Castro",
+        "Grayson A. Herrgott",
+        "Bogdan Done",
+        "Jim Snyder",
+        "Ian Lee"
+      ],
+      "type": "publication",
+      "headline": "DNA Methylation Patterns Distinguish newly diagnosed and Recurrent Meningiomas and Associate with Prognostic Risk and Radiotherapy-Related Epigenetic Divergence",
+      "summary": "Christopher Powell and colleagues in Neurosurgery at the College of Human Medicine published a paper in Neuro-Oncology.",
+      "sources": [
+        {
+          "name": "Neuro-Oncology",
+          "url": "https://doi.org/10.1093/neuonc/noag189.043",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261101-012",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Tobias Walbert"
+      ],
+      "type": "publication",
+      "headline": "QLTI-04 Solutions to unmet needs in the transition from pediatric to adult healthcare of patients with neurofibromatosis type 1-associated plexiform neurofibromas (NF1-PN)",
+      "summary": "Tobias Walbert in Neurosurgery at the College of Human Medicine published a paper in Neuro-Oncology.",
+      "sources": [
+        {
+          "name": "Neuro-Oncology",
+          "url": "https://doi.org/10.1093/neuonc/noag189.1047",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261101-013",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Tobias Walbert"
+      ],
+      "type": "publication",
+      "headline": "Development of a core outcome set for patients with IDH-mutant glioma for use in clinical trials: a RANO-PRO report",
+      "summary": "Tobias Walbert in Neurosurgery at the College of Human Medicine published a paper in Neuro-Oncology.",
+      "sources": [
+        {
+          "name": "Neuro-Oncology",
+          "url": "https://doi.org/10.1093/neuonc/noag189.1101",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261101-014",
+      "college": "Human Medicine",
+      "department": "Radiation Oncology",
+      "people": [
+        "Eric A. Mellon"
+      ],
+      "type": "publication",
+      "headline": "Incidence and Timing of Post-Radiation Imaging Changes in Meningiomas Treated with IMPT or VMAT",
+      "summary": "Eric A. Mellon in Radiation Oncology at the College of Human Medicine published a paper in Advances in Radiation Oncology.",
+      "sources": [
+        {
+          "name": "Advances in Radiation Oncology",
+          "url": "https://doi.org/10.1016/j.adro.2026.102258",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

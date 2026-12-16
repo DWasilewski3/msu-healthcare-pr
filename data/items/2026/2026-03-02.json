@@ -40,6 +40,32 @@
       "score_reason": "Source tier 3 10; type 0; extra outlets 15; significance 3; recency 5.",
       "flag": "none",
       "confidence": "medium"
+    },
+    {
+      "id": "20260302-002",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Henry W. Lim",
+        "Sunita Ghosh"
+      ],
+      "type": "publication",
+      "headline": "Adjunctive use of Polypodium leucotomos extract in patients with erythropoietic protoporphyria: An exploratory study",
+      "summary": "Henry W. Lim and colleagues in Medicine at the College of Human Medicine published a paper in Photochemistry and Photobiology.",
+      "sources": [
+        {
+          "name": "Photochemistry and Photobiology",
+          "url": "https://doi.org/10.1111/php.70081",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

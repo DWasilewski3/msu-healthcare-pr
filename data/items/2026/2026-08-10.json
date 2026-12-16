@@ -26,6 +26,61 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20260810-002",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Christine M Neslund-Dudas",
+        "Michael Simoff"
+      ],
+      "type": "publication",
+      "headline": "The Vanguard Study: Assessing feasibility of conducting randomized trials of novel multi-cancer detection tests",
+      "summary": "Christine M Neslund-Dudas and colleagues in Public Health Sciences at the College of Human Medicine published a paper in Contemporary Clinical Trials.",
+      "sources": [
+        {
+          "name": "Contemporary Clinical Trials",
+          "url": "https://doi.org/10.1016/j.cct.2026.108418",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260810-003",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "people": [
+        "Lisa Renee Miller-Matero",
+        "Erin N. Haley",
+        "Alyssa Vanderziel",
+        "Jordan Braciszewski",
+        "Arthur Carlin"
+      ],
+      "type": "publication",
+      "headline": "Postoperative factors associated with hazardous alcohol use after metabolic and bariatric surgery",
+      "summary": "Lisa Renee Miller-Matero and colleagues in Health Policy and Health Services at the College of Human Medicine published a paper in Surgical Endoscopy.",
+      "sources": [
+        {
+          "name": "Surgical Endoscopy",
+          "url": "https://doi.org/10.1007/s00464-026-13270-x",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

@@ -3156,6 +3156,3366 @@
       "department": "College-level",
       "evidence_url": "https://doi.org/10.1097/dss.0000000000005475",
       "date": "2026-11-20"
+    },
+    {
+      "name": "Amarnath Rambhatla",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.5534/wjmh.250290",
+      "date": "2026-01-01"
+    },
+    {
+      "name": "Satheesh Gunaga",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1111/acem.70232",
+      "date": "2026-01-01"
+    },
+    {
+      "name": "Lonni R Schultz",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1093/noajnl/vdag055",
+      "date": "2026-01-01"
+    },
+    {
+      "name": "D Mohn",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1093/noajnl/vdag055",
+      "date": "2026-01-01"
+    },
+    {
+      "name": "Laasya Koduri",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "evidence_url": "https://doi.org/10.1530/raf-25-0103",
+      "date": "2026-01-01"
+    },
+    {
+      "name": "Shivani Anandhasenthil",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "evidence_url": "https://doi.org/10.1530/raf-25-0103",
+      "date": "2026-01-01"
+    },
+    {
+      "name": "Lisa Zou",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "evidence_url": "https://doi.org/10.1530/raf-25-0103",
+      "date": "2026-01-01"
+    },
+    {
+      "name": "Bhavya Tikaria",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://openalex.org/W7163719621",
+      "date": "2026-01-01"
+    },
+    {
+      "name": "Bana Abolibdeh",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://openalex.org/W7163719621",
+      "date": "2026-01-01"
+    },
+    {
+      "name": "Li Zhang",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "evidence_url": "https://doi.org/10.1177/2689288x261480487",
+      "date": "2026-01-01"
+    },
+    {
+      "name": "Andrea E. Cassidy‐Bushrow",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1111/dom.70415",
+      "date": "2026-01-02"
+    },
+    {
+      "name": "Chunmei Fu",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.3390/cancers18020201",
+      "date": "2026-01-08"
+    },
+    {
+      "name": "Qing‐Sheng Mi",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "evidence_url": "https://doi.org/10.3390/cancers18020201",
+      "date": "2026-01-08"
+    },
+    {
+      "name": "Amir Ostadi Moghaddam",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "evidence_url": "https://doi.org/10.1126/sciadv.adz5003",
+      "date": "2026-01-09"
+    },
+    {
+      "name": "Ruiguo Yang",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "evidence_url": "https://doi.org/10.1126/sciadv.adz5003",
+      "date": "2026-01-09"
+    },
+    {
+      "name": "Alexander M. Driessche",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.arth.2026.01.035",
+      "date": "2026-01-09"
+    },
+    {
+      "name": "Pedro Arturo Villablanca",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "evidence_url": "https://doi.org/10.1097/mca.0000000000001611",
+      "date": "2026-01-13"
+    },
+    {
+      "name": "Chelsea N. Fortin",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "evidence_url": "https://doi.org/10.2196/79024",
+      "date": "2026-01-13"
+    },
+    {
+      "name": "Lisa Renee Miller-Matero",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "evidence_url": "https://doi.org/10.2196/87209",
+      "date": "2026-01-14"
+    },
+    {
+      "name": "Erin N. Haley",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "evidence_url": "https://doi.org/10.2196/87209",
+      "date": "2026-01-14"
+    },
+    {
+      "name": "Andary Michelle",
+      "college": "Osteopathic Medicine",
+      "department": "Physical Medicine and Rehabilitation",
+      "evidence_url": "https://doi.org/10.31579/2690-4861/1003",
+      "date": "2026-01-16"
+    },
+    {
+      "name": "Geoffrey K. Seidel",
+      "college": "Osteopathic Medicine",
+      "department": "Physical Medicine and Rehabilitation",
+      "evidence_url": "https://doi.org/10.31579/2690-4861/1003",
+      "date": "2026-01-16"
+    },
+    {
+      "name": "Tyler Q. Andrews",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.amjcard.2026.01.002",
+      "date": "2026-01-17"
+    },
+    {
+      "name": "Brian Patrick O’Neill",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.amjcard.2026.01.002",
+      "date": "2026-01-17"
+    },
+    {
+      "name": "Muhtasim Jaigirdar",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.amjcard.2026.01.002",
+      "date": "2026-01-17"
+    },
+    {
+      "name": "Pedro A. Engel Gonzalez",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.amjcard.2026.01.002",
+      "date": "2026-01-17"
+    },
+    {
+      "name": "John A. Dawdy",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.amjcard.2026.01.002",
+      "date": "2026-01-17"
+    },
+    {
+      "name": "Sudhaker D. Rao",
+      "college": "Human Medicine",
+      "department": "Endocrinology",
+      "evidence_url": "https://doi.org/10.1007/s40618-025-02783-2",
+      "date": "2026-01-19"
+    },
+    {
+      "name": "Indra Adrianto",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1007/s11302-025-10127-1",
+      "date": "2026-01-20"
+    },
+    {
+      "name": "S V Gordon",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "evidence_url": "https://doi.org/10.1016/j.cgh.2026.01.011",
+      "date": "2026-01-22"
+    },
+    {
+      "name": "Hao Wu",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1038/s41467-026-68696-7",
+      "date": "2026-01-23"
+    },
+    {
+      "name": "Qing‐Sheng Mi",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.3390/cells15030228",
+      "date": "2026-01-25"
+    },
+    {
+      "name": "Marcus Zervos",
+      "college": "Human Medicine",
+      "department": "Infectious Diseases",
+      "evidence_url": "https://doi.org/10.1016/j.cmi.2026.01.012",
+      "date": "2026-01-27"
+    },
+    {
+      "name": "Tu Chun Hsu",
+      "college": "Human Medicine",
+      "department": "Pathobiology and Diagnostic Investigation",
+      "evidence_url": "https://doi.org/10.1126/sciadv.aec5092",
+      "date": "2026-01-30"
+    },
+    {
+      "name": "Roberto Romero",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1016/j.xcrm.2026.102594",
+      "date": "2026-02-01"
+    },
+    {
+      "name": "Fred Ahmadi",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.14309/crj.0000000000002021",
+      "date": "2026-02-01"
+    },
+    {
+      "name": "Vatsal Khanna",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.14309/crj.0000000000002021",
+      "date": "2026-02-01"
+    },
+    {
+      "name": "Neil Al-Saidi",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.14309/crj.0000000000002021",
+      "date": "2026-02-01"
+    },
+    {
+      "name": "Leonid Shamban",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.14309/crj.0000000000002021",
+      "date": "2026-02-01"
+    },
+    {
+      "name": "Christine L.M. Joseph",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1007/s11524-025-01052-0",
+      "date": "2026-02-01"
+    },
+    {
+      "name": "Alec McKheen",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jtct.2025.12.695",
+      "date": "2026-02-01"
+    },
+    {
+      "name": "Satheesh Gunaga",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1111/acem.70237",
+      "date": "2026-02-01"
+    },
+    {
+      "name": "Jennifer A. Cowger",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.cardfail.2025.12.011",
+      "date": "2026-02-03"
+    },
+    {
+      "name": "Shaveena Sivapalan",
+      "college": "Osteopathic Medicine",
+      "department": "Radiation Oncology",
+      "evidence_url": "https://doi.org/10.1016/j.canep.2026.103013",
+      "date": "2026-02-03"
+    },
+    {
+      "name": "Kyle W. Scott",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3390/jcm15031182",
+      "date": "2026-02-03"
+    },
+    {
+      "name": "Daniel W. Griepp",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3390/jcm15031182",
+      "date": "2026-02-03"
+    },
+    {
+      "name": "Chad F. Claus",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3390/jcm15031182",
+      "date": "2026-02-03"
+    },
+    {
+      "name": "Jeffrey P. Turnbull",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3390/jcm15031182",
+      "date": "2026-02-03"
+    },
+    {
+      "name": "Julio Rosado-Philippi",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3390/jcm15031182",
+      "date": "2026-02-03"
+    },
+    {
+      "name": "Heather Heitkotter",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3390/jcm15031182",
+      "date": "2026-02-03"
+    },
+    {
+      "name": "Adele L Myszenski",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.7759/cureus.102918",
+      "date": "2026-02-03"
+    },
+    {
+      "name": "Peter Van Der Eb",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/aia.0000000000000514",
+      "date": "2026-02-05"
+    },
+    {
+      "name": "Eunice Im",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1002/lary.70429",
+      "date": "2026-02-07"
+    },
+    {
+      "name": "Jun Jin",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1002/lary.70429",
+      "date": "2026-02-07"
+    },
+    {
+      "name": "Beena Umar Ahsan",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.anndiagpath.2026.152623",
+      "date": "2026-02-08"
+    },
+    {
+      "name": "Spencer Barlow",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jor.2026.02.043",
+      "date": "2026-02-10"
+    },
+    {
+      "name": "Charles S. Day",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jor.2026.02.043",
+      "date": "2026-02-10"
+    },
+    {
+      "name": "Weida Wang",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "evidence_url": "https://doi.org/10.1002/1878-0261.70224",
+      "date": "2026-02-13"
+    },
+    {
+      "name": "Zheng Gang Zhang",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "evidence_url": "https://doi.org/10.1002/1878-0261.70224",
+      "date": "2026-02-13"
+    },
+    {
+      "name": "Mingjin Wang",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "evidence_url": "https://doi.org/10.1002/1878-0261.70224",
+      "date": "2026-02-13"
+    },
+    {
+      "name": "Yanfeng Li",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "evidence_url": "https://doi.org/10.1002/1878-0261.70224",
+      "date": "2026-02-13"
+    },
+    {
+      "name": "Xianshuang Liu",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "evidence_url": "https://doi.org/10.1002/1878-0261.70224",
+      "date": "2026-02-13"
+    },
+    {
+      "name": "Connor M. Bunch",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.3390/jcm15041541",
+      "date": "2026-02-15"
+    },
+    {
+      "name": "Guillermo Flores",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1038/s41467-026-69488-9",
+      "date": "2026-02-16"
+    },
+    {
+      "name": "Andrea E. Cassidy‐Bushrow",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.1161/circulationaha.125.076520",
+      "date": "2026-02-16"
+    },
+    {
+      "name": "Joshua Emakhu",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1186/s12872-026-05601-6",
+      "date": "2026-02-17"
+    },
+    {
+      "name": "Wanting Su",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1186/s12872-026-05601-6",
+      "date": "2026-02-17"
+    },
+    {
+      "name": "Indra Adrianto",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1186/s12872-026-05601-6",
+      "date": "2026-02-17"
+    },
+    {
+      "name": "Indermeet Kohli",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1093/ced/llag082",
+      "date": "2026-02-18"
+    },
+    {
+      "name": "Tasneem F. Mohammad",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1093/ced/llag082",
+      "date": "2026-02-18"
+    },
+    {
+      "name": "Taylor Te",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Medical Specialties",
+      "evidence_url": "https://doi.org/10.1038/s41564-026-02276-9",
+      "date": "2026-02-19"
+    },
+    {
+      "name": "Jack T. Franchino",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1371/journal.pone.0343160",
+      "date": "2026-02-23"
+    },
+    {
+      "name": "Charles S. Day",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1371/journal.pone.0343160",
+      "date": "2026-02-23"
+    },
+    {
+      "name": "Helaina E. Huneault",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.1038/s41467-026-69735-z",
+      "date": "2026-02-24"
+    },
+    {
+      "name": "Frank Müller",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "evidence_url": "https://doi.org/10.1371/journal.pdig.0001252",
+      "date": "2026-02-24"
+    },
+    {
+      "name": "Joseph J. Neubecker",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3390/biomedicines14030499",
+      "date": "2026-02-25"
+    },
+    {
+      "name": "Daniel W. Griepp",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3390/biomedicines14030499",
+      "date": "2026-02-25"
+    },
+    {
+      "name": "Prashant Kelkar",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3390/biomedicines14030499",
+      "date": "2026-02-25"
+    },
+    {
+      "name": "Jeffrey P. Turnbull",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3390/biomedicines14030499",
+      "date": "2026-02-25"
+    },
+    {
+      "name": "Joshua Caskey",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3390/biomedicines14030499",
+      "date": "2026-02-25"
+    },
+    {
+      "name": "Shivum Desai",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3390/biomedicines14030499",
+      "date": "2026-02-25"
+    },
+    {
+      "name": "Joshua Emakhu",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1186/s12873-026-01508-9",
+      "date": "2026-02-26"
+    },
+    {
+      "name": "Mei Lü",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1136/bmjgast-2025-001946",
+      "date": "2026-03-01"
+    },
+    {
+      "name": "Henry W. Lim",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1111/php.70081",
+      "date": "2026-03-02"
+    },
+    {
+      "name": "Gerald Scott Winder",
+      "college": "Human Medicine",
+      "department": "Psychiatry and Behavioral Medicine",
+      "evidence_url": "https://doi.org/10.1097/lvt.0000000000000854",
+      "date": "2026-03-04"
+    },
+    {
+      "name": "Jack T. Franchino",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jhsa.2026.01.015",
+      "date": "2026-03-04"
+    },
+    {
+      "name": "Shems Hamdan",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jhsa.2026.01.015",
+      "date": "2026-03-04"
+    },
+    {
+      "name": "Charles S. Day",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jhsa.2026.01.015",
+      "date": "2026-03-04"
+    },
+    {
+      "name": "Andrew Umstead",
+      "college": "Human Medicine",
+      "department": "Translational Neuroscience",
+      "evidence_url": "https://doi.org/10.1126/sciadv.aeb0460",
+      "date": "2026-03-04"
+    },
+    {
+      "name": "Rania Djemil",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jaad.2026.03.003",
+      "date": "2026-03-05"
+    },
+    {
+      "name": "Lanah Almatroud",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jaad.2026.03.003",
+      "date": "2026-03-05"
+    },
+    {
+      "name": "Jonné McCoy White",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "evidence_url": "https://doi.org/10.3389/fpubh.2026.1625860",
+      "date": "2026-03-06"
+    },
+    {
+      "name": "JohnBosco Chika Chukwuorji",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "evidence_url": "https://doi.org/10.3389/fpubh.2026.1625860",
+      "date": "2026-03-06"
+    },
+    {
+      "name": "Sania Farooq",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "evidence_url": "https://doi.org/10.3389/fpubh.2026.1625860",
+      "date": "2026-03-06"
+    },
+    {
+      "name": "Alanna Foulon",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "evidence_url": "https://doi.org/10.3389/fpubh.2026.1625860",
+      "date": "2026-03-06"
+    },
+    {
+      "name": "Quincy Frisbey",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "evidence_url": "https://doi.org/10.3389/fpubh.2026.1625860",
+      "date": "2026-03-06"
+    },
+    {
+      "name": "Dawit Worku",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.7759/cureus.104939",
+      "date": "2026-03-09"
+    },
+    {
+      "name": "Alehegn E Gelaye",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.7759/cureus.104939",
+      "date": "2026-03-09"
+    },
+    {
+      "name": "Sara Gezahegn",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.7759/cureus.104939",
+      "date": "2026-03-09"
+    },
+    {
+      "name": "Jennifer Ann Cowger",
+      "college": "Human Medicine",
+      "department": "Cardiology",
+      "evidence_url": "https://doi.org/10.1016/j.healun.2026.03.006",
+      "date": "2026-03-13"
+    },
+    {
+      "name": "Alan Baptist",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1016/j.jaip.2025.09.040",
+      "date": "2026-03-13"
+    },
+    {
+      "name": "Anita B. Shallal",
+      "college": "Human Medicine",
+      "department": "Infectious Diseases",
+      "evidence_url": "https://doi.org/10.1016/j.idc.2026.01.009",
+      "date": "2026-03-13"
+    },
+    {
+      "name": "Marcus Zervos",
+      "college": "Human Medicine",
+      "department": "Infectious Diseases",
+      "evidence_url": "https://doi.org/10.1016/j.idc.2026.01.009",
+      "date": "2026-03-13"
+    },
+    {
+      "name": "Gina Maki",
+      "college": "Human Medicine",
+      "department": "Infectious Diseases",
+      "evidence_url": "https://doi.org/10.1016/j.idc.2026.01.009",
+      "date": "2026-03-13"
+    },
+    {
+      "name": "Abdul-Halim Osman",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1016/j.critrevonc.2026.105280",
+      "date": "2026-03-14"
+    },
+    {
+      "name": "Andrea E. Cassidy‐Bushrow",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1016/j.japh.2026.103075",
+      "date": "2026-03-16"
+    },
+    {
+      "name": "Jing Xing",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.1016/j.cell.2026.02.016",
+      "date": "2026-03-17"
+    },
+    {
+      "name": "Jiayu Zhou",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.cell.2026.02.016",
+      "date": "2026-03-17"
+    },
+    {
+      "name": "Dmitry R. Leshchiner",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.1016/j.cell.2026.02.016",
+      "date": "2026-03-17"
+    },
+    {
+      "name": "Mohamed Abdelgied",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.1016/j.cell.2026.02.016",
+      "date": "2026-03-17"
+    },
+    {
+      "name": "Elise J. Yoon",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1186/s12987-026-00786-6",
+      "date": "2026-03-17"
+    },
+    {
+      "name": "Anthony N. Reffi",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1111/jsr.70329",
+      "date": "2026-03-17"
+    },
+    {
+      "name": "David Moore",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1111/jsr.70329",
+      "date": "2026-03-17"
+    },
+    {
+      "name": "Christopher Lawrence Drake",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1111/jsr.70329",
+      "date": "2026-03-17"
+    },
+    {
+      "name": "Anthony N. Reffi",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.3390/bs16030443",
+      "date": "2026-03-18"
+    },
+    {
+      "name": "David A. Moore",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.3390/bs16030443",
+      "date": "2026-03-18"
+    },
+    {
+      "name": "Christopher Lawrence Drake",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.3390/bs16030443",
+      "date": "2026-03-18"
+    },
+    {
+      "name": "Koby Herman",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.35712/aig.v7.i2.119658",
+      "date": "2026-03-18"
+    },
+    {
+      "name": "Saleh A. Busbait",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.35712/aig.v7.i2.119658",
+      "date": "2026-03-18"
+    },
+    {
+      "name": "Gautham Chitragari",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.35712/aig.v7.i2.119658",
+      "date": "2026-03-18"
+    },
+    {
+      "name": "Vijay K. Mittal",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.35712/aig.v7.i2.119658",
+      "date": "2026-03-18"
+    },
+    {
+      "name": "Jasneet Singh Bhullar",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.35712/aig.v7.i2.119658",
+      "date": "2026-03-18"
+    },
+    {
+      "name": "Chunmei Fu",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1073/pnas.2518080123",
+      "date": "2026-03-19"
+    },
+    {
+      "name": "Paige Coyne",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.3389/fpubh.2026.1771025",
+      "date": "2026-03-19"
+    },
+    {
+      "name": "Laura L. Susick",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.3389/fpubh.2026.1771025",
+      "date": "2026-03-19"
+    },
+    {
+      "name": "Elizabeth A. Kessler",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1002/acr.70010",
+      "date": "2026-03-20"
+    },
+    {
+      "name": "Thea Senger‐Carpenter",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1002/acr.70010",
+      "date": "2026-03-20"
+    },
+    {
+      "name": "Mallet R. Reid",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1002/acr.70010",
+      "date": "2026-03-20"
+    },
+    {
+      "name": "Charles S. Day",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1142/s2424835526500189",
+      "date": "2026-03-20"
+    },
+    {
+      "name": "Doris W. Tong",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3171/2025.10.spine25901",
+      "date": "2026-03-20"
+    },
+    {
+      "name": "Jonathan P. Braman",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.sart.2026.151582",
+      "date": "2026-03-21"
+    },
+    {
+      "name": "Jean I. Tsao",
+      "college": "Human Medicine",
+      "department": "Large Animal Clinical Sciences",
+      "evidence_url": "https://doi.org/10.1038/s41572-026-00691-0",
+      "date": "2026-03-26"
+    },
+    {
+      "name": "Indermeet Kohli",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.3389/fphbi.2026.1814537",
+      "date": "2026-03-26"
+    },
+    {
+      "name": "Maria Obeidat",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jacc.2026.02.3958",
+      "date": "2026-03-27"
+    },
+    {
+      "name": "Nour Sayegh",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jacc.2026.02.3958",
+      "date": "2026-03-27"
+    },
+    {
+      "name": "Yara Tohme",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jacc.2026.02.3958",
+      "date": "2026-03-27"
+    },
+    {
+      "name": "Liyan Obeidat",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jacc.2026.02.3958",
+      "date": "2026-03-27"
+    },
+    {
+      "name": "Kristine Kaiser",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jacc.2026.02.3958",
+      "date": "2026-03-27"
+    },
+    {
+      "name": "Elizabeth Heath-Heckman",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41559-026-03009-1",
+      "date": "2026-03-30"
+    },
+    {
+      "name": "Anita B. Shallal",
+      "college": "Human Medicine",
+      "department": "Infectious Diseases",
+      "evidence_url": "https://doi.org/10.1016/j.idc.2026.02.006",
+      "date": "2026-03-31"
+    },
+    {
+      "name": "Marcus Zervos",
+      "college": "Human Medicine",
+      "department": "Infectious Diseases",
+      "evidence_url": "https://doi.org/10.1016/j.idc.2026.02.006",
+      "date": "2026-03-31"
+    },
+    {
+      "name": "Gina Maki",
+      "college": "Human Medicine",
+      "department": "Infectious Diseases",
+      "evidence_url": "https://doi.org/10.1016/j.idc.2026.02.006",
+      "date": "2026-03-31"
+    },
+    {
+      "name": "Humberto C. González",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1111/liv.70628",
+      "date": "2026-04-03"
+    },
+    {
+      "name": "Stuart C. Gordon",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "evidence_url": "https://doi.org/10.1111/liv.70628",
+      "date": "2026-04-03"
+    },
+    {
+      "name": "Mei Lü",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1111/liv.70628",
+      "date": "2026-04-03"
+    },
+    {
+      "name": "Anthony N. Reffi",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1016/j.sleh.2026.02.010",
+      "date": "2026-04-08"
+    },
+    {
+      "name": "Christopher Lawrence Drake",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.sleh.2026.02.010",
+      "date": "2026-04-08"
+    },
+    {
+      "name": "Alexandria S Page",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Surgical Specialties",
+      "evidence_url": "https://doi.org/10.7759/cureus.106857",
+      "date": "2026-04-11"
+    },
+    {
+      "name": "Natalie M Wall",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Surgical Specialties",
+      "evidence_url": "https://doi.org/10.7759/cureus.106857",
+      "date": "2026-04-11"
+    },
+    {
+      "name": "Miles Neumann",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Surgical Specialties",
+      "evidence_url": "https://doi.org/10.7759/cureus.106857",
+      "date": "2026-04-11"
+    },
+    {
+      "name": "Katia Hermes",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1111/cod.70141",
+      "date": "2026-04-12"
+    },
+    {
+      "name": "Henry W. Lim",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1111/cod.70141",
+      "date": "2026-04-12"
+    },
+    {
+      "name": "Natalie H. Matthews",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1111/cod.70141",
+      "date": "2026-04-12"
+    },
+    {
+      "name": "Danielle Osterholzer",
+      "college": "Human Medicine",
+      "department": "Infectious Diseases",
+      "evidence_url": "https://doi.org/10.7326/annals-25-03538",
+      "date": "2026-04-13"
+    },
+    {
+      "name": "Maryam A Aleissa",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.12998/wjcc.v14.i11.119107",
+      "date": "2026-04-16"
+    },
+    {
+      "name": "Saleh A. Busbait",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.12998/wjcc.v14.i11.119107",
+      "date": "2026-04-16"
+    },
+    {
+      "name": "Ryba Bhullar",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.12998/wjcc.v14.i11.119107",
+      "date": "2026-04-16"
+    },
+    {
+      "name": "Jai P Singh",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.12998/wjcc.v14.i11.119107",
+      "date": "2026-04-16"
+    },
+    {
+      "name": "Jasneet Singh Bhullar",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.12998/wjcc.v14.i11.119107",
+      "date": "2026-04-16"
+    },
+    {
+      "name": "Vijay K. Mittal",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.12998/wjcc.v14.i11.119107",
+      "date": "2026-04-16"
+    },
+    {
+      "name": "Joshua Emakhu",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1007/s11739-026-04341-x",
+      "date": "2026-04-16"
+    },
+    {
+      "name": "Sana Soman",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1007/s11739-026-04341-x",
+      "date": "2026-04-16"
+    },
+    {
+      "name": "Kegham Hawatian",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1007/s11739-026-04341-x",
+      "date": "2026-04-16"
+    },
+    {
+      "name": "Jasreen Kaur Gill",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1007/s11739-026-04341-x",
+      "date": "2026-04-16"
+    },
+    {
+      "name": "James McCord",
+      "college": "Human Medicine",
+      "department": "Cardiology",
+      "evidence_url": "https://doi.org/10.1007/s11739-026-04341-x",
+      "date": "2026-04-16"
+    },
+    {
+      "name": "Derek E. Bowman",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Manipulative Medicine",
+      "evidence_url": "https://doi.org/10.1515/jom-2025-0253",
+      "date": "2026-04-17"
+    },
+    {
+      "name": "Emily Jamo",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Manipulative Medicine",
+      "evidence_url": "https://doi.org/10.1515/jom-2025-0253",
+      "date": "2026-04-17"
+    },
+    {
+      "name": "Rosalyn R. Bloch",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Manipulative Medicine",
+      "evidence_url": "https://doi.org/10.1515/jom-2025-0253",
+      "date": "2026-04-17"
+    },
+    {
+      "name": "Zachary Tepper",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Manipulative Medicine",
+      "evidence_url": "https://doi.org/10.1515/jom-2025-0253",
+      "date": "2026-04-17"
+    },
+    {
+      "name": "Ethan Michael Poland",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Manipulative Medicine",
+      "evidence_url": "https://doi.org/10.1515/jom-2025-0253",
+      "date": "2026-04-17"
+    },
+    {
+      "name": "Indermeet Kohli",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1111/jdv.70461",
+      "date": "2026-04-20"
+    },
+    {
+      "name": "Henry W. Lim",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1111/jdv.70461",
+      "date": "2026-04-20"
+    },
+    {
+      "name": "Mei Lü",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1111/jgh.70393",
+      "date": "2026-04-20"
+    },
+    {
+      "name": "Mohammad Ali Sheffeh",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.carrev.2026.04.016",
+      "date": "2026-04-21"
+    },
+    {
+      "name": "Joshua Moyal",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.carrev.2026.04.016",
+      "date": "2026-04-21"
+    },
+    {
+      "name": "Matthew J. Dorman",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.canlet.2026.218533",
+      "date": "2026-04-22"
+    },
+    {
+      "name": "Jeffrey P. Turnbull",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.14444/8879",
+      "date": "2026-04-22"
+    },
+    {
+      "name": "Boyd F. Richards",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.14444/8879",
+      "date": "2026-04-22"
+    },
+    {
+      "name": "Ammar Alsalahi",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.14444/8879",
+      "date": "2026-04-22"
+    },
+    {
+      "name": "Daniel W. Griepp",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.14444/8879",
+      "date": "2026-04-22"
+    },
+    {
+      "name": "James Dragonette",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.14444/8879",
+      "date": "2026-04-22"
+    },
+    {
+      "name": "Andrew Beggs",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.14444/8879",
+      "date": "2026-04-22"
+    },
+    {
+      "name": "Abena Osei",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.ygyno.2026.01.612",
+      "date": "2026-04-23"
+    },
+    {
+      "name": "William Mann",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.ygyno.2026.01.612",
+      "date": "2026-04-23"
+    },
+    {
+      "name": "Alexandra R. Sitarik",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.3389/fcimb.2026.1747305",
+      "date": "2026-04-23"
+    },
+    {
+      "name": "Faith L. Houck",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.3389/fcimb.2026.1747305",
+      "date": "2026-04-23"
+    },
+    {
+      "name": "Joshua Emakhu",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1186/s12911-026-03481-6",
+      "date": "2026-04-29"
+    },
+    {
+      "name": "Indra Adrianto",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1186/s12911-026-03481-6",
+      "date": "2026-04-29"
+    },
+    {
+      "name": "Wan‐Ting Su",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1186/s12911-026-03481-6",
+      "date": "2026-04-29"
+    },
+    {
+      "name": "Ashley E Akrami",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/s0140-6736(26)00519-2",
+      "date": "2026-05-01"
+    },
+    {
+      "name": "Indermeet Kohli",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1111/phpp.70098",
+      "date": "2026-05-01"
+    },
+    {
+      "name": "Henry W. Lim",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1111/phpp.70098",
+      "date": "2026-05-01"
+    },
+    {
+      "name": "D Worku",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1093/ajrccm/aamag162.4283",
+      "date": "2026-05-01"
+    },
+    {
+      "name": "Sara Gezahegn",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1093/ajrccm/aamag162.4283",
+      "date": "2026-05-01"
+    },
+    {
+      "name": "Dawit Worku",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "evidence_url": "https://doi.org/10.1093/ajrccm/aamag162.2922",
+      "date": "2026-05-01"
+    },
+    {
+      "name": "Nadeed Sadique",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.21037/jss-25-159",
+      "date": "2026-05-01"
+    },
+    {
+      "name": "Vilma Yuzbasiyan‐Gurkan",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1126/science.adx1893",
+      "date": "2026-05-07"
+    },
+    {
+      "name": "Henry W. Lim",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jid.2026.03.012",
+      "date": "2026-05-07"
+    },
+    {
+      "name": "Indermeet Kohli",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jid.2026.03.012",
+      "date": "2026-05-07"
+    },
+    {
+      "name": "Bana Abolibdeh",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.3390/muscles5020035",
+      "date": "2026-05-08"
+    },
+    {
+      "name": "Chenjun Shi",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "evidence_url": "https://doi.org/10.3390/cells15100877",
+      "date": "2026-05-12"
+    },
+    {
+      "name": "Jitao Zhang",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "evidence_url": "https://doi.org/10.3390/cells15100877",
+      "date": "2026-05-12"
+    },
+    {
+      "name": "Beena Umar Ahsan",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1177/10668969261448580",
+      "date": "2026-05-14"
+    },
+    {
+      "name": "Kegham Hawatian",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.5811/westjem.48347",
+      "date": "2026-05-14"
+    },
+    {
+      "name": "Joshua Emakhu",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.5811/westjem.48347",
+      "date": "2026-05-14"
+    },
+    {
+      "name": "Thayer Morton",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.5811/westjem.48347",
+      "date": "2026-05-14"
+    },
+    {
+      "name": "Arqam Husain",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.5811/westjem.48347",
+      "date": "2026-05-14"
+    },
+    {
+      "name": "H A Klausner",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.5811/westjem.48347",
+      "date": "2026-05-14"
+    },
+    {
+      "name": "Edward M. Zoratti",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1016/j.jacig.2026.100733",
+      "date": "2026-05-15"
+    },
+    {
+      "name": "Bryce Waller",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41467-026-72999-0",
+      "date": "2026-05-15"
+    },
+    {
+      "name": "Gregory M Bonito",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41467-026-72999-0",
+      "date": "2026-05-15"
+    },
+    {
+      "name": "Mohammed Dairywala",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.1016/j.jvscit.2026.102321",
+      "date": "2026-05-16"
+    },
+    {
+      "name": "Zachary Adkins",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.1016/j.jvscit.2026.102321",
+      "date": "2026-05-16"
+    },
+    {
+      "name": "Daniel W. Griepp",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.14444/8892",
+      "date": "2026-05-20"
+    },
+    {
+      "name": "Daniel A. Carr",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.14444/8892",
+      "date": "2026-05-20"
+    },
+    {
+      "name": "Gustavo M. Anton",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.14444/8892",
+      "date": "2026-05-20"
+    },
+    {
+      "name": "Jeffrey P. Turnbull",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.14444/8892",
+      "date": "2026-05-20"
+    },
+    {
+      "name": "Joshua Caskey",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.14444/8892",
+      "date": "2026-05-20"
+    },
+    {
+      "name": "Noah Elagamy",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.14444/8892",
+      "date": "2026-05-20"
+    },
+    {
+      "name": "Rita El Jbeily",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1007/s00403-026-04635-2",
+      "date": "2026-05-22"
+    },
+    {
+      "name": "Katia Hermes",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1007/s00403-026-04635-2",
+      "date": "2026-05-22"
+    },
+    {
+      "name": "Flavio Ago",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1007/s00403-026-04635-2",
+      "date": "2026-05-22"
+    },
+    {
+      "name": "Natalie H. Matthews",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1007/s00403-026-04635-2",
+      "date": "2026-05-22"
+    },
+    {
+      "name": "Dawit Kibru Worku",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1186/s10194-026-02359-2",
+      "date": "2026-05-25"
+    },
+    {
+      "name": "Mona Hanna‐Attisha",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "evidence_url": "https://doi.org/10.1016/s2468-2667(26)00055-1",
+      "date": "2026-05-27"
+    },
+    {
+      "name": "Sruthi Surapaneni",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.vaccine.2026.128759",
+      "date": "2026-05-27"
+    },
+    {
+      "name": "Zoe Baxter",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.vaccine.2026.128759",
+      "date": "2026-05-27"
+    },
+    {
+      "name": "Alexandra R. Sitarik",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1007/s40615-026-03008-9",
+      "date": "2026-05-27"
+    },
+    {
+      "name": "Christine L.M. Joseph",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1007/s40615-026-03008-9",
+      "date": "2026-05-27"
+    },
+    {
+      "name": "K. Arcoleo",
+      "college": "Nursing",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1002/cam4.71990",
+      "date": "2026-05-27"
+    },
+    {
+      "name": "Charles S. Day",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1093/acamed/wvag165",
+      "date": "2026-05-28"
+    },
+    {
+      "name": "John D Mitchell",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1093/acamed/wvag163",
+      "date": "2026-05-28"
+    },
+    {
+      "name": "Frank Müller",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "evidence_url": "https://doi.org/10.1186/s12913-026-14795-6",
+      "date": "2026-05-29"
+    },
+    {
+      "name": "Mohamad Raad",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "evidence_url": "https://doi.org/10.1111/pace.70264",
+      "date": "2026-05-31"
+    },
+    {
+      "name": "Adriana L. Ponton-Almodovar",
+      "college": "Human Medicine",
+      "department": "Pharmacology and Toxicology",
+      "evidence_url": "https://doi.org/10.1016/j.celrep.2026.117414",
+      "date": "2026-06-01"
+    },
+    {
+      "name": "Alexander M. Driessche",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.arth.2026.06.031",
+      "date": "2026-06-01"
+    },
+    {
+      "name": "Jeffrey E. Barrick",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41467-026-73834-2",
+      "date": "2026-06-02"
+    },
+    {
+      "name": "Madonna Benjamin",
+      "college": "Human Medicine",
+      "department": "Large Animal Clinical Sciences",
+      "evidence_url": "https://doi.org/10.48550/arxiv.2606.05611",
+      "date": "2026-06-04"
+    },
+    {
+      "name": "Elizabeth A. Lockhart",
+      "college": "Nursing",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/jnc.0000000000000664",
+      "date": "2026-06-10"
+    },
+    {
+      "name": "McKenzie N. Berezin",
+      "college": "Nursing",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/jnc.0000000000000664",
+      "date": "2026-06-10"
+    },
+    {
+      "name": "Rachel Kingsley",
+      "college": "Nursing",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/jnc.0000000000000664",
+      "date": "2026-06-10"
+    },
+    {
+      "name": "Amit Chougule",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "evidence_url": "https://doi.org/10.1093/jbmr/zjag099",
+      "date": "2026-06-11"
+    },
+    {
+      "name": "Joseph D. Gardinier",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "evidence_url": "https://doi.org/10.1093/jbmr/zjag099",
+      "date": "2026-06-11"
+    },
+    {
+      "name": "Gerald Scott Winder",
+      "college": "Human Medicine",
+      "department": "Psychiatry and Behavioral Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.ypsc.2026.05.001",
+      "date": "2026-06-11"
+    },
+    {
+      "name": "Lisa Renee Miller-Matero",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/s11695-026-08804-0",
+      "date": "2026-06-12"
+    },
+    {
+      "name": "Yasser M. Almansour",
+      "college": "Human Medicine",
+      "department": "Otolaryngology",
+      "evidence_url": "https://doi.org/10.1002/alr.70200",
+      "date": "2026-06-12"
+    },
+    {
+      "name": "Jun Jin",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1002/alr.70200",
+      "date": "2026-06-12"
+    },
+    {
+      "name": "Alan P. Baptist",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1016/j.jaip.2026.06.008",
+      "date": "2026-06-13"
+    },
+    {
+      "name": "Satheesh Gunaga",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.jemermed.2026.05.044",
+      "date": "2026-06-14"
+    },
+    {
+      "name": "Alyssa Buchheister",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.jemermed.2026.05.044",
+      "date": "2026-06-14"
+    },
+    {
+      "name": "Harish Neelam",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jemermed.2026.05.044",
+      "date": "2026-06-14"
+    },
+    {
+      "name": "A. Al-Hage",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.jemermed.2026.05.044",
+      "date": "2026-06-14"
+    },
+    {
+      "name": "Michael Welchans",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.jemermed.2026.05.044",
+      "date": "2026-06-14"
+    },
+    {
+      "name": "Doris W. Tong",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1227/neu.0000000000004133",
+      "date": "2026-06-15"
+    },
+    {
+      "name": "C. William Hanke",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1001/jamadermatol.2026.1697",
+      "date": "2026-06-17"
+    },
+    {
+      "name": "Scott S. Kaatz",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jtha.2026.05.001",
+      "date": "2026-06-18"
+    },
+    {
+      "name": "Meng‐Hua Tao",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1007/s00394-026-04021-8",
+      "date": "2026-06-19"
+    },
+    {
+      "name": "Mei Lü",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1007/s00394-026-04021-8",
+      "date": "2026-06-19"
+    },
+    {
+      "name": "Morgen M Clark",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41467-026-74523-w",
+      "date": "2026-06-22"
+    },
+    {
+      "name": "Kazem Kashefi",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41467-026-74523-w",
+      "date": "2026-06-22"
+    },
+    {
+      "name": "Gemma Reguera",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41467-026-74523-w",
+      "date": "2026-06-22"
+    },
+    {
+      "name": "Mackenzie Kapanka",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1016/j.molcel.2026.06.012",
+      "date": "2026-06-23"
+    },
+    {
+      "name": "Li Han",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1016/j.molcel.2026.06.012",
+      "date": "2026-06-23"
+    },
+    {
+      "name": "Andrea E. Cassidy‐Bushrow",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.2196/87272",
+      "date": "2026-06-24"
+    },
+    {
+      "name": "Zheng Gang Zhang",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "evidence_url": "https://doi.org/10.61373/bm026i.0048",
+      "date": "2026-06-30"
+    },
+    {
+      "name": "Satheesh Gunaga",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.2196/75346",
+      "date": "2026-06-30"
+    },
+    {
+      "name": "Dennis Smythe",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.2196/75346",
+      "date": "2026-06-30"
+    },
+    {
+      "name": "Kirby Swan",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.2196/75346",
+      "date": "2026-06-30"
+    },
+    {
+      "name": "Satheesh Gunaga",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1111/acem.70373",
+      "date": "2026-07-01"
+    },
+    {
+      "name": "Henry W. Lim",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1111/phpp.70112",
+      "date": "2026-07-01"
+    },
+    {
+      "name": "Akash Rau",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/s00403-026-04870-7",
+      "date": "2026-07-01"
+    },
+    {
+      "name": "Alexandra R. Sitarik",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1016/j.jaad.2026.04.260",
+      "date": "2026-07-01"
+    },
+    {
+      "name": "Andrea E. Cassidy‐Bushrow",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.1093/toxsci/kfag085",
+      "date": "2026-07-01"
+    },
+    {
+      "name": "Mohammad Ali Sheffeh",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.hroo.2026.07.023",
+      "date": "2026-07-01"
+    },
+    {
+      "name": "Mohammad Alqarqaz",
+      "college": "Human Medicine",
+      "department": "Cardiology",
+      "evidence_url": "https://doi.org/10.1016/j.jaccas.2026.108966",
+      "date": "2026-07-02"
+    },
+    {
+      "name": "Khaldoon Alaswad",
+      "college": "Human Medicine",
+      "department": "Cardiology",
+      "evidence_url": "https://doi.org/10.1016/j.jaccas.2026.108966",
+      "date": "2026-07-02"
+    },
+    {
+      "name": "Alexandra R. Sitarik",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1016/j.anai.2026.06.041",
+      "date": "2026-07-03"
+    },
+    {
+      "name": "Edward M. Zoratti",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1016/j.anai.2026.06.041",
+      "date": "2026-07-03"
+    },
+    {
+      "name": "Amy Eapen",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1016/j.anai.2026.06.041",
+      "date": "2026-07-03"
+    },
+    {
+      "name": "Alan P. Baptist",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1016/j.anai.2026.06.041",
+      "date": "2026-07-03"
+    },
+    {
+      "name": "Christine L.M. Joseph",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1016/j.anai.2026.06.041",
+      "date": "2026-07-03"
+    },
+    {
+      "name": "Katia Hermes",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1111/cod.70214",
+      "date": "2026-07-05"
+    },
+    {
+      "name": "Henry W. Lim",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1111/cod.70214",
+      "date": "2026-07-05"
+    },
+    {
+      "name": "Natalie H. Matthews",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1111/cod.70214",
+      "date": "2026-07-05"
+    },
+    {
+      "name": "Anthony N. Reffi",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1007/s44470-026-00108-5",
+      "date": "2026-07-07"
+    },
+    {
+      "name": "David Moore",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1007/s44470-026-00108-5",
+      "date": "2026-07-07"
+    },
+    {
+      "name": "Christopher Lawrence Drake",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1007/s44470-026-00108-5",
+      "date": "2026-07-07"
+    },
+    {
+      "name": "Abraham Jaafar",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.eucr.2026.103536",
+      "date": "2026-07-07"
+    },
+    {
+      "name": "Anthony N. Reffi",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1093/sleepadvances/zpag094",
+      "date": "2026-07-08"
+    },
+    {
+      "name": "David Moore",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1093/sleepadvances/zpag094",
+      "date": "2026-07-08"
+    },
+    {
+      "name": "Christopher Lawrence Drake",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1093/sleepadvances/zpag094",
+      "date": "2026-07-08"
+    },
+    {
+      "name": "Henry W. Lim",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1111/ijd.70577",
+      "date": "2026-07-12"
+    },
+    {
+      "name": "Natalie H. Matthews",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1111/ijd.70577",
+      "date": "2026-07-12"
+    },
+    {
+      "name": "Arturo Giacaman",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.iccl.2026.06.005",
+      "date": "2026-07-13"
+    },
+    {
+      "name": "Pedro Arturo Villablanca",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.iccl.2026.06.005",
+      "date": "2026-07-13"
+    },
+    {
+      "name": "Daniel W. Griepp",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1016/j.xnsj.2026.100929",
+      "date": "2026-07-13"
+    },
+    {
+      "name": "Rabia Ahmed",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1016/j.xnsj.2026.100929",
+      "date": "2026-07-13"
+    },
+    {
+      "name": "Adam Mansour",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1016/j.xnsj.2026.100929",
+      "date": "2026-07-13"
+    },
+    {
+      "name": "Heather Heitkotter",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1016/j.xnsj.2026.100929",
+      "date": "2026-07-13"
+    },
+    {
+      "name": "Ammar Alsalahi",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1016/j.xnsj.2026.100929",
+      "date": "2026-07-13"
+    },
+    {
+      "name": "Peter L. Bono",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1016/j.xnsj.2026.100929",
+      "date": "2026-07-13"
+    },
+    {
+      "name": "John D Mitchell",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/aln.0000000000006027",
+      "date": "2026-07-14"
+    },
+    {
+      "name": "Yifei Li",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1093/genetics/iyag162",
+      "date": "2026-07-16"
+    },
+    {
+      "name": "Guanqi Lu",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1093/genetics/iyag162",
+      "date": "2026-07-16"
+    },
+    {
+      "name": "Harish Neelam",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1093/genetics/iyag162",
+      "date": "2026-07-16"
+    },
+    {
+      "name": "Elise J. Yoon",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1007/s00381-026-07399-2",
+      "date": "2026-07-17"
+    },
+    {
+      "name": "Saleh A. Busbait",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.1055/a-2913-7364",
+      "date": "2026-07-20"
+    },
+    {
+      "name": "Koby Herman",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1055/a-2913-7364",
+      "date": "2026-07-20"
+    },
+    {
+      "name": "Jasneet Singh Bhullar",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1055/a-2913-7364",
+      "date": "2026-07-20"
+    },
+    {
+      "name": "Kareem Siada",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jvscit.2026.102416",
+      "date": "2026-07-21"
+    },
+    {
+      "name": "Mohammed Dairywala",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.1016/j.jvscit.2026.102416",
+      "date": "2026-07-21"
+    },
+    {
+      "name": "Indra Adrianto",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1016/j.jid.2026.06.147",
+      "date": "2026-07-21"
+    },
+    {
+      "name": "Q. Mi",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1016/j.jid.2026.06.673",
+      "date": "2026-07-21"
+    },
+    {
+      "name": "Pedro S. Bonilla",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jid.2026.06.791",
+      "date": "2026-07-21"
+    },
+    {
+      "name": "Pedro Arturo Villablanca",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.iccl.2026.06.004",
+      "date": "2026-07-21"
+    },
+    {
+      "name": "N. Srivastava",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jid.2026.06.843",
+      "date": "2026-07-21"
+    },
+    {
+      "name": "Bhavya Tikaria",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1158/1557-3265.d32026-a085",
+      "date": "2026-07-21"
+    },
+    {
+      "name": "Hussain F. Basrai",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1158/1557-3265.d32026-a085",
+      "date": "2026-07-21"
+    },
+    {
+      "name": "Christopher Kemp",
+      "college": "Human Medicine",
+      "department": "Translational Neuroscience",
+      "evidence_url": "https://doi.org/10.1126/science.aei8559",
+      "date": "2026-07-23"
+    },
+    {
+      "name": "Deepak Prabhakar",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1016/j.ypsc.2026.06.001",
+      "date": "2026-07-23"
+    },
+    {
+      "name": "Humza Nusrat",
+      "college": "Human Medicine",
+      "department": "Radiation Oncology",
+      "evidence_url": "https://doi.org/10.1016/j.brachy.2026.05.006",
+      "date": "2026-07-24"
+    },
+    {
+      "name": "Maria Theodora Fernandes Fonseca",
+      "college": "Human Medicine",
+      "department": "Pathobiology and Diagnostic Investigation",
+      "evidence_url": "https://doi.org/10.1016/j.jtha.2026.07.017",
+      "date": "2026-07-24"
+    },
+    {
+      "name": "Zimu Wei",
+      "college": "Human Medicine",
+      "department": "Pathobiology and Diagnostic Investigation",
+      "evidence_url": "https://doi.org/10.1016/j.jtha.2026.07.017",
+      "date": "2026-07-24"
+    },
+    {
+      "name": "Beena Umar Ahsan",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/s00428-026-04644-6",
+      "date": "2026-07-25"
+    },
+    {
+      "name": "Kerem Özcan",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/s00428-026-04644-6",
+      "date": "2026-07-25"
+    },
+    {
+      "name": "Alexander R. Zheutlin",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1001/jamanetworkopen.2026.25420",
+      "date": "2026-07-27"
+    },
+    {
+      "name": "Christian Andrew Bowers",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1227/neu.0000000000004178",
+      "date": "2026-07-29"
+    },
+    {
+      "name": "Mabintou Darboe",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.51894/001c.164021",
+      "date": "2026-07-31"
+    },
+    {
+      "name": "Chad H. Stone",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.51894/001c.164021",
+      "date": "2026-07-31"
+    },
+    {
+      "name": "Kenneth A. Jenrow",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.51894/001c.164021",
+      "date": "2026-07-31"
+    },
+    {
+      "name": "Karen Lapanowski",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.51894/001c.164021",
+      "date": "2026-07-31"
+    },
+    {
+      "name": "Sudhaker D Rao",
+      "college": "Human Medicine",
+      "department": "Endocrinology",
+      "evidence_url": "https://doi.org/10.1007/s00256-026-05321-0",
+      "date": "2026-08-01"
+    },
+    {
+      "name": "Brianna Hohmann",
+      "college": "Human Medicine",
+      "department": "Infectious Diseases",
+      "evidence_url": "https://doi.org/10.1093/ofid/ofag475",
+      "date": "2026-08-01"
+    },
+    {
+      "name": "Nicholas F. Yared",
+      "college": "Human Medicine",
+      "department": "Infectious Diseases",
+      "evidence_url": "https://doi.org/10.1093/ofid/ofag475",
+      "date": "2026-08-01"
+    },
+    {
+      "name": "Ascher B. Kaufmann",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.21037/jss-2026-0150",
+      "date": "2026-08-01"
+    },
+    {
+      "name": "Daniel W. Griepp",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.21037/jss-2026-0150",
+      "date": "2026-08-01"
+    },
+    {
+      "name": "Daniel A. Carr",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.21037/jss-2026-0150",
+      "date": "2026-08-01"
+    },
+    {
+      "name": "Evan J. Lytle",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.21037/jss-2026-0150",
+      "date": "2026-08-01"
+    },
+    {
+      "name": "Chad F. Claus",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.21037/jss-2026-0150",
+      "date": "2026-08-01"
+    },
+    {
+      "name": "James Dragonette",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.21037/jss-2026-0150",
+      "date": "2026-08-01"
+    },
+    {
+      "name": "Daniel W. Griepp",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1111/bpa.70130",
+      "date": "2026-08-03"
+    },
+    {
+      "name": "Jeffrey P. Turnbull",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1111/bpa.70130",
+      "date": "2026-08-03"
+    },
+    {
+      "name": "Prashant Kelkar",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1111/bpa.70130",
+      "date": "2026-08-03"
+    },
+    {
+      "name": "Jeffrey P. Turnbull",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3171/2026.4.peds2682",
+      "date": "2026-08-05"
+    },
+    {
+      "name": "Heather Heitkotter",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3171/2026.4.peds2682",
+      "date": "2026-08-05"
+    },
+    {
+      "name": "Daniel W. Griepp",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3171/2026.4.peds2682",
+      "date": "2026-08-05"
+    },
+    {
+      "name": "Ethan Wood",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3171/2026.4.peds2682",
+      "date": "2026-08-05"
+    },
+    {
+      "name": "Joshua Caskey",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3171/2026.4.peds2682",
+      "date": "2026-08-05"
+    },
+    {
+      "name": "Shivum Desai",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3171/2026.4.peds2682",
+      "date": "2026-08-05"
+    },
+    {
+      "name": "Karen Kelly‐Blake",
+      "college": "Human Medicine",
+      "department": "Center for Bioethics and Social Justice",
+      "evidence_url": "https://doi.org/10.1007/s40615-026-03143-3",
+      "date": "2026-08-05"
+    },
+    {
+      "name": "Denise White Perkins",
+      "college": "Human Medicine",
+      "department": "Center for Bioethics and Social Justice",
+      "evidence_url": "https://doi.org/10.1007/s40615-026-03143-3",
+      "date": "2026-08-05"
+    },
+    {
+      "name": "Nathaniel G Blanchard",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.7759/cureus.114051",
+      "date": "2026-08-06"
+    },
+    {
+      "name": "Marine Bolliet",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.7759/cureus.114051",
+      "date": "2026-08-06"
+    },
+    {
+      "name": "Ramachandra B. Kolachalam",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.7759/cureus.114051",
+      "date": "2026-08-06"
+    },
+    {
+      "name": "Lisa Renee Miller-Matero",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "evidence_url": "https://doi.org/10.1007/s00464-026-13270-x",
+      "date": "2026-08-10"
+    },
+    {
+      "name": "Erin N. Haley",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "evidence_url": "https://doi.org/10.1007/s00464-026-13270-x",
+      "date": "2026-08-10"
+    },
+    {
+      "name": "Humberto C. González",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1111/liv.70839",
+      "date": "2026-08-12"
+    },
+    {
+      "name": "Stuart C. Gordon",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "evidence_url": "https://doi.org/10.1111/liv.70839",
+      "date": "2026-08-12"
+    },
+    {
+      "name": "Mei Lü",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1111/liv.70839",
+      "date": "2026-08-12"
+    },
+    {
+      "name": "Jasper B. Gomez",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41564-026-02445-w",
+      "date": "2026-08-13"
+    },
+    {
+      "name": "Jeffrey E. Barrick",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41564-026-02445-w",
+      "date": "2026-08-13"
+    },
+    {
+      "name": "Brian Nohomovich",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/s10620-026-10179-2",
+      "date": "2026-08-15"
+    },
+    {
+      "name": "John Mitchell",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1097/aln.0000000000006337",
+      "date": "2026-08-18"
+    },
+    {
+      "name": "Albert T. Young",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1080/09546634.2026.2719076",
+      "date": "2026-08-20"
+    },
+    {
+      "name": "Mary Jarzebowski",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.5005/jp-journals-10071-25254",
+      "date": "2026-08-20"
+    },
+    {
+      "name": "Weiping Li",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "evidence_url": "https://doi.org/10.1038/s41467-026-76976-5",
+      "date": "2026-08-21"
+    },
+    {
+      "name": "Chenjun Shi",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "evidence_url": "https://doi.org/10.1038/s41467-026-76976-5",
+      "date": "2026-08-21"
+    },
+    {
+      "name": "Jitao Zhang",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "evidence_url": "https://doi.org/10.1038/s41467-026-76976-5",
+      "date": "2026-08-21"
+    },
+    {
+      "name": "Benjamin Xu",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.yjmcc.2026.08.011",
+      "date": "2026-08-21"
+    },
+    {
+      "name": "Akram Irshaid",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/s11695-026-08905-w",
+      "date": "2026-08-21"
+    },
+    {
+      "name": "Nicole B. Alkhouri",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "evidence_url": "https://doi.org/10.1001/jamapediatrics.2026.3785",
+      "date": "2026-08-24"
+    },
+    {
+      "name": "Mingjin Wang",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "evidence_url": "https://doi.org/10.64898/2026.08.27.747536",
+      "date": "2026-08-27"
+    },
+    {
+      "name": "Weida Wang",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "evidence_url": "https://doi.org/10.64898/2026.08.27.747536",
+      "date": "2026-08-27"
+    },
+    {
+      "name": "Yanfeng Li",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "evidence_url": "https://doi.org/10.64898/2026.08.27.747536",
+      "date": "2026-08-27"
+    },
+    {
+      "name": "Louie Semaan",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "evidence_url": "https://doi.org/10.64898/2026.08.27.747536",
+      "date": "2026-08-27"
+    },
+    {
+      "name": "Ruoqiao Chen",
+      "college": "Human Medicine",
+      "department": "Pharmacology and Toxicology",
+      "evidence_url": "https://doi.org/10.64898/2026.08.25.746866",
+      "date": "2026-08-28"
+    },
+    {
+      "name": "Li Huang",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.64898/2026.08.25.746866",
+      "date": "2026-08-28"
+    },
+    {
+      "name": "Dmitry R. Leshchiner",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.64898/2026.08.25.746866",
+      "date": "2026-08-28"
+    },
+    {
+      "name": "Xiaodan Zhang",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.64898/2026.08.25.746866",
+      "date": "2026-08-28"
+    },
+    {
+      "name": "Christopher Lawrence Drake",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.sleep.2026.109239",
+      "date": "2026-08-28"
+    },
+    {
+      "name": "Humza Nusrat",
+      "college": "Human Medicine",
+      "department": "Radiation Oncology",
+      "evidence_url": "https://doi.org/10.1002/mp.70654",
+      "date": "2026-09-01"
+    },
+    {
+      "name": "Hassan Bagher‐Ebadian",
+      "college": "Human Medicine",
+      "department": "Radiation Oncology",
+      "evidence_url": "https://doi.org/10.1002/mp.70654",
+      "date": "2026-09-01"
+    },
+    {
+      "name": "Alan P. Baptist",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1016/j.jaip.2026.06.010",
+      "date": "2026-09-01"
+    },
+    {
+      "name": "Hassan Bagher‐Ebadian",
+      "college": "Osteopathic Medicine",
+      "department": "Radiation Oncology",
+      "evidence_url": "https://doi.org/10.1002/mp.70648",
+      "date": "2026-09-01"
+    },
+    {
+      "name": "Neal Doshi",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "evidence_url": "https://doi.org/10.1111/pai.70485",
+      "date": "2026-09-01"
+    },
+    {
+      "name": "Amy Eapen",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "evidence_url": "https://doi.org/10.1111/pai.70485",
+      "date": "2026-09-01"
+    },
+    {
+      "name": "Hee‐jin Jung",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "evidence_url": "https://doi.org/10.1111/pai.70485",
+      "date": "2026-09-01"
+    },
+    {
+      "name": "Chun‐Hui Lin",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1111/pai.70485",
+      "date": "2026-09-01"
+    },
+    {
+      "name": "Alexandra R. Sitarik",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1111/pai.70485",
+      "date": "2026-09-01"
+    },
+    {
+      "name": "Andrea E. Cassidy‐Bushrow",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "evidence_url": "https://doi.org/10.1136/bmjpo-2026-004506",
+      "date": "2026-09-01"
+    },
+    {
+      "name": "Allen Chehimi",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.rpth.2026.106514",
+      "date": "2026-09-01"
+    },
+    {
+      "name": "Maricel Gener",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.rpth.2026.106514",
+      "date": "2026-09-01"
+    },
+    {
+      "name": "Rima Patel",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.rpth.2026.106514",
+      "date": "2026-09-01"
+    },
+    {
+      "name": "Chad F. Claus",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3171/2026.5.spine26228",
+      "date": "2026-09-02"
+    },
+    {
+      "name": "Teck Mun Soo",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3171/2026.5.spine26228",
+      "date": "2026-09-02"
+    },
+    {
+      "name": "Jeffrey P. Turnbull",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3171/2026.5.spine26228",
+      "date": "2026-09-02"
+    },
+    {
+      "name": "Bryce K. Sarcar",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3171/2026.5.spine26228",
+      "date": "2026-09-02"
+    },
+    {
+      "name": "Daniel W. Griepp",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3171/2026.5.spine26228",
+      "date": "2026-09-02"
+    },
+    {
+      "name": "Gustavo M. Anton",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.3171/2026.5.spine26228",
+      "date": "2026-09-02"
+    },
+    {
+      "name": "Saleh A. Busbait",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.4292/wjgpt.121231",
+      "date": "2026-09-05"
+    },
+    {
+      "name": "Koby Herman",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.4292/wjgpt.121231",
+      "date": "2026-09-05"
+    },
+    {
+      "name": "Shayan Assaie-Ardakany",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.4292/wjgpt.121231",
+      "date": "2026-09-05"
+    },
+    {
+      "name": "Jasneet Singh Bhullar",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.4292/wjgpt.121231",
+      "date": "2026-09-05"
+    },
+    {
+      "name": "Indra Adrianto",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.64898/2026.09.02.747090",
+      "date": "2026-09-07"
+    },
+    {
+      "name": "Rana Awdish",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1001/jamanetworkopen.2026.32901",
+      "date": "2026-09-09"
+    },
+    {
+      "name": "Brian Nohomovich",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.clinre.2026.102912",
+      "date": "2026-09-09"
+    },
+    {
+      "name": "Serge Alexander Sorser",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.clinre.2026.102912",
+      "date": "2026-09-09"
+    },
+    {
+      "name": "Shengfang Song",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1001/jamaoto.2026.2605",
+      "date": "2026-09-10"
+    },
+    {
+      "name": "Aditi Prabhu",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1200/jco-26-02300",
+      "date": "2026-09-15"
+    },
+    {
+      "name": "Alexander R. Zheutlin",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1001/jamacardio.2026.3823",
+      "date": "2026-09-16"
+    },
+    {
+      "name": "Ranjan Solanki",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/s2213-2600(26)00218-3",
+      "date": "2026-09-17"
+    },
+    {
+      "name": "Albert T. Young",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1007/s00403-026-04930-y",
+      "date": "2026-09-23"
+    },
+    {
+      "name": "Colin O’Hern",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.stem.2026.08.016",
+      "date": "2026-09-24"
+    },
+    {
+      "name": "Zachary Miller",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.stem.2026.08.016",
+      "date": "2026-09-24"
+    },
+    {
+      "name": "Mia Dionise",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.stem.2026.08.016",
+      "date": "2026-09-24"
+    },
+    {
+      "name": "Andrea E. Cassidy‐Bushrow",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.18553/jmcp.2026.32.10.1227",
+      "date": "2026-09-29"
+    },
+    {
+      "name": "Bhavya Tikaria",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.biopha.2026.119962",
+      "date": "2026-09-30"
+    },
+    {
+      "name": "Hussain F. Basrai",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.biopha.2026.119962",
+      "date": "2026-09-30"
+    },
+    {
+      "name": "Akram Irshaid",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "evidence_url": "https://doi.org/10.1016/j.soard.2026.10.001",
+      "date": "2026-10-01"
+    },
+    {
+      "name": "Ahmed Atwa",
+      "college": "Human Medicine",
+      "department": "Translational Neuroscience",
+      "evidence_url": "https://doi.org/10.1016/j.neuron.2026.09.010",
+      "date": "2026-10-01"
+    },
+    {
+      "name": "Marco A. Perez",
+      "college": "Human Medicine",
+      "department": "Translational Neuroscience",
+      "evidence_url": "https://doi.org/10.1016/j.neuron.2026.09.010",
+      "date": "2026-10-01"
+    },
+    {
+      "name": "Sara Riaz",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1001/jamahealthforum.2026.3533",
+      "date": "2026-10-02"
+    },
+    {
+      "name": "Roberto J. Romero",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1126/scitranslmed.aee9049",
+      "date": "2026-10-07"
+    },
+    {
+      "name": "Satheesh Gunaga",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1007/s11606-026-10903-8",
+      "date": "2026-10-08"
+    },
+    {
+      "name": "Jake Sims",
+      "college": "Human Medicine",
+      "department": "Otolaryngology",
+      "evidence_url": "https://doi.org/10.1002/hed.70506",
+      "date": "2026-10-14"
+    },
+    {
+      "name": "Jun Jin",
+      "college": "Human Medicine",
+      "department": "Otolaryngology",
+      "evidence_url": "https://doi.org/10.1002/hed.70506",
+      "date": "2026-10-14"
+    },
+    {
+      "name": "Rushil Rajiv Dang",
+      "college": "Human Medicine",
+      "department": "Otolaryngology",
+      "evidence_url": "https://doi.org/10.1002/hed.70506",
+      "date": "2026-10-14"
+    },
+    {
+      "name": "Thomas M. Aaberg",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1001/jamaophthalmol.2026.4378",
+      "date": "2026-10-15"
+    },
+    {
+      "name": "Jennifer Anyanwu",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1158/1538-7755.disp26-b155",
+      "date": "2026-10-18"
+    },
+    {
+      "name": "Amy Eapen",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "evidence_url": "https://doi.org/10.1016/j.jacig.2026.100805",
+      "date": "2026-10-19"
+    },
+    {
+      "name": "Edward M. Zoratti",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.jacig.2026.100805",
+      "date": "2026-10-19"
+    },
+    {
+      "name": "Qing‐Sheng Mi",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "evidence_url": "https://doi.org/10.3390/ijms27209367",
+      "date": "2026-10-21"
+    },
+    {
+      "name": "Xhesika Topalli",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/s11695-026-08948-z",
+      "date": "2026-10-22"
+    },
+    {
+      "name": "Antonia Vrana",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/s11695-026-08948-z",
+      "date": "2026-10-22"
+    },
+    {
+      "name": "Anne Opalikhin",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1007/s11695-026-08948-z",
+      "date": "2026-10-22"
+    },
+    {
+      "name": "Albert T. Young",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1111/ijd.70751",
+      "date": "2026-10-23"
+    },
+    {
+      "name": "Qing‐Sheng Mi",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "evidence_url": "https://doi.org/10.1111/ijd.70751",
+      "date": "2026-10-23"
+    },
+    {
+      "name": "Christopher Lawrence Drake",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1007/s44470-026-00084-w",
+      "date": "2026-10-24"
+    },
+    {
+      "name": "Humza Nusrat",
+      "college": "Human Medicine",
+      "department": "Radiation Oncology",
+      "evidence_url": "https://doi.org/10.48550/arxiv.2610.37081",
+      "date": "2026-10-27"
+    },
+    {
+      "name": "Ashley E Akrami",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1001/jamapsychiatry.2026.3457",
+      "date": "2026-10-28"
+    },
+    {
+      "name": "Roberto Romero",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1038/s41572-026-00746-2",
+      "date": "2026-10-29"
+    },
+    {
+      "name": "Joshua Emakhu",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "evidence_url": "https://doi.org/10.1016/s0140-6736(26)01767-8",
+      "date": "2026-10-30"
+    },
+    {
+      "name": "Khaldoon Alaswad",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1016/j.jacc.2026.09.1800",
+      "date": "2026-10-31"
+    },
+    {
+      "name": "David A. Moore",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1037/tra0002073",
+      "date": "2026-11-01"
+    },
+    {
+      "name": "Stuart C. Gordon",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "evidence_url": "https://doi.org/10.1016/j.jhep.2026.10.021",
+      "date": "2026-11-01"
+    },
+    {
+      "name": "Caleb R. Weissman",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.athoracsur.2026.10.016",
+      "date": "2026-11-01"
+    },
+    {
+      "name": "Christopher Powell",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1093/neuonc/noag189.043",
+      "date": "2026-11-01"
+    },
+    {
+      "name": "Anavaleria Castro",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1093/neuonc/noag189.043",
+      "date": "2026-11-01"
+    },
+    {
+      "name": "Grayson A. Herrgott",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1093/neuonc/noag189.043",
+      "date": "2026-11-01"
+    },
+    {
+      "name": "Bogdan Done",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1093/neuonc/noag189.043",
+      "date": "2026-11-01"
+    },
+    {
+      "name": "Jim Snyder",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "evidence_url": "https://doi.org/10.1093/neuonc/noag189.043",
+      "date": "2026-11-01"
+    },
+    {
+      "name": "Lexi Vu",
+      "college": "Human Medicine",
+      "department": "Otolaryngology",
+      "evidence_url": "https://doi.org/10.1158/2326-6066.cir-26-0421",
+      "date": "2026-11-02"
+    },
+    {
+      "name": "Nicholas S. Giacobbi",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1158/2326-6066.cir-26-0421",
+      "date": "2026-11-02"
+    },
+    {
+      "name": "M. I. Khalil",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1158/2326-6066.cir-26-0421",
+      "date": "2026-11-02"
+    },
+    {
+      "name": "Canchai Yang",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1158/2326-6066.cir-26-0421",
+      "date": "2026-11-02"
+    },
+    {
+      "name": "Will Eckerman",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1158/2326-6066.cir-26-0421",
+      "date": "2026-11-02"
+    },
+    {
+      "name": "Qing‐Sheng Mi",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1111/jdv.70829",
+      "date": "2026-11-02"
+    },
+    {
+      "name": "Melissa A. Paré",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1186/s40900-026-01003-2",
+      "date": "2026-11-05"
+    },
+    {
+      "name": "Pedro Bonilla",
+      "college": "Human Medicine",
+      "department": "Otolaryngology",
+      "evidence_url": "https://doi.org/10.1002/lary.71049",
+      "date": "2026-11-09"
+    },
+    {
+      "name": "Rayan Alfallaj",
+      "college": "Human Medicine",
+      "department": "Otolaryngology",
+      "evidence_url": "https://doi.org/10.1002/lary.71049",
+      "date": "2026-11-09"
+    },
+    {
+      "name": "Lane B. Donaldson",
+      "college": "Human Medicine",
+      "department": "Otolaryngology",
+      "evidence_url": "https://doi.org/10.1002/lary.71049",
+      "date": "2026-11-09"
+    },
+    {
+      "name": "Robert H. Deeb",
+      "college": "Human Medicine",
+      "department": "Otolaryngology",
+      "evidence_url": "https://doi.org/10.1002/lary.71049",
+      "date": "2026-11-09"
+    },
+    {
+      "name": "Katherine Graham McNeil",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1097/aog.0000000000006459",
+      "date": "2026-11-10"
+    },
+    {
+      "name": "Alexandra R. Sitarik",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1097/aog.0000000000006459",
+      "date": "2026-11-10"
+    },
+    {
+      "name": "Lucas Kopp",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jhsg.2026.101174",
+      "date": "2026-11-11"
+    },
+    {
+      "name": "Charles S. Day",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.jhsg.2026.101174",
+      "date": "2026-11-11"
+    },
+    {
+      "name": "Robert J. Tibbetts",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1128/jcm.00674-26",
+      "date": "2026-11-11"
+    },
+    {
+      "name": "Harish Neelam",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.outlook.2026.102939",
+      "date": "2026-11-18"
+    },
+    {
+      "name": "Charles S. Day",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1056/cat.26.0113",
+      "date": "2026-11-18"
+    },
+    {
+      "name": "Mustafa M. Turkmani",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "evidence_url": "https://doi.org/10.1097/crd.0000000000001550",
+      "date": "2026-11-18"
+    },
+    {
+      "name": "Samuel E. Barnett",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "evidence_url": "https://doi.org/10.1038/s41467-026-79487-5",
+      "date": "2026-11-19"
+    },
+    {
+      "name": "Javier Morales",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1016/j.aohep.2026.102485",
+      "date": "2026-11-19"
+    },
+    {
+      "name": "Pedro S. Bonilla",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1177/26893614261505685",
+      "date": "2026-11-21"
+    },
+    {
+      "name": "Laura R. Garcia‐Rodriguez",
+      "college": "Human Medicine",
+      "department": "Otolaryngology",
+      "evidence_url": "https://doi.org/10.1177/26893614261505685",
+      "date": "2026-11-21"
+    },
+    {
+      "name": "Brian Nohomovich",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "evidence_url": "https://doi.org/10.1177/19427891261510857",
+      "date": "2026-11-23"
+    },
+    {
+      "name": "Jun Jin",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "evidence_url": "https://doi.org/10.1002/alr.70312",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "D. A. Moore",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1007/s10865-026-00719-6",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "Anthony N. Reffi",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1007/s10865-026-00719-6",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "Greg Mahr",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "evidence_url": "https://doi.org/10.1007/s10865-026-00719-6",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "Christopher Lawrence Drake",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "evidence_url": "https://doi.org/10.1007/s10865-026-00719-6",
+      "date": "2026-11-28"
     }
   ]
 }

@@ -58,6 +58,182 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20260701-003",
+      "college": "Human Medicine",
+      "department": "Pharmacology and Toxicology",
+      "people": [
+        "Sachi Horibata"
+      ],
+      "type": "publication",
+      "headline": "Coumarins link iron deficiency to TOR inhibition in plants",
+      "summary": "Sachi Horibata in Pharmacology and Toxicology at the College of Human Medicine published a paper in Current Biology.",
+      "sources": [
+        {
+          "name": "Current Biology",
+          "url": "https://doi.org/10.1016/j.cub.2026.06.023",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20260701-004",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "people": [
+        "Satheesh Gunaga"
+      ],
+      "type": "publication",
+      "headline": "Screening and Interventions for Elder Mistreatment: Geriatric Emergency Department Guidelines 2.0 Systematic Review",
+      "summary": "Satheesh Gunaga in Emergency Medicine at the College of Human Medicine published a paper in Academic Emergency Medicine.",
+      "sources": [
+        {
+          "name": "Academic Emergency Medicine",
+          "url": "https://doi.org/10.1111/acem.70373",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260701-005",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Henry W. Lim"
+      ],
+      "type": "publication",
+      "headline": "Beyond Tint: Active Ingredient Strategies for Post‐Inflammatory Hyperpigmentation due to Visible Light in Skin of Color",
+      "summary": "Henry W. Lim at the College of Human Medicine published a paper in Photodermatology Photoimmunology & Photomedicine.",
+      "sources": [
+        {
+          "name": "Photodermatology Photoimmunology & Photomedicine",
+          "url": "https://doi.org/10.1111/phpp.70112",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260701-006",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Akash Rau",
+        "Nirajan Budhathoki"
+      ],
+      "type": "publication",
+      "headline": "71987 Characterizing inpatient hospitalizations for hidradenitis suppurativa and assessing the impact of outpatient dermatology care on hospitalizations",
+      "summary": "Akash Rau and colleagues at the College of Human Medicine published a paper in Archives of Dermatological Research.",
+      "sources": [
+        {
+          "name": "Archives of Dermatological Research",
+          "url": "https://doi.org/10.1007/s00403-026-04870-7",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260701-007",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Alexandra R. Sitarik"
+      ],
+      "type": "publication",
+      "headline": "Association Between Residential Redlining and Neighborhood Characteristics and Atopic Dermatitis in a National Birth Cohort Consortium",
+      "summary": "Alexandra R. Sitarik in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Journal of the American Academy of Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of the American Academy of Dermatology",
+          "url": "https://doi.org/10.1016/j.jaad.2026.04.260",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260701-008",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "people": [
+        "Andrea E. Cassidy‐Bushrow",
+        "Jennifer Straughen",
+        "Mei Lu",
+        "Albert Levin"
+      ],
+      "type": "publication",
+      "headline": "Environmental benzene exposure induces a conserved neutrophil degranulation program across species",
+      "summary": "Andrea E. Cassidy‐Bushrow and colleagues in Pediatrics and Human Development at the College of Human Medicine published a paper in Toxicological Sciences.",
+      "sources": [
+        {
+          "name": "Toxicological Sciences",
+          "url": "https://doi.org/10.1093/toxsci/kfag085",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260701-009",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Mohammad Ali Sheffeh"
+      ],
+      "type": "publication",
+      "headline": "Purkinje de-networking for ventricular arrhythmias: Mechanisms, clinical evidence, and future directions",
+      "summary": "Mohammad Ali Sheffeh in Medicine at the College of Human Medicine published a paper in Heart Rhythm O2.",
+      "sources": [
+        {
+          "name": "Heart Rhythm O2",
+          "url": "https://doi.org/10.1016/j.hroo.2026.07.023",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

@@ -189,11 +189,15 @@ def citedness_lookup(issn: str, journal: str) -> float | None:
     if key in CITEDNESS:
         return CITEDNESS[key]
     value = None
+    blocked = False
     if issn:
         compact = issn.replace("-", "")
         for probe in (issn, compact):
             url = f"https://api.openalex.org/sources?filter=issn:{probe}&mailto={fetchers.EMAIL}"
             status, payload = http_cache.get_json(url, "shared", f"v1-source-issn-{probe}")
+            if status == 429:
+                blocked = True
+                break
             if status == 200 and isinstance(payload, dict):
                 results = payload.get("results") or []
                 if results:
@@ -202,6 +206,8 @@ def citedness_lookup(issn: str, journal: str) -> float | None:
                     if isinstance(raw, (int, float)):
                         value = float(raw)
                         break
+    if blocked:
+        return None
     CITEDNESS[key] = value
     save_json(cache_path, CITEDNESS)
     return value
@@ -409,7 +415,7 @@ def merge_records(records: list[dict]) -> list[dict]:
 
 
 def _merge_group(group: list[dict]) -> dict:
-    priority = {"pubmed": 0, "europepmc": 1, "crossref": 2, "reporter": 0, "nsf": 1, "openalex": 3, "medrxiv": 4, "biorxiv": 5, "usaspending": 3, "gdelt": 4, "eurekalert": 4, "wayback": 5}
+    priority = {"pubmed": 0, "europepmc": 1, "crossref": 2, "reporter": 0, "nsf": 1, "openalex": 3, "medrxiv": 4, "biorxiv": 5, "usaspending": 3, "gdelt": 4, "eurekalert": 4, "wayback": 5, "websearch": 4}
     group = sorted(group, key=lambda record: priority.get(record.get("origin"), 9))
     base = dict(group[0])
     base["origins"] = []
@@ -593,7 +599,13 @@ def _grant_fallback(record: dict, reference: dict) -> list[dict]:
 
 
 def _news_authors(record: dict, reference: dict, college: str) -> list[dict]:
-    text = ((record.get("title") or "") + " " + (record.get("page_text") or "")[:2500]).lower()
+    text = ((record.get("title") or "") + " " + (record.get("page_text") or "")).lower()
+    # A byline is the writer, not the person the story is about.
+    text = re.sub(
+        r"\bby:?\s+[a-z][a-z'’.\-]+(?:\s+[a-z][a-z'’.\-]+){0,4}(?:,\s*[a-z][a-z'’.\-]+(?:\s+[a-z][a-z'’.\-]+){0,4}){0,6}",
+        " ",
+        text,
+    )
     found = []
     for person in reference["people"]:
         if person["college"] != college:
@@ -695,7 +707,8 @@ _SPEAKER_STOP = {
     "michigan", "state", "university", "college", "medicine", "nursing", "health",
     "ford", "henry", "researchers", "scientists", "officials", "study", "team",
     "authors", "department", "school", "human", "osteopathic", "msu", "today",
-    "news", "the", "and",
+    "news", "the", "and", "grand", "rapids", "flint", "detroit", "lansing",
+    "novi", "traverse", "marquette", "east", "west", "city",
 }
 _ROLE_WORDS = {
     "administrator", "programs", "program", "student", "students", "director",
@@ -718,13 +731,20 @@ def _good_speaker(name: str) -> bool:
 
 
 def _person_name(span: str) -> str | None:
-    """Last personal name in an attribution, after a job title."""
-    found = []
+    """The personal name that ends an attribution, after a job title."""
+    matches = []
     for match in re.finditer(_NAME, span or ""):
-        candidate = clean(match.group(0))
+        parts = clean(match.group(0)).split()
+        while parts and parts[0].lower().strip(".") in _ROLE_WORDS:
+            parts = parts[1:]
+        candidate = " ".join(parts)
         if _good_speaker(candidate):
-            found.append(candidate)
-    return found[-1] if found else None
+            matches.append((match.end(), len(candidate), candidate))
+    if not matches:
+        return None
+    end = max(item[0] for item in matches)
+    ending = [item for item in matches if item[0] == end]
+    return max(ending, key=lambda item: item[1])[2]
 
 
 def _resolve_speaker(span: str, page_text: str) -> str | None:
@@ -755,6 +775,20 @@ def _accept_quote(words: str, speaker: str | None, text: str) -> tuple[str, str]
     return speaker, words
 
 
+def _quote_near_college(text: str, start: int) -> bool:
+    window = text[max(0, start - 700) : start + 700].lower()
+    return any(
+        phrase in window
+        for phrase in (
+            "college of human medicine",
+            "college of osteopathic medicine",
+            "college of nursing",
+            "human medicine",
+            "osteopathic medicine",
+        )
+    )
+
+
 def extract_quote(page_text: str) -> tuple[str, str] | None:
     """The earliest sentence that the page quotes and attributes. Nothing is filled in."""
     text = page_text or ""
@@ -772,41 +806,62 @@ def extract_quote(page_text: str) -> tuple[str, str] | None:
                 _resolve_speaker(match.group(speaker_group), text),
                 text,
             )
-            if accepted:
+            if accepted and _quote_near_college(text, match.start()):
                 found.append((match.start(), accepted))
     if not found:
         return None
     found.sort(key=lambda item: item[0])
-    return found[0][1]
+    start, accepted = found[0]
+    return accepted[0], accepted[1], start
 
 
-def _factual_lead(page_text: str, outlet: str, college_full: str, people: list[str]) -> str:
+def _lead_sentences(page_text: str, people: list[str]) -> list[tuple[bool, str, int]]:
     stripped = re.sub(r'[\"“][^\"“”]{0,400}[\"”]', " ", page_text or "")
     skip_bits = (
         "cookie", "subscribe", "javascript", "all rights reserved", "skip to",
         "newsletter", "share this", "trinity audio", "published:", "updated:",
         "for more information", "all rights", "sign up", "privacy policy",
+        "privacy statement", "site map", "site accessibility", "nondiscrimination",
+        "read time", "spartans will", "call msu",
     )
     verbs = (
         " is ", " are ", " was ", " were ", " has ", " have ", " had ", " will ",
         " said ", " says ", " announced ", " found ", " reported ", " launched ",
         " named ", " received ", " offers ", " showed ", " shows ", " developed ",
-        " plans ", " encouraged ", " describes ", " described ",
+        " plans ", " encouraged ", " describes ", " described ", " earned ",
+        " helps ", " helped ", " welcomed ", " matched ", " approved ",
+        " celebrated ", " expanded ", " ranked ", " made ",
     )
-    for sentence in re.split(r"(?<=[.!?])\s+", stripped):
+    college_phrase = (
+        "college of human medicine",
+        "college of osteopathic medicine",
+        "college of nursing",
+        "human medicine",
+        "osteopathic medicine",
+    )
+    found = []
+    for sentence in re.split(r"(?<=[a-z0-9][.!?])\s+(?=[A-Z])", stripped):
         sentence = clean(sentence)
-        if len(sentence) < 40 or len(sentence) > 320:
+        if sentence.count("|") >= 2:
+            continue
+        if re.match(r"^\d{1,2},\s+20\d{2}\b", sentence):
             continue
         lowered = sentence.lower()
+        if lowered.startswith(("back row", "front row", "photo ", "pictured", "from left", "more information")):
+            continue
         if any(bit in lowered for bit in skip_bits):
             continue
-        if " said " in f" {lowered} " or " says " in f" {lowered} ":
+        names_college = any(phrase in lowered for phrase in college_phrase)
+        if len(sentence) < 40 or len(sentence) > (700 if names_college else 480):
+            continue
+        if (" said " in f" {lowered} " or " says " in f" {lowered} ") and not names_college:
             continue
         if not any(verb in f" {lowered} " for verb in verbs):
             continue
         last_names = [person.split()[-1].lower() for person in people if person.split()]
         mentioned = (
-            "michigan state" in lowered
+            names_college
+            or "michigan state" in lowered
             or "college of" in lowered
             or re.search(r"\bmsu\b", lowered) is not None
             or any(re.search(rf"\b{re.escape(name)}\b", lowered) for name in last_names)
@@ -815,7 +870,25 @@ def _factual_lead(page_text: str, outlet: str, college_full: str, people: list[s
             continue
         if sentence[-1] not in ".!?":
             sentence += "."
-        return sentence
+        found.append((names_college, sentence, (page_text or "").find(sentence[:40])))
+    return found
+
+
+def _choose_lead(page_text: str, people: list[str], quote_at: int | None) -> str:
+    found = _lead_sentences(page_text, people)
+    pool = [item for item in found if item[0]] or found
+    if not pool:
+        return ""
+    if quote_at is None:
+        return pool[0][1]
+    located = [item for item in pool if item[2] >= 0]
+    return min(located or pool, key=lambda item: abs(item[2] - quote_at))[1]
+
+
+def _factual_lead(page_text: str, outlet: str, college_full: str, people: list[str]) -> str:
+    lead = _choose_lead(page_text, people, None)
+    if lead:
+        return lead
     if people:
         who = people[0] if len(people) == 1 else f"{people[0]} and colleagues"
         return f"{outlet} published a story involving {who} at the {college_full}."
@@ -839,16 +912,23 @@ def summarize(kind: str, college: str, department: str, people: list[str], journ
         money = f"${amount:,}" if isinstance(amount, int) else "an award"
         agency = outlet or "The funder"
         return f"{agency} recorded {money} for {who} {where}. This file uses the public award record and does not add results beyond that notice."
-    if kind == "appointment":
+    if kind == "appointment" and not page_text:
         return f"{outlet} announced a leadership appointment involving {who} {where}."
-    if kind == "award":
+    if kind == "award" and not page_text:
         return f"{outlet} reported an honor for {who} {where}."
-    if kind == "news" or kind == "press-release":
-        lead = _factual_lead(page_text, outlet, full, people)
+    if kind in {"news", "press-release", "appointment", "award"}:
         found = extract_quote(page_text)
+        quote_at = found[2] if found else None
+        lead = _choose_lead(page_text, people, quote_at) or _factual_lead(page_text, outlet, full, people)
+        if found:
+            speaker_last = found[0].split()[-1].lower()
+            window = (page_text or "")[max(0, found[2] - 250) : found[2] + 250]
+            if speaker_last not in lead.lower() and lead[:40] not in window:
+                found = None
+                lead = _choose_lead(page_text, people, None) or lead
         if not found:
             return lead
-        speaker, words = found
+        speaker, words = found[0], found[1]
         attribution = f'{speaker} said "{words}"'
         if attribution in lead:
             return lead
@@ -1380,7 +1460,7 @@ def _load_archive() -> dict[Path, dict]:
     return docs
 
 
-def _match_existing(item: dict, docs: dict[Path, dict], types: set[str], fuzzy: bool) -> tuple[Path, dict] | None:
+def _match_existing(item: dict, docs: dict[Path, dict], types: set[str], fuzzy: bool, threshold: float = 0.62) -> tuple[Path, dict] | None:
     headline = item.get("headline") or ""
     if not norm_title(headline):
         return None
@@ -1396,7 +1476,7 @@ def _match_existing(item: dict, docs: dict[Path, dict], types: set[str], fuzzy: 
                 continue
             if fuzzy:
                 score = similar(headline, existing.get("headline") or "")
-                if score >= 0.62 and score > best_score:
+                if score >= threshold and score > best_score:
                     best_score = score
                     best = (path, existing)
             elif norm_title(existing.get("headline") or "") == norm_title(headline):
@@ -1443,6 +1523,354 @@ def _remember_urls(item: dict, seen: dict, item_id: str) -> None:
     title_key = norm_title(item.get("headline") or "")
     if title_key:
         seen.setdefault("titles", {})[title_key] = item_id
+
+
+def _dedupe_people(people_doc: dict) -> None:
+    deduped = []
+    seen_people = set()
+    for person in people_doc.get("people") or []:
+        key = (person.get("name"), person.get("college"), person.get("date"))
+        if key in seen_people:
+            continue
+        seen_people.add(key)
+        deduped.append(person)
+    people_doc["people"] = deduped
+
+
+def _remember_new_people(item: dict, people_doc: dict) -> None:
+    for author in item.get("_new_people") or []:
+        people_doc["people"].append(
+            {
+                "name": author["name"],
+                "college": author["college"],
+                "department": author.get("department") or "College-level",
+                "evidence_url": item["sources"][0]["url"],
+                "date": item["_date"],
+            }
+        )
+
+
+def _day_in_backfill(day: str) -> bool:
+    return bool(day) and WINDOW_START <= day <= WINDOW_END and day < "2026-12-14"
+
+
+def _commit_news_items(candidates: list[dict], docs: dict[Path, dict], seen: dict, people_doc: dict) -> dict:
+    """Append news onto existing day files. Does not renumber ids or call write_days."""
+    dirty: set[Path] = set()
+    added = 0
+    merged_count = 0
+    added_by_month: dict[str, int] = {}
+    merged_by_month: dict[str, int] = {}
+    for item in candidates:
+        day = item.get("_date") or ""
+        if not _day_in_backfill(day):
+            continue
+        month = day[:7]
+        match = _match_existing(item, docs, {"publication"}, fuzzy=True)
+        if match is None:
+            match = _match_existing(
+                item, docs, {"news", "press-release", "appointment", "award"}, fuzzy=True, threshold=0.9
+            )
+        if match is not None:
+            path, existing = match
+            if _merge_story_into(existing, item):
+                dirty.add(path)
+            _remember_urls(item, seen, existing["id"])
+            merged_count += 1
+            merged_by_month[month] = merged_by_month.get(month, 0) + 1
+            continue
+        title_key = norm_title(item["headline"])
+        if title_key and title_key in seen.get("titles", {}):
+            continue
+        path = DATA_ITEMS / day[:4] / f"{day}.json"
+        document = docs.get(path)
+        if document is None:
+            document = {"date": day, "items": []}
+            docs[path] = document
+        item["id"] = _next_id(day, docs)
+        document["items"].append(public_item(item))
+        remember(item, seen)
+        dirty.add(path)
+        added += 1
+        added_by_month[month] = added_by_month.get(month, 0) + 1
+        _remember_new_people(item, people_doc)
+    for path in sorted(dirty):
+        save_json(path, docs[path])
+    _dedupe_people(people_doc)
+    return {
+        "added": added,
+        "merged": merged_count,
+        "added_by_month": added_by_month,
+        "merged_by_month": merged_by_month,
+    }
+
+
+def _commit_publications(items: list[dict], docs: dict[Path, dict], seen: dict, people_doc: dict) -> dict:
+    """Append papers that are not already in the archive. Does not call write_days."""
+    dirty: set[Path] = set()
+    added = 0
+    added_by_month: dict[str, int] = {}
+    for item in items:
+        day = item.get("_date") or ""
+        if not _day_in_backfill(day):
+            continue
+        if already_seen(item, seen):
+            continue
+        path = DATA_ITEMS / day[:4] / f"{day}.json"
+        document = docs.get(path)
+        if document is None:
+            document = {"date": day, "items": []}
+            docs[path] = document
+        item["id"] = _next_id(day, docs)
+        document["items"].append(public_item(item))
+        remember(item, seen)
+        dirty.add(path)
+        added += 1
+        month = day[:7]
+        added_by_month[month] = added_by_month.get(month, 0) + 1
+        _remember_new_people(item, people_doc)
+    for path in sorted(dirty):
+        save_json(path, docs[path])
+    _dedupe_people(people_doc)
+    return {"added": added, "added_by_month": added_by_month}
+
+
+def advance_last_item_date() -> None:
+    state_path = ROOT / "data" / "state.json"
+    state = load_json(state_path, {})
+    latest = state.get("last_item_date") or ""
+    if not isinstance(latest, str):
+        latest = ""
+    for path in DATA_ITEMS.glob("*/*.json"):
+        if path.name.endswith(".sample.json"):
+            continue
+        day = path.stem
+        if _day_in_backfill(day) and day > latest:
+            latest = day
+    if latest and latest != state.get("last_item_date"):
+        state["last_item_date"] = latest
+        save_json(state_path, state)
+
+
+def _search_record(url: str) -> dict:
+    return {
+        "origin": "websearch",
+        "kind": "news",
+        "title": "",
+        "date": None,
+        "doi": "",
+        "pmid": "",
+        "journal": "",
+        "issn": "",
+        "authors": [],
+        "pub_types": [],
+        "amount": None,
+        "award_id": "",
+        "url": url,
+        "source_name": urlparse(url).netloc,
+        "needs_page": True,
+    }
+
+
+def _clean_search_url(url: str) -> str:
+    parts = urlparse(url)
+    host = parts.netloc.lower()
+    if host.startswith("www."):
+        host = host[4:]
+    drop_query = host in {
+        "freep.com",
+        "mlive.com",
+        "lansingstatejournal.com",
+        "detroitnews.com",
+        "bridgemi.com",
+        "bridgedetroit.com",
+        "crainsdetroit.com",
+        "statnews.com",
+        "wkar.org",
+        "michiganpublic.org",
+        "statenews.com",
+        "wnem.com",
+        "thecentersquare.com",
+    }
+    return parts._replace(query="" if drop_query else parts.query, fragment="").geturl()
+
+
+def _load_search_urls(path: Path) -> tuple[list[str], list[str]]:
+    urls: list[str] = []
+    queries: list[str] = []
+    seen_urls: set[str] = set()
+    for raw in path.read_text(encoding="utf-8-sig").splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        if line.startswith("#"):
+            if line.lower().startswith("# query:"):
+                queries.append(line.split(":", 1)[1].strip())
+            continue
+        url = line.split()[0]
+        if not url.startswith("https://") or "web.archive.org" in url or url.lower().split("?")[0].endswith(".pdf"):
+            continue
+        url = _clean_search_url(url)
+        if url in seen_urls:
+            continue
+        seen_urls.add(url)
+        urls.append(url)
+    return urls, queries
+
+
+def _record_pass(progress: dict, key: str, months: list[str], payload_for) -> None:
+    for month in months:
+        record = progress["months"].setdefault(month, {"status": "done"})
+        record[key] = payload_for(month)
+
+
+def run_from_urls(path: Path) -> dict:
+    """Open searched URLs and append the stories that check out. Does not rebuild papers."""
+    print(f"=== search urls {path} ===", flush=True)
+    reference = reference_data.load_reference()
+    progress = ensure_progress()
+    seen = load_json(BACKFILL / "seen.json", {})
+    for key in ("dois", "pmids", "urls", "titles", "awards"):
+        if not isinstance(seen.get(key), dict):
+            seen[key] = {}
+    people_doc = load_json(BACKFILL / "people-found-not-in-reference.json", {"people": []})
+    notes: list[str] = []
+    urls, queries = _load_search_urls(path)
+    notes.append(f"Search URLs listed {len(urls)}")
+    for query in queries:
+        notes.append(f"Query: {query}")
+    known = seen.get("urls", {})
+    fresh = [url for url in urls if url not in known]
+    notes.append(f"Search URLs already archived {len(urls) - len(fresh)}")
+    records = [_search_record(url) for url in fresh]
+    cache_month = "search-2026"
+    try:
+        records = confirm_pages(records, cache_month, notes, outside_cap=max(len(records), 1), campus_uncapped=True)
+    except Exception as exc:
+        notes.append(f"page confirm failed: {exc}")
+        traceback.print_exc()
+        records = []
+    in_window = []
+    for record in records:
+        published = record.get("date")
+        if record.get("kind") != "news" or not record.get("page_ok"):
+            continue
+        if isinstance(published, str) and fetchers.in_window(published) and _day_in_backfill(published):
+            in_window.append(record)
+    merged = merge_records(in_window)
+    threshold = 25
+    stats = {"dropped_low_score": 0, "dropped_not_in_scope": 0, "dropped_unverified": 0}
+    candidates = []
+    for record in merged:
+        try:
+            item = to_item(record, reference, threshold, stats)
+        except Exception as exc:
+            notes.append(f"score failed: {exc}")
+            continue
+        if item is None:
+            continue
+        if any(source["url"] in seen.get("urls", {}) for source in item["sources"]):
+            continue
+        if "published a story involving" in item["summary"]:
+            stats["dropped_not_in_scope"] += 1
+            continue
+        candidates.append(item)
+    candidates = verify_items(candidates, cache_month, notes)
+    docs = _load_archive()
+    result = _commit_news_items(candidates, docs, seen, people_doc)
+    touched = sorted(set(result["added_by_month"]) | set(result["merged_by_month"]))
+    year_months = [f"2026-{index:02d}" for index in range(1, 13)]
+
+    def payload_for(month: str) -> dict:
+        return {
+            "finished": now_iso(),
+            "candidates": len(fresh),
+            "kept_new": result["added_by_month"].get(month, 0),
+            "merged_into_existing": result["merged_by_month"].get(month, 0),
+            "dropped_low_score": stats["dropped_low_score"],
+            "dropped_not_in_scope": stats["dropped_not_in_scope"],
+            "dropped_unverified": stats["dropped_unverified"],
+            "notes": notes + ["Drop counts are for the whole search, not this month alone."],
+        }
+
+    _record_pass(progress, "search_pass", year_months + [month for month in touched if month not in year_months], payload_for)
+    save_json(BACKFILL / "seen.json", seen)
+    save_json(BACKFILL / "people-found-not-in-reference.json", people_doc)
+    save_json(BACKFILL / "progress.json", progress)
+    advance_last_item_date()
+    print(f"  search added {result['added']} merged {result['merged']}", flush=True)
+    return {"added": result["added"], "merged": result["merged"], "notes": notes}
+
+
+def run_openalex_2026() -> dict:
+    """Append 2026 OpenAlex papers until the free daily limit answers 429. Does not use --force."""
+    print("=== openalex 2026 ===", flush=True)
+    reference = reference_data.load_reference()
+    progress = ensure_progress()
+    seen = load_json(BACKFILL / "seen.json", {})
+    for key in ("dois", "pmids", "urls", "titles", "awards"):
+        if not isinstance(seen.get(key), dict):
+            seen[key] = {}
+    people_doc = load_json(BACKFILL / "people-found-not-in-reference.json", {"people": []})
+    institution = fetchers.openalex_institution("2026-01")
+    notes_by_month: dict[str, list[str]] = {}
+    works_by_month: dict[str, int] = {}
+    added_by_month: dict[str, int] = {}
+    stopped = False
+    stop_note = ""
+    docs = _load_archive()
+    for index in range(1, 13):
+        month = f"2026-{index:02d}"
+        if stopped:
+            notes_by_month[month] = [stop_note, "OpenAlex not started; daily limit already hit"]
+            works_by_month[month] = 0
+            continue
+        found, notes = fetchers.fetch_openalex(month, institution, stop_on_429=True)
+        notes_by_month[month] = notes
+        works_by_month[month] = len(found)
+        print(f"  {month}: {len(found)} works", flush=True)
+        if any(note.startswith("OpenAlex stopped") for note in notes):
+            stopped = True
+            stop_note = next(note for note in notes if note.startswith("OpenAlex stopped"))
+        threshold = int(progress["threshold_by_year"].get("2026", 25))
+        stats = {"dropped_low_score": 0, "dropped_not_in_scope": 0, "dropped_unverified": 0}
+        items = []
+        for record in merge_records(found):
+            published = record.get("date")
+            if not isinstance(published, str) or published[:7] != month or not _day_in_backfill(published):
+                continue
+            try:
+                item = to_item(record, reference, threshold, stats)
+            except Exception as exc:
+                notes.append(f"score failed: {exc}")
+                continue
+            if item is None or already_seen(item, seen):
+                continue
+            items.append(item)
+        items = verify_items(items, month, notes)
+        result = _commit_publications(items, docs, seen, people_doc)
+        added_by_month[month] = result["added"]
+        notes.append(f"OpenAlex kept {result['added']} dropped_low {stats['dropped_low_score']} out_of_scope {stats['dropped_not_in_scope']}")
+        print(f"  {month}: kept {result['added']}", flush=True)
+    year_months = [f"2026-{index:02d}" for index in range(1, 13)]
+
+    def payload_for(month: str) -> dict:
+        return {
+            "finished": now_iso(),
+            "works": works_by_month.get(month, 0),
+            "kept_new": added_by_month.get(month, 0),
+            "stopped": stopped,
+            "notes": notes_by_month.get(month, []),
+        }
+
+    _record_pass(progress, "openalex_pass", year_months, payload_for)
+    save_json(BACKFILL / "seen.json", seen)
+    save_json(BACKFILL / "people-found-not-in-reference.json", people_doc)
+    save_json(BACKFILL / "progress.json", progress)
+    advance_last_item_date()
+    kept = sum(added_by_month.values())
+    print(f"  openalex added {kept} stopped {stopped}", flush=True)
+    return {"added": kept, "stopped": stopped, "stop_note": stop_note}
 
 
 def run_news_month(month: str) -> dict:
@@ -1503,57 +1931,9 @@ def run_news_month(month: str) -> dict:
         candidates.append(item)
     candidates = verify_items(candidates, month, notes)
     docs = _load_archive()
-    dirty: set[Path] = set()
-    added = 0
-    merged_count = 0
-    for item in candidates:
-        day = item.get("_date") or ""
-        if not (WINDOW_START <= day <= WINDOW_END):
-            continue
-        match = _match_existing(item, docs, {"publication"}, fuzzy=True)
-        if match is None:
-            match = _match_existing(item, docs, {"news", "press-release"}, fuzzy=False)
-        if match is not None:
-            path, existing = match
-            if _merge_story_into(existing, item):
-                dirty.add(path)
-            _remember_urls(item, seen, existing["id"])
-            merged_count += 1
-            continue
-        title_key = norm_title(item["headline"])
-        if title_key and title_key in seen.get("titles", {}):
-            continue
-        path = DATA_ITEMS / day[:4] / f"{day}.json"
-        document = docs.get(path)
-        if document is None:
-            document = {"date": day, "items": []}
-            docs[path] = document
-        item["id"] = _next_id(day, docs)
-        document["items"].append(public_item(item))
-        remember(item, seen)
-        dirty.add(path)
-        added += 1
-        for author in item.get("_new_people") or []:
-            people_doc["people"].append(
-                {
-                    "name": author["name"],
-                    "college": author["college"],
-                    "department": author.get("department") or "College-level",
-                    "evidence_url": item["sources"][0]["url"],
-                    "date": item["_date"],
-                }
-            )
-    for path in sorted(dirty):
-        save_json(path, docs[path])
-    deduped = []
-    seen_people = set()
-    for person in people_doc.get("people") or []:
-        key = (person.get("name"), person.get("college"), person.get("date"))
-        if key in seen_people:
-            continue
-        seen_people.add(key)
-        deduped.append(person)
-    people_doc["people"] = deduped
+    result = _commit_news_items(candidates, docs, seen, people_doc)
+    added = result["added"]
+    merged_count = result["merged"]
     month_record = progress["months"].setdefault(month, {})
     month_record["news_pass"] = {
         "finished": now_iso(),
@@ -1596,14 +1976,22 @@ def main() -> int:
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--news-only", action="store_true")
     parser.add_argument("--score-check", action="store_true")
+    parser.add_argument("--from-urls", default="")
+    parser.add_argument("--openalex-2026", action="store_true")
     args = parser.parse_args()
     if args.score_check:
         score_check()
         return 0
+    if args.force and (args.news_only or args.from_urls or args.openalex_2026):
+        parser.error("this pass appends items and does not rebuild papers")
+    if args.from_urls:
+        run_from_urls(Path(args.from_urls))
+        return 0
+    if args.openalex_2026:
+        run_openalex_2026()
+        return 0
     if not args.month:
         parser.error("give a month, for example 2024-01")
-    if args.news_only and args.force:
-        parser.error("--news-only does not rebuild papers")
     if args.news_only:
         run_news_month(args.month)
         return 0

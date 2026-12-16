@@ -1,0 +1,49 @@
+{
+  "date": "2026-01-07",
+  "items": [
+    {
+      "id": "20260107-001",
+      "college": "Human Medicine",
+      "department": "Kinesiology",
+      "people": [
+        "Matthew Pontifex"
+      ],
+      "type": "risk",
+      "headline": "Erratum to “Look into my eyes: What can eye-based measures tell us about the relationship between physical activity and cognitive performance?” [J Sport Health Sci 12 (2023) 568–591]",
+      "summary": "A correction notice was published for work involving Matthew Pontifex in Kinesiology at the College of Human Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "Journal of Sport and Health Science",
+          "url": "https://doi.org/10.1016/j.jshs.2025.101120",
+          "tier": 2
+        }
+      ],
+      "score": 35,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "medium"
+    },
+    {
+      "id": "20260107-002",
+      "college": "Nursing",
+      "department": "College-level",
+      "people": [
+        "Susan Weber Buchholz"
+      ],
+      "type": "publication",
+      "headline": "Moderators of adaptive interventions for physical activity outcomes in the Working Women Walking program: a sequential multiple assignment randomized trial design",
+      "summary": "Susan Weber Buchholz at the College of Nursing published a paper in Annals of Behavioral Medicine.",
+      "sources": [
+        {
+          "name": "Annals of Behavioral Medicine",
+          "url": "https://doi.org/10.1093/abm/kaag010",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "high"
+    }
+  ]
+}

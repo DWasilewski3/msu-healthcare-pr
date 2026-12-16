@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-29",
+  "items": [
+    {
+      "id": "20261029-001",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Roberto Romero"
+      ],
+      "type": "publication",
+      "headline": "Twin pregnancy",
+      "summary": "Roberto Romero in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Nature Reviews Disease Primers.",
+      "sources": [
+        {
+          "name": "Nature Reviews Disease Primers",
+          "url": "https://doi.org/10.1038/s41572-026-00746-2",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

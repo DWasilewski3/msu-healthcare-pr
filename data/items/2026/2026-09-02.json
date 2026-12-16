@@ -1,0 +1,61 @@
+{
+  "date": "2026-09-02",
+  "items": [
+    {
+      "id": "20260902-001",
+      "college": "Human Medicine",
+      "department": "Psychology",
+      "people": [
+        "Ted Schwaba",
+        "James Lee"
+      ],
+      "type": "publication",
+      "headline": "Robust inference and correlates from genetic associations with personality",
+      "summary": "Ted Schwaba and colleagues in Psychology at the College of Human Medicine published a paper in Nature.",
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://doi.org/10.1038/s41586-026-10992-9",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260902-002",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Chad F. Claus",
+        "Teck Mun Soo",
+        "Jeffrey P. Turnbull",
+        "Bryce K. Sarcar",
+        "Daniel W. Griepp",
+        "Gustavo M. Anton"
+      ],
+      "type": "publication",
+      "headline": "The effect of low-dose ketorolac on minimally invasive transforaminal lumbar interbody fusions: final analysis of a randomized, double-blinded, placebo-controlled trial",
+      "summary": "Chad F. Claus and colleagues in Neurosurgery at the College of Human Medicine published a paper in Journal of Neurosurgery Spine.",
+      "sources": [
+        {
+          "name": "Journal of Neurosurgery Spine",
+          "url": "https://doi.org/10.3171/2026.5.spine26228",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

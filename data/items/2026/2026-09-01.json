@@ -1,0 +1,320 @@
+{
+  "date": "2026-09-01",
+  "items": [
+    {
+      "id": "20260901-001",
+      "college": "Human Medicine",
+      "department": "Radiation Oncology",
+      "people": [
+        "Humza Nusrat",
+        "Hassan Bagher‐Ebadian",
+        "Benjamin Movsas",
+        "Kundan Thind",
+        "Aharon Feldman"
+      ],
+      "type": "publication",
+      "headline": "Local large language model‐guided optimization for prostate radiotherapy planning",
+      "summary": "Humza Nusrat and colleagues in Radiation Oncology at the College of Human Medicine published a paper in Medical Physics.",
+      "sources": [
+        {
+          "name": "Medical Physics",
+          "url": "https://doi.org/10.1002/mp.70654",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260901-002",
+      "college": "Human Medicine",
+      "department": "Food Science and Human Nutrition",
+      "people": [
+        "Sarah Comstock"
+      ],
+      "type": "publication",
+      "headline": "Mother-infant sharing of gut and vaginal microbes at the species and strain level",
+      "summary": "Sarah Comstock in Food Science and Human Nutrition at the College of Human Medicine published a paper in Cell Reports.",
+      "sources": [
+        {
+          "name": "Cell Reports",
+          "url": "https://doi.org/10.1016/j.celrep.2026.117920",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20260901-003",
+      "college": "Human Medicine",
+      "department": "Geography, Environment, and Spatial Sciences",
+      "people": [
+        "Jiquan Chen"
+      ],
+      "type": "publication",
+      "headline": "Fourfold increase in fragmentation from road expansion in Siberian intact forests since 2000",
+      "summary": "Jiquan Chen in Geography, Environment, and Spatial Sciences at the College of Human Medicine published a paper in Nature Ecology & Evolution.",
+      "sources": [
+        {
+          "name": "Nature Ecology & Evolution",
+          "url": "https://doi.org/10.1038/s41559-026-03162-7",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20260901-004",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "people": [
+        "Alan P. Baptist"
+      ],
+      "type": "publication",
+      "headline": "Asthma in Older Adults: Clinical Patterns, Inflammatory Phenotypes, and Practical Management",
+      "summary": "Alan P. Baptist in Immunology at the College of Human Medicine published a paper in The Journal of Allergy and Clinical Immunology In Practice.",
+      "sources": [
+        {
+          "name": "The Journal of Allergy and Clinical Immunology In Practice",
+          "url": "https://doi.org/10.1016/j.jaip.2026.06.010",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260901-005",
+      "college": "Human Medicine",
+      "department": "Radiation Oncology",
+      "people": [
+        "Kundan Thind",
+        "Justine Cunningham"
+      ],
+      "type": "publication",
+      "headline": "A neighborhood attention transformer network for enhanced 3D segmentation of the left anterior descending artery",
+      "summary": "Kundan Thind and colleagues in Radiation Oncology at the College of Human Medicine published a paper in Medical Physics.",
+      "sources": [
+        {
+          "name": "Medical Physics",
+          "url": "https://doi.org/10.1002/mp.70653",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260901-006",
+      "college": "Osteopathic Medicine",
+      "department": "Radiation Oncology",
+      "people": [
+        "Hassan Bagher‐Ebadian",
+        "Kundan Thind",
+        "Parag Parikh"
+      ],
+      "type": "publication",
+      "headline": "Cross‐fraction prior learning for scalable organ‐at‐risk segmentation in abdominal MR‐guided radiotherapy",
+      "summary": "Hassan Bagher‐Ebadian and colleagues in Radiation Oncology at the College of Osteopathic Medicine published a paper in Medical Physics.",
+      "sources": [
+        {
+          "name": "Medical Physics",
+          "url": "https://doi.org/10.1002/mp.70648",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260901-007",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Neal Doshi",
+        "Amy Eapen",
+        "Jennifer Straughen",
+        "Hee‐jin Jung",
+        "Chun‐Hui Lin",
+        "Alexandra R. Sitarik"
+      ],
+      "type": "publication",
+      "headline": "The Association of Longitudinal Atopic Dermatitis Phenotypes and Attention‐Deficit/Hyperactivity Disorder in Childhood",
+      "summary": "Neal Doshi and colleagues in Internal Medicine at the College of Human Medicine published a paper in Pediatric Allergy and Immunology.",
+      "sources": [
+        {
+          "name": "Pediatric Allergy and Immunology",
+          "url": "https://doi.org/10.1111/pai.70485",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260901-008",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "people": [
+        "Christine Johnson",
+        "Jennifer Straughen",
+        "Andrea E. Cassidy‐Bushrow",
+        "Qiong (Joan) Zhang"
+      ],
+      "type": "publication",
+      "headline": "Prenatal urinary BTEX metabolite levels and length of gestation: preliminary results from a metropolitan Detroit birth cohort",
+      "summary": "Christine Johnson and colleagues in Obstetrics, Gynecology and Reproductive Biology at the College of Human Medicine published a paper in BMJ Paediatrics Open.",
+      "sources": [
+        {
+          "name": "BMJ Paediatrics Open",
+          "url": "https://doi.org/10.1136/bmjpo-2026-004506",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260901-009",
+      "college": "Human Medicine",
+      "department": "Computer Science and Engineering",
+      "people": [
+        "Mohammad Ghassemi",
+        "Kundan Thind"
+      ],
+      "type": "publication",
+      "headline": "Risk-Controlled Selective Automation of Oncology Chart Review via Representational Stability Calibration",
+      "summary": "Mohammad Ghassemi and colleagues in Computer Science and Engineering at the College of Human Medicine published a paper in International Journal of Radiation Oncology*Biology*Physics.",
+      "sources": [
+        {
+          "name": "International Journal of Radiation Oncology*Biology*Physics",
+          "url": "https://doi.org/10.1016/j.ijrobp.2026.06.1155",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260901-010",
+      "college": "Human Medicine",
+      "department": "Radiation Oncology",
+      "people": [
+        "Benjamin Movsas",
+        "Mohammad Ghassemi",
+        "Kundan Thind"
+      ],
+      "type": "publication",
+      "headline": "Clinical Validation of a Privacy-Preserving LLM for End-to-End CTCAE Toxicity Assessment in Prostate Cancer Radiotherapy",
+      "summary": "Benjamin Movsas and colleagues in Radiation Oncology at the College of Human Medicine published a paper in International Journal of Radiation Oncology*Biology*Physics.",
+      "sources": [
+        {
+          "name": "International Journal of Radiation Oncology*Biology*Physics",
+          "url": "https://doi.org/10.1016/j.ijrobp.2026.06.1926",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260901-011",
+      "college": "Human Medicine",
+      "department": "Radiation Oncology",
+      "people": [
+        "Kundan Thind"
+      ],
+      "type": "publication",
+      "headline": "Expert Validation of Large Language Model Triage Predictions for Radiation Oncology Incident Learning System Forms",
+      "summary": "Kundan Thind in Radiation Oncology at the College of Human Medicine published a paper in International Journal of Radiation Oncology*Biology*Physics.",
+      "sources": [
+        {
+          "name": "International Journal of Radiation Oncology*Biology*Physics",
+          "url": "https://doi.org/10.1016/j.ijrobp.2026.06.1115",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260901-012",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Allen Chehimi",
+        "Maricel Gener",
+        "Rima Patel",
+        "Joseph Miller"
+      ],
+      "type": "publication",
+      "headline": "PO 07 Rare Death Diamond Thromboelastography Tracings Identify Near Futility Across Trauma and Medically Bleeding Patients in Extremis",
+      "summary": "Allen Chehimi and colleagues at the College of Human Medicine published a paper in Research and Practice in Thrombosis and Haemostasis.",
+      "sources": [
+        {
+          "name": "Research and Practice in Thrombosis and Haemostasis",
+          "url": "https://doi.org/10.1016/j.rpth.2026.106514",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

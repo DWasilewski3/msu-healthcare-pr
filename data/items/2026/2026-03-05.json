@@ -1,0 +1,81 @@
+{
+  "date": "2026-03-05",
+  "items": [
+    {
+      "id": "20260305-001",
+      "college": "Human Medicine",
+      "department": "Opthamology",
+      "people": [
+        "Shashi Bhushan Srivastava"
+      ],
+      "type": "publication",
+      "headline": "Towards curved-time quantum logic devices: photon-controlled electron teleportation on Gaussian acceleration platforms",
+      "summary": "Shashi Bhushan Srivastava in Opthamology at the College of Human Medicine published a paper in Optical and Quantum Sensing and Precision Metrology II.",
+      "sources": [
+        {
+          "name": "Optical and Quantum Sensing and Precision Metrology II",
+          "url": "https://doi.org/10.1117/12.3073008",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260305-002",
+      "college": "Human Medicine",
+      "department": "Opthamology",
+      "people": [
+        "Shashi Bhushan Srivastava"
+      ],
+      "type": "publication",
+      "headline": "Photon–electron entanglement and synthetic time dilation in polarization-tuned metasurfaces",
+      "summary": "Shashi Bhushan Srivastava in Opthamology at the College of Human Medicine published a paper in Quantum Computing, Communication, and Simulation.",
+      "sources": [
+        {
+          "name": "Quantum Computing, Communication, and Simulation",
+          "url": "https://doi.org/10.1117/12.3077507",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260305-003",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [
+        "Rania Djemil",
+        "Lanah Almatroud"
+      ],
+      "type": "publication",
+      "headline": "The ethics of commercializing surgical discards",
+      "summary": "Rania Djemil and colleagues at the College of Osteopathic Medicine published a paper in Journal of the American Academy of Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of the American Academy of Dermatology",
+          "url": "https://doi.org/10.1016/j.jaad.2026.03.003",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

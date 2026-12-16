@@ -1,0 +1,62 @@
+{
+  "date": "2026-08-28",
+  "items": [
+    {
+      "id": "20260828-001",
+      "college": "Human Medicine",
+      "department": "Pharmacology and Toxicology",
+      "people": [
+        "Ruoqiao Chen",
+        "Bin Chen",
+        "Li Huang",
+        "Dmitry R. Leshchiner",
+        "Xiaodan Zhang",
+        "Reda Girgis"
+      ],
+      "type": "publication",
+      "headline": "A pretrained unified model enables cellular functional profile prediction and multi-objective virtual drug screening",
+      "summary": "Ruoqiao Chen and colleagues in Pharmacology and Toxicology at the College of Human Medicine published a paper in bioRxiv (Cold Spring Harbor Laboratory).",
+      "sources": [
+        {
+          "name": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "url": "https://doi.org/10.64898/2026.08.25.746866",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260828-002",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "people": [
+        "David Kalmbach",
+        "Philip Cheng",
+        "Christopher Lawrence Drake"
+      ],
+      "type": "publication",
+      "headline": "Insomnia can be such a pain: Prospective associations of incident insomnia disorder and pain conditions",
+      "summary": "David Kalmbach and colleagues in Obstetrics, Gynecology and Reproductive Biology at the College of Human Medicine published a paper in Sleep Medicine.",
+      "sources": [
+        {
+          "name": "Sleep Medicine",
+          "url": "https://doi.org/10.1016/j.sleep.2026.109239",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -23,6 +23,64 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20260318-002",
+      "college": "Human Medicine",
+      "department": "Psychiatry",
+      "people": [
+        "Anthony N. Reffi",
+        "David Kalmbach",
+        "David A. Moore",
+        "Philip Cheng",
+        "Christopher Lawrence Drake"
+      ],
+      "type": "publication",
+      "headline": "Fear of Sleep in the Acute Aftermath of Trauma Predicts Future Posttraumatic Stress Disorder: The Moderating Role of Community Violence Exposure",
+      "summary": "Anthony N. Reffi and colleagues in Psychiatry at the College of Human Medicine published a paper in Behavioral Sciences.",
+      "sources": [
+        {
+          "name": "Behavioral Sciences",
+          "url": "https://doi.org/10.3390/bs16030443",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260318-003",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "people": [
+        "Koby Herman",
+        "Saleh A. Busbait",
+        "Gautham Chitragari",
+        "Vijay K. Mittal",
+        "Jasneet Singh Bhullar"
+      ],
+      "type": "publication",
+      "headline": "Expanding the use of artificial intelligence in non-invasive colorectal cancer screening",
+      "summary": "Koby Herman and colleagues in Surgery at the College of Human Medicine published a paper in Artificial Intelligence in Gastroenterology.",
+      "sources": [
+        {
+          "name": "Artificial Intelligence in Gastroenterology",
+          "url": "https://doi.org/10.35712/aig.v7.i2.119658",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

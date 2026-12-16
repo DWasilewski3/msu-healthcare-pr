@@ -1,0 +1,35 @@
+{
+  "date": "2026-07-31",
+  "items": [
+    {
+      "id": "20260731-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [
+        "Mabintou Darboe",
+        "Stephen Brown",
+        "Chad H. Stone",
+        "Kenneth A. Jenrow",
+        "Karen Lapanowski",
+        "Mei Lu"
+      ],
+      "type": "publication",
+      "headline": "CD44 as a Predictive Biomarker in Non-Small Cell Lung Cancer Patients Treated with Radiotherapy",
+      "summary": "Mabintou Darboe and colleagues at the College of Osteopathic Medicine published a paper in Spartan Medical Research Journal.",
+      "sources": [
+        {
+          "name": "Spartan Medical Research Journal",
+          "url": "https://doi.org/10.51894/001c.164021",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

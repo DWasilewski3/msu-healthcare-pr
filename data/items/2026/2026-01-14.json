@@ -1,0 +1,34 @@
+{
+  "date": "2026-01-14",
+  "items": [
+    {
+      "id": "20260114-001",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "people": [
+        "Lisa Renee Miller-Matero",
+        "Alyssa Vanderziel",
+        "Erin N. Haley",
+        "Jordan Braciszewski",
+        "Arthur Carlin"
+      ],
+      "type": "publication",
+      "headline": "Factors Associated With Alcohol Use After Metabolic and Bariatric Surgery: Protocol for an Ecological Momentary Assessment",
+      "summary": "Lisa Renee Miller-Matero and colleagues in Health Policy and Health Services at the College of Human Medicine published a paper in JMIR Research Protocols.",
+      "sources": [
+        {
+          "name": "JMIR Research Protocols",
+          "url": "https://doi.org/10.2196/87209",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

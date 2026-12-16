@@ -1,0 +1,58 @@
+{
+  "date": "2026-09-05",
+  "items": [
+    {
+      "id": "20260905-001",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "people": [
+        "Saleh A. Busbait",
+        "Koby Herman",
+        "Shayan Assaie-Ardakany",
+        "Jasneet Singh Bhullar"
+      ],
+      "type": "publication",
+      "headline": "Status of robotic and manual devices for advanced colonoscopy: Trends and applications of robotics in colonoscopy",
+      "summary": "Saleh A. Busbait and colleagues in Surgery at the College of Human Medicine published a paper in World Journal of Gastrointestinal Pharmacology and Therapeutics.",
+      "sources": [
+        {
+          "name": "World Journal of Gastrointestinal Pharmacology and Therapeutics",
+          "url": "https://doi.org/10.4292/wjgpt.121231",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260905-002",
+      "college": "Human Medicine",
+      "department": "Otolaryngology",
+      "people": [
+        "John Craig"
+      ],
+      "type": "publication",
+      "headline": "How I Do It: Nasoseptal Flap for Reconstruction of Isolated Soft Palate Defect",
+      "summary": "John Craig in Otolaryngology at the College of Human Medicine published a paper in The Laryngoscope.",
+      "sources": [
+        {
+          "name": "The Laryngoscope",
+          "url": "https://doi.org/10.1002/lary.70896",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -23,6 +23,28 @@
       "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 12; recency 5.",
       "flag": "risk",
       "confidence": "medium"
+    },
+    {
+      "id": "20260220-002",
+      "college": "Osteopathic Medicine",
+      "department": "Research",
+      "people": [
+        "John L. Goudreau"
+      ],
+      "type": "publication",
+      "headline": "The 201 Trial: a placebo-controlled randomized phase 2 study of safety and tolerance of the c-Abl kinase inhibitor risvodetinib in untreated Parkinson’s disease",
+      "summary": "John L. Goudreau in Research at the College of Osteopathic Medicine published a paper in Nature Aging.",
+      "sources": [
+        {
+          "name": "Nature Aging",
+          "url": "https://doi.org/10.1038/s43587-026-01084-4",
+          "tier": 1
+        }
+      ],
+      "score": 78,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "low"
     }
   ]
 }

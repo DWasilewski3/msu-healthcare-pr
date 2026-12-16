@@ -20,6 +20,59 @@
       "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
       "flag": "none",
       "confidence": "medium"
+    },
+    {
+      "id": "20260712-002",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Henry W. Lim",
+        "Natalie H. Matthews",
+        "Sunita Ghosh"
+      ],
+      "type": "publication",
+      "headline": "Comparison of Marketing and Composition Features Between Popular Tinted and Non‐Tinted Sunscreens in the United States",
+      "summary": "Henry W. Lim and colleagues in Medicine at the College of Human Medicine published a paper in International Journal of Dermatology.",
+      "sources": [
+        {
+          "name": "International Journal of Dermatology",
+          "url": "https://doi.org/10.1111/ijd.70577",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260712-003",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "people": [
+        "Joseph Mannozzi",
+        "Timothy D. Bryson"
+      ],
+      "type": "publication",
+      "headline": "Exercise, Prostaglandin E2, and Cardiometabolic Health: From Molecular Signaling to Systemic Adaptation",
+      "summary": "Joseph Mannozzi and colleagues in Cardiovascular Medicine at the College of Human Medicine published a paper in Cells.",
+      "sources": [
+        {
+          "name": "Cells",
+          "url": "https://doi.org/10.3390/cells15141254",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

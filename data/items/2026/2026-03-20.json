@@ -1,0 +1,84 @@
+{
+  "date": "2026-03-20",
+  "items": [
+    {
+      "id": "20260320-001",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "people": [
+        "Natoshia Cunningham",
+        "Elizabeth A. Kessler",
+        "Thea Senger‐Carpenter",
+        "Jocelyn Zuckerman",
+        "Michelle Adler",
+        "Mallet R. Reid"
+      ],
+      "type": "publication",
+      "headline": "Cognitive Behavioral Therapy for Youth With Childhood‐Onset Lupus: A Randomized Clinical Trial",
+      "summary": "Natoshia Cunningham and colleagues in Family Medicine at the College of Human Medicine published a paper in Arthritis Care & Research.",
+      "sources": [
+        {
+          "name": "Arthritis Care & Research",
+          "url": "https://doi.org/10.1002/acr.70010",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20260320-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Charles S. Day"
+      ],
+      "type": "publication",
+      "headline": "No Significant Impact of Preoperative Electrodiagnostic Testing on Short-Term Outcomes after Carpal Tunnel Release",
+      "summary": "Charles S. Day at the College of Human Medicine published a paper in The Journal of Hand Surgery (Asian-Pacific Volume).",
+      "sources": [
+        {
+          "name": "The Journal of Hand Surgery (Asian-Pacific Volume)",
+          "url": "https://doi.org/10.1142/s2424835526500189",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260320-003",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Doris W. Tong",
+        "Victor Chang",
+        "David Nerenz"
+      ],
+      "type": "publication",
+      "headline": "Same-day spine surgery at an ambulatory surgical center versus hospital outpatient department: a propensity-matched analysis of complications and patient-reported outcomes using the Michigan Spine Surgery Improvement Collaborative Registry",
+      "summary": "Doris W. Tong and colleagues in Neurosurgery at the College of Human Medicine published a paper in Journal of Neurosurgery Spine.",
+      "sources": [
+        {
+          "name": "Journal of Neurosurgery Spine",
+          "url": "https://doi.org/10.3171/2025.10.spine25901",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

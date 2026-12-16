@@ -1,0 +1,30 @@
+{
+  "date": "2026-09-06",
+  "items": [
+    {
+      "id": "20260906-001",
+      "college": "Human Medicine",
+      "department": "Otolaryngology",
+      "people": [
+        "John Craig"
+      ],
+      "type": "publication",
+      "headline": "In Reference to “Cluster Analysis of Patients With Empty Nose Syndrome and Its Relation to Surgical Outcome”",
+      "summary": "John Craig in Otolaryngology at the College of Human Medicine published a paper in The Laryngoscope.",
+      "sources": [
+        {
+          "name": "The Laryngoscope",
+          "url": "https://doi.org/10.1002/lary.70866",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

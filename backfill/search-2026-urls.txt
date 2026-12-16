@@ -1,0 +1,68 @@
+# Query: "MSU College of Human Medicine" 2026
+# Query: "College of Osteopathic Medicine" "Michigan State" 2026
+# Query: "College of Nursing" "Michigan State University" 2026
+# Query: "Henry Ford" "Michigan State" medicine 2026
+# Query: msutoday.msu.edu "College of Human Medicine" 2026
+# Query: "College of Human Medicine" "Detroit Free Press" 2026
+# Query: "College of Human Medicine" OR "College of Osteopathic Medicine" MLive 2026 Michigan State
+# Query: "Michigan State" "College of Human Medicine" "Lansing State Journal" 2026
+# Query: "Michigan State" "College of Human Medicine" 2026 "Detroit News" OR "Bridge Michigan"
+# Query: "College of Human Medicine" 2026 WKAR OR "Michigan Public" OR Crain's OR STAT
+# Query: "College of Nursing" "Michigan State" 2026 appointed OR grant OR award OR dean OR ranking
+# Query: "College of Osteopathic Medicine" Michigan State 2026 dean OR match OR commencement OR grant OR appointed
+# Query: msutoday.msu.edu/news/2026 "College of Human Medicine" OR "College of Nursing" OR "Osteopathic Medicine"
+# Query: henryfordmsu.org/news 2026 Michigan State
+# Query: "Rx Kids" OR "College of Human Medicine" 2026 "Bridge Michigan" OR STAT "Michigan State"
+# Query: "College of Human Medicine" 2026 July OR August OR November OR December Michigan State
+# Query: "Magrath Community Engagement Award" MSU "College of Human Medicine" 2026
+# Query: msutoday.msu.edu/news/2026/01 OR msutoday.msu.edu/news/2026/07 OR msutoday.msu.edu/news/2026/12 "College of Human Medicine" OR "College of Nursing"
+
+https://msutoday.msu.edu/news/2026/01/research-improving-michigan-families-lives
+https://msutoday.msu.edu/news/2026/02/new-program-boosts-primary-care-research-in-michigan
+https://msutoday.msu.edu/news/2026/03/match-day-2026
+https://msutoday.msu.edu/news/2026/03/college-of-nursing-cracks-top-25-in-research-funding
+https://msutoday.msu.edu/news/2026/04/april-10-bot-news-release
+https://msutoday.msu.edu/news/2026/05/nursing-college-turning-research-into-results
+https://msutoday.msu.edu/news/2026/06/how-msu-medical-student-dementia-care
+https://msutoday.msu.edu/news/2026/07/tools-drive-one-health-forward
+https://msutoday.msu.edu/news/2026/08/white-coat-pinning-ceremonies
+https://msutoday.msu.edu/news/2026/09/nih-grant-to-improve-womens-health
+https://msutoday.msu.edu/news/2026/10/rare-disease-cures
+https://msutoday.msu.edu/news/2026/10/magrath-community-engagement-scholarship-award-finalist
+https://msutoday.msu.edu/news/2026/11/magrath-community-engagement-scholarship-award
+https://msutoday.msu.edu/news/2025/12/linda-weglicki-recommended-as-interim-dean-of-msus-college-of-nursing
+https://nursing.msu.edu/news-events/news/2026/02/first-thoughts-from-the-new-interim-dean
+https://nursing.msu.edu/news-events/news/2026/03/college-cracks-top-25-in-research-funding
+https://nursing.msu.edu/news-events/news/2026/04/college-climbs-in-us-news-graduate-rankings
+https://nursing.msu.edu/news-events/news/2025/12/linda-weglicki-recommended-as-interim-dean
+https://henryfordmsu.org/news-and-events/news/2026/02/five-years-of-collaboration-in-research-education-and-clinical-care
+https://henryfordmsu.org/news-and-events/news/2026/03/msu-students-take-next-step-in-medical-careers-at-henry-ford-health
+https://henryfordmsu.org/news-and-events/news/2026/06/researchers-train-ai-for-second-opinions-on-skin-soft-tissue-infections
+https://henryfordmsu.org/news-and-events/news/2026/06/henry-ford-and-msu-cancer-center-strengthens-efforts-with-new-appointments
+https://henryfordmsu.org/news-and-events/news/2026/08/henry-ford-and-msu-innovation-fund-announces-first-investments
+https://healthcare.msu.edu/news/2026-01-07-MSU-Health-Care-Partners-with-Henry-Ford-Health-to-Enhance-Patient-Care.html
+https://www.freep.com/story/news/local/michigan/2026/06/25/rx-kids-flint-newborn-deaths-fell-50-study-finds/90691307007/
+https://www.freep.com/story/news/local/michigan/2026/05/10/rxkids-cash-aid-assistance-moms-and-babies-michigan/89880683007/
+https://www.freep.com/story/news/health/2026/10/15/michigan-state-delayed-reporting-sex-abuse-claims-to-licensing-board/92232246007/
+https://www.freep.com/story/news/crime/2026/10/16/michigan-state-university-arpit-saxena-sexual-assault-licensing-and-regulatory-affairs/92281752007/
+https://www.freep.com/story/news/health/2026/07/10/michigan-cyclosporiasis-outbreak-symptoms-cases/90863345007/
+https://statenews.com/article/2026/04/board-votes-to-merge-two-medical-colleges-as-faculty-raise-concerns
+https://www.wkar.org/wkar-news/2026-04-10/controversial-merger-of-two-michigan-state-university-colleges-approved-in-board-of-trustees-meeting
+https://www.mlive.com/news/flint/2026/03/it-takes-a-village-this-michigan-med-students-match-day-reaction-says-it-all.html
+https://www.mlive.com/news/ann-arbor/2026/04/this-michigan-medical-school-is-tier-2-nationally-us-news-ranking-says.html
+https://www.lansingstatejournal.com/story/news/local/campus/2026/04/09/michigan-state-medical-colleges-merger-faculty-concerns/89531238007/
+https://www.lansingstatejournal.com/story/news/education/2026/02/13/msu-associate-dean-recognized-in-time100-list-for-work-with-rx-kids/88658345007/
+https://www.bridgedetroit.com/study-finds-fewer-flint-newborns-died-after-rx-kids-started/
+https://bridgemi.com/michigan-government/rx-kids-fact-check-no-tax-money-for-undocumented-moms-no-spending-limits/
+https://www.crainsdetroit.com/health-care/cdb-msuhealth-merger-grandrapids-detroit-20260403/
+https://president.msu.edu/communications/2026/03/03-11-2026-one-health-update
+https://president.msu.edu/initiatives/one-team-one-health/msu-medicine-implementation-committee
+https://president.msu.edu/communications/2026/11/11-20-2026-spartancommunityletter
+https://www.michiganpublic.org/stateside/2026-01-21/stateside-wednesday-jan-21-2026
+https://www.wnem.com/2026/06/02/michigan-lawmakers-question-rx-kids-cash-payment-program-pregnant-mothers/
+https://www.thecentersquare.com/michigan/article_b7cd35eb-6a95-4143-9ea3-615406e1b4a6.html
+https://osteopathicmedicine.msu.edu/news_overview/news/2026/may/msu-college-osteopathic-medicine-celebrates-new-physicians-2026-commencement
+https://humanmedicine.msu.edu/news/2026-dean-rayamajhi-weekly-rundown-october-23.html
+https://humanmedicine.msu.edu/news/2026-dean-rayamajhi-weekly-rundown-august-28.html
+https://humanmedicine.msu.edu/news/2026-tavishi-budagavi-announced-as-bhanusali-innovation-scholar.html
+https://publichealth.msu.edu/news-items?catid=2&id=750%3Amsu-wins-its-first-national-c-peter-magrath-community-engagement-scholarship-award&view=article

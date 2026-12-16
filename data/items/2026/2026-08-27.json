@@ -1,0 +1,57 @@
+{
+  "date": "2026-08-27",
+  "items": [
+    {
+      "id": "20260827-001",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Supratik Rayamajhi"
+      ],
+      "type": "press-release",
+      "headline": "MSU honors 578 aspiring physicians, graduating nurses | MSUToday",
+      "summary": "The MSU College of Human Medicine welcomed its newest class of 190 M.D. students at the Matriculation and White Coat Ceremony.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2026/08/white-coat-pinning-ceremonies",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20260827-002",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "people": [
+        "Mingjin Wang",
+        "Yi Zhang",
+        "Weida Wang",
+        "Yanfeng Li",
+        "Zhongwu Liu",
+        "Louie Semaan"
+      ],
+      "type": "publication",
+      "headline": "Peripheral Monocyte-Derived Extracellular Vesicles Establish an Immune–Brain Communication Pathway in Alzheimer’s Disease",
+      "summary": "Mingjin Wang and colleagues in Physiology at the College of Human Medicine published a paper in bioRxiv (Cold Spring Harbor Laboratory).",
+      "sources": [
+        {
+          "name": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "url": "https://doi.org/10.64898/2026.08.27.747536",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

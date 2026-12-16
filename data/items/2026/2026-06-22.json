@@ -28,6 +28,55 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20260622-002",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Joshua Winowiecki"
+      ],
+      "type": "publication",
+      "headline": "The Improvement Continuum: Harmonizing EBP, QI, Implementation Science, and Evaluation",
+      "summary": "Joshua Winowiecki in Nursing at the College of Nursing published a paper in Journal of Nursing Care Quality.",
+      "sources": [
+        {
+          "name": "Journal of Nursing Care Quality",
+          "url": "https://doi.org/10.1097/ncq.0000000000000990",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260622-003",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "people": [
+        "Morgen M Clark",
+        "Kazem Kashefi",
+        "Gemma Reguera"
+      ],
+      "type": "publication",
+      "headline": "Cation-driven envelope dynamics modulate outer membrane vesiculation and extracellular electron transfer in Geobacter",
+      "summary": "Morgen M Clark and colleagues in Immunology at the College of Human Medicine published a paper in Nature Communications.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://doi.org/10.1038/s41467-026-74523-w",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

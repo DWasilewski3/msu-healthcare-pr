@@ -1,0 +1,73 @@
+{
+  "date": "2026-02-24",
+  "items": [
+    {
+      "id": "20260224-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "Five Years of Collaboration in Research, Education and Clinical Care | Henry Ford + MSU",
+      "summary": "Expanded research opportunities in neuroscience and nursing through seed funding and welcomed the first jointly recruited Henry Ford + MSU scientists.",
+      "sources": [
+        {
+          "name": "Henry Ford Health + MSU",
+          "url": "https://henryfordmsu.org/news-and-events/news/2026/02/five-years-of-collaboration-in-research-education-and-clinical-care",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260224-002",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "people": [
+        "Helaina E. Huneault",
+        "Miriam Vos"
+      ],
+      "type": "publication",
+      "headline": "Clinically distinct metabotypes of pediatric MASLD identified through unsupervised clustering of NASH CRN data",
+      "summary": "Helaina E. Huneault and colleagues in Pediatrics and Human Development at the College of Human Medicine published a paper in Nature Communications.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://doi.org/10.1038/s41467-026-69735-z",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20260224-003",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "people": [
+        "Frank Müller"
+      ],
+      "type": "publication",
+      "headline": "Taking a closer look: Can an app improve diagnostic accuracy in urgent care? Cluster-randomized interventional trial DASI",
+      "summary": "Frank Müller in Family Medicine at the College of Human Medicine published a paper in PLOS Digital Health.",
+      "sources": [
+        {
+          "name": "PLOS Digital Health",
+          "url": "https://doi.org/10.1371/journal.pdig.0001252",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

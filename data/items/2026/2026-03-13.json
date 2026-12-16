@@ -20,6 +20,83 @@
       "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
       "flag": "none",
       "confidence": "medium"
+    },
+    {
+      "id": "20260313-002",
+      "college": "Human Medicine",
+      "department": "Cardiology",
+      "people": [
+        "Jennifer Ann Cowger"
+      ],
+      "type": "publication",
+      "headline": "Net prolongation of life in advanced heart failure: An intentional strategy of durable LVAD therapy followed by heart transplantation",
+      "summary": "Jennifer Ann Cowger in Cardiology at the College of Human Medicine published a paper in The Journal of Heart and Lung Transplantation.",
+      "sources": [
+        {
+          "name": "The Journal of Heart and Lung Transplantation",
+          "url": "https://doi.org/10.1016/j.healun.2026.03.006",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260313-003",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "people": [
+        "Alan Baptist"
+      ],
+      "type": "publication",
+      "headline": "Recommended Vaccines for Immunocompetent Older Adults: A Work Group Report of the AAAAI Asthma, Allergic & Immunologic Diseases in Older Adults Committee",
+      "summary": "Alan Baptist in Immunology at the College of Human Medicine published a paper in The Journal of Allergy and Clinical Immunology In Practice.",
+      "sources": [
+        {
+          "name": "The Journal of Allergy and Clinical Immunology In Practice",
+          "url": "https://doi.org/10.1016/j.jaip.2025.09.040",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260313-004",
+      "college": "Human Medicine",
+      "department": "Infectious Diseases",
+      "people": [
+        "Anita B. Shallal",
+        "Marcus Zervos",
+        "Gina Maki"
+      ],
+      "type": "publication",
+      "headline": "Optimizing Infection Prevention in Low-Income and Middle-Income Countries",
+      "summary": "Anita B. Shallal and colleagues in Infectious Diseases at the College of Human Medicine published a paper in Infectious Disease Clinics of North America.",
+      "sources": [
+        {
+          "name": "Infectious Disease Clinics of North America",
+          "url": "https://doi.org/10.1016/j.idc.2026.01.009",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

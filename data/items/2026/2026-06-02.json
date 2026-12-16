@@ -1,0 +1,51 @@
+{
+  "date": "2026-06-02",
+  "items": [
+    {
+      "id": "20260602-001",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "people": [
+        "Jeffrey E. Barrick"
+      ],
+      "type": "publication",
+      "headline": "Symbiotic bacteria produce non-lytic vesicles with nucleic acid cargo",
+      "summary": "Jeffrey E. Barrick in Immunology at the College of Human Medicine published a paper in Nature Communications.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://doi.org/10.1038/s41467-026-73834-2",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20260602-002",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Medical Specialties",
+      "people": [
+        "Karl Seydel",
+        "Joseph Gardiner",
+        "Terrie Taylor"
+      ],
+      "type": "publication",
+      "headline": "Adjunctive Mechanical Ventilation or Intravenous Hypertonic Saline in Malawian Children with Cerebral Malaria and Highly Increased Brain Volume: A Randomized, Phase 3 Clinical Trial",
+      "summary": "Karl Seydel and colleagues in Osteopathic Medical Specialties at the College of Osteopathic Medicine published a paper in Neurocritical Care.",
+      "sources": [
+        {
+          "name": "Neurocritical Care",
+          "url": "https://doi.org/10.1007/s12028-026-02540-0",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "high"
+    }
+  ]
+}

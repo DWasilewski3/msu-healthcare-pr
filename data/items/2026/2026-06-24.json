@@ -22,6 +22,34 @@
       "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
       "flag": "none",
       "confidence": "high"
+    },
+    {
+      "id": "20260624-002",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "people": [
+        "Andrea E. Cassidy‐Bushrow",
+        "Albert Levin",
+        "Mei Lu",
+        "Jennifer Straughen"
+      ],
+      "type": "publication",
+      "headline": "Investigating the Association Between Volatile Organic Compounds and Preterm Birth in Detroit, Michigan: Protocol for the Center for Leadership in Environmental Awareness and Research Birth Cohort Study",
+      "summary": "Andrea E. Cassidy‐Bushrow and colleagues in Pediatrics and Human Development at the College of Human Medicine published a paper in JMIR Research Protocols.",
+      "sources": [
+        {
+          "name": "JMIR Research Protocols",
+          "url": "https://doi.org/10.2196/87272",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

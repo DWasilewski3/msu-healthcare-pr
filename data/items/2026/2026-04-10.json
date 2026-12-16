@@ -20,6 +20,26 @@
       "score_reason": "Source tier 2 18; type 12; extra outlets 0; significance 8; recency 5.",
       "flag": "none",
       "confidence": "medium"
+    },
+    {
+      "id": "20260410-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "MSU trustees approve Spartan Success Center, housing and dining rates | MSUToday",
+      "summary": "Unification of College of Human Medicine and College of Osteopathic Medicine Michigan State University’s two medical schools will be unified as MSU Medicine, following the board’s approval at Friday’s meeting.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2026/04/april-10-bot-news-release",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

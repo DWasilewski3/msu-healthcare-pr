@@ -1,0 +1,60 @@
+{
+  "date": "2026-01-17",
+  "items": [
+    {
+      "id": "20260117-001",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "people": [
+        "Tyler Q. Andrews",
+        "Brian Patrick O’Neill",
+        "Muhtasim Jaigirdar",
+        "Pedro A. Engel Gonzalez",
+        "James Lee",
+        "John A. Dawdy"
+      ],
+      "type": "publication",
+      "headline": "Real-World Suitability of Patients for Transcatheter Tricuspid Valve Replacement",
+      "summary": "Tyler Q. Andrews and colleagues in Cardiovascular Medicine at the College of Human Medicine published a paper in The American Journal of Cardiology.",
+      "sources": [
+        {
+          "name": "The American Journal of Cardiology",
+          "url": "https://doi.org/10.1016/j.amjcard.2026.01.002",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260117-002",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Ashly C. Westrick"
+      ],
+      "type": "publication",
+      "headline": "Cross national comparison of memory function before and after a cancer diagnosis in the United States and England",
+      "summary": "Ashly C. Westrick in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Journal of Cancer Survivorship.",
+      "sources": [
+        {
+          "name": "Journal of Cancer Survivorship",
+          "url": "https://doi.org/10.1007/s11764-026-01969-8",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-30",
+  "items": [
+    {
+      "id": "20261030-001",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "people": [
+        "Joseph Miller",
+        "Joshua Emakhu"
+      ],
+      "type": "publication",
+      "headline": "Performance of 0/1 h versus 0/3 h pathways in patients with suspected myocardial infarction: a systematic review and individual participant data meta-analysis of randomised controlled trials",
+      "summary": "Joseph Miller and colleagues in Emergency Medicine at the College of Human Medicine published a paper in The Lancet.",
+      "sources": [
+        {
+          "name": "The Lancet",
+          "url": "https://doi.org/10.1016/s0140-6736(26)01767-8",
+          "tier": 1
+        }
+      ],
+      "score": 78,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

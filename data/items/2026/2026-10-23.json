@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-23",
+  "items": [
+    {
+      "id": "20261023-001",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "people": [
+        "Albert T. Young",
+        "Li Zhou",
+        "Qing‐Sheng Mi"
+      ],
+      "type": "publication",
+      "headline": "Therapeutic Drug Monitoring of Infliximab in Hidradenitis Suppurativa: A Retrospective Cohort Study",
+      "summary": "Albert T. Young and colleagues in Immunology at the College of Human Medicine published a paper in International Journal of Dermatology.",
+      "sources": [
+        {
+          "name": "International Journal of Dermatology",
+          "url": "https://doi.org/10.1111/ijd.70751",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

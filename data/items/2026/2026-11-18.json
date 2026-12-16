@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-18",
+  "items": [
+    {
+      "id": "20261118-001",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Fabrice Mowbray",
+        "Harish Neelam"
+      ],
+      "type": "publication",
+      "headline": "Impact of an innovative advanced practice registered nurse-led consultation service to support medically complex patients: A retrospective cohort study",
+      "summary": "Fabrice Mowbray and colleagues in Nursing at the College of Nursing published a paper in Nursing Outlook.",
+      "sources": [
+        {
+          "name": "Nursing Outlook",
+          "url": "https://doi.org/10.1016/j.outlook.2026.102939",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261118-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Charles S. Day",
+        "David Nerenz"
+      ],
+      "type": "publication",
+      "headline": "Operationalizing High-Value Specialty Care: A Formula for Measuring Value Variation",
+      "summary": "Charles S. Day and colleagues at the College of Human Medicine published a paper in NEJM Catalyst.",
+      "sources": [
+        {
+          "name": "NEJM Catalyst",
+          "url": "https://doi.org/10.1056/cat.26.0113",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261118-003",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Mustafa M. Turkmani"
+      ],
+      "type": "publication",
+      "headline": "Levosimendan in Acute Myocardial Infarction After Percutaneous Coronary Intervention: A GRADE-Assessed Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "summary": "Mustafa M. Turkmani in Medicine at the College of Human Medicine published a paper in Cardiology in Review.",
+      "sources": [
+        {
+          "name": "Cardiology in Review",
+          "url": "https://doi.org/10.1097/crd.0000000000001550",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261118-004",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Medical Specialties",
+      "people": [
+        "Bryan Kelly"
+      ],
+      "type": "publication",
+      "headline": "Clinical and operational practices to facilitate safe medication use in the care of hospitalized patients with pulmonary arterial hypertension",
+      "summary": "Bryan Kelly in Osteopathic Medical Specialties at the College of Osteopathic Medicine published a paper in American Journal of Health-System Pharmacy.",
+      "sources": [
+        {
+          "name": "American Journal of Health-System Pharmacy",
+          "url": "https://doi.org/10.1093/ajhp/zxag407",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

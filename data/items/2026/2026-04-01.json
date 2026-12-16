@@ -22,6 +22,127 @@
       "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
       "flag": "none",
       "confidence": "medium"
+    },
+    {
+      "id": "20260401-002",
+      "college": "Human Medicine",
+      "department": "Geography, Environment, and Spatial Sciences",
+      "people": [
+        "Jiquan Chen"
+      ],
+      "type": "publication",
+      "headline": "Dryland dominance in the slowdown of global vegetation carbon uptake",
+      "summary": "Jiquan Chen in Geography, Environment, and Spatial Sciences at the College of Human Medicine published a paper in Nature Geoscience.",
+      "sources": [
+        {
+          "name": "Nature Geoscience",
+          "url": "https://doi.org/10.1038/s41561-026-01957-8",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20260401-003",
+      "college": "Human Medicine",
+      "department": "Biomedical Imaging",
+      "people": [
+        "Xiang Liu"
+      ],
+      "type": "publication",
+      "headline": "Manifold topological deep learning for biomedical data",
+      "summary": "Xiang Liu in Biomedical Imaging at the College of Human Medicine published a paper in Nature Communications.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://doi.org/10.1038/s41467-026-71392-1",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low"
+    },
+    {
+      "id": "20260401-004",
+      "college": "Human Medicine",
+      "department": "Pharmacology and Toxicology",
+      "people": [
+        "Howard Crawford"
+      ],
+      "type": "publication",
+      "headline": "NADPH-producing enzymes restrict the formation of pancreatic precancerous lesions",
+      "summary": "Howard Crawford in Pharmacology and Toxicology at the College of Human Medicine published a paper in Nature Metabolism.",
+      "sources": [
+        {
+          "name": "Nature Metabolism",
+          "url": "https://doi.org/10.1038/s42255-026-01496-x",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260401-005",
+      "college": "Human Medicine",
+      "department": "Advertising and Public Relations",
+      "people": [
+        "Dar Meshi"
+      ],
+      "type": "publication",
+      "headline": "Is social media addictive? Why a formal diagnosis is still out of reach",
+      "summary": "Dar Meshi in Advertising and Public Relations at the College of Human Medicine published a paper in Nature.",
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://doi.org/10.1038/d41586-026-01023-8",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20260401-006",
+      "college": "Osteopathic Medicine",
+      "department": "Radiation Oncology",
+      "people": [
+        "Stephen Brown",
+        "Shyam Nyati",
+        "Haythem Ali",
+        "Benjamin Movsas",
+        "Farzan Siddiqui",
+        "Shivani Thoidingjam"
+      ],
+      "type": "publication",
+      "headline": "AKT, ATR, and Notch Inhibitors Radiosensitize a Preclinical Model of Adenoid Cystic Carcinoma",
+      "summary": "Stephen Brown and colleagues in Radiation Oncology at the College of Osteopathic Medicine published a paper in Head & Neck.",
+      "sources": [
+        {
+          "name": "Head & Neck",
+          "url": "https://doi.org/10.1002/hed.70253",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

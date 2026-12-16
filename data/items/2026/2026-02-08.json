@@ -1,0 +1,30 @@
+{
+  "date": "2026-02-08",
+  "items": [
+    {
+      "id": "20260208-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Beena Umar Ahsan"
+      ],
+      "type": "publication",
+      "headline": "Histology of amiodarone-induced liver injury revisited: A retrospective morphologic analysis",
+      "summary": "Beena Umar Ahsan at the College of Human Medicine published a paper in Annals of Diagnostic Pathology.",
+      "sources": [
+        {
+          "name": "Annals of Diagnostic Pathology",
+          "url": "https://doi.org/10.1016/j.anndiagpath.2026.152623",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

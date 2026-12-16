@@ -1,0 +1,57 @@
+{
+  "date": "2026-02-13",
+  "items": [
+    {
+      "id": "20260213-001",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "people": [
+        "Geoffroy Laumet"
+      ],
+      "type": "publication",
+      "headline": "Monocyte-derived IL-10 drives sex differences in pain duration",
+      "summary": "Geoffroy Laumet in Physiology at the College of Human Medicine published a paper in Science Immunology.",
+      "sources": [
+        {
+          "name": "Science Immunology",
+          "url": "https://doi.org/10.1126/sciimmunol.adx0292",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20260213-002",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "people": [
+        "Weida Wang",
+        "Zheng Gang Zhang",
+        "Yi Zhang",
+        "Mingjin Wang",
+        "Yanfeng Li",
+        "Xianshuang Liu"
+      ],
+      "type": "publication",
+      "headline": "Engineered extracellular vesicles enriched with the miR ‐214/199a cluster enhance the efficacy of chemotherapy in ovarian cancer",
+      "summary": "Weida Wang and colleagues in Physiology at the College of Human Medicine published a paper in Molecular Oncology.",
+      "sources": [
+        {
+          "name": "Molecular Oncology",
+          "url": "https://doi.org/10.1002/1878-0261.70224",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

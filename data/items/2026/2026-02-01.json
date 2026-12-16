@@ -1,0 +1,204 @@
+{
+  "date": "2026-02-01",
+  "items": [
+    {
+      "id": "20260201-001",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Linda Weglicki"
+      ],
+      "type": "appointment",
+      "headline": "First thoughts from the new interim dean | College of Nursing",
+      "summary": "That first experience as a candy striper was the first of many in an accomplished career transcending the clinical, research, academic and government worlds, culminating as the recently appointed interim dean of the Michigan State University College of Nursing. she said.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://nursing.msu.edu/news-events/news/2026/02/first-thoughts-from-the-new-interim-dean",
+          "tier": 3
+        }
+      ],
+      "score": 35,
+      "score_reason": "Source tier 3 10; type 12; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20260201-002",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Roberto Romero"
+      ],
+      "type": "publication",
+      "headline": "Benchmarking large language models for predictive modeling in biomedical research with a focus on reproductive health",
+      "summary": "Roberto Romero in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Cell Reports Medicine.",
+      "sources": [
+        {
+          "name": "Cell Reports Medicine",
+          "url": "https://doi.org/10.1016/j.xcrm.2026.102594",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20260201-003",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [
+        "Fred Ahmadi",
+        "Vatsal Khanna",
+        "Neil Al-Saidi",
+        "Leonid Shamban"
+      ],
+      "type": "publication",
+      "headline": "Development of Hepatocellular Carcinoma in Type IB Abernethy Malformation",
+      "summary": "Fred Ahmadi and colleagues at the College of Osteopathic Medicine published a paper in ACG Case Reports Journal.",
+      "sources": [
+        {
+          "name": "ACG Case Reports Journal",
+          "url": "https://doi.org/10.14309/crj.0000000000002021",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260201-004",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Christine L.M. Joseph",
+        "Christine Johnson"
+      ],
+      "type": "publication",
+      "headline": "Redlining, Community Wealth, and Air Pollution: A Tale of Three Cities—Boston, Nashville, and Detroit",
+      "summary": "Christine L.M. Joseph and colleagues in Public Health Sciences at the College of Human Medicine published a paper in Journal of Urban Health.",
+      "sources": [
+        {
+          "name": "Journal of Urban Health",
+          "url": "https://doi.org/10.1007/s11524-025-01052-0",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260201-005",
+      "college": "Human Medicine",
+      "department": "Immunology",
+      "people": [
+        "Geoffrey B. Severin",
+        "Christopher M. Waters"
+      ],
+      "type": "publication",
+      "headline": "Bacterial competition: How to hotwire a flagellum",
+      "summary": "Geoffrey B. Severin and colleagues in Immunology at the College of Human Medicine published a paper in Current Biology.",
+      "sources": [
+        {
+          "name": "Current Biology",
+          "url": "https://doi.org/10.1016/j.cub.2025.12.015",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20260201-006",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Alec McKheen",
+        "Josephine Emole",
+        "Muneer H. Abidi",
+        "Shatha Farhan"
+      ],
+      "type": "publication",
+      "headline": "Influence of Ptcy on Lymphopenia Following Allogeneic Hematopoietic Stem Cell Transplantation",
+      "summary": "Alec McKheen and colleagues at the College of Human Medicine published a paper in Transplantation and Cellular Therapy.",
+      "sources": [
+        {
+          "name": "Transplantation and Cellular Therapy",
+          "url": "https://doi.org/10.1016/j.jtct.2025.12.695",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260201-007",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "people": [
+        "Satheesh Gunaga"
+      ],
+      "type": "publication",
+      "headline": "Motivating Factors for Participating in the Geriatric Emergency Department Guidelines 2.0",
+      "summary": "Satheesh Gunaga in Emergency Medicine at the College of Human Medicine published a paper in Academic Emergency Medicine.",
+      "sources": [
+        {
+          "name": "Academic Emergency Medicine",
+          "url": "https://doi.org/10.1111/acem.70237",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260201-008",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Sara Santarossa"
+      ],
+      "type": "publication",
+      "headline": "Framing online reactions to FIFA’s anterior cruciate ligament-menstrual cycle study announcement: A multi-platform social media analysis",
+      "summary": "Sara Santarossa in Public Health Sciences at the College of Human Medicine published a paper in Digital Health.",
+      "sources": [
+        {
+          "name": "Digital Health",
+          "url": "https://doi.org/10.1177/20552076261452411",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

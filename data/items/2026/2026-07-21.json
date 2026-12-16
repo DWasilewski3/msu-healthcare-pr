@@ -1,0 +1,295 @@
+{
+  "date": "2026-07-21",
+  "items": [
+    {
+      "id": "20260721-001",
+      "college": "Human Medicine",
+      "department": "Dermatology",
+      "people": [
+        "Cristina de Guzman Strong"
+      ],
+      "type": "publication",
+      "headline": "Discovery of filaggrin loss-of-function variants in nonsyndromic epidermal differentiation disorders",
+      "summary": "Cristina de Guzman Strong in Dermatology at the College of Human Medicine published a paper in Journal of Investigative Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of Investigative Dermatology",
+          "url": "https://doi.org/10.1016/j.jid.2026.06.641",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260721-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Kareem Siada",
+        "Mohammed Dairywala"
+      ],
+      "type": "publication",
+      "headline": "Carotid-carotid bypass with novel bilateral extracorporeal carotid shunting: A hybrid open and endovascular technique",
+      "summary": "Kareem Siada and colleagues at the College of Human Medicine published a paper in Journal of Vascular Surgery Cases and Innovative Techniques.",
+      "sources": [
+        {
+          "name": "Journal of Vascular Surgery Cases and Innovative Techniques",
+          "url": "https://doi.org/10.1016/j.jvscit.2026.102416",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260721-003",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Indra Adrianto",
+        "Li Zhou"
+      ],
+      "type": "publication",
+      "headline": "Single-cell RNA-sequencing of PBMCs reveals systemic immune activation, metabolic rewiring, and regulatory disruption in hidradenitis suppurativa",
+      "summary": "Indra Adrianto and colleagues in Public Health Sciences at the College of Human Medicine published a paper in Journal of Investigative Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of Investigative Dermatology",
+          "url": "https://doi.org/10.1016/j.jid.2026.06.147",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260721-004",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Indra Adrianto",
+        "Li Zhou",
+        "Q. Mi"
+      ],
+      "type": "publication",
+      "headline": "Multi-ancestry GWAS meta-analysis identifies genetic links to immune-epithelial crosstalk in hidradenitis suppurativa",
+      "summary": "Indra Adrianto and colleagues in Public Health Sciences at the College of Human Medicine published a paper in Journal of Investigative Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of Investigative Dermatology",
+          "url": "https://doi.org/10.1016/j.jid.2026.06.673",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260721-005",
+      "college": "Human Medicine",
+      "department": "Dermatology",
+      "people": [
+        "Jesse J. Veenstra",
+        "Ian M. Loveless",
+        "Li Zhou"
+      ],
+      "type": "publication",
+      "headline": "Single-cell spatial transcriptome uncovers key mucosal-like epithelial signatures in hidradenitis suppurativa tunnels",
+      "summary": "Jesse J. Veenstra and colleagues in Dermatology at the College of Human Medicine published a paper in Journal of Investigative Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of Investigative Dermatology",
+          "url": "https://doi.org/10.1016/j.jid.2026.06.617",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260721-006",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Pedro S. Bonilla",
+        "Cristina de Guzman Strong"
+      ],
+      "type": "publication",
+      "headline": "Filaggrin loss-of-function variants in latin american populations and their identification in hispanic pediatric atopic dermatitis",
+      "summary": "Pedro S. Bonilla and colleagues at the College of Human Medicine published a paper in Journal of Investigative Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of Investigative Dermatology",
+          "url": "https://doi.org/10.1016/j.jid.2026.06.791",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260721-007",
+      "college": "Human Medicine",
+      "department": "Cardiovascular Medicine",
+      "people": [
+        "Pedro Arturo Villablanca"
+      ],
+      "type": "publication",
+      "headline": "Hypoattenuated Leaflet Thickening: Pathophysiology, Clinical Implications, and Its Role in Structural Valve Longevity",
+      "summary": "Pedro Arturo Villablanca in Cardiovascular Medicine at the College of Human Medicine published a paper in Interventional Cardiology Clinics.",
+      "sources": [
+        {
+          "name": "Interventional Cardiology Clinics",
+          "url": "https://doi.org/10.1016/j.iccl.2026.06.004",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260721-008",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "N. Srivastava",
+        "Cristina de Guzman Strong"
+      ],
+      "type": "publication",
+      "headline": "Activation of IL-17, wound healing, and IL-6 pathways in visible light-treated fitzpatrick skin type (IV/V) skin exhibiting higher erythema and pigmentation",
+      "summary": "N. Srivastava and colleagues at the College of Human Medicine published a paper in Journal of Investigative Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of Investigative Dermatology",
+          "url": "https://doi.org/10.1016/j.jid.2026.06.843",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260721-009",
+      "college": "Human Medicine",
+      "department": "Dermatology",
+      "people": [
+        "Cristina de Guzman Strong"
+      ],
+      "type": "publication",
+      "headline": "Casein kinase 1e regulates vitamin D receptor activity in the epidermis",
+      "summary": "Cristina de Guzman Strong in Dermatology at the College of Human Medicine published a paper in Journal of Investigative Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of Investigative Dermatology",
+          "url": "https://doi.org/10.1016/j.jid.2026.06.632",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260721-010",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Indra Adrianto",
+        "Q. Mi",
+        "Li Zhou"
+      ],
+      "type": "publication",
+      "headline": "The CD38 axis drives immune dysregulation and represents a therapeutic target in hidradenitis suppurativa",
+      "summary": "Indra Adrianto and colleagues in Public Health Sciences at the College of Human Medicine published a paper in Journal of Investigative Dermatology.",
+      "sources": [
+        {
+          "name": "Journal of Investigative Dermatology",
+          "url": "https://doi.org/10.1016/j.jid.2026.06.1104",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260721-011",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Aaron Wasserman",
+        "Bhavya Tikaria",
+        "Hussain F. Basrai",
+        "Leif R. Neitzel",
+        "Charles Hong",
+        "Ana C. deCarvalho"
+      ],
+      "type": "publication",
+      "headline": "Abstract A085: Ogremorphin Induces Ferroptosis in Primary Human Glioblastoma Neurospheres",
+      "summary": "Aaron Wasserman and colleagues in Medicine at the College of Human Medicine published a paper in Clinical Cancer Research.",
+      "sources": [
+        {
+          "name": "Clinical Cancer Research",
+          "url": "https://doi.org/10.1158/1557-3265.d32026-a085",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

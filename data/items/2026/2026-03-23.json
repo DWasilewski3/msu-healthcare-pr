@@ -53,6 +53,53 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20260323-003",
+      "college": "Osteopathic Medicine",
+      "department": "Radiology",
+      "people": [
+        "Norman Scheel"
+      ],
+      "type": "publication",
+      "headline": "Effects of Exercise and Intensive Vascular Risk Reduction on Cognitive Function in Older Adults: A Randomized Clinical Trial",
+      "summary": "Norman Scheel in Radiology at the College of Osteopathic Medicine published a paper in JAMA Neurology.",
+      "sources": [
+        {
+          "name": "JAMA Neurology",
+          "url": "https://doi.org/10.1001/jamaneurol.2026.0359",
+          "tier": 1
+        }
+      ],
+      "score": 78,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20260323-004",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Eric Adjei Boakye"
+      ],
+      "type": "publication",
+      "headline": "Trends in emotional distress among childhood, adolescent, and young adult (CAYA) cancer survivors: A decade-long study",
+      "summary": "Eric Adjei Boakye in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Supportive Care in Cancer.",
+      "sources": [
+        {
+          "name": "Supportive Care in Cancer",
+          "url": "https://doi.org/10.1007/s00520-026-10580-7",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

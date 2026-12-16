@@ -1,0 +1,57 @@
+{
+  "date": "2026-01-19",
+  "items": [
+    {
+      "id": "20260119-001",
+      "college": "Human Medicine",
+      "department": "Radiation Oncology",
+      "people": [
+        "Eric A. Mellon"
+      ],
+      "type": "publication",
+      "headline": "Multi-center diffusion-weighted MRI validation for 0.35T MR-Linac",
+      "summary": "Eric A. Mellon in Radiation Oncology at the College of Human Medicine published a paper in Physica Medica.",
+      "sources": [
+        {
+          "name": "Physica Medica",
+          "url": "https://doi.org/10.1016/j.ejmp.2026.105726",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260119-002",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "people": [
+        "George Divine",
+        "Sudhaker D. Rao",
+        "Yener Yeni"
+      ],
+      "type": "publication",
+      "headline": "Digital tomosynthesis derived textural and geometric measures of vertebral bone quality in postmenopausal women with primary hyperparathyroidism",
+      "summary": "George Divine and colleagues in Public Health at the College of Human Medicine published a paper in Journal of Endocrinological Investigation.",
+      "sources": [
+        {
+          "name": "Journal of Endocrinological Investigation",
+          "url": "https://doi.org/10.1007/s40618-025-02783-2",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -25,6 +25,56 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20261024-002",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Jessica Leigh Mellinger"
+      ],
+      "type": "publication",
+      "headline": "Day-level mediators of change in a brief motivational intervention for alcohol use and liver health",
+      "summary": "Jessica Leigh Mellinger in Internal Medicine at the College of Human Medicine published a paper in Drug and Alcohol Dependence.",
+      "sources": [
+        {
+          "name": "Drug and Alcohol Dependence",
+          "url": "https://doi.org/10.1016/j.drugalcdep.2026.113403",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261024-003",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Christopher Lawrence Drake"
+      ],
+      "type": "publication",
+      "headline": "Management of shift work disorder: an American Academy of Sleep Medicine clinical practice guideline",
+      "summary": "Christopher Lawrence Drake in Medicine at the College of Human Medicine published a paper in Journal of Clinical Sleep Medicine.",
+      "sources": [
+        {
+          "name": "Journal of Clinical Sleep Medicine",
+          "url": "https://doi.org/10.1007/s44470-026-00084-w",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

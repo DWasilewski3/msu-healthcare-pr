@@ -1,0 +1,59 @@
+{
+  "date": "2026-03-27",
+  "items": [
+    {
+      "id": "20260327-001",
+      "college": "Human Medicine",
+      "department": "Neurology",
+      "people": [
+        "Ashhar Ali"
+      ],
+      "type": "publication",
+      "headline": "Redefining status migrainosus: A narrative review",
+      "summary": "Ashhar Ali in Neurology at the College of Human Medicine published a paper in Headache The Journal of Head and Face Pain.",
+      "sources": [
+        {
+          "name": "Headache The Journal of Head and Face Pain",
+          "url": "https://doi.org/10.1111/head.70075",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260327-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Maria Obeidat",
+        "Nour Sayegh",
+        "Yara Tohme",
+        "Liyan Obeidat",
+        "Kristine Kaiser"
+      ],
+      "type": "publication",
+      "headline": "26-CCC-20646-ACC UNVEILING CONSTRICTIVE PERICARDITIS: A UNIQUE DIAGNOSIS IN A POST-KIDNEY TRANSPLANT PATIENT WITH CONGESTIVE HEPATOPATHY",
+      "summary": "Maria Obeidat and colleagues at the College of Human Medicine published a paper in Journal of the American College of Cardiology.",
+      "sources": [
+        {
+          "name": "Journal of the American College of Cardiology",
+          "url": "https://doi.org/10.1016/j.jacc.2026.02.3958",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

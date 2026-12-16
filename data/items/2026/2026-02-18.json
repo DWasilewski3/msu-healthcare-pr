@@ -1,0 +1,32 @@
+{
+  "date": "2026-02-18",
+  "items": [
+    {
+      "id": "20260218-001",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Indermeet Kohli",
+        "David M. Ozog",
+        "Tasneem F. Mohammad"
+      ],
+      "type": "publication",
+      "headline": "The efficacy of tranexamic acid in prevention and treatment of post-inflammatory hyperpigmentation: a pilot study",
+      "summary": "Indermeet Kohli and colleagues in Medicine at the College of Human Medicine published a paper in Clinical and Experimental Dermatology.",
+      "sources": [
+        {
+          "name": "Clinical and Experimental Dermatology",
+          "url": "https://doi.org/10.1093/ced/llag082",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

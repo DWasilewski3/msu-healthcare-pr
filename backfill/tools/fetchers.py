@@ -249,7 +249,7 @@ def openalex_institution(month: str) -> str:
     return "I87216513"
 
 
-def fetch_openalex(month: str, institution: str) -> tuple[list[dict], list[str]]:
+def fetch_openalex(month: str, institution: str, stop_on_429: bool = False) -> tuple[list[dict], list[str]]:
     """One request per day. A combined date-range filter drops the institution filter."""
     start, end = month_bounds(month)
     records = []
@@ -269,6 +269,10 @@ def fetch_openalex(month: str, institution: str) -> tuple[list[dict], list[str]]
             status, payload = http_cache.get_json(url, month, f"v2-openalex-{day.isoformat()}-p{page}")
             if status != 200 or not isinstance(payload, dict):
                 notes.append(f"OpenAlex {day.isoformat()} status {status}")
+                if stop_on_429 and status == 429:
+                    notes.append(f"OpenAlex stopped at {day.isoformat()} status 429")
+                    notes.append(f"OpenAlex works {len(records)} institution {institution}")
+                    return records, notes
                 break
             results = payload.get("results") or []
             for work in results:

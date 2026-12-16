@@ -1,0 +1,31 @@
+{
+  "date": "2026-02-23",
+  "items": [
+    {
+      "id": "20260223-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Jack T. Franchino",
+        "Charles S. Day"
+      ],
+      "type": "publication",
+      "headline": "Medical student research productivity and scholarly impact: A 20-year bibliometric comparison with medical residents",
+      "summary": "Jack T. Franchino and colleagues at the College of Human Medicine published a paper in PLoS ONE.",
+      "sources": [
+        {
+          "name": "PLoS ONE",
+          "url": "https://doi.org/10.1371/journal.pone.0343160",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1710 @@
+<?xml version="1.0" encoding="UTF-8"?><!doctype html><!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en"> <![endif]--><!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en"> <![endif]--><!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en"> <![endif]--><!--[if gt IE 8]><!--><html class="no-js" lang="en"> <!--<![endif]--><head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-T2Q9C23B');</script>
+    <!-- End Google Tag Manager -->
+    
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="application-name" content="https://jss.amegroups.org"/>
+
+    <title>Incidence of asymptomatic early postoperative epidural hematoma in minimally invasive lumbar fusions: an exploratory prospective observational study - Kaufmann - Journal of Spine Surgery</title>
+    <meta name="description" content="Incidence of asymptomatic early postoperative epidural hematoma in minimally invasive lumbar fusions: an exploratory prospective observational study"/>
+        <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" />
+
+	<meta name="DC.Creator.PersonalName" content="Ascher B. Kaufmann"/>
+	<meta name="DC.Creator.PersonalName" content="Evan J. Lytle"/>
+	<meta name="DC.Creator.PersonalName" content="Daniel W. Griepp"/>
+	<meta name="DC.Creator.PersonalName" content="Chad F. Claus"/>
+	<meta name="DC.Creator.PersonalName" content="James Dragonette"/>
+	<meta name="DC.Creator.PersonalName" content="Hepzibha Alexander"/>
+	<meta name="DC.Creator.PersonalName" content="Nicole Podczervinski"/>
+	<meta name="DC.Creator.PersonalName" content="Amanda Murdoch"/>
+	<meta name="DC.Creator.PersonalName" content="Boyd F. Richards"/>
+	<meta name="DC.Creator.PersonalName" content="Lisa Govila"/>
+	<meta name="DC.Creator.PersonalName" content="Daniel A. Carr"/>
+	<meta name="DC.Date.created" scheme="ISO8601" content="2026-08-28"/>
+	<meta name="DC.Date.dateSubmitted" scheme="ISO8601" content="2026-08-28"/>
+	<meta name="DC.Date.issued" scheme="ISO8601" content="2026-08-31"/>
+	<meta name="DC.Date.modified" scheme="ISO8601" content="2026-08-28"/>
+	<meta name="DC.Description" xml:lang="en" content="Background: The incidence of all postoperative spinal epidural hematomas (SEH) following open lumbar decompression and fusions reportedly ranges from 58% to 89%. However, the incidence of asymptomatic SEH and the radiographic parameters predicting symptomatic SEH have not been established. The objective was to determine the incidence of SEH and the radiologic parameters that predict SEH becoming symptomatic following minimally invasive transforaminal lumbar interbody fusions (MiTLIF).Methods: Between January 2017 and January 2018, we prospectively studied a series of consecutive patients without new neurologic symptoms following MiTLIFs. The enrolled patients underwent gratis magnetic resonance imaging (MRI) of the lumbar spine. An additional consecutive series of patients who developed symptomatic SEH, confirmed on MRI, were retrospectively analyzed as a control. Using Merge, we measured the level of maximal compression (MC): dural sac-to-spinal canal diameter, length of MC, the volume of the thecal sac, and the ratio of preoperative/postoperative dural-sac cross-sectional area [critical ratio (CR)]. Univariate analyses compared patient hematoma risk factors between asymptomatic and symptomatic patients, radiographic parameters between asymptomatic and symptomatic compressions, and between symptomatic and asymptomatic hematomas. P"/>
+	<meta name="DC.Format" scheme="IMT" content="application/pdf"/>		
+	<meta name="DC.Format" scheme="IMT" content="text/html"/>		
+	<meta name="DC.Format" scheme="IMT" content="application/pdf"/>		
+	<meta name="DC.Format" scheme="IMT" content="application/pdf"/>		
+	<meta name="DC.Format" scheme="IMT" content="application/pdf"/>		
+	<meta name="DC.Format" scheme="IMT" content="application/pdf"/>		
+	<meta name="DC.Identifier" content="8256"/>
+	<meta name="DC.Identifier.pageNumber" content="130"/>
+		<meta name="DC.Identifier.DOI" content="10.21037/jss-2026-0150"/>
+	<meta name="DC.Identifier.URI" content="https://jss.amegroups.org/article/view/8256"/>
+	<meta name="DC.Language" scheme="ISO639-1" content="en"/>
+	<meta name="DC.Source" content="Journal of Spine Surgery"/>
+	<meta name="DC.Source.ISSN" content="2414-4630"/>
+	<meta name="DC.Source.Issue" content="8"/>
+	<meta name="DC.Source.URI" content="https://jss.amegroups.org/"/>
+	<meta name="DC.Source.Volume" content="12"/>
+	<meta name="DC.Title" content="Incidence of asymptomatic early postoperative epidural hematoma in minimally invasive lumbar fusions: an exploratory prospective observational study"/>
+		<meta name="DC.Type" content="Text.Serial.Journal"/>
+	<meta name="DC.Type.articleType" content="Original Article"/>	
+    <meta name="citation_title" content="Incidence of asymptomatic early postoperative epidural hematoma in minimally invasive lumbar fusions: an exploratory prospective observational study"/>
+	<meta name="citation_author" content="Ascher B. Kaufmann"/>
+	<meta name="citation_author" content="Evan J. Lytle"/>
+	<meta name="citation_author" content="Daniel W. Griepp"/>
+	<meta name="citation_author" content="Chad F. Claus"/>
+	<meta name="citation_author" content="James Dragonette"/>
+	<meta name="citation_author" content="Hepzibha Alexander"/>
+	<meta name="citation_author" content="Nicole Podczervinski"/>
+	<meta name="citation_author" content="Amanda Murdoch"/>
+	<meta name="citation_author" content="Boyd F. Richards"/>
+	<meta name="citation_author" content="Lisa Govila"/>
+	<meta name="citation_author" content="Daniel A. Carr"/>
+            <meta name="citation_publication_date" content="2026/08/31"/>
+    
+    <meta name="citation_online_date" content="2026/08/27"/>
+    	<meta name="citation_doi" content="10.21037/jss-2026-0150"/>
+<meta name="citation_volume" content="12"/>
+<meta name="citation_issue" content="8"/>
+		    		<meta name="citation_pdf_url" content="https://jss.amegroups.org/article/view/8256/pdf"/>
+                		<meta name="citation_fulltext_html_url" content="https://jss.amegroups.org/article/view/8256/html"/>
+                                    <meta name="citation_abstract_html_url" content="https://jss.amegroups.org/article/view/8256"/>
+<meta name="citation_journal_title" content="Journal of Spine Surgery"/>
+	<meta name="citation_issn" content="2414-4630"/>
+	<meta name="citation_issn" content="2414-469X"/>
+	<meta name="citation_language" content="en"/>
+	<meta name="citation_publisher" content="AME Publishing Company"/>
+    
+    <meta name="twitter:card" content="summary"/>
+<meta property="og:image" content="https://cdn.amegroups.cn/journals/jss/images/jss/apple-touch-icon-144x144.png"/>
+<meta property="og:title" content="Incidence of asymptomatic early postoperative epidural hematoma in minimally invasive lumbar fusions: an exploratory prospective observational study"/>
+<meta property="og:description" content="Incidence of asymptomatic early postoperative epidural hematoma in minimally invasive lumbar fusions: an exploratory prospective observational study"/>
+
+
+<link rel="shortcut icon" href="//cdn.amegroups.cn/journals/jss/images/jss/favicon.ico">
+<link href="https://jss.amegroups.org" title="Journal of Spine Surgery" rel="index"/>
+
+<link type="text/css" href="//cdn.amegroups.cn/journals/jss/styles/bootstrap.css?v=20261215151458-e856ada7-bbd6-473e-90ab-f658be4559b0
+" rel="stylesheet"/>
+<link type="text/css" href="//cdn.amegroups.cn/journals/jss/styles/bootstrap-responsive.css?v=20261215151458-e856ada7-bbd6-473e-90ab-f658be4559b0
+" rel="stylesheet"/>
+<link type="text/css" href="//cdn.amegroups.cn/journals/jss/styles/most.css?v=20261215151458-e856ada7-bbd6-473e-90ab-f658be4559b0
+" rel="stylesheet"/>
+    <link type="text/css" href="//cdn.amegroups.cn/journals/jss/styles/jss.css?v=20261215151458-e856ada7-bbd6-473e-90ab-f658be4559b0
+" rel="stylesheet"/>
+    <link rel="apple-touch-icon" href="//cdn.amegroups.cn/journals/jss/images/jss/apple-touch-icon.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="//cdn.amegroups.cn/journals/jss/images/jss/apple-touch-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="//cdn.amegroups.cn/journals/jss/images/jss/apple-touch-icon-114x114.png" />
+    <link rel="apple-touch-icon" sizes="144x144" href="//cdn.amegroups.cn/journals/jss/images/jss/apple-touch-icon-144x144.png" />
+
+<script src="//cdn.amegroups.cn/journals/jss/js/modernizr-2.0.min.js?v=20261215151458-e856ada7-bbd6-473e-90ab-f658be4559b0
+"></script>
+<script src="//cdn.amegroups.cn/journals/jss/js/jquery-3.2.1.js?v=20261215151458-e856ada7-bbd6-473e-90ab-f658be4559b0
+"></script>
+<script>
+     var journal_path = 'jss';
+     var up_path = 'https://jss.amegroups.org/manager/uploadImage/2';
+     var submit_upload_path = 'https://jss.amegroups.org/author/saveSubmit/4';
+     document.cookie="user_id=0;path=/";
+</script>
+<script src="//cdn.amegroups.cn/journals/jss/js/jquery-1.10.2.min.js?v=20261215151458-e856ada7-bbd6-473e-90ab-f658be4559b0
+" ></script><script src="//cdn.amegroups.cn/journals/jss/js/jquery-migrate-1.2.1.js?v=20261215151458-e856ada7-bbd6-473e-90ab-f658be4559b0
+" ></script><script src="//cdn.amegroups.cn/journals/jss/js/common.js?g=common&v=20261215151458-e856ada7-bbd6-473e-90ab-f658be4559b0
+" ></script>
+
+    <link rel="stylesheet" href="//cdn.amegroups.cn/static/iconmoon/style.css?v=20261215151458-e856ada7-bbd6-473e-90ab-f658be4559b0
+" type="text/css" />
+
+
+	<script language="javascript" type="text/javascript" src="//cdn.amegroups.cn/journals/jss/js/articleView.js
+?v=20261215151458-e856ada7-bbd6-473e-90ab-f658be4559b0
+"></script>
+	<script language="javascript" type="text/javascript" src="//cdn.amegroups.cn/journals/jss/js/pdfobject.js?v=20261215151458-e856ada7-bbd6-473e-90ab-f658be4559b0
+"></script>
+
+<link type="text/css" href="//cdn.amegroups.cn/static/ojs/public/global.css" rel="stylesheet"/>
+<script src="//cdn.amegroups.cn/static/ojs/public/global.js"></script></head><body class="journal-jss controller-article action-view"><!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T2Q9C23B"height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) --><div id="container"><header id="header"><div name="ame-ad-100166"></div><div class="container"><link rel="stylesheet" href="https://cdn.amegroups.cn/sites/journalmgt/fonts/Inter/inter.css">
+<style>
+    
+    #header > div.container {
+        width: 100vw;
+    }
+
+    #nav {
+        display: flex;
+        justify-content: center;
+    }
+
+    #nav > ul {
+        width: 1198px;
+    }
+
+    .jm-header-flex {
+        display: flex;
+        -webkit-box-align: center;
+        align-items: center;
+    }
+
+    .jm-header-container {
+        display: flex;
+        justify-content: space-between;
+        color: rgba(0, 0, 0, 0.87);
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1.5;
+        font-family: Inter, serif;
+        margin: auto;
+        padding-left: 86px;
+        padding-right: 90px;
+        max-width: 1366px;
+        background-color: #fff;
+        box-sizing: border-box;
+        height: 88px;
+        -webkit-font-smoothing: antialiased;
+        -webkit-text-size-adjust: 100%;
+    }
+
+    .jm-header-logo-wrapper{
+        display: flex;
+        align-items: center;
+        margin-right: 100px;
+    }
+
+    .jm-header-logo {
+        min-width: 240px;
+        flex: 1 1 0%;
+        max-height: 60px;
+        object-fit: contain;
+    }
+
+    .jm-header-score {
+        display: flex;
+    }
+
+    .jm-header-score-item {
+        padding: 0 16px;
+        line-height: 1;
+        text-align: center;
+    }
+
+    .jm-header-score-value {
+        font-size: 23px;
+        margin-bottom: 6px;
+    }
+
+    .jm-header-score-label {
+        font-size: 9px;
+        white-space: nowrap;
+    }
+
+    .jm-header-right{
+        display: flex;
+        align-items: center;
+    }
+
+    .jm-header-sub > *:not(:last-child) {
+        margin-right: 16px;
+    }
+
+    .jm-header-icon {
+        color: rgba(0, 0, 0, 0.87);
+        user-select: none;
+        width: 1em;
+        height: 1em;
+        display: inline-block;
+        fill: currentColor;
+        /*flex-shrink: 0;*/
+        /*transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;*/
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+
+    .jm-header-searchIcon {
+        color: #fff;
+        stroke: rgba(0, 0, 0, 0.87);
+        font-size: 18px;
+    }
+
+    .jm-header-iconBox {
+        position: relative;
+        padding: 10px;
+        border: 1px solid #ecf4f9;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: background 0.6s ease-in;
+    }
+
+    .jm-header-iconBox > svg {
+        font-size: 20px;
+    }
+
+    .jm-header-username {
+        position: relative;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .jm-header-tooltip {
+        position: absolute;
+        top: 55px;
+        display: none;
+        background-color: rgba(97, 97, 97, 0.92);
+        border-radius: 4px;
+        color: #fff;
+        font-family: Arial, sans-serif;
+        padding: 4px 8px;
+        font-size: 14px;
+        max-width: 300px;
+        word-wrap: break-word;
+        font-weight: 500;
+        z-index: 10000;
+        white-space: nowrap;
+    }
+
+    .jm-header-arrow {
+        width: 1em;
+        height: 0.71em;
+        box-sizing: border-box;
+        color: rgba(97, 97, 97, 0.9);
+        position: absolute;
+        left: calc(50% - 8px);
+        top: 0;
+        margin-top: -0.71em;
+        overflow: hidden;
+    }
+
+    .jm-header-arrow::before {
+        content: "";
+        margin: auto;
+        display: block;
+        width: 100%;
+        height: 100%;
+        background-color: currentColor;
+        transform: rotate(45deg);
+        transform-origin: 0 100%;
+    }
+
+    .jm-header-menu {
+        position: absolute;
+        display: none;
+        top: 31px;
+        right: 0;
+        z-index: 10000;
+    }
+
+    .jm-header-menu > div {
+        flex-direction: column;
+        margin-top: 16px;
+        box-shadow: 1px 1px 5px #ccc;
+        border-radius: 4px;
+        background-color: #fff;
+    }
+
+    .jm-header-menuTop {
+        padding: 24px 8px;
+        background: #f9fafb;
+        cursor: pointer;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .jm-header-avatar {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: 16px;
+        width: 56px;
+        height: 56px;
+        color: #fff;
+        background-color: #bdbdbd;
+        border-radius: 50%;
+    }
+
+    .jm-header-avatar > svg {
+        width: 75%;
+        height: 75%;
+        fill: #fff;
+    }
+
+    .jm-header-menuName {
+        margin-bottom: 8px;
+        max-width: 160px;
+        font-size: 20px;
+        font-weight: 700;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .jm-header-menuEmail {
+        max-width: 160px;
+        font-size: 12px;
+        word-wrap: break-word
+    }
+
+    .jm-header-menuItem {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        cursor: pointer;
+        font-size: 14px;
+        transition: background 0.6s ease-in;
+    }
+
+    .jm-header-menuItem:active, .jm-header-iconBox:active {
+        background-color: #e9eaeb;
+        transition: background 0s;
+    }
+
+    .jm-header-menuItem > div {
+        display: flex;
+        align-items: center;
+        padding: 10px 20px;
+        min-width: 170px;
+    }
+
+    .jm-header-menuItem svg {
+        padding: 5px;
+        margin-right: 16px;
+        border: 1px solid #f8fafc;
+        border-radius: 50%;
+        font-size: 28px;
+        box-sizing: border-box;
+    }
+
+    .jm-header-hr {
+        margin-top: 8px;
+        width: 100px;
+        border-top: 1px solid #f8fafc;
+    }
+
+    .jm-header-logout {
+        margin-bottom: 8px;
+        padding: 16px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .jm-header-menuTop:hover, .jm-header-menuItem:hover, .jm-header-menuItem:hover > svg, .jm-header-logout:hover {
+        color: #667065;
+    }
+
+    .jm-header-login {
+        display: inline-flex;
+        justify-content: center;
+        border-radius: 8px;
+        font-weight: 600;
+        user-select: none;
+        box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+        border: 1px solid #0A4BAB;
+        background: #0A4BAB;
+        color: #fff;
+        white-space: nowrap;
+        padding: 6px 16px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .jm-header-login:hover {
+        opacity: 0.9;
+    }
+    .jm-header-sub .jm-header-username,
+    .jm-header-sub .jm-header-login{
+        margin-right: 0;
+    }
+
+    @media(min-width: 1200px){
+        .jm-header-container {
+            width: 1170px;
+            padding-left: 0px;
+            padding-right: 0px;
+        }
+    }
+
+    @media(min-width:980px)and (max-width:1200px){
+        .jm-header-container {
+            width: 940px;
+            padding-left: 0px;
+            padding-right: 0px;
+        }
+    }
+
+    @media(min-width:768px)and (max-width:979px){
+        .jm-header-container {
+            width: 724px;
+            padding-left: 0px;
+            padding-right: 0px;
+        }
+        .jm-header-score-value{
+            font-size: 16px;
+        }
+        .jm-header-score-item{
+            padding-left: 8px;
+            padding-right: 8px;
+        }
+    }
+
+
+    @media (max-width: 767px) {
+        #header > div.container {
+            width: auto;
+        }
+
+        .jm-header-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: unset;
+            max-width: 100%;
+            height: auto;
+            padding-left: 0;
+            padding-right: 0;
+        }
+
+        .jm-header-logo-wrapper{
+            width: 100%;
+            margin-right: 0px;
+        }
+
+        .jm-header-logo {
+            min-width: 240px;
+            margin-right: 10px;
+            max-height: 71px;
+            height: auto;
+            visibility: hidden;
+        }
+
+        .jm-header-score{
+            padding: 8px 0;
+        }
+
+        .jm-header-score-value{
+            font-size: 16px;
+        }
+        .jm-header-score-item{
+            padding-left: 8px;
+            padding-right: 8px;
+        }
+
+        .jm-header-right{
+            width: 100%;
+            height: 71px;
+        }
+
+        .jm-header-sub > *:not(:last-child) {
+            margin-right: 10px;
+        }
+
+        .jm-header-sub .jm-header-username,
+        .jm-header-sub .jm-header-login{
+            margin-right: 0;
+        }
+    }
+
+
+    @media (max-width: 400px) {
+
+        .jm-header-logo-wrapper{
+            width: 100%;
+            margin-right: 0px;
+        }
+
+        .jm-header-logo {
+            min-width: 220px;
+            margin-right: 0px;
+        }
+
+        .jm-header-score-item {
+            padding-left: 6px;
+            padding-right: 6px;
+        }
+    }
+
+    
+</style>
+<div class="jm-header-container jm-header-flex">
+        <div class="jm-header-logo-wrapper">
+        <img class="jm-header-logo" src="//cdn.amegroups.cn/static/journalmgt/journal_settings/051c04afcbd98c611ddd6ebf9dc4914d/jss.png" alt="" height="60" style="cursor: pointer;"/>
+    </div>
+    <div class="jm-header-right">
+        <div style="flex: 1"></div>
+        <div class="jm-header-sub jm-header-flex">
+            <svg class="jm-header-icon jm-header-searchIcon" focusable="false" aria-hidden="true" viewBox="0 0 18 18"
+                 data-testid="SearchIcon">
+                <path d="M8.16667 14.8333C11.8486 14.8333 14.8333 11.8486 14.8333 8.16667C14.8333 4.48477 11.8486 1.5 8.16667 1.5C4.48477 1.5 1.5 4.48477 1.5 8.16667C1.5 11.8486 4.48477 14.8333 8.16667 14.8333Z"
+                      stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M16.5 16.5L13.1666 13.1667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div class="jm-header-iconBox jm-header-flex">
+                <svg class="jm-header-icon" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="MailIcon">
+                    <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"></path>
+                </svg>
+                <div class="jm-header-tooltip" style="left: -18px">Subscribe
+                    <div class="jm-header-arrow"></div>
+                </div>
+            </div>
+            <div class="jm-header-iconBox jm-header-flex" style="padding: 10px 8px 10px 12px">
+                <svg class="jm-header-icon" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="SendIcon">
+                    <path d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z"></path>
+                </svg>
+                <div class="jm-header-tooltip" style="left: -45px">Online Submission
+                    <div class="jm-header-arrow"></div>
+                </div>
+            </div>
+            <div class="jm-header-username jm-header-flex">
+                <div></div>
+                <svg class="jm-header-icon" style="font-size: 32px" focusable="false" aria-hidden="true" viewBox="0 0 24 24"
+                     data-testid="ArrowDropDownIcon">
+                    <path d="m7 10 5 5 5-5z"></path>
+                </svg>
+                <div class="jm-header-menu">
+                    <div class="jm-header-flex">
+                        <div class="jm-header-menuTop jm-header-flex">
+                            <div class="jm-header-avatar">
+                                <svg class="jm-header-icon" focusable="false" aria-hidden="true" viewBox="0 0 24 24"
+                                     data-testid="PersonIcon">
+                                    <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path>
+                                </svg>
+                            </div>
+                            <div style="padding: 0 16px; flex: 1;">
+                                <div class="jm-header-menuName"></div>
+                                <div class="jm-header-menuEmail"></div>
+                            </div>
+                            <svg style="margin-right: 16px;" class="jm-header-icon" focusable="false" aria-hidden="true"
+                                 viewBox="0 0 24 24" data-testid="EditIcon">
+                                <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34a.9959.9959 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"></path>
+                            </svg>
+                        </div>
+                        <div style="display: none" class="jm-header-menuItem">
+                            <div>
+                                <svg class="jm-header-icon" focusable="false" aria-hidden="true" viewBox="0 0 24 24"
+                                     data-testid="PersonIcon">
+                                    <path d="M19 5v14H5V5h14m1.1-2H3.9c-.5 0-.9.4-.9.9v16.2c0 .4.4.9.9.9h16.2c.4 0 .9-.5.9-.9V3.9c0-.5-.5-.9-.9-.9zM11 7h6v2h-6V7zm0 4h6v2h-6v-2zm0 4h6v2h-6zM7 7h2v2H7zm0 4h2v2H7zm0 4h2v2H7z"></path>
+                                </svg>
+                                Journal Manager
+                            </div>
+                        </div>
+                        <div class="jm-header-menuItem">
+                            <div>
+                                <svg class="jm-header-icon" focusable="false" aria-hidden="true" viewBox="0 0 24 24"
+                                     data-testid="PersonIcon">
+                                    <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"></path>
+                                </svg>
+                                User Home
+                            </div>
+                        </div>
+                        <div class="jm-header-menuItem">
+                            <div>
+                                <svg class="jm-header-icon" focusable="false" aria-hidden="true" viewBox="0 0 24 24"
+                                     data-testid="PersonIcon">
+                                    <path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"></path>
+                                </svg>
+                                My Submission
+                            </div>
+                        </div>
+                        <div class="jm-header-menuItem">
+                            <div>
+                                <svg class="jm-header-icon" focusable="false" aria-hidden="true" viewBox="0 0 24 24"
+                                     data-testid="PersonIcon">
+                                    <path d="M20 19.59V8l-6-6H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c.45 0 .85-.15 1.19-.4l-4.43-4.43c-.8.52-1.74.83-2.76.83-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5c0 1.02-.31 1.96-.83 2.75L20 19.59zM9 13c0 1.66 1.34 3 3 3s3-1.34 3-3-1.34-3-3-3-3 1.34-3 3z"></path>
+                                </svg>
+                                Reviewer
+                            </div>
+                        </div>
+                        <div class="jm-header-menuItem">
+                            <div>
+                                <svg class="jm-header-icon" focusable="false" aria-hidden="true" viewBox="0 0 24 24"
+                                     data-testid="PersonIcon">
+                                    <path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"></path>
+                                </svg>
+                                Change Password
+                            </div>
+                        </div>
+                        <div class="jm-header-hr"></div>
+                        <div class="jm-header-logout">Log out</div>
+                    </div>
+                </div>
+            </div>
+            <div class="jm-header-login">login</div>
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+    
+    const env = location.hostname.split('.').pop() === 'net' ? 'dev' : 'prod'
+    const cdn = env === 'prod' ? 'https://cdn.amegroups.cn/' : 'https://cdn-t.amegroups.cn/'
+    const canHover = window.matchMedia('(hover: hover)').matches;
+
+    const getCookie = (name) => {
+        let nameEQ = name + "=";
+        let ca = document.cookie.split(';');
+        for (let i = 0; i < ca.length; i++) {
+            let c = ca[i];
+            while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+            if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
+        }
+        return null;
+    }
+    const hoverTrigger = (source, trigger, delay) => {
+        const sourceJQ = $(source)
+        const triggerJQ = $(trigger)
+        sourceJQ.on('mouseenter', () => {
+            triggerJQ.stop(true, true);
+            triggerJQ.fadeIn(delay)
+        })
+        sourceJQ.on('mouseleave', () => {
+            triggerJQ.stop(true, true);
+            triggerJQ.fadeOut(delay)
+        })
+        return sourceJQ
+    }
+
+    const deleteAllCookies = () => {
+        let domain = env === "prod" ? ".amegroups.cn" : ".amegroups.net"
+        let cookies = document.cookie.split(";");
+        for (let i = 0; i < cookies.length; i++) {
+            let cookie = cookies[i];
+            let eqPos = cookie.indexOf("=");
+            let name = eqPos > -1 ? cookie.substr(0, eqPos) : cookie;
+            document.cookie = name + "=;max-age=0;path=/;domain=" + domain;
+            document.cookie = name + "=;max-age=0;path=/;";
+            document.cookie = name + "=;max-age=0;path=/;domain=";
+        }
+    }
+
+    const clearSessionStorage = () => {
+        sessionStorage.removeItem('ojs_username')
+    }
+
+    const getScore = (data, type) => {
+        let currentYear = new Date().getFullYear()
+        let currentMonth = new Date().getMonth()
+        let score = data.find(item => item.yearly === currentYear && item.type === type)
+        if (currentMonth < 7 && (!score || !score.impact_factor)) {
+            score = data.find(item => item.yearly === currentYear - 1 && item.type === type)
+        }
+        return score && score.impact_factor ? parseFloat(score.impact_factor) || 0 : 0
+    }
+
+    const createScoreBox = (item) => {
+        let box = $(`
+        <div class="jm-header-score-item ${item.label==='Impact Factor'? 'impactFactor':''}">
+        <div class="jm-header-score-value">${item.score}</div>
+        <div class="jm-header-score-label">${item.label}</div>
+        </div>`)
+        return box;
+    }
+
+    const renderLogoScore = (impactFactor, citeScore) => {
+        let $logoElem = $('.jm-header-logo').first();
+        if (!$logoElem.length) {
+            return;
+        }
+        let $container = $logoElem.parent();
+        $container.find(".jm-header-score").remove();
+        let scoreItems = [];
+        if (impactFactor) {
+            scoreItems.push(createScoreBox({score: impactFactor, label: "Impact Factor"}))
+        }
+        if (citeScore) {
+            scoreItems.push(createScoreBox({score: citeScore, label: "citeScore"}))
+        }
+        if (!scoreItems.length) {
+            $logoElem.css("visibility", "visible");
+            return;
+        }
+        let $score = $(`<div>`,{
+            class: `jm-header-score`
+        })
+        $logoElem.css("visibility", "visible");
+        scoreItems.forEach($item => {
+            $score.append($item);
+        })
+        $logoElem.after($score);
+    }
+
+    fetch(`/api/dc/journals/journals/index?fields=id%2Cpath&id=${getCookie('ojs-id')}`,
+        {headers: {Authorization: 'Basic YW1lOjEyMw=='}}
+    ).then(res => res.json()).then(res => {
+        const item = res.data.content[0] ? res.data.content[0] || null : null
+        if (item) {
+            let journalIf = item.journal_if
+            let impactFactor = getScore(journalIf, 1)
+            let citeScore = getScore(journalIf, 2)
+            renderLogoScore(impactFactor, citeScore)
+        }
+    },rej=>{
+        let $logoElem = $('.jm-header-logo').first();
+        $logoElem.css("visibility", "visible");
+    });
+
+
+    $('.jm-header-icon:eq(0)').on('click', () => {
+        const applyUrl = env === 'dev' ? 'https://apply.amegroups.net' : 'https://apply.amegroups.com'
+        window.open(applyUrl + `/advanced?term=${getCookie('ojs-abbreviation')}[Journal]`)
+    })
+
+    fetch(`/api/dc/journals/common/base-setting/dynamic-field?fields=fid%2Cvalue&base_setting=id%2Cvalue&journal_id=${getCookie('ojs-id')}&label=subscribe`,
+        {headers: {Authorization: 'Basic YW1lOjEyMw=='}}
+    ).then(res => res.json()).then(res => {
+        const subscribe = hoverTrigger('.jm-header-iconBox:eq(0)', '.jm-header-tooltip:eq(0)', 200)
+        const hash = res.data.content[0] ? res.data.content[0].value || '' : ''
+        const subscribeUrl = 'https://news.amepc.org/h/t/' + hash
+        subscribe.on('click', () => {
+            window.open(subscribeUrl)
+        })
+    })
+
+
+    const submit = hoverTrigger('.jm-header-iconBox:eq(1)', '.jm-header-tooltip:eq(1)', 200)
+    submit.on('click', () => {
+        window.open('/author/submit')
+    })
+
+    if(canHover){
+        const username = hoverTrigger('.jm-header-username', '.jm-header-menu', 0)
+    }else{
+        const $username = $('.jm-header-username');
+        const $menu = $('.jm-header-menu');
+        $username.on('click.mobileMenu', function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            $menu.stop(true, true).fadeToggle(0);
+        });
+        // 点用户名、菜单以外的地方则隐藏
+        $(document).on('click.mobileMenu', function () {
+            $menu.stop(true, true).fadeOut(0);
+        });
+    }
+
+    const accountUrl = env === 'prod' ? 'https://account.amegroups.cn' : 'https://account.amegroups.net'
+    $('.jm-header-menuTop').on('click', () => {
+        window.open(accountUrl)
+    })
+    $('.jm-header-menuItem:eq(0)').on('click', () => {
+        location.href = '/user'
+    })
+    $('.jm-header-menuItem:eq(1)').on('click', () => {
+        location.href = '/userhome'
+    })
+    $('.jm-header-menuItem:eq(2)').on('click', () => {
+        location.href = '/author'
+    })
+    $('.jm-header-menuItem:eq(3)').on('click', () => {
+        location.href = '/reviewer'
+    })
+    $('.jm-header-menuItem:eq(4)').on('click', () => {
+        window.open(accountUrl + '/reset-password')
+    })
+    $('.jm-header-logout').on('click', () => {
+        deleteAllCookies();
+        clearSessionStorage();
+        location.href = '/login/signOut'
+    })
+    const source = location.pathname === '/' ? '/index' : location.pathname
+    $('.jm-header-login').on('click', () => {
+        location.href = `/login?source=${source}`
+    })
+    $('.jm-header-logo').on('click', () => {
+        location.href = '/'
+    })
+    if (getCookie('AME_JWT')) {
+        $('.jm-header-username > div:eq(0)').text(sessionStorage.getItem('ojs_username') || '')
+        $('.jm-header-username').show()
+        $('.jm-header-login').hide()
+        fetch('/api/dc/journals/user/user/info', {headers: {Authorization: 'Basic YW1lOjEyMw=='}})
+            .then(res => {
+                if (!res.ok) { throw res }
+                return res.json()
+            })
+            .then(res => {
+                if (res.data.roles && res.data.roles.find(item => ['journal_manager', 'editor', 'section_editor'].includes(item.name))) {
+                    $('.jm-header-menuItem:eq(0)').show()
+                }
+                sessionStorage.setItem('ojs_username', res.data.first_name)
+                $('.jm-header-username > div:eq(0)').text(res.data.first_name)
+                $('.jm-header-menuName').text(res.data.first_name)
+                $('.jm-header-menuEmail').text(res.data.email)
+            })
+            .catch(err => {
+                $('.jm-header-username').hide()
+                $('.jm-header-login').show()
+            })
+    } else {
+        $('.jm-header-username').hide()
+        $('.jm-header-login').show()
+    }
+    
+</script><nav id="nav">
+    <ul class="clearfix">
+        <li><a href="https://jss.amegroups.org/index">Home</a></li>
+        <li>
+            <a href="#">Journal Info</a>
+            <ul class="clearfix">
+                <li><a href="https://jss.amegroups.org/about">About <span class="journal-path">jss</span></a></li>
+                <li><a href="https://jss.amegroups.org/about/editorialTeam">Editorial Board</a></li>
+                                                                    <li><a href="/pages/view/indexing">Indexing</a></li>
+                <li><a href="https://jss.amegroups.org/about/formereditor">Former Editorial Board</a></li>
+                <li><a href="/pages/view/peer-review-process">Peer Review Process</a></li>
+                <li><a href="/page/about/supplements-and-series">Supplements and Series</a></li>
+                <li><a href="/page/about/advertising-policy">Advertising Policy</a></li>
+                <li><a href="/pages/view/testimonials">Testimonials</a></li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="#">For Authors</a>
+            <ul class="clearfix" style="min-width: 255px;">
+                <li><a href="/pages/view/guidelines-for-authors">Instructions for Authors</a></li>
+                <li><a href="https://jss.amegroups.org/author/submit">Online Submission</a></li>
+                <li><a href="/pages/view/submit-multimedia-files">Submit Multimedia Files</a></li>
+                <li><a href="/page/about/reference-style">Reference Style</a></li>
+                <li><a href="http://editing.amegroups.cn/" target="_blank">AME Editing Service</a></li>
+                <li><a href="/post/category/interviews-with-outstanding-authors">Interviews with Outstanding Authors</a></li>
+           </ul>
+        </li>
+        <li>
+            <a href="#">For Reviewers</a>
+            <ul class="clearfix">
+                <li><a href="/pages/view/guidelines-for-reviewers">Guidelines for Reviewers</a></li>
+                <li><a href="/reviewer">Online Review</a></li>
+                <li><a href="/post/category/reviewers">Reviewers</a></li>
+           </ul>
+        </li>
+        <li>
+            <a href="#">Ethics and Policies</a>
+            <ul class="clearfix" style="min-width: 390px">
+                <li><a href="https://www.amegroups.com/pages/journal-management#content-title" target="_blank">Journal Management (Editorial Roles)</a></li>
+                <li><a href="/page/about/editorial-policies">Editorial Policies</a></li>
+                <li><a href="https://www.amegroups.com/guideline-for-responsible-ai-usage" target="_blank">Guideline for Responsible AI Usage</a></li>
+                <li><a href="/page/about/publication-ethics-policy">Publication Ethics Policy</a></li>
+                <li><a href="/page/about/research-ethics-policy">Research Ethics Policy</a></li>
+                <li><a href="/page/about/human-and-animal-rights">Human and Animal Rights</a></li>
+                <li><a href="/page/about/authorship-and-contributorship">Authorship and Contributorship</a></li>
+                <li><a href="/page/about/informed-consent-policy">Informed Consent Policy</a></li>
+                <li><a href="/page/about/conflicts-of-interest">Conflicts of Interest</a></li>
+                <li><a href="/page/about/data-sharing-policy">Data Sharing Policy</a></li>
+                <li><a href="/page/about/open-access-statement">Open Access Statement</a></li>
+                <li><a href="/page/about/content-licensing">Content Licensing</a></li>
+                <li><a href="/page/about/copyright-and-permission">Copyright and Permission</a></li>
+                <li><a href="/page/about/quality-control-system">Quality Control System</a></li>
+                <li><a href="/page/about/data-and-reproducibility">Data and Reproducibility</a></li>
+                <li><a href="/page/about/plagiarism-screening-policy">Policy of Screening for Plagiarism Process</a></li>
+                <li><a href="/page/about/allegations-of-research-misconduct-policy">Policy of Dealing with Allegations of Research Misconduct</a></li>
+                <li><a href="/page/about/the-process-for-handling-cases-requiring-corrections-retractions-and-editorial-expressions-of-concern">Corrections and Retractions</a></li>
+                <li><a href="/page/about/complaints-and-appeals">Complaints and Appeals</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="#">Special Contents</a>
+            <ul class="clearfix" style="width: 280px;">
+                <li><a href="/post/category/special-series">Special Series (Published)</a></li>
+                <li><a href="/post/category/special-series-ongoing">Special Series (Ongoing)</a></li>
+                <li><a href="/post/category/meet-the-experts">Meet the Experts</a></li>
+                <li><a href="/post/category/interviews-with-editorial-board-members">Interviews with Editorial Board Members</a></li>
+            </ul>
+        </li>
+
+        <li><a href="https://jss.amegroups.org/issue/archive">Archives</a></li>
+        <li><a href="https://jss.amegroups.org/issue/publishAheadOfPrint">Online First</a></li>
+        <li><a href="/pages/view/article-processing-charges">Article Processing Charges</a></li>
+                    <li><a href="https://jss.amegroups.org/announcement">News</a></li>
+                
+    </ul>
+</nav>
+</div></header><div id="wrapper" role="main"><div class="container"><div id="breadcrumb">
+    <ul class="breadcrumb">
+        <li>
+            <a href="https://jss.amegroups.org/index">Home</a>
+            <span class="divider">/</span></li>
+
+                    <li><a href="https://jss.amegroups.org/issue/view/274" class="hierarchyLink">
+                                            Vol 12, No 8 (August 31, 2026)
+                    </a> <span class="divider">/</span></li>
+        
+        <li>Incidence of asymptomatic early postoperative epidural hematoma in minimally invasive lumbar fusions: an exploratory pro...</li>
+
+    </ul>
+</div>
+<div class="row-fluid" style="min-height: 400px">
+    <div class="span9">
+        <input type="hidden" id="send_article_id" value="8256">
+        
+                <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd">
+<html><head><meta charset="utf-8"><meta name="dc.identifier" content="doi: 10.21037/jss-2026-0150"><title>Incidence of asymptomatic early postoperative epidural hematoma in minimally invasive lumbar fusions: an exploratory prospective observational study</title><style>
+        h2 * {
+            color: #fff
+        }
+    </style><style>
+        .highlight-box {
+            background: #ddd;
+            padding: 10px;
+        }
+    </style><style>
+        .meta.down {
+            text-align: right;
+        }
+
+        .meta.down .authors {
+            font-weight: bold;
+        }
+
+        .meta.down .affiliation {
+            font-style: italic;
+        }
+
+        .meta.down .affiliation aff country:after {
+            content: " ";
+            display: block;
+        }
+
+        .controller-article.action-view .figure.table {
+            background-color: #FFFCF0;
+            border: 1px solid #eac3af;
+            border-radius: 5px;
+            padding: 0;
+        }
+
+        .controller-article.action-view .figure.table .figure-content {
+            padding: 1.3846em;
+        }
+
+        .controller-article.action-view .figure.table .table_wrapper {
+            max-height: 80vh;
+            overflow: auto;
+        }
+
+        .controller-article.action-view .figure.table .table_wrapper table tr td img {
+            max-width: 200px;
+        }
+
+        .controller-article.action-view .figure.table .table_wrapper .tblwrap-foot {
+            font-size: .8461em;
+            margin: 1.3846em 0;
+        }
+    </style></head><body>
+    <article class="article"><header><script src="https://crossmark-cdn.crossref.org/widget/v2.0/widget.js" async></script><script src="https://cdn.amegroups.cn/static/js/mathJax/mml-svg.js?v=1.1"></script><a data-target="crossmark" style="cursor: pointer;float: right;width: 120px;"><img src="https://cdn.amegroups.cn/static/mirror/crossmark/widget/v2.0/CROSSMARK_Color_horizontal.svg" width="150"></a>
+            <div class="article-type">Original Article</div>
+            <h1 class="title">Incidence of asymptomatic early postoperative epidural hematoma in minimally invasive lumbar fusions: an exploratory prospective observational study</h1>
+            <div class="meta">
+                <p class="authors">Ascher B. Kaufmann<sup>1</sup>, Evan J. Lytle<sup>1</sup>, Daniel W. Griepp<sup>1</sup><a href="https://orcid.org/0000-0003-3422-4291" style="text-decoration: none;" target="_blank">
+                        <img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16"></a>, Chad F. Claus<sup>1</sup>, James Dragonette<sup>1</sup>, Hepzibha Alexander<sup>1</sup>, Nicole Podczervinski<sup>1</sup>, Amanda Murdoch<sup>1</sup>, Boyd F. Richards<sup>1</sup>, Lisa Govila<sup>2</sup>, Daniel A. Carr<sup>1</sup></p>
+                <p class="affiliation">
+                    <aff id="aff1"><sup>1</sup><institution content-type="dept">Department of Neurosurgery, Henry Ford Providence Hospital</institution>, <institution>Michigan State University College of Human Medicine</institution>, <addr-line>Southfield, MI</addr-line>, <country country="us">USA</country>;
+                    </aff><aff id="aff2"><sup>2</sup><institution content-type="dept">Department of Neuroradiology, Henry Ford Providence Hospital</institution>, <institution>Michigan State University College of Human Medicine</institution>, <addr-line>Southfield, MI</addr-line>, <country country="us">USA</country></aff></p>
+                <p><em>Contributions:</em> (I) Conception and design: AB Kaufmann, EJ Lytle, CF Claus, BF Richards, DA Carr; (II) Administrative support: DW Griepp, CF Claus, BF Richards, DA Carr; (III) Provision of study materials or patients: BF Richards, L Govila, DA Carr; (IV) Collection and assembly of data: N Podczervinski, A Murdoch, AB Kaufmann, EJ Lytle, CF Claus, J Dragonette, H Alexander; (V) Data analysis and interpretation: AB Kaufmann, EJ Lytle, DW Griepp, CF Claus, J Dragonette, H Alexander, L Govila, BF Richards, DA Carr; (VI) Manuscript writing: All authors; (VII) Final approval of manuscript: All authors.</p>
+                <div class="correspond-author">
+                    <corresp id="cor1"><em>Correspondence to:</em> Daniel W. Griepp, DO. Department of Neurosurgery, Henry Ford Providence Hospital, Michigan State University College of Human Medicine, 22250 Providence Drive, Ste 604, Southfield, MI 48075, USA. Email: <email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="dgriepp1@hfhs.org">dgriepp1@hfhs.org</email>.</corresp></div>
+                <hr><div id="abstract">
+                    <p><strong>Background: </strong>The incidence of all postoperative spinal epidural hematomas (SEH) following open lumbar decompression and fusions reportedly ranges from 58% to 89%. However, the incidence of asymptomatic SEH and the radiographic parameters predicting symptomatic SEH have not been established. The objective was to determine the incidence of SEH and the radiologic parameters that predict SEH becoming symptomatic following minimally invasive transforaminal lumbar interbody fusions (MiTLIF).</p>
+                    <p><strong>Methods: </strong>Between January 2017 and January 2018, we prospectively studied a series of consecutive patients without new neurologic symptoms following MiTLIFs. The enrolled patients underwent gratis magnetic resonance imaging (MRI) of the lumbar spine. An additional consecutive series of patients who developed symptomatic SEH, confirmed on MRI, were retrospectively analyzed as a control. Using Merge, we measured the level of maximal compression (MC): dural sac-to-spinal canal diameter, length of MC, the volume of the thecal sac, and the ratio of preoperative/postoperative dural-sac cross-sectional area [critical ratio (CR)]. Univariate analyses compared patient hematoma risk factors between asymptomatic and symptomatic patients, radiographic parameters between asymptomatic and symptomatic compressions, and between symptomatic and asymptomatic hematomas. P&lt;0.05 was considered significant.</p>
+                    <p><strong>Results: </strong>Twelve patients developed symptomatic SEH, while 4 demonstrated asymptomatic SEH, and 26 were without hematoma. The incidence of asymptomatic SEH rate was 13.3% [95% confidence interval (CI): 3.8&ndash;30.7%] for MiTLIFs. SEH cross-sectional area was significantly larger in symptomatic than asymptomatic SEH (1.88&plusmn;0.70 <em>vs.</em> 1.04&plusmn;0.19, P=0.002). Between the cohorts, post-operative thecal sac cross-sectional area was significantly larger in the no hematoma group than asymptomatic or symptomatic groups (1.22&plusmn;0.6 <em>vs.</em> 0.80&plusmn;0.22 <em>vs.</em> 0.62&plusmn;0.28, P=0.008), and CR was greatest (1.24&plusmn;0.55 <em>vs.</em> 0.70&plusmn;0.13 <em>vs.</em> 0.57&plusmn;0.20, P&lt;0.001), respectively.</p>
+                    <p><strong>Conclusions: </strong>The incidence of SEH in asymptomatic patients following MiTLIF was lower than previously described for open surgeries. The CR may aid in determining if compression is causing symptoms.</p>
+                </div>
+                <div id="keywords">
+                    <p><strong>Keywords:</strong> Minimally invasive (MIS); spinal epidural hematoma (SEH); magnetic resonance imaging (MRI); incidence</p>
+                </div>
+                <hr><p>Submitted May 30, 2026. Accepted for publication Jul 28, 2026. Published online Aug 27, 2026.</p>
+                <p class="doi">doi: 10.21037/jss-2026-0150</p>
+                <hr></div>
+        </header><section><div id="ba" class="highlight-box">
+                <h2>Highlight box</h2>
+                <sec><p><strong>Key findings</strong></p>
+                    <p>&bull; The incidence of asymptomatic spinal epidural hematoma (SEH) following minimally invasive transforaminal lumbar interbody fusion (MiTLIF) was 13.3%, considerably lower than the 58&ndash;89% reported for open lumbar surgeries.</p>
+                    <p>&bull; SEH cross-sectional area was significantly larger in symptomatic compared to asymptomatic SEH.</p>
+                    <p>&bull; The critical ratio (CR), defined as the ratio of postoperative to preoperative thecal sac area, was significantly different across symptomatic SEH, asymptomatic SEH, and no hematoma groups.</p>
+                </sec><sec><p><strong>What is known and what is new?</strong></p>
+                    <p>&bull; Postoperative SEH following open lumbar surgery is common (58&ndash;89%), yet rarely symptomatic (0.1&ndash;0.7%). The CR has been proposed to guide magnetic resonance imaging (MRI) interpretation and predict symptomatology in open lumbar surgery. However, the incidence and radiographic characteristics of SEH following minimally invasive lumbar fusion have not been established.</p>
+                    <p>&bull; This study is the first to prospectively determine the incidence of asymptomatic SEH following MiTLIF and to explore the applicability of the CR in the MIS setting.</p>
+                </sec><sec><p><strong>What is the implication, and what should change now?</strong></p>
+                    <p>&bull; The CR may have clinical utility and can be incorporated in the postoperative MRI evaluation of patients with suspected SEH following MiTLIF to help differentiate symptomatic from asymptomatic compression.</p>
+                    <p>&bull; These findings support moving beyond a binary assessment of SEH presence or absence toward a more nuanced, quantitative approach to surgical decision-making.</p>
+                </sec></div>
+            <hr><h2 id="introduction" class="section-title color-bg test">Introduction</h2>
+            <h3>Background</h3>
+            <p>There has been significant growth in the number of spinal surgeries and with this increase, the need to learn about the incidence and symptomatology of acute postoperative spinal epidural hematomas (SEH) has become important (<a href="#B1">1</a>-<a href="#B4">4</a>). The clinical presentation of SEH varies from being asymptomatic to acute cauda equina, resulting in permanent deficits (<a href="#B5">5</a>,<a href="#B6">6</a>). A wide variety of risk factors have been associated with the development of SEH, including elevated preoperative diastolic blood pressure, Gelfoam use, increased postoperative drain output, blood type, preoperative non-steroidal anti-inflammatory (NSAID) use, number of operative levels, blood loss, postoperative hemoglobin, and postoperative international normalized ratio (INR) (<a href="#B5">5</a>-<a href="#B11">11</a>). While the incidence of acute SEH on magnetic resonance imaging (MRI) following open lumbar spinal surgery reportedly ranges from 58% to 89% (<a href="#B5">5</a>-<a href="#B9">9</a>,<a href="#B12">12</a>,<a href="#B13">13</a>), the incidence of clinically symptomatic SEH remains low, ranging from 0.1% to 0.7% (<a href="#B1">1</a>,<a href="#B5">5</a>,<a href="#B6">6</a>). The radiographic characteristics of SEH among asymptomatic, symptomatic, and cauda equina patients was recently evaluated in a comparative cohort study where the authors proposed the use of critical ratio (CR), defined as the smallest ratio of postoperative to preoperative dural sac cross-sectional area, to guide MRI interpretation (<a href="#B14">14</a>).</p>
+            <p>Minimally invasive (MIS) spinal fusions have grown in popularity. MIS fusions employ fundamentally different approaches than open spinal fusions, leading to decreased tissue disruption and a smaller potential space to develop a postoperative hematoma. There is currently a paucity of literature addressing acute postoperative SEH in MIS lumbar fusions.</p>
+            <h3>Objective</h3>
+            <p>We sought to determine early postoperative SEH incidence in 1&ndash;2 level MIS lumbar interbody fusion (MiTLIF) in asymptomatic patients. Additionally, we sought to determine the CR and other radiographic characteristics of acute postoperative SEHs in this patient population. We present this article in accordance with the STROBE reporting checklist (<a href="#B15">15</a>) (available at <a href="https://jss.amegroups.com/article/view/10.21037/jss-2026-0150/rc" target="_blank">https://jss.amegroups.com/article/view/10.21037/jss-2026-0150/rc</a>).</p>
+            <hr><h2 id="methods" class="section-title color-bg test">Methods</h2>
+            <h3>Study design</h3>
+            <p>Our study consists of a prospectively collected cohort of consecutive asymptomatic patients and a comparison cohort of retrospectively collected patients who developed acute symptomatic SEH necessitating return to the operating room (OR) for evacuation.</p>
+            <h3>Participants and setting</h3>
+            <p>The study was conducted in accordance with the Declaration of Helsinki and its subsequent amendments. The study was approved by the Institutional Review Board (IRB) of Henry Ford Providence Hospital (No. 1309684-2) and informed consent was obtained from all individual participants. We prospectively studied 30 consecutive asymptomatic patients who underwent MiTLIF at a single institution from January 2017 to January 2018. For a comparison cohort, we retrospectively collected data on 12 consecutive symptomatic patients during the study period who required return to the OR during our study period for evacuation of acute postoperative SEH. This cohort similarly had 1- or 2-level MiTLIF procedure performed at the same institution and using the same surgical technique and postoperative management as the prospective cohort. Symptomatic hematoma was defined as a postoperative SEH requiring surgical evacuation for clinically significant symptoms, including severe radiculopathy with or without objective neurological deficit or cauda equina syndrome, at the discretion of the treating surgeon.</p>
+            <p>For the prospective cohort, we included patients who underwent 1&ndash;2 level MiTLIF for degenerative conditions. We excluded revision spinal fusions, patients who took aspirin/plavix/NSAID less than five days before surgery or had a preoperative INR &gt;1.5 or partial thromboplastin time (PTT) &gt;35 seconds. When recruiting for the asymptomatic cohort, we excluded patients who developed new neurologic deficit from baseline, perianal anesthesia, new and persistent hip/upper thigh pain, loss of bowel and/or bladder continence, and neurologic complications due to poorly placed hardware or displaced bone fragments. Patients were identified as potential candidates on the day of surgery, and within 24 hours postoperatively. All candidates were screened for the eligibility criteria described above.</p>
+            <h3>Variables/data source</h3>
+            <p>Within 24&ndash;48 hours of surgery, consented patients underwent an MRI lumbar spine without contrast (sagittal, axial, coronal&mdash;T1/T2/T2-STIR). Patients were not responsible for the financial burden of the postoperative MRI in the asymptomatic setting thanks to a generous research grant provided by Ascension Providence Hospital&rsquo;s Department of Research and Scholarly Inquiry. An independent neuroradiologist analyzed all MRIs for the presence of SEH. For those images that revealed SEH, the following characteristics were collected: SEH cross-sectional area at the level of maximal compression (MC), the total volume of hematoma, the total length of hematoma, dural sac to spinal canal diameter at the level of MC, length of MC, and volume of the thecal sac at MC (<a href="#B14">14</a>,<a href="#B16">16</a>). Total hematoma volume was estimated using the ellipsoid formula (a &times; b &times; c &times; 4/3 &times; &pi;), where a, b, and c represented the approximate radial hematoma dimensions measured in the sagittal, axial, and coronal planes on postoperative MRI, respectively. The CR, defined as postoperative<em> vs. </em>preoperative thecal sac cross-sectional area performed at the same anatomical level on preoperative and postoperative MRI, was also determined (<a href="#figure1"><em>Figures 1-4</em></a><a href="#figure2"></a><a href="#figure3"></a><a href="#figure4"></a>). Image analysis was performed with Merge RadioSuite (Merge Healthcare Inc., Chicago, IL, USA, Version 8.30.7.385).</p>
+            <div id="figure1" class="figure"><a href="//cdn.amegroups.cn/static/magazine_modules/imgRender/dist/index.html?imgSource=https://cdn.amegroups.cn/journals/jss/files/journals/24/articles/8256/public/8256-PB7-7042-R1.jpg" target="_blank"><img target="_blank" src="//cdn.amegroups.cn/journals/jss/files/journals/24/articles/8256/public/8256-PB7-7042-R1.jpg/w300" title="Click on image to zoom" style="cursor: zoom-in;"></a>
+                <div class="figure-content"><strong>Figure 1</strong> Selection of thecal cross-sectional area on preoperative axial T2 MRI. Avg, average; Max, maximum; Min, minimum; MRI, magnetic resonance imaging; StdDev, standard deviation.</div>
+            </div>
+            <div id="figure2" class="figure"><a href="//cdn.amegroups.cn/static/magazine_modules/imgRender/dist/index.html?imgSource=https://cdn.amegroups.cn/journals/jss/files/journals/24/articles/8256/public/8256-PB8-5638-R1.jpg" target="_blank"><img target="_blank" src="//cdn.amegroups.cn/journals/jss/files/journals/24/articles/8256/public/8256-PB8-5638-R1.jpg/w300" title="Click on image to zoom" style="cursor: zoom-in;"></a>
+                <div class="figure-content"><strong>Figure 2</strong> Preoperative sagittal T2 MRI. MRI, magnetic resonance imaging.</div>
+            </div>
+            <div id="figure3" class="figure"><a href="//cdn.amegroups.cn/static/magazine_modules/imgRender/dist/index.html?imgSource=https://cdn.amegroups.cn/journals/jss/files/journals/24/articles/8256/public/8256-PB9-4999-R1.jpg" target="_blank"><img target="_blank" src="//cdn.amegroups.cn/journals/jss/files/journals/24/articles/8256/public/8256-PB9-4999-R1.jpg/w300" title="Click on image to zoom" style="cursor: zoom-in;"></a>
+                <div class="figure-content"><strong>Figure 3</strong> Selection of thecal cross-sectional area (*) and SEH cross-sectional area at the level of MC on postoperative axial T2 MRI. Avg, average; Max, maximum; MC, maximal compression; Min, minimum; MRI, magnetic resonance imaging; SEH, spinal epidural hematomas; StdDev, standard deviation.</div>
+            </div>
+            <div id="figure4" class="figure"><a href="//cdn.amegroups.cn/static/magazine_modules/imgRender/dist/index.html?imgSource=https://cdn.amegroups.cn/journals/jss/files/journals/24/articles/8256/public/8256-PB10-8434-R1.jpg" target="_blank"><img target="_blank" src="//cdn.amegroups.cn/journals/jss/files/journals/24/articles/8256/public/8256-PB10-8434-R1.jpg/w300" title="Click on image to zoom" style="cursor: zoom-in;"></a>
+                <div class="figure-content"><strong>Figure 4</strong> Selection of hematoma height with radial distance (c) on postoperative sagittal T2 MRI. MRI, magnetic resonance imaging.</div>
+            </div>
+            <p>We prospectively collected patient demographics, which included age, gender, body mass index (BMI), tobacco use, operative diagnosis, levels fused, number of levels fused, history of atrial fibrillation, history of preoperative deep venous thrombosis/pulmonary embolism (DVT/PE), congestive heart failure (CHF), history of renal pathology, history of coagulopathy, American Society of Anesthesiologist (ASA) physical status classification, preoperative platelet count, and preoperative PTT/INR.</p>
+            <p>We prospectively collected risk factors known to be associated with SEH formation, including: postoperative diastolic and systolic blood pressure, use of NSAIDs less than five days before surgery or within 24 hours following surgery, estimated blood loss (EBL), operative time, postoperative hemoglobin, postoperative platelet count, postoperative INR, preoperative alcohol consumption, blood type/Rh, postoperative venous thromboembolism (VTE) prophylaxis with subcutaneous heparin, postoperative aspirin/clopidogrel use and intraoperative Gelfoam use (<a href="#B5">5</a>,<a href="#B6">6</a>,<a href="#B12">12</a>,<a href="#B17">17</a>).</p>
+            <h3>Surgical technique</h3>
+            <p>All surgeries were performed with a standardized MiTLIF technique using a tubular retractor system for the facetectomy, discectomy, and interbody cage placement (<a href="#B18">18</a>,<a href="#B19">19</a>). Interbody cage was augmented with locally harvested autograft, high-volume allograft, and recombinant human bone morphogenic protein type-2 (BMP) (1&ndash;2 mg/level) (<a href="#B19">19</a>,<a href="#B20">20</a>).</p>
+            <h3>Bias</h3>
+            <p>The possibility for channeling bias did exist, as all eligible postoperative patients who did not develop the symptoms described above were offered enrollment in our trial with the risk, benefits, and goal of study thoroughly explained. Additionally, as this was a non-blinded group selection and sampling biases did exist.</p>
+            <h3>Study size</h3>
+            <p>The sample size required to generalize the result of this study to a population prevalence of asymptomatic SEH in MIS lumbar fusion was calculated using the following formula (<a href="#B21">21</a>):</p>
+            <p style="display: flex;align-items: center" id="e1"><math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="block" id="m1"><mrow><mi>n</mi><mo>=</mo><msup><mi>Z</mi><mn>2</mn></msup><mtext>P</mtext><mrow><mo>(</mo><mrow><mn>1</mn><mo>&minus;</mo><mi>P</mi></mrow><mo>)</mo></mrow><mo>/</mo><msup><mi>d</mi><mn>2</mn></msup></mrow></math><label>[1]</label></p>
+            <p><em>n </em>= sample size; Z = statistic for a level of confidence; <em>P </em>= expected prevalence or proportion; <em>d </em>= precision.</p>
+            <p>For a 95% confidence interval (CI), <em>Z</em> is 1.96. From large retrospective studies, the <em>P</em> of SEH is 0.8 (<a href="#B5">5</a>,<a href="#B6">6</a>). The value of precision determines the width of our CI (2<em>d</em>) in which the population estimate lies. To determine the <em>d</em>, given a<em> P</em> between 10% and 90%, <em>d=0</em>.<em>5(1</em>-<em>P)</em>,<em> </em>giving rise to d=0.1 with our parameters.<em> </em>Due to resource limitations and our study&rsquo;s preliminary nature, we used a <em>d</em> of 0.13, giving us a CI width of 26% (<a href="#B21">21</a>). Given these values, the sample size was determined to be 30 patients. Wayne W. Daniel&rsquo;s <em>Biostatistics: A Foundation for Analysis in the Health Sciences</em> (7th edition, 1999; Wiley) maintained that <em>n(1</em>-<em>P)&gt;5 </em>will satisfy the assumption of normal approximation. Our sample size of 30, resulting in<em> 30(1</em>-<em>0</em>.<em>8)=6</em>,<em> </em>fulfilled the criteria for the assumption of normal approximation (<a href="#B21">21</a>).</p>
+            <h3>Statistical analyses</h3>
+            <p>Univariate analysis was used to compare the patient demographics and associated risk factors between those with and without SEH. Continuous variables were evaluated for distributional characteristics, and parametric or nonparametric tests were selected as appropriate. Normally distributed continuous variables are presented as mean &plusmn; standard deviation and were compared using independent-samples t-tests for two-group comparisons or one-way analysis of variance (ANOVA) for comparisons among three groups. Non-normally distributed continuous variables were compared using the Mann-Whitney U test or Kruskal-Wallis test, as appropriate. Categorical variables are presented as frequencies and percentages and were compared using Pearson&rsquo;s Chi-squared test or Fisher&rsquo;s exact test when expected cell counts were less than five. Because this was an exploratory retrospective study with a relatively small sample size, formal post hoc pairwise comparisons and adjustments for multiple comparisons were not performed. Statistical analyses were considered exploratory and intended to identify potential associations for future investigation. Descriptive statistics were used to describe the radiologic parameters. A P&lt;0.05 was considered significant. All data were analyzed using SPSS Statistics for Windows, version 25 (SPSS Inc., Chicago, Ill., USA).</p>
+            <hr><h2 id="results" class="section-title color-bg test">Results</h2>
+            <h3>Participants and descriptive data</h3>
+            <p>Thirty patients were enrolled into our prospective asymptomatic cohort, who received acute postoperative lumbar MRI within 24&ndash;48 hours, while 12 patients received lumbar MRI for symptomatic SEH, which subsequently prompted return to OR for evacuation of hematoma during that timeframe. The patient demographics between the symptomatic and asymptomatic groups regarding age (62.5&plusmn;7.0<em> vs. </em>64.6&plusmn;12.0, P=0.49), sex (female: 58.3%<em> vs. </em>73.3%, P=0.34), or tobacco use (25%<em> vs. </em>16.7%, P=0.53) were not statistically significant; however, BMI was significantly higher in the symptomatic cohort (34.6&plusmn;7.4<em> vs. </em>28.2&plusmn;5.4, P=0.02). Additionally, there was no statistically significant difference between the symptomatic and asymptomatic cohorts with regard to coagulation profile: platelets (268.8&plusmn;96.5<em> vs. </em>253.1&plusmn;63.7, P=0.61), PTT (32.1&plusmn;4.7<em> vs. </em>35.0&plusmn;11.7 seconds, P=0.30), INR (0.95&plusmn;0.05<em> vs. </em>0.94&plusmn;0.19, P=0.80), blood thinner usage (41.7%<em> vs. </em>26.7%, P=0.34), and alcohol abuse (25%<em> vs. </em>36.7%, P=0.84). There was no statistical difference in perioperative data collected between symptomatic and asymptomatic patients, which took into consideration the number of levels operated upon per surgery (single level: 66.7%<em> vs. </em>63.3%, P=0.84), EBL (158.3&plusmn;106.2<em> vs. </em>187.3&plusmn;170.9, P=0.51), operative duration (124.5&plusmn;44.1<em> vs. </em>145.4&plusmn;111.2, P=0.39), and intraoperative use of monopolar cautery (33.3%<em> vs. </em>20.0%, P=0.36). These are further listed in <a href="#table1"><em>Table 1</em></a>.</p>
+            <div id="table1" class="figure table">
+                <div class="figure-content">
+                    <h3><strong>Table 1</strong></h3>
+                    <div class="caption"><strong>Demographics and risk factors for hematoma formation (n=42)</strong></div><br><div class="table_wrapper">
+                        <table frame="hsides" rules="groups"><colgroup><col width="36.65%"><col width="24.26%"><col width="24.26%"><col width="14.83%"></colgroup><thead><tr><th valign="middle" align="left" scope="col">Items</th>
+                                    <th valign="middle" align="center" scope="col">Symptomatic (n=12)</th>
+                                    <th valign="middle" align="center" scope="col">Asymptomatic (n=30)</th>
+                                    <th valign="middle" align="center" scope="col">P value</th>
+                                </tr></thead><tbody><tr><td colspan="4" valign="top" align="left" scope="col">Demographics</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;Age, years</td>
+                                    <td valign="top" align="center">62.5&plusmn;7.0</td>
+                                    <td valign="top" align="center">64.6&plusmn;12.0</td>
+                                    <td valign="top" align="center">0.49</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;Sex</td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="center">0.34</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;&nbsp;Male</td>
+                                    <td valign="top" align="center">5 (41.7)</td>
+                                    <td valign="top" align="center">8 (26.7)</td>
+                                    <td valign="top" align="left"></td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;&nbsp;Female</td>
+                                    <td valign="top" align="center">7 (58.3)</td>
+                                    <td valign="top" align="center">22 (73.3)</td>
+                                    <td valign="top" align="left"></td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;BMI, kg/m<sup>2</sup></td>
+                                    <td valign="top" align="center">34.6&plusmn;7.4</td>
+                                    <td valign="top" align="center">28.2&plusmn;5.4</td>
+                                    <td valign="top" align="center">0.02*</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;Tobacco use</td>
+                                    <td valign="top" align="center">3 (25.0)</td>
+                                    <td valign="top" align="center">5 (16.7)</td>
+                                    <td valign="top" align="center">0.53</td>
+                                </tr><tr><td colspan="4" valign="top" align="left" scope="col">Coagulation profile</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;Platelet count</td>
+                                    <td valign="top" align="center">268.8&plusmn;96.5</td>
+                                    <td valign="top" align="center">253.1&plusmn;63.7</td>
+                                    <td valign="top" align="center">0.61</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;PTT, seconds</td>
+                                    <td valign="top" align="center">32.1&plusmn;4.7</td>
+                                    <td valign="top" align="center">35.0&plusmn;11.7</td>
+                                    <td valign="top" align="center">0.30</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;INR</td>
+                                    <td valign="top" align="center">0.95&plusmn;0.05</td>
+                                    <td valign="top" align="center">0.94&plusmn;0.19</td>
+                                    <td valign="top" align="center">0.80</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;History of blood thinners</td>
+                                    <td valign="top" align="center">5 (41.7)</td>
+                                    <td valign="top" align="center">8 (26.7)</td>
+                                    <td valign="top" align="center">0.34</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;&nbsp;Aspirin</td>
+                                    <td valign="top" align="center">4 (33.3)</td>
+                                    <td valign="top" align="center">2 (6.7)</td>
+                                    <td valign="top" align="left"></td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;&nbsp;Plavix</td>
+                                    <td valign="top" align="center">1 (8.3)</td>
+                                    <td valign="top" align="center">1 (3.3)</td>
+                                    <td valign="top" align="left"></td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;&nbsp;NSAID</td>
+                                    <td valign="top" align="center">2 (16.7)</td>
+                                    <td valign="top" align="center">5 (16.7)</td>
+                                    <td valign="top" align="left"></td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;&nbsp;Other</td>
+                                    <td valign="top" align="center">1 (8.3)</td>
+                                    <td valign="top" align="center">1 (3.3)</td>
+                                    <td valign="top" align="left"></td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;Alcohol abuse</td>
+                                    <td valign="top" align="center">3 (25.0)</td>
+                                    <td valign="top" align="center">11 (36.7)</td>
+                                    <td valign="top" align="center">0.84</td>
+                                </tr><tr><td colspan="4" valign="top" align="left" scope="col">Perioperative data</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;Number of levels</td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="center">0.84</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;&nbsp;One</td>
+                                    <td valign="top" align="center">8 (66.7)</td>
+                                    <td valign="top" align="center">19 (63.3)</td>
+                                    <td valign="top" align="left"></td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;&nbsp;Two</td>
+                                    <td valign="top" align="center">4 (33.3)</td>
+                                    <td valign="top" align="center">11 (36.7)</td>
+                                    <td valign="top" align="left"></td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;Estimated blood loss, cm<sup>3</sup></td>
+                                    <td valign="top" align="center">158.3&plusmn;106.2</td>
+                                    <td valign="top" align="center">187.3&plusmn;170.9</td>
+                                    <td valign="top" align="center">0.51</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;Operative duration, min</td>
+                                    <td valign="top" align="center">124.5&plusmn;44.1</td>
+                                    <td valign="top" align="center">145.4&plusmn;111.2</td>
+                                    <td valign="top" align="center">0.39</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;Monopolar electrocautery usage</td>
+                                    <td valign="top" align="center">4 (33.3)</td>
+                                    <td valign="top" align="center">6 (20.0)</td>
+                                    <td valign="top" align="center">0.36</td>
+                                </tr></tbody></table><div class="tblwrap-foot">
+                            <p>Data are presented as n (%) or mean &plusmn; standard deviation. *, P&lt;0.05. BMI, body mass index; INR, international normalized ratio; min, minutes; NSAID, non-steroidal anti-inflammatory drug; PTT, partial thromboplastin time.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <h3>Main results</h3>
+            <p>The asymptomatic patient group was then further subdivided into those who lacked evidence of radiographic hematoma (n=26, 86.7%) and those whose imaging revealed an asymptomatic hematoma (n=4, 13.3%). These two groups were then compared against the symptomatic cohort regarding anatomic considerations and hematoma morphometrics. There was no statistical difference between the symptomatic hematoma, asymptomatic hematoma, and no hematoma groups regarding preoperative canal cross-sectional area (2.61&plusmn;0.69<em> vs. </em>2.99&plusmn;1.09<em> vs. </em>2.34&plusmn;0.89 cm<sup>2</sup>, P=0.35) or thecal sac cross-sectional area (1.15&plusmn;0.41<em> vs. </em>1.20&plusmn;0.45<em> vs. </em>1.21&plusmn;0.81 cm<sup>2</sup>, P=0.97). However, between the symptomatic and asymptomatic hematoma cohorts, the SEH cross-sectional area was larger in symptomatic patients (1.88&plusmn;0.70<em> vs. </em>1.04&plusmn;0.19 cm<sup>2</sup>, P=0.002), without significance in SEH length (5.36&plusmn;3.48<em> vs. </em>5.32&plusmn;2.90 cm, P=0.98) or volume (5.6&plusmn;4.1<em> vs. </em>7.3&plusmn;8.9 cm<sup>3</sup>, P=0.95). When comparing the extent of postoperative compression in the symptomatic hematoma, asymptomatic hematoma, and no hematoma groups, respectively, significance was noted with regards to postoperative thecal sac cross-sectional area (0.62&plusmn;0.28<em> vs. </em>0.80&plusmn;0.22<em> vs. </em>1.22&plusmn;0.66 cm<sup>2</sup>, P=0.008). Additionally, statistical significance was noted regarding the CR, or ratio of post-operative to pre-operative thecal sac cross-sectional area, between the 3 groups (0.57&plusmn;0.20<em> vs. </em>0.70&plusmn;0.13<em> vs. </em>1.24&plusmn;0.55, P&lt;0.001). However, there was no significant difference in CR Grade of SEH compression between the cohorts (P=0.79). These are further listed in <a href="#table2"><em>Table 2</em></a>.</p>
+            <div id="table2" class="figure table">
+                <div class="figure-content">
+                    <h3><strong>Table 2</strong></h3>
+                    <div class="caption"><strong>Radiographic parameters of anatomy and hematoma (n=42)</strong></div><br><div class="table_wrapper">
+                        <table frame="hsides" rules="groups"><colgroup><col width="37.33%"><col width="17.65%"><col width="17.41%"><col width="15.16%"><col width="12.45%"></colgroup><thead><tr><th valign="middle" align="left" scope="col">Items</th>
+                                    <th valign="middle" align="center" scope="col">Symptomatic hematoma (n=12)</th>
+                                    <th valign="middle" align="center" scope="col">Asymptomatic hematoma (n=4)</th>
+                                    <th valign="middle" align="center" scope="col">No hematoma (n=26)</th>
+                                    <th valign="middle" align="center" scope="col">P value</th>
+                                </tr></thead><tbody><tr><td valign="top" align="left" scope="col">Preoperative anatomic considerations</td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="left"></td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;Canal area (cm<sup>2</sup>)</td>
+                                    <td valign="top" align="center">2.61&plusmn;0.69</td>
+                                    <td valign="top" align="center">2.99&plusmn;1.09</td>
+                                    <td valign="top" align="center">2.34&plusmn;0.89</td>
+                                    <td valign="top" align="center">0.35</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;Pre-operative thecal sac area (cm<sup>2</sup>)</td>
+                                    <td valign="top" align="center">1.15&plusmn;0.41</td>
+                                    <td valign="top" align="center">1.20&plusmn;0.45</td>
+                                    <td valign="top" align="center">1.21&plusmn;0.81</td>
+                                    <td valign="top" align="center">0.97</td>
+                                </tr><tr><td valign="top" align="left" scope="col">Hematoma morphometrics</td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="left"></td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;SEH area (cm<sup>2</sup>)</td>
+                                    <td valign="top" align="center">1.88&plusmn;0.70</td>
+                                    <td valign="top" align="center">1.04&plusmn;0.19</td>
+                                    <td valign="top" align="center">&ndash;</td>
+                                    <td valign="top" align="center">0.002**</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;SEH length (cm)</td>
+                                    <td valign="top" align="center">5.36&plusmn;3.48</td>
+                                    <td valign="top" align="center">5.32&plusmn;2.90</td>
+                                    <td valign="top" align="center">&ndash;</td>
+                                    <td valign="top" align="center">0.98</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;SEH volume (cm<sup>3</sup>)</td>
+                                    <td valign="top" align="center">5.6&plusmn;4.1</td>
+                                    <td valign="top" align="center">7.3&plusmn;8.9</td>
+                                    <td valign="top" align="center">&ndash;</td>
+                                    <td valign="top" align="center">0.95</td>
+                                </tr><tr><td valign="top" align="left" scope="col">Postoperative compression</td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="left"></td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;Ratio SEH area to canal area</td>
+                                    <td valign="top" align="center">0.75&plusmn;0.32</td>
+                                    <td valign="top" align="center">0.45&plusmn;0.34</td>
+                                    <td valign="top" align="center">&ndash;</td>
+                                    <td valign="top" align="center">0.17</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;Post-operative thecal sac area (cm<sup>2</sup>)</td>
+                                    <td valign="top" align="center">0.62&plusmn;0.28</td>
+                                    <td valign="top" align="center">0.80&plusmn;0.22</td>
+                                    <td valign="top" align="center">1.22&plusmn;0.66</td>
+                                    <td valign="top" align="center">0.008**</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;Ratio of post-operative : pre-operative thecal sac area (CR)</td>
+                                    <td valign="top" align="center">0.57&plusmn;0.20</td>
+                                    <td valign="top" align="center">0.70&plusmn;0.13</td>
+                                    <td valign="top" align="center">1.24&plusmn;0.55</td>
+                                    <td valign="top" align="center">&lt;0.001***</td>
+                                </tr><tr><td valign="top" align="left" scope="row">Grade of SEH compression</td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="left"></td>
+                                    <td valign="top" align="center">0.79</td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;G1 (0&ndash;25%)</td>
+                                    <td valign="top" align="center">3 (25.0)</td>
+                                    <td valign="top" align="center">2 (50.0)</td>
+                                    <td valign="top" align="center">&ndash;</td>
+                                    <td valign="top" align="left"></td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;G2 (26&ndash;50%)</td>
+                                    <td valign="top" align="center">4 (33.3)</td>
+                                    <td valign="top" align="center">1 (25.0)</td>
+                                    <td valign="top" align="center">&ndash;</td>
+                                    <td valign="top" align="left"></td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;G3 (51&ndash;75%)</td>
+                                    <td valign="top" align="center">4 (33.3)</td>
+                                    <td valign="top" align="center">1 (25.0)</td>
+                                    <td valign="top" align="center">&ndash;</td>
+                                    <td valign="top" align="left"></td>
+                                </tr><tr><td valign="top" align="left" scope="row">&nbsp;&nbsp;&nbsp;G4 (&gt;75%) </td>
+                                    <td valign="top" align="center">1 (8.3)</td>
+                                    <td valign="top" align="center">0 (0)</td>
+                                    <td valign="top" align="center">&ndash;</td>
+                                    <td valign="top" align="left"></td>
+                                </tr></tbody></table><div class="tblwrap-foot">
+                            <p>Data are presented as n (%) or mean &plusmn; standard deviation. Areas measured at point of maximal compression. **, P&lt;0.01; ***, P&lt;0.001. CR, critical ratio; SEH, spinal epidural hematoma.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr><h2 id="discussion" class="section-title color-bg test">Discussion</h2>
+            <h3>Key results</h3>
+            <p>Postoperative epidural hematomas are a potential complication following spinal surgery (<a href="#B22">22</a>). While the incidences of SEH after open spinal surgery are highly variable, with rates reported in the literature ranging from 58% to 89% for asymptomatic SEH (<a href="#B1">1</a>,<a href="#B2">2</a>,<a href="#B4">4</a>,<a href="#B11">11</a>,<a href="#B13">13</a>,<a href="#B14">14</a>,<a href="#B22">22</a>,<a href="#B23">23</a>). Prior authors have suggested that CR more closely correlates with the presence of postoperative symptoms than other measures of hematoma volumes and suggest the use of CR to guide postoperative lumbar MRI interpretation (<a href="#B14">14</a>). While useful in open lumbar spinal surgery, this principle has yet to be applied to MiTLIF as MIS requires a fundamentally different technique than open lumbar fusion. MIS lumbar surgery approaches the spine from paramedian incisions causing less extensive fascial and muscular disruption. As such, MIS results in a smaller potential subfascial space for hematomas to develop or expand (<a href="#B24">24</a>,<a href="#B25">25</a>). Currently, there exists a dearth of literature addressing the incidence of acute postoperative SEH in MIS lumbar fusions. Given this fact, we sought to perform an investigatory study into the incidence of radiographic SEH in 1&ndash;2 level MIS lumbar fusions in asymptomatic patients. Additionally, we sought to define the hematoma morphometrics and investigate the applicability of CR to MIS spine surgery.</p>
+            <p>With a prospective analysis of 30 consecutive asymptomatic patients, we observed a rate of asymptomatic SEH rate of 13.3% (95% CI: 3.8&ndash;30.7%) for MiTLIFs, considerably lower than the highest rates of asymptomatic SEH in the open literature, which can be as high as 89% (<a href="#B12">12</a>-<a href="#B14">14</a>,<a href="#B23">23</a>). The decreased incidence of hematoma development may be attributable to less tissue dissection and potential space for a hematoma to develop (<a href="#B24">24</a>,<a href="#B25">25</a>).</p>
+            <p>In their review of 4,978 patients following open midline decompression, Sokolowski<em> et al. </em>observed asymptomatic SEH with a mean total hematoma volume of 8.53 cm<sup>3</sup> (range: 0&ndash;39.8 cm<sup>3</sup>) in 57 patients (<a href="#B14">14</a>). Among our asymptomatic SEH patients, the mean volume was 7.31&plusmn;8.91 cm<sup>3</sup>, similar to those reported following open decompressions. Additionally, Sokolowski<em> et al. </em>reported a &ldquo;CR&rdquo;, the ratio of postoperative to preoperative thecal sac volume as a method to stratify the risk for symptomatic SEH. The authors reported the CR for 3 groups of SEH patients: an asymptomatic group, a group whose only symptom was pain, and a group with cauda equina symptoms, as 0.8 (95% CI: 0.74&ndash;0.85), 0.5 (95% CI: 0.39&ndash;0.54), and 0.2 (95% CI: 0.16&ndash;0.27), respectively (<a href="#B14">14</a>). Our observed CR was highly comparable in the asymptomatic SEH cohort (0.80&plusmn;0.22); however, our CR for symptomatic patients at time of evacuation remained higher than previously reported (0.62&plusmn;0.28). This discrepancy is possibly attributable to the aggressiveness of our practice in imaging and returning patients to the OR for evacuation.</p>
+            <p>Our results suggest that despite the decreased tissue disruption and smaller potential space seen with MiTLIF, SEH following MIS technique gives rise to comparable degree of compression as seen with SEH following open lumbar fusion, but with a lower incidence. Additionally, these SEH will likely remain asymptomatic if the degree of thecal sac cross-sectional area compression is less than 30% (1 &minus; CR) when compared to preoperative (<a href="#B14">14</a>,<a href="#B23">23</a>).</p>
+            <p>One of our goals for this study was to move beyond the binary of presence or absence of radiographic SEH determining the surgeon&rsquo;s next step with regards to patient care, but to allow greater surgical discretion in the decision-making process. Our findings support the use of CR as a possible measurement to evaluate the risk of symptoms in patients who developed postoperative SEH following MiTLIF.</p>
+            <h3>Limitations</h3>
+            <p>One apparent limitation of our study was the unexpectedly low incidence of asymptomatic SEH in our patient group when compared to those seen in the literature. This limits our ability to characterize the hematoma morphometrics and CR within this cohort. Other limitations include the hybrid design of retrospective collection of the symptomatic cohort and prospective enrollment of the asymptomatic cohort, which may introduce selection bias. Retrospective identification of symptomatic patients may preferentially capture more severe or surgically managed cases and may be subject to incomplete ascertainment or documentation bias, whereas the asymptomatic cohort was assembled under predefined prospective criteria; these differences in ascertainment limit direct comparability between groups. Relatedly, the exclusion of symptomatic patients managed nonoperatively further restricts the symptomatic cohort to a surgically treated subset and may overestimate the severity or imaging features associated with symptomatic presentation. The overall sample size was small, and the asymptomatic hematoma subgroup was particularly limited, reducing statistical power and precluding robust subgroup analyses. The single-center design and the restriction to a specific surgical context further constrain generalizability to other institutions, surgical procedures, and patient populations.</p>
+            <p>We also acknowledge the presence of unmeasured patient specific anatomical and vascular factors that may have influenced hematoma formation or morphology. Additionally, hematoma volume was estimated using an ellipsoid approximation, which may introduce measurement error given the irregular morphology and potential multilevel extension of postoperative epidural hematomas. Inter-observer and intra-observer reliability of hematoma volume measurements represent an area for future investigation. Multivariable analysis was not performed, so residual confounding by clinical and demographic factors, such as BMI, cannot be excluded. Formal validation of proposed imaging cutoffs was not undertaken, and inter- or intra-rater reliability of the imaging measurements was not assessed. Finally, possible differences in the timing of MRI relative to symptom onset or surgery between cohorts may have influenced the observed imaging findings. Collectively, these limitations underscore the need for larger, fully prospective studies with standardized imaging protocols, inclusion of nonoperatively managed patients, and formal validation of measurement reliability and diagnostic thresholds before the present observations can be generalized.</p>
+            <h3>Generalizability</h3>
+            <p>Our eligibility criteria were limited to only include patients with degenerative spine conditions and excluded those with conditions such as infection, tumor, previous spinal surgeries, which might compress or distort the thecal sac and confound our interpretation of the MRI images. The exclusion of these spinal pathologies makes our study less generalizable to patients with these other spinal pathologies.</p>
+            <hr><h2 id="conclusions" class="section-title color-bg test">Conclusions</h2>
+            <p>Our incidence of MRI-confirmed, asymptomatic SEH following MiTLIF was lower than what has previously been presented in the literature for open spine surgeries. While the morphometrics of each individual&rsquo;s SEH may vary, the ratio of postoperative to preoperative thecal sac cross-sectional area, or CR, may possess utility to the surgeon in determining whether to return the patient to the OR for hematoma evacuation surgery.</p>
+            <hr><h2 id="acknowledgments" class="section-title color-bg">Acknowledgments</h2>
+            <p>Our abstract was presented at the North American Spine Society (NASS) meeting in Chicago, Illinois, taking place between the 12th and 15th of October, 2022.</p>
+            <hr><h2 id="Footnote" class="section-title color-bg">Footnote</h2>
+            <p><em>Reporting Checklist:</em> The authors have completed the STROBE reporting checklist. Available at <a href="https://jss.amegroups.com/article/view/10.21037/jss-2026-0150/rc" target="_blank">https://jss.amegroups.com/article/view/10.21037/jss-2026-0150/rc</a></p>
+            <p><em>Data Sharing Statement:</em> Available at <a href="https://jss.amegroups.com/article/view/10.21037/jss-2026-0150/dss" target="_blank">https://jss.amegroups.com/article/view/10.21037/jss-2026-0150/dss</a></p>
+            <p><em>Peer Review File:</em> Available at <a href="https://jss.amegroups.com/article/view/10.21037/jss-2026-0150/prf" target="_blank">https://jss.amegroups.com/article/view/10.21037/jss-2026-0150/prf</a></p>
+            <p><em>Funding:</em> This study was supported by <funding-source rid="sp1">Ascension Providence Hospital&rsquo;s Department of Research and Scholarly Inquiry</funding-source>.</p>
+            <p><em>Conflicts of Interest:</em> All authors have completed the ICMJE uniform disclosure form (available at <a href="https://jss.amegroups.com/article/view/10.21037/jss-2026-0150/coif" target="_blank">https://jss.amegroups.com/article/view/10.21037/jss-2026-0150/coif</a>). D.A.C. received teaching honoraria from Medtronic for lectures and teaching courses in robotic surgery. The other authors have no conflicts of interest to declare.</p>
+            <p content-type="note added in proof"><em>Ethical Statement:</em> The authors are accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved. The study was conducted in accordance with the Declaration of Helsinki and its subsequent amendments. The study was approved by the Institutional Review Board (IRB) of Henry Ford Providence Hospital (No. 1309684-2) and informed consent was obtained from all individual participants.</p>
+            <p content-type="note added in proof"><em>Open Access Statement:</em> This is an Open Access article distributed in accordance with the Creative Commons Attribution-NonCommercial-NoDerivs 4.0 International License (CC BY-NC-ND 4.0), which permits the non-commercial replication and distribution of the article with the strict proviso that no changes or edits are made and the original work is properly cited (including links to both the formal publication through the relevant DOI and the license). See: <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank">https://creativecommons.org/licenses/by-nc-nd/4.0/</a>.</p>
+            <hr><h2 id="references" class="section-title color-bg">References</h2>
+            <ol class="ref-item"><li id="B1">Djurasovic M, Campion C, Dimar JR 2nd, et al. Postoperative Epidural Hematoma. Orthop Clin North Am 2022;53:113-21. [<a href="http://dx.doi.org/10.1016/j.ocl.2021.08.006" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/34799017" target="_blank">PubMed</a>]</li>
+                <li id="B2">Chen Q, Zhong X, Liu W, et al. Incidence of postoperative symptomatic spinal epidural hematoma requiring surgical evacuation: a systematic review and meta-analysis. Eur Spine J 2022;31:3274-85. [<a href="http://dx.doi.org/10.1007/s00586-022-07421-6" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/36260132" target="_blank">PubMed</a>]</li>
+                <li id="B3">Butler AJ, Donnally CJ 3rd, Goz V, et al. Symptomatic Postoperative Epidural Hematoma in the Lumbar Spine. Clin Spine Surg 2022;35:354-62. [<a href="http://dx.doi.org/10.1097/BSD.0000000000001278" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/34923504" target="_blank">PubMed</a>]</li>
+                <li id="B4">Pivazyan G, Kim AJ, Aguilera CJ, et al. Incidence, Risk Factors, and Functional Outcomes of Symptomatic Postoperative Spinal Epidural Hematoma: A Case-Control Study. World Neurosurg 2025;193:851-60. [<a href="http://dx.doi.org/10.1016/j.wneu.2024.10.070" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/39455001" target="_blank">PubMed</a>]</li>
+                <li id="B5">Awad JN, Kebaish KM, Donigan J, et al. Analysis of the risk factors for the development of post-operative spinal epidural haematoma. J Bone Joint Surg Br 2005;87:1248-52. [<a href="http://dx.doi.org/10.1302/0301-620X.87B9.16518" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/16129751" target="_blank">PubMed</a>]</li>
+                <li id="B6">Kao FC, Tsai TT, Chen LH, et al. Symptomatic epidural hematoma after lumbar decompression surgery. Eur Spine J 2015;24:348-57. [<a href="http://dx.doi.org/10.1007/s00586-014-3297-8" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/24760464" target="_blank">PubMed</a>]</li>
+                <li id="B7">Al-Mutair A, Bednar DA. Spinal epidural hematoma. J Am Acad Orthop Surg 2010;18:494-502. [<a href="http://dx.doi.org/10.5435/00124635-201008000-00006" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/20675642" target="_blank">PubMed</a>]</li>
+                <li id="B8">Amiri AR, Fouyas IP, Cro S, et al. Postoperative spinal epidural hematoma (SEH): incidence, risk factors, onset, and management. Spine J 2013;13:134-40. [<a href="http://dx.doi.org/10.1016/j.spinee.2012.10.028" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/23218510" target="_blank">PubMed</a>]</li>
+                <li id="B9">Kou J, Fischgrund J, Biddinger A, et al. Risk factors for spinal epidural hematoma after spinal surgery. Spine (Phila Pa 1976) 2002;27:1670-3. [<a href="http://dx.doi.org/10.1097/00007632-200208010-00016" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/12163731" target="_blank">PubMed</a>]</li>
+                <li id="B10">Merter A, Shibayama M. Does the drain placement technique affect the amount of postoperative spinal epidural hematoma after microendoscopic decompressive laminotomy for lumbar spinal stenosis? J Orthop Surg (Hong Kong) 2019;27:2309499019869023. [<a href="http://dx.doi.org/10.1177/2309499019869023" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/31451095" target="_blank">PubMed</a>]</li>
+                <li id="B11">Mueller K, Altshuler M, Voyadzis JM, et al. The incidence of symptomatic postoperative epidural hematoma after minimally invasive lumbar decompression: A single institution retrospective review. Clin Neurol Neurosurg 2020;195:105868. [<a href="http://dx.doi.org/10.1016/j.clineuro.2020.105868" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/32361024" target="_blank">PubMed</a>]</li>
+                <li id="B12">Schroeder GD, Kurd MF, Kepler CK, et al. Postoperative Epidural Hematomas in the Lumbar Spine. J Spinal Disord Tech 2015;28:313-8. [<a href="http://dx.doi.org/10.1097/BSD.0000000000000329" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/26484502" target="_blank">PubMed</a>]</li>
+                <li id="B13">Mirzai H, Eminoglu M, Orguc S. Are drains useful for lumbar disc surgery? A prospective, randomized clinical study. J Spinal Disord Tech 2006;19:171-7.</li>
+                <li id="B14">Sokolowski MJ, Garvey TA, Perl J 2nd, et al. Postoperative lumbar epidural hematoma: does size really matter? Spine (Phila Pa 1976) 2008;33:114-9. [<a href="http://dx.doi.org/10.1097/BRS.0b013e31815e3a26" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/18165757" target="_blank">PubMed</a>]</li>
+                <li id="B15">von Elm E, Altman DG, Egger M, et al. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: guidelines for reporting observational studies. Int J Surg 2014;12:1495-9. [<a href="http://dx.doi.org/10.1016/j.ijsu.2014.07.013" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/25046131" target="_blank">PubMed</a>]</li>
+                <li id="B16">Ahtiainen JP, Hoffren M, Hulmi JJ, et al. Panoramic ultrasonography is a valid method to measure changes in skeletal muscle cross-sectional area. Eur J Appl Physiol 2010;108:273-9. [<a href="http://dx.doi.org/10.1007/s00421-009-1211-6" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/19777252" target="_blank">PubMed</a>]</li>
+                <li id="B17">Kuo CC, Martin A, Telles C, et al. Biomechanical demands on posterior fusion instrumentation during lordosis restoration procedures. J Neurosurg Spine 2016;25:345-51. [<a href="http://dx.doi.org/10.3171/2016.1.SPINE15264" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/27153144" target="_blank">PubMed</a>]</li>
+                <li id="B18">Claus CF, Lytle E, Tong D, et al. The effect of ketorolac on posterior thoracolumbar spinal fusions: a prospective double-blinded randomised placebo-controlled trial protocol. BMJ Open 2019;9:e025855. [<a href="http://dx.doi.org/10.1136/bmjopen-2018-025855" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/30670528" target="_blank">PubMed</a>]</li>
+                <li id="B19">Lytle EJ, Slavnic D, Tong D, et al. Minimally Effective Dose of Bone Morphogenetic Protein in Minimally Invasive Lumbar Interbody Fusions: Six Hundred Ninety Patients in a Dose-Finding Longitudinal Cohort Study. Spine (Phila Pa 1976) 2019;44:989-95. [<a href="http://dx.doi.org/10.1097/BRS.0000000000002993" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/30817730" target="_blank">PubMed</a>]</li>
+                <li id="B20">Lytle EJ, Lawless MH, Paik G, et al. The minimally effective dose of bone morphogenetic protein in posterior lumbar interbody fusion: a systematic review and meta-analysis. Spine J 2020;20:1286-304. [<a href="http://dx.doi.org/10.1016/j.spinee.2020.04.012" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/32339767" target="_blank">PubMed</a>]</li>
+                <li id="B21">Naing L, Winn T, Rusli B. Practical Issues in Calculating the Sample Size for Prevalence Studies. Arch Orofac Sci 2006;1:9-16.</li>
+                <li id="B22">Yi S, Yoon DH, Kim KN, et al. Postoperative spinal epidural hematoma: risk factor and clinical outcome. Yonsei Med J 2006;47:326-32. [<a href="http://dx.doi.org/10.3349/ymj.2006.47.3.326" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/16807981" target="_blank">PubMed</a>]</li>
+                <li id="B23">Sokolowski MJ, Garvey TA, Perl J 2nd, et al. Prospective study of postoperative lumbar epidural hematoma: incidence and risk factors. Spine (Phila Pa 1976) 2008;33:108-13. [<a href="http://dx.doi.org/10.1097/BRS.0b013e31815e39af" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/18165756" target="_blank">PubMed</a>]</li>
+                <li id="B24">Ross DA. Complications of minimally invasive, tubular access surgery for cervical, thoracic, and lumbar surgery. Minim Invasive Surg 2014;2014:451637. [<a href="http://dx.doi.org/10.1155/2014/451637" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/25097785" target="_blank">PubMed</a>]</li>
+                <li id="B25">O'Toole JE, Eichholz KM, Fessler RG. Surgical site infection rates after minimally invasive spinal surgery. J Neurosurg Spine 2009;11:471-6. [<a href="http://dx.doi.org/10.3171/2009.5.SPINE08633" target="_blank">Crossref</a>] [<a href="http://www.ncbi.nlm.nih.gov/pubmed/19929344" target="_blank">PubMed</a>]</li>
+            </ol><div class="doi-number color-bg"><strong>Cite this article as:</strong> Kaufmann AB, Lytle EJ, Griepp DW, Claus CF, Dragonette J, Alexander H, Podczervinski N, Murdoch A, Richards BF, Govila L, Carr DA. Incidence of asymptomatic early postoperative epidural hematoma in minimally invasive lumbar fusions: an exploratory prospective observational study. J Spine Surg 2026;12(8):130. doi: 10.21037/jss-2026-0150</div>
+        </section></article></body></html>
+
+<input type="hidden" id="incrementArticleId" value="8256">
+<input type="hidden" id="incrementGalleryId" value="8825">
+
+    <script>
+        $(function(){
+            // ajax Increment Views
+
+            var aid = $('#incrementArticleId').val();
+            var gid = $('#incrementGalleryId').val();
+
+            var postId = '';
+
+            if( gid ) {
+                postId = aid+'/'+gid;
+            }else{
+                postId = aid;
+            }
+
+
+            if( postId ) {
+                $.ajax({
+                    url:"/article/incrementViews/"+postId,
+                    type:"POST",
+                    async:true,
+                    success: function(data) {
+                        // 处理数据
+                        console.log(data);
+                    },
+                });
+            }
+        })
+    </script>
+
+        
+            </div>
+    <div class="span3">
+        <div id="aside" class="aside">
+
+
+    <div class="galleries-block">
+        <h3 class="title">Article Options</h3>
+        <ul>
+                            <li class="">
+                    <a target="_blank"
+                       href="https://jss.amegroups.org/article/view/8256">
+                        <strong>Abstract</strong>
+                        <span class="pull-right">18&nbsp;views</span>
+                    </a>
+                </li>
+                                        <li class="">
+                    <a class="pdf"
+                       target="_blank"
+                       href="https://jss.amegroups.org/article/view/8256/pdf">
+                        <strong>
+                            PDF
+                        </strong>
+                        <input type="hidden" id="pdf"
+                               value="109">
+                        <span class="pull-right">109&nbsp;views</span>
+                    </a>
+                </li>
+                            <li class="active">
+                    <a class="full-text"
+                       target="_blank"
+                       href="https://jss.amegroups.org/article/view/8256/html">
+                        <strong>
+                            Full Text
+                        </strong>
+                        <input type="hidden" id="full-text"
+                               value="143">
+                        <span class="pull-right">143&nbsp;views</span>
+                    </a>
+                </li>
+                            <li class="">
+                    <a class="reporting-checklist"
+                       target="_blank"
+                       href="https://jss.amegroups.org/article/view/8256/rc">
+                        <strong>
+                            Reporting Checklist
+                        </strong>
+                        <input type="hidden" id="reporting-checklist"
+                               value="110">
+                        <span class="pull-right">110&nbsp;views</span>
+                    </a>
+                </li>
+                            <li class="">
+                    <a class="data-sharing-statement"
+                       target="_blank"
+                       href="https://jss.amegroups.org/article/view/8256/dss">
+                        <strong>
+                            Data Sharing Statement
+                        </strong>
+                        <input type="hidden" id="data-sharing-statement"
+                               value="93">
+                        <span class="pull-right">93&nbsp;views</span>
+                    </a>
+                </li>
+                            <li class="">
+                    <a class="peer-review-file"
+                       target="_blank"
+                       href="https://jss.amegroups.org/article/view/8256/prf">
+                        <strong>
+                            Peer Review File
+                        </strong>
+                        <input type="hidden" id="peer-review-file"
+                               value="106">
+                        <span class="pull-right">106&nbsp;views</span>
+                    </a>
+                </li>
+                            <li class="">
+                    <a class="coi-form"
+                       target="_blank"
+                       href="https://jss.amegroups.org/article/view/8256/coif">
+                        <strong>
+                            COI Form
+                        </strong>
+                        <input type="hidden" id="coi-form"
+                               value="87">
+                        <span class="pull-right">87&nbsp;views</span>
+                    </a>
+                </li>
+                        <li>
+                <a style="font: 14px arial; width:120px;background-color:transparent;" target="_blank"
+                   href="https://creativecommons.org/licenses/by-nc-nd/4.0/" title="License"><img alt="License"
+                                                                                                  title="License"
+                                                                                                  style="margin-right: 10px;height: 30px;"
+                                                                                                  src="https://cdn.amegroups.cn/static/image/41bc1963fd89d68b77ed544999f514f0.png/w300"/></a>
+            </li>
+            <li>
+                <a style="font: 14px arial; width:120px; background-color:transparent;" target="_blank" href="https://marketplace.copyright.com/rs-ui-web/mp/search/article/10.21037%2Fjss-2026-0150">
+                        <img alt="Get Permission" style="margin-right:10px;margin-left:-3px;" src ="//cdn.amegroups.cn/static/image/5945e34c7a75afe40a8f7f6fa4a01e7a/get-permission-btn-big.png/w150" />
+                    </a>
+            </li>
+
+        </ul>
+    </div>
+
+    <div class="galleries-block">
+        <h3 class="title">Download Citation</h3>
+        <ul>
+            <li>
+                <a target="_blank" href="https://jss.amegroups.org/rt/captureCite/8256/0/BibtexCitationPlugin">Bibtex</a>
+            </li>
+            <li>
+                <a target="_blank" href="https://jss.amegroups.org/rt/captureCite/8256/0/EndNoteCitationPlugin">EndNote</a>
+            </li>
+            <li>
+                <a target="_blank" href="https://jss.amegroups.org/rt/captureCite/8256/0/ProCiteCitationPlugin">ProCite</a>
+            </li>
+            <li>
+                <a target="_blank" href="https://jss.amegroups.org/rt/captureCite/8256/0/RefManCitationPlugin">refMan</a>
+            </li>
+            <li>
+                <a target="_blank" href="https://jss.amegroups.org/rt/captureCite/8256/0/RefWorksCitationPlugin">refWorks</a>
+            </li>
+        </ul>
+    </div>
+
+    <div class="galleries-block">
+        <h3 class="title">Share</h3>
+        <ul>
+            <li><a href="#"
+                   onclick="
+    window.open(
+      'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),
+      'facebook-share-dialog',
+      'width=626,height=436');
+    return false;">
+                    Share on Facebook
+                </a></li>
+            <li><a href="#"
+                   onclick="
+                           window.open(
+                           'https://twitter.com/intent/tweet?text=Incidence of asymptomatic early postoperative epidural hematoma in minimally invasive lumbar fusions: an exploratory prospective observational study&url='+encodeURIComponent(location.href),
+                           'twitter-share-dialog',
+                           'width=626,height=436');
+                           return false;">
+                    Share on Twitter
+                </a></li>
+        </ul>
+    </div>
+    <div name="ame-ad-100170"></div>
+    
+        <script>
+            document.addEventListener("readystatechange", function () {
+                let isAddAsideEvent = false
+                if (document.readyState === "complete") {
+                    isAddAsideEvent = document.querySelector("#aside [name^='ame-ad-'] img")
+                    if (isAddAsideEvent) {
+                        document.querySelector("#aside [name^='ame-ad-']").style.display = "block"
+                        document.querySelector("#aside").classList.add("aside_ad")
+                        document.querySelector("#aside").style.top = 0
+                        document.querySelector("#aside").style.position = "relative"
+                    }else {
+                        let elem = document.querySelector("#aside [name^='ame-ad-']")
+                        if(elem){
+                          elem.style.display="none"
+                        }
+                    }
+                }
+            })
+        </script>
+    
+</div>    </div>
+</div>
+</div> <!-- .container --></div> <!-- #wrapper --><footer id="footer"><div class="footer-wrapper"><div class="container"><div class="row-fluid"><div class="span3"><h4>About</h4><p><a href="https://jss.amegroups.org/about">Aims and Scope    The Journal of Spine Surgery (JSS, J Spine Surg, Print ISSN: 2414-469X; Online ISSN: 2414-4630) is an open access, peer-reviewed journal dedicated to the field of spine surgery, sci...</a></p></div><div class="span6 amepc-list"><h4 class="title">AME Publishing Company</h4><ul class="unstyled span6"><li><a href="https://acr.amegroups.com/" target="_blank" rel="noopener">AME Case Reports</a></li><li><a href="https://actr.amegroups.com/" target="_blank" rel="noopener">AME Clinical Trials Review</a></li><li><a href="https://amj.amegroups.org/" target="_blank" rel="noopener">AME Medical Journal</a></li><li><a href="https://asj.amegroups.com/" target="_blank" rel="noopener">AME Surgical Journal</a></li><li><a href="https://aob.amegroups.com/" target="_blank" rel="noopener">Annals of Blood</a></li><li><a href="https://abs.amegroups.org/" target="_blank" rel="noopener">Annals of Breast Surgery</a></li><li><a href="https://ace.amegroups.com/" target="_blank" rel="noopener">Annals of Cancer Epidemiology</a></li><li><a href="https://www.annalscts.com/" target="_blank" rel="noopener">Annals of Cardiothoracic Surgery</a></li><li><a href="https://aoe.amegroups.com/" target="_blank" rel="noopener">Annals of Esophagus</a></li><li><a href="https://aes.amegroups.com/" target="_blank" rel="noopener">Annals of Eye Science</a></li><li><a href="https://aoj.amegroups.org/" target="_blank" rel="noopener">Annals of Joint</a></li><li><a href="https://ales.amegroups.com/" target="_blank" rel="noopener">Annals of Laparoscopic and Endoscopic Surgery</a></li><li><a href="https://aol.amegroups.com/" target="_blank" rel="noopener">Annals of Lymphoma</a></li><li><a href="https://apm.amegroups.com/" target="_blank" rel="noopener">Annals of Palliative Medicine</a></li><li><a href="https://apc.amegroups.com/" target="_blank" rel="noopener">Annals of Pancreatic Cancer</a></li><li><a href="https://aot.amegroups.com/" target="_blank" rel="noopener">Annals of Thyroid</a></li><li><a href="https://atm.amegroups.com/" target="_blank" rel="noopener">Annals of Translational Medicine</a></li><li><a href="https://ajo.amegroups.com/" target="_blank" rel="noopener">Australian Journal of Otolaryngology</a></li><li><a href="https://bc.amegroups.org/" target="_blank" rel="noopener">Breast Communications</a></li><li><a href="https://cdt.amegroups.com/" target="_blank" rel="noopener">Cardiovascular Diagnosis and Therapy</a></li><li><a href="https://cco.amegroups.com/" target="_blank" rel="noopener">Chinese Clinical Oncology</a></li><li><a href="https://ccts.amegroups.com/" target="_blank" rel="noopener">Current Challenges in Thoracic Surgery</a></li><li><a href="https://fomm.amegroups.com/" target="_blank" rel="noopener">Frontiers of Oral and Maxillofacial Medicine</a></li><li><a href="https://gist.amegroups.com/" target="_blank" rel="noopener">Gastrointestinal Stromal Tumor</a></li><li><a href="https://gs.amegroups.com/" target="_blank" rel="noopener">Gland Surgery</a></li><li><a href="https://gpm.amegroups.com/" target="_blank" rel="noopener">Gynecology and Pelvic Medicine</a></li><li><a href="https://ht.amegroups.com/" target="_blank" rel="noopener">Health Technology</a></li><li><a href="https://hbsn.amegroups.com/" target="_blank" rel="noopener">Hepatobiliary Surgery and Nutrition</a></li></ul><ul class="unstyled span6"><li><a href="https://idea.amegroups.org/" target="_blank" rel="noopener">IDEA</a></li><li><a href="https://jeccm.amegroups.org/" target="_blank" rel="noopener">Journal of Emergency and Critical Care Medicine</a></li><li><a href="https://jgo.amegroups.com/" target="_blank" rel="noopener">Journal of Gastrointestinal Oncology</a></li><li><a href="https://jhmhp.amegroups.com/" target="_blank" rel="noopener">Journal of Hospital Management and Health Policy</a></li><li><a href="https://jlpm.amegroups.com/" target="_blank" rel="noopener">Journal of Laboratory and Precision Medicine</a></li><li><a href="https://jmai.amegroups.com/" target="_blank" rel="noopener">Journal of Medical Artificial Intelligence</a></li><li><a href="https://jni.amegroups.com/" target="_blank" rel="noopener">Journal of Neurointervention</a></li><li><a href="https://joma.amegroups.com/" target="_blank" rel="noopener">Journal of Oral and Maxillofacial Anesthesia</a></li><li><a href="https://jphe.amegroups.com/" target="_blank" rel="noopener">Journal of Public Health and Emergency</a></li><li><a href="https://jss.amegroups.com/" target="_blank" rel="noopener">Journal of Spine Surgery</a></li><li><a href="https://jtd.amegroups.com/" target="_blank" rel="noopener">Journal of Thoracic Disease</a></li><li><a href="https://jovs.amegroups.com/" target="_blank" rel="noopener">Journal of Visualized Surgery</a></li><li><a href="https://ls.amegroups.org/" target="_blank" rel="noopener">Laparoscopic Surgery</a></li><li><a href="https://med.amegroups.com/" target="_blank" rel="noopener">Mediastinum</a></li><li><a href="https://mhealth.amegroups.com/" target="_blank" rel="noopener">mHealth</a></li><li><a href="https://pm.amegroups.com/" target="_blank" rel="noopener">Pediatric Medicine</a></li><li><a href="https://qims.amegroups.com/" target="_blank" rel="noopener">Quantitative Imaging in Medicine and Surgery</a></li><li><a href="https://rx.amegroups.org/" target="_blank" rel="noopener">Radiology-X</a></li><li><a href="https://shc.amegroups.com/" target="_blank" rel="noopener">Shanghai Chest</a></li><li><a href="https://tro.amegroups.com/" target="_blank" rel="noopener">Therapeutic Radiology and Oncology</a></li><li><a href="https://tbcr.amegroups.com/" target="_blank" rel="noopener">Translational Breast Cancer Research</a></li><li><a href="https://tau.amegroups.com/" target="_blank" rel="noopener">Translational Andrology and Urology</a></li><li><a href="https://tcr.amegroups.com/" target="_blank" rel="noopener">Translational Cancer Research</a></li><li><a href="https://tgh.amegroups.com/" target="_blank" rel="noopener">Translational Gastroenterology and Hepatology</a></li><li><a href="https://tlcr.amegroups.com/" target="_blank" rel="noopener">Translational Lung Cancer Research</a></li><li><a href="https://tp.amegroups.com/" target="_blank" rel="noopener">Translational Pediatrics</a></li><li><a href="https://vats.amegroups.com/" target="_blank" rel="noopener">Video-Assisted Thoracic Surgery</a></li></ul></div></div></div><div class="container" style="margin-top:20px"><p class="copyright">All content on this site: Copyright © 2026 AME Publishing Company. All rights are reserved. For all open access content, the Creative Commons licensing terms apply.</p></div><div class="container"></div></div></footer></div><div id="google-analytics">
+            
+            <!-- Global site tag (gtag.js) - Google Analytics -->
+            <script async src="https://www.googletagmanager.com/gtag/js?id=G-VDXEF5FRGV"></script>
+            <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+           
+
+                // 新总站ID
+                gtag('config', 'G-VDXEF5FRGV',{
+                    'page_path': '/ojs-jss/article/view/8256/html'
+                });
+
+                // 子站点ID，后台谷歌统计插件配置
+                gtag('config', 'G-ZDNXLPLWB7');
+            </script>
+            <!-- /Global site tag (gtag.js) - Google Analytics -->
+        
+        
+        <script>
+            var _hmt = _hmt || [];
+            (function() {
+                var hm = document.createElement("script");
+                hm.src = "https://hm.baidu.com/hm.js?010f4fb2da6192e9d5aaebff6463076e";
+                var s = document.getElementsByTagName("script")[0];
+                s.parentNode.insertBefore(hm, s);
+            })();
+        </script>
+        <script>
+            var _hmt = _hmt || [];
+            (function() {
+                var hm = document.createElement("script");
+                hm.src = "https://hm.baidu.com/hm.js?7290a7c06e9c94a3e9f8304bbe057624";
+                var s = document.getElementsByTagName("script")[0];
+                s.parentNode.insertBefore(hm, s);
+            })();
+        </script>
+    
+</div><div id="back" style="display: block;"><div id="back-to-top" class="back-to-top"><i></i></div><a class="back-to-home" href="/"><i></i></a></div><div id="footer-ame-ad" name="ame-ad-100167"></div><!-- Custom Session Timeout Modal --><div id="sessionExpiredModal" class="modal hide fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-body text-center"><h2 class="expired-title">Session Timed Out</h2><p class="expired-text">Your session has expired. Please sign in again.</p><div class="btn-group"><button class="btn btn-close" id="sessionExpired-closeBtn" data-dismiss="modal">Close</button><button class="btn btn-refresh" id="sessionExpired-reLoginBtn">Sign in</button></div></div></div></body>
+    <script>
+        document.addEventListener("readystatechange", function () {
+            if (document.readyState === "complete") {
+                if ($(window).scrollTop() > 500) {
+                    $("#back").css("display", "block");
+                } else {
+                    $("#back").css("display", "none");
+                }
+                $(window).scroll(function () {
+                    if ($(window).scrollTop() > 500) {
+                        $("#back").fadeIn(1000);
+                    } else {
+                        $("#back").fadeOut(1000);
+                    }
+                    if (!document.querySelector(".aside_ad")) {
+                        var H = $(document).height() - $(window).height() - $(window).scrollTop();
+                        var footerHeight = $("footer").height();
+                        var bot = ($("#map").outerHeight(true) + $("header").outerHeight(true) + $(".breadcrumb").outerHeight(true) - $(window).scrollTop()) + "px";
+                        var headerHeight = $("#map").outerHeight(true) + $("header").outerHeight(true) + $(".breadcrumb").outerHeight(true);
+                        var footerSh = $(window).height() - footerHeight;
+                        // var h = (200 + Math.abs(H - footerHeight)) + "px" ;
+                        var h = (-($(window).height() - H) + footerSh) + "px";
+                        if ($(window).scrollTop() > headerHeight) {
+                            $(".aside").css("top", "0px");
+                            if (H < footerHeight) {
+                                $(".aside").css("top", h);
+                            }
+                        } else {
+                            $(".aside").css("top", bot);
+                        }
+                    }
+                });
+
+                if (!document.querySelector(".aside_ad")) {
+                    if ($(window).scrollTop() > headerHeight) {
+                        var H = $(document).height() - $(window).height() - $(window).scrollTop();
+                        var footerHeight = $("footer").height();
+                        var bot = ($("#map").outerHeight(true) + $("header").outerHeight(true) + $(".breadcrumb").outerHeight(true) - $(window).scrollTop()) + "px";
+                        var headerHeight = $("#map").outerHeight(true) + $("header").outerHeight(true) + $(".breadcrumb").outerHeight(true);
+                        var footerSh = $(window).height() - footerHeight;
+                        var h = (-($(window).height() - H) + footerSh) + "px";
+                        $(".aside").css("top", "0px");
+                        if (H < footerHeight) {
+                            $(".aside").css("top", h);
+                        }
+                    } else {
+                        $(".aside").css("top", bot);
+                    }
+                }
+                $("#back-to-top").click(function () {
+                    $('body,html').animate({scrollTop: 0}, 500);
+                    return false;
+                });
+            }
+        })
+
+        function showSessionExpiredModal() {
+            $('#sessionExpiredModal').modal('show');
+        }
+
+        $.ajaxSetup({
+            statusCode: {
+                401: function(jqXHR) {// 统一处理 401
+                    showSessionExpiredModal();
+                }
+            }
+        });
+
+        $('#sessionExpired-reLoginBtn').on('click', function() {
+            gotoLogin();
+        });
+
+        $('#sessionExpired-closeBtn').on('click', function() {
+            $('#sessionExpiredModal').modal('hide');
+        });
+
+        function gotoLogin(){
+            ojsGlobalLib.deleteAllCookies();
+            const env = location.hostname.split('.').pop() === 'net' ? 'dev' : 'prod';
+            location.href = `https://auth.amegroups.${env==='dev'? 'net':'cn'}/sign-in?lang=en-US&service=${location.href}`;
+        }
+    </script>
+
+    <script type="text/javascript">
+        document.addEventListener("readystatechange", function () {
+            if (document.readyState === "complete") {
+                // 获取表单元素
+                let btns = $('.action-profile form[name=profile] input[type="submit"][value="Save"].btn, ' +
+                    '.action-edituser form[name=userForm] input[type="submit"][value="Save"].btn, ' +
+                    '.action-updateuser form[name=userForm] input[type="submit"][value="Save"].btn, ' +
+                    '.action-updateuser form[name=userForm] input[type="submit"][name="createAnother"].btn, ' +
+                    '.action-createuser form[name=userForm] input[type="submit"][value="Save"].btn, ' +
+                    '.action-createuser form[name=userForm] input[type="submit"][name="createAnother"].btn, ' +
+                    '.action-createreviewer form[name=reviewerForm] input[type="submit"][value="Save"].btn');
+                btns.click(function (event) {
+                    event.preventDefault();
+                    let form = $(this).closest("form");
+                    let flag = form.name === "reviewerForm" ? onCheckSave() : true;
+                    if (flag) {
+                        let newPmid = document.getElementById("newPmid");
+                        if (newPmid && newPmid.value) {
+                            $("#newPmid").on("ajaxComplete", function () {
+                                handleFormSubmit(form);
+                            })
+                            $('#newPmid').trigger($.Event('keydown', {which: 13}));
+                        } else {
+                            handleFormSubmit(form);
+                        }
+                    }
+                });
+            }
+        });
+        // 处理数据的函数
+        function handleProcessInterestData() {
+            let interestInput = document.getElementById('interestsKeywordInput');
+            if (interestInput && interestInput.value) {
+                // 程序触发回车事件
+                $('#interestsKeywordInput').trigger($.Event('keypress', {which: 13}));
+            }
+        }
+
+        function handleFormSubmit(form) {
+            handleProcessInterestData();
+            // 这句不能删, 因为xheditor在手动提交时,数据不会同步到textarea;
+            // 需要使用xheditor({submitID,"id")}来绑定, 或者使用手动刷新页面textaera的值
+            let biography = $('#biography').val();
+            form.submit();// 提交表单
+        }
+
+        function onCheckSave() {
+            let flag = true
+            let firstElem = null
+            let fields = document.querySelectorAll("td.label")
+            Array.prototype.forEach.call(fields, item => {
+                if (item.innerText.match(/\*$/)) {
+                    let elem = item.parentNode.querySelector('td.value input') || item.parentNode.querySelector('td.value textarea')
+                    if (elem && !elem.value) {
+                        flag = false;
+                        firstElem = firstElem ? firstElem : elem;
+                    }
+                }
+            })
+            firstElem && firstElem.focus();
+            return flag; //return true提交表单，否则不提交
+        }
+    </script>
+</body></html>

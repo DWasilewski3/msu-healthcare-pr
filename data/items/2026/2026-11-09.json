@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-09",
+  "items": [
+    {
+      "id": "20261109-001",
+      "college": "Human Medicine",
+      "department": "Otolaryngology",
+      "people": [
+        "John Craig",
+        "Pedro Bonilla",
+        "Rayan Alfallaj",
+        "Lane B. Donaldson",
+        "Robert H. Deeb"
+      ],
+      "type": "publication",
+      "headline": "Long‐Term Outcomes of the Anterior Ethmoidal Artery Flap for Nasal Septal Perforation Repair",
+      "summary": "John Craig and colleagues in Otolaryngology at the College of Human Medicine published a paper in The Laryngoscope.",
+      "sources": [
+        {
+          "name": "The Laryngoscope",
+          "url": "https://doi.org/10.1002/lary.71049",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261109-002",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Sunita Ghosh"
+      ],
+      "type": "publication",
+      "headline": "Colorectal Cancer Incidence in the US Versus Canada, Among Individuals Aged 45 to 49 Years, Following US Expansion of Screening Eligibility",
+      "summary": "Sunita Ghosh in Public Health Sciences at the College of Human Medicine published a paper in American Journal of Clinical Oncology.",
+      "sources": [
+        {
+          "name": "American Journal of Clinical Oncology",
+          "url": "https://doi.org/10.1097/coc.0000000000001402",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -50,6 +50,57 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20260619-003",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Meng‐Hua Tao",
+        "Mei Lü"
+      ],
+      "type": "publication",
+      "headline": "Association of food insecurity with metabolic dysfunction-associated steatotic liver disease by sex and race/ethnicity",
+      "summary": "Meng‐Hua Tao and colleagues in Epidemiology and Biostatistics at the College of Human Medicine published a paper in European Journal of Nutrition.",
+      "sources": [
+        {
+          "name": "European Journal of Nutrition",
+          "url": "https://doi.org/10.1007/s00394-026-04021-8",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260619-004",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Joshua Winowiecki"
+      ],
+      "type": "publication",
+      "headline": "The Verdict: Program Evaluation and the Imperative of Sustainability",
+      "summary": "Joshua Winowiecki in Nursing at the College of Nursing published a paper in Journal of Nursing Care Quality.",
+      "sources": [
+        {
+          "name": "Journal of Nursing Care Quality",
+          "url": "https://doi.org/10.1097/ncq.0000000000000992",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

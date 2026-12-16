@@ -1,0 +1,105 @@
+{
+  "date": "2026-06-01",
+  "items": [
+    {
+      "id": "20260601-001",
+      "college": "Human Medicine",
+      "department": "Pharmacology and Toxicology",
+      "people": [
+        "Sachi Horibata",
+        "Adriana L. Ponton-Almodovar"
+      ],
+      "type": "publication",
+      "headline": "Cisplatin resistance in an ovarian cancer model is mediated by microtubule dynamics regulator TPPP3 in synergy with tubulin code rewiring",
+      "summary": "Sachi Horibata and colleagues in Pharmacology and Toxicology at the College of Human Medicine published a paper in Cell Reports.",
+      "sources": [
+        {
+          "name": "Cell Reports",
+          "url": "https://doi.org/10.1016/j.celrep.2026.117414",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20260601-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Alexander M. Driessche"
+      ],
+      "type": "publication",
+      "headline": "Factors Associated With Patient-Reported Outcome Measure Noncompletion One Year After Total Joint Arthroplasty: A Retrospective Cohort Study",
+      "summary": "Alexander M. Driessche at the College of Human Medicine published a paper in The Journal of Arthroplasty.",
+      "sources": [
+        {
+          "name": "The Journal of Arthroplasty",
+          "url": "https://doi.org/10.1016/j.arth.2026.06.031",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260601-003",
+      "college": "Human Medicine",
+      "department": "Pharmacology and Toxicology",
+      "people": [
+        "Howard Crawford"
+      ],
+      "type": "publication",
+      "headline": "A human model of progressive pancreatic neoplasia and cancer",
+      "summary": "Howard Crawford in Pharmacology and Toxicology at the College of Human Medicine published a paper in Developmental Cell.",
+      "sources": [
+        {
+          "name": "Developmental Cell",
+          "url": "https://doi.org/10.1016/j.devcel.2026.05.005",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260601-004",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Kelly Hirko",
+        "Nigel Paneth",
+        "Christine Johnson"
+      ],
+      "type": "publication",
+      "headline": "Evaluation of the United States' Permitless Concealed Carry Laws and Child Health in the ECHO Cohort.",
+      "summary": "Kelly Hirko and colleagues in Epidemiology and Biostatistics at the College of Human Medicine published a paper in PubMed Central.",
+      "sources": [
+        {
+          "name": "PubMed Central",
+          "url": "https://openalex.org/W7167767322",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

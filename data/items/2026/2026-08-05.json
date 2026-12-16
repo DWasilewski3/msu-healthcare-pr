@@ -1,0 +1,88 @@
+{
+  "date": "2026-08-05",
+  "items": [
+    {
+      "id": "20260805-001",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Byran Smucker"
+      ],
+      "type": "publication",
+      "headline": "The use of cross-validation for the analysis of screening and response surface experiments",
+      "summary": "Byran Smucker in Public Health Sciences at the College of Human Medicine published a paper in Quality Engineering.",
+      "sources": [
+        {
+          "name": "Quality Engineering",
+          "url": "https://doi.org/10.1080/08982112.2026.2709851",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260805-002",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Jeffrey P. Turnbull",
+        "Heather Heitkotter",
+        "Daniel W. Griepp",
+        "Ethan Wood",
+        "Joshua Caskey",
+        "Shivum Desai"
+      ],
+      "type": "publication",
+      "headline": "The association between the degree of intraoperative bisynchronization blockade and drop attack freedom after corpus callosotomy in pediatric patients: a comparative cohort study",
+      "summary": "Jeffrey P. Turnbull and colleagues in Neurosurgery at the College of Human Medicine published a paper in Journal of Neurosurgery Pediatrics.",
+      "sources": [
+        {
+          "name": "Journal of Neurosurgery Pediatrics",
+          "url": "https://doi.org/10.3171/2026.4.peds2682",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260805-003",
+      "college": "Human Medicine",
+      "department": "Center for Bioethics and Social Justice",
+      "people": [
+        "Karen Kelly‐Blake",
+        "Denise White Perkins",
+        "Zhehui Luo",
+        "Adesuwa Olomu"
+      ],
+      "type": "publication",
+      "headline": "Cardiovascular Risk and Blood Pressure Control in Patients with Diabetes at Federally Qualified Health Centers: Baseline Findings from the Office-GAP IMPACT (Office-Guidelines Applied to Practice Improving Diabetic Patients’ Adherence to Treatment and Prevention of Cardiovascular Disease) Program",
+      "summary": "Karen Kelly‐Blake and colleagues in Center for Bioethics and Social Justice at the College of Human Medicine published a paper in Journal of Racial and Ethnic Health Disparities.",
+      "sources": [
+        {
+          "name": "Journal of Racial and Ethnic Health Disparities",
+          "url": "https://doi.org/10.1007/s40615-026-03143-3",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "date": "2026-05-29",
+  "items": [
+    {
+      "id": "20260529-001",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Jessica Mellinger"
+      ],
+      "type": "publication",
+      "headline": "Implementation of Mobile-Based Programs for Alcohol Cessation in the Treatment of Alcohol-associated Liver Disease: Protocol for a Type 1 Hybrid Implementation-Effectiveness Trial",
+      "summary": "Jessica Mellinger in Internal Medicine at the College of Human Medicine published a paper in JMIR Research Protocols.",
+      "sources": [
+        {
+          "name": "JMIR Research Protocols",
+          "url": "https://doi.org/10.2196/94231",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260529-002",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "people": [
+        "Frank Müller"
+      ],
+      "type": "publication",
+      "headline": "Does an app make patients happy? Impact of a novel medical history app on patient satisfaction in urgent care consultations in Germany: cluster-randomized interventional trial ‘DASI’",
+      "summary": "Frank Müller in Family Medicine at the College of Human Medicine published a paper in BMC Health Services Research.",
+      "sources": [
+        {
+          "name": "BMC Health Services Research",
+          "url": "https://doi.org/10.1186/s12913-026-14795-6",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20260529-003",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Tobias Walbert"
+      ],
+      "type": "publication",
+      "headline": "Tumor Growth Rate (TGR) Analysis Predicts Survival in a Multicenter Phase II Study of the PARP Inhibitor Pamiparib (BGB-290) with Temozolomide in Recurrent IDH-Mutant Gliomas (ABTC-1801)",
+      "summary": "Tobias Walbert in Neurosurgery at the College of Human Medicine published a paper in American Journal of Neuroradiology.",
+      "sources": [
+        {
+          "name": "American Journal of Neuroradiology",
+          "url": "https://doi.org/10.3174/ajnr.a9438",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

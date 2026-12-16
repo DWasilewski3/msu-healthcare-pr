@@ -1,0 +1,35 @@
+{
+  "date": "2026-08-29",
+  "items": [
+    {
+      "id": "20260829-001",
+      "college": "Human Medicine",
+      "department": "Radiation Oncology",
+      "people": [
+        "Shivani Thoidingjam",
+        "Shyam Nyati",
+        "Sunita Ghosh",
+        "Sushmitha Sriramulu",
+        "Stephen Brown",
+        "Farzan Siddiqui"
+      ],
+      "type": "publication",
+      "headline": "BUB1 and CDK4/6 Dual Inhibition Increases Radiation Sensitivity in Glioblastoma, Lung Cancer, and Triple-Negative Breast Cancer",
+      "summary": "Shivani Thoidingjam and colleagues in Radiation Oncology at the College of Human Medicine published a paper in Biomedicines.",
+      "sources": [
+        {
+          "name": "Biomedicines",
+          "url": "https://doi.org/10.3390/biomedicines14091940",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

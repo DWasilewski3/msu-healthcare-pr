@@ -1,0 +1,27 @@
+{
+  "date": "2026-01-30",
+  "items": [
+    {
+      "id": "20260130-001",
+      "college": "Human Medicine",
+      "department": "Pathobiology and Diagnostic Investigation",
+      "people": [
+        "Tu Chun Hsu"
+      ],
+      "type": "publication",
+      "headline": "Pyruvate kinase muscle 2 (PKM2) promotes CD4 T cell survival by regulating pyruvate oxidation during homeostasis and expansion",
+      "summary": "Tu Chun Hsu in Pathobiology and Diagnostic Investigation at the College of Human Medicine published a paper in Science Advances.",
+      "sources": [
+        {
+          "name": "Science Advances",
+          "url": "https://doi.org/10.1126/sciadv.aec5092",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

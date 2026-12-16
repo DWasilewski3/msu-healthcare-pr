@@ -1,0 +1,32 @@
+{
+  "date": "2026-04-12",
+  "items": [
+    {
+      "id": "20260412-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Katia Hermes",
+        "Henry W. Lim",
+        "Natalie H. Matthews"
+      ],
+      "type": "publication",
+      "headline": "Allergen Content of Inactive Ingredients in Best‐Selling Sunscreens: A Comparison of Key Product Features",
+      "summary": "Katia Hermes and colleagues at the College of Human Medicine published a paper in Contact Dermatitis.",
+      "sources": [
+        {
+          "name": "Contact Dermatitis",
+          "url": "https://doi.org/10.1111/cod.70141",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

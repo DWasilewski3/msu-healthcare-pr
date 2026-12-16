@@ -2374,6 +2374,44 @@
           "News pages confirmed 1 of 122; campus 119 outside 3 capped 0",
           "Re-opened 1 items; dropped 0"
         ]
+      },
+      "search_pass": {
+        "finished": "2026-12-15T21:34:43-05:00",
+        "candidates": 47,
+        "kept_new": 1,
+        "merged_into_existing": 1,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 4,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 49",
+          "Query: \"MSU College of Human Medicine\" 2026",
+          "Query: \"College of Osteopathic Medicine\" \"Michigan State\" 2026",
+          "Query: \"College of Nursing\" \"Michigan State University\" 2026",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine 2026",
+          "Query: msutoday.msu.edu \"College of Human Medicine\" 2026",
+          "Query: \"College of Human Medicine\" \"Detroit Free Press\" 2026",
+          "Query: \"College of Human Medicine\" OR \"College of Osteopathic Medicine\" MLive 2026 Michigan State",
+          "Query: \"Michigan State\" \"College of Human Medicine\" \"Lansing State Journal\" 2026",
+          "Query: \"Michigan State\" \"College of Human Medicine\" 2026 \"Detroit News\" OR \"Bridge Michigan\"",
+          "Query: \"College of Human Medicine\" 2026 WKAR OR \"Michigan Public\" OR Crain's OR STAT",
+          "Query: \"College of Nursing\" \"Michigan State\" 2026 appointed OR grant OR award OR dean OR ranking",
+          "Query: \"College of Osteopathic Medicine\" Michigan State 2026 dean OR match OR commencement OR grant OR appointed",
+          "Query: msutoday.msu.edu/news/2026 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: henryfordmsu.org/news 2026 Michigan State",
+          "Query: \"Rx Kids\" OR \"College of Human Medicine\" 2026 \"Bridge Michigan\" OR STAT \"Michigan State\"",
+          "Query: \"College of Human Medicine\" 2026 July OR August OR November OR December Michigan State",
+          "Query: \"Magrath Community Engagement Award\" MSU \"College of Human Medicine\" 2026",
+          "Query: msutoday.msu.edu/news/2026/01 OR msutoday.msu.edu/news/2026/07 OR msutoday.msu.edu/news/2026/12 \"College of Human Medicine\" OR \"College of Nursing\"",
+          "Search URLs already archived 2",
+          "Incapsula wall on healthcare.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on publichealth.msu.edu",
+          "News pages confirmed 25 of 47; campus 31 outside 16 capped 0",
+          "Re-opened 21 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
       }
     },
     "2026-01": {
@@ -2493,6 +2531,61 @@
           "Incapsula wall on osteopathicmedicine.msu.edu",
           "News pages confirmed 0 of 141; campus 141 outside 0 capped 0"
         ]
+      },
+      "search_pass": {
+        "finished": "2026-12-15T21:34:43-05:00",
+        "candidates": 47,
+        "kept_new": 1,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 4,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 49",
+          "Query: \"MSU College of Human Medicine\" 2026",
+          "Query: \"College of Osteopathic Medicine\" \"Michigan State\" 2026",
+          "Query: \"College of Nursing\" \"Michigan State University\" 2026",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine 2026",
+          "Query: msutoday.msu.edu \"College of Human Medicine\" 2026",
+          "Query: \"College of Human Medicine\" \"Detroit Free Press\" 2026",
+          "Query: \"College of Human Medicine\" OR \"College of Osteopathic Medicine\" MLive 2026 Michigan State",
+          "Query: \"Michigan State\" \"College of Human Medicine\" \"Lansing State Journal\" 2026",
+          "Query: \"Michigan State\" \"College of Human Medicine\" 2026 \"Detroit News\" OR \"Bridge Michigan\"",
+          "Query: \"College of Human Medicine\" 2026 WKAR OR \"Michigan Public\" OR Crain's OR STAT",
+          "Query: \"College of Nursing\" \"Michigan State\" 2026 appointed OR grant OR award OR dean OR ranking",
+          "Query: \"College of Osteopathic Medicine\" Michigan State 2026 dean OR match OR commencement OR grant OR appointed",
+          "Query: msutoday.msu.edu/news/2026 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: henryfordmsu.org/news 2026 Michigan State",
+          "Query: \"Rx Kids\" OR \"College of Human Medicine\" 2026 \"Bridge Michigan\" OR STAT \"Michigan State\"",
+          "Query: \"College of Human Medicine\" 2026 July OR August OR November OR December Michigan State",
+          "Query: \"Magrath Community Engagement Award\" MSU \"College of Human Medicine\" 2026",
+          "Query: msutoday.msu.edu/news/2026/01 OR msutoday.msu.edu/news/2026/07 OR msutoday.msu.edu/news/2026/12 \"College of Human Medicine\" OR \"College of Nursing\"",
+          "Search URLs already archived 2",
+          "Incapsula wall on healthcare.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on publichealth.msu.edu",
+          "News pages confirmed 25 of 47; campus 31 outside 16 capped 0",
+          "Re-opened 21 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T21:49:46-05:00",
+        "works": 1443,
+        "kept_new": 46,
+        "stopped": true,
+        "notes": [
+          "OpenAlex works 1443 institution I87216513",
+          "Bot wall on https://doi.org/10.1093/noajnl/vdag055",
+          "Bot wall on https://doi.org/10.1155/ccrp/5575261",
+          "Bot wall on https://doi.org/10.1177/2689288x261480487",
+          "Bot wall on https://doi.org/10.1016/j.jshs.2025.101120",
+          "Bot wall on https://doi.org/10.1080/21645515.2025.2610894",
+          "Bot wall on https://doi.org/10.1200/op-25-00616",
+          "Re-opened 12 items; dropped 1",
+          "OpenAlex kept 46 dropped_low 274 out_of_scope 1118"
+        ]
       }
     },
     "2026-02": {
@@ -2608,6 +2701,61 @@
           "Wayback candidate URLs 9",
           "News pages confirmed 1 of 121; campus 121 outside 0 capped 0"
         ]
+      },
+      "search_pass": {
+        "finished": "2026-12-15T21:34:43-05:00",
+        "candidates": 47,
+        "kept_new": 3,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 4,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 49",
+          "Query: \"MSU College of Human Medicine\" 2026",
+          "Query: \"College of Osteopathic Medicine\" \"Michigan State\" 2026",
+          "Query: \"College of Nursing\" \"Michigan State University\" 2026",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine 2026",
+          "Query: msutoday.msu.edu \"College of Human Medicine\" 2026",
+          "Query: \"College of Human Medicine\" \"Detroit Free Press\" 2026",
+          "Query: \"College of Human Medicine\" OR \"College of Osteopathic Medicine\" MLive 2026 Michigan State",
+          "Query: \"Michigan State\" \"College of Human Medicine\" \"Lansing State Journal\" 2026",
+          "Query: \"Michigan State\" \"College of Human Medicine\" 2026 \"Detroit News\" OR \"Bridge Michigan\"",
+          "Query: \"College of Human Medicine\" 2026 WKAR OR \"Michigan Public\" OR Crain's OR STAT",
+          "Query: \"College of Nursing\" \"Michigan State\" 2026 appointed OR grant OR award OR dean OR ranking",
+          "Query: \"College of Osteopathic Medicine\" Michigan State 2026 dean OR match OR commencement OR grant OR appointed",
+          "Query: msutoday.msu.edu/news/2026 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: henryfordmsu.org/news 2026 Michigan State",
+          "Query: \"Rx Kids\" OR \"College of Human Medicine\" 2026 \"Bridge Michigan\" OR STAT \"Michigan State\"",
+          "Query: \"College of Human Medicine\" 2026 July OR August OR November OR December Michigan State",
+          "Query: \"Magrath Community Engagement Award\" MSU \"College of Human Medicine\" 2026",
+          "Query: msutoday.msu.edu/news/2026/01 OR msutoday.msu.edu/news/2026/07 OR msutoday.msu.edu/news/2026/12 \"College of Human Medicine\" OR \"College of Nursing\"",
+          "Search URLs already archived 2",
+          "Incapsula wall on healthcare.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on publichealth.msu.edu",
+          "News pages confirmed 25 of 47; campus 31 outside 16 capped 0",
+          "Re-opened 21 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T21:49:46-05:00",
+        "works": 749,
+        "kept_new": 35,
+        "stopped": true,
+        "notes": [
+          "OpenAlex works 749 institution I87216513",
+          "Bot wall on https://doi.org/10.1177/20552076261452411",
+          "Bot wall on https://doi.org/10.1016/j.canep.2026.103013",
+          "Bot wall on https://doi.org/10.7759/cureus.102918",
+          "Bot wall on https://doi.org/10.1016/j.anndiagpath.2026.152623",
+          "Bot wall on https://doi.org/10.1016/s2468-1253(26)00006-3",
+          "Bot wall on https://doi.org/10.1093/eep/dvag034",
+          "Re-opened 10 items; dropped 0",
+          "OpenAlex kept 35 dropped_low 155 out_of_scope 556"
+        ]
       }
     },
     "2026-03": {
@@ -2721,6 +2869,62 @@
           "Incapsula wall on humanmedicine.msu.edu",
           "News pages confirmed 81 of 210; campus 130 outside 80 capped 11",
           "Re-opened 6 items; dropped 0"
+        ]
+      },
+      "search_pass": {
+        "finished": "2026-12-15T21:34:43-05:00",
+        "candidates": 47,
+        "kept_new": 4,
+        "merged_into_existing": 1,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 4,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 49",
+          "Query: \"MSU College of Human Medicine\" 2026",
+          "Query: \"College of Osteopathic Medicine\" \"Michigan State\" 2026",
+          "Query: \"College of Nursing\" \"Michigan State University\" 2026",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine 2026",
+          "Query: msutoday.msu.edu \"College of Human Medicine\" 2026",
+          "Query: \"College of Human Medicine\" \"Detroit Free Press\" 2026",
+          "Query: \"College of Human Medicine\" OR \"College of Osteopathic Medicine\" MLive 2026 Michigan State",
+          "Query: \"Michigan State\" \"College of Human Medicine\" \"Lansing State Journal\" 2026",
+          "Query: \"Michigan State\" \"College of Human Medicine\" 2026 \"Detroit News\" OR \"Bridge Michigan\"",
+          "Query: \"College of Human Medicine\" 2026 WKAR OR \"Michigan Public\" OR Crain's OR STAT",
+          "Query: \"College of Nursing\" \"Michigan State\" 2026 appointed OR grant OR award OR dean OR ranking",
+          "Query: \"College of Osteopathic Medicine\" Michigan State 2026 dean OR match OR commencement OR grant OR appointed",
+          "Query: msutoday.msu.edu/news/2026 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: henryfordmsu.org/news 2026 Michigan State",
+          "Query: \"Rx Kids\" OR \"College of Human Medicine\" 2026 \"Bridge Michigan\" OR STAT \"Michigan State\"",
+          "Query: \"College of Human Medicine\" 2026 July OR August OR November OR December Michigan State",
+          "Query: \"Magrath Community Engagement Award\" MSU \"College of Human Medicine\" 2026",
+          "Query: msutoday.msu.edu/news/2026/01 OR msutoday.msu.edu/news/2026/07 OR msutoday.msu.edu/news/2026/12 \"College of Human Medicine\" OR \"College of Nursing\"",
+          "Search URLs already archived 2",
+          "Incapsula wall on healthcare.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on publichealth.msu.edu",
+          "News pages confirmed 25 of 47; campus 31 outside 16 capped 0",
+          "Re-opened 21 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T21:49:46-05:00",
+        "works": 929,
+        "kept_new": 45,
+        "stopped": true,
+        "notes": [
+          "OpenAlex works 929 institution I87216513",
+          "Bot wall on https://doi.org/10.7759/cureus.104939",
+          "Bot wall on https://doi.org/10.1016/j.sleep.2026.108896",
+          "Bot wall on https://doi.org/10.1016/j.healun.2026.03.006",
+          "Bot wall on https://doi.org/10.1016/j.japh.2026.103075",
+          "Bot wall on https://doi.org/10.1073/pnas.2518080123",
+          "Bot wall on https://doi.org/10.3171/2025.10.spine25901",
+          "Bot wall on https://doi.org/10.1001/jamaoto.2026.0072",
+          "Re-opened 10 items; dropped 0",
+          "OpenAlex kept 45 dropped_low 167 out_of_scope 714"
         ]
       }
     },
@@ -2841,6 +3045,61 @@
           "News pages confirmed 2 of 161; campus 158 outside 3 capped 0",
           "Re-opened 1 items; dropped 0"
         ]
+      },
+      "search_pass": {
+        "finished": "2026-12-15T21:34:43-05:00",
+        "candidates": 47,
+        "kept_new": 2,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 4,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 49",
+          "Query: \"MSU College of Human Medicine\" 2026",
+          "Query: \"College of Osteopathic Medicine\" \"Michigan State\" 2026",
+          "Query: \"College of Nursing\" \"Michigan State University\" 2026",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine 2026",
+          "Query: msutoday.msu.edu \"College of Human Medicine\" 2026",
+          "Query: \"College of Human Medicine\" \"Detroit Free Press\" 2026",
+          "Query: \"College of Human Medicine\" OR \"College of Osteopathic Medicine\" MLive 2026 Michigan State",
+          "Query: \"Michigan State\" \"College of Human Medicine\" \"Lansing State Journal\" 2026",
+          "Query: \"Michigan State\" \"College of Human Medicine\" 2026 \"Detroit News\" OR \"Bridge Michigan\"",
+          "Query: \"College of Human Medicine\" 2026 WKAR OR \"Michigan Public\" OR Crain's OR STAT",
+          "Query: \"College of Nursing\" \"Michigan State\" 2026 appointed OR grant OR award OR dean OR ranking",
+          "Query: \"College of Osteopathic Medicine\" Michigan State 2026 dean OR match OR commencement OR grant OR appointed",
+          "Query: msutoday.msu.edu/news/2026 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: henryfordmsu.org/news 2026 Michigan State",
+          "Query: \"Rx Kids\" OR \"College of Human Medicine\" 2026 \"Bridge Michigan\" OR STAT \"Michigan State\"",
+          "Query: \"College of Human Medicine\" 2026 July OR August OR November OR December Michigan State",
+          "Query: \"Magrath Community Engagement Award\" MSU \"College of Human Medicine\" 2026",
+          "Query: msutoday.msu.edu/news/2026/01 OR msutoday.msu.edu/news/2026/07 OR msutoday.msu.edu/news/2026/12 \"College of Human Medicine\" OR \"College of Nursing\"",
+          "Search URLs already archived 2",
+          "Incapsula wall on healthcare.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on publichealth.msu.edu",
+          "News pages confirmed 25 of 47; campus 31 outside 16 capped 0",
+          "Re-opened 21 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T21:49:46-05:00",
+        "works": 1037,
+        "kept_new": 32,
+        "stopped": true,
+        "notes": [
+          "OpenAlex works 1037 institution I87216513",
+          "Bot wall on https://doi.org/10.1002/hed.70253",
+          "Bot wall on https://doi.org/10.1158/1538-7445.am2026-406",
+          "Bot wall on https://doi.org/10.1158/1538-7445.am2026-2821",
+          "Bot wall on https://doi.org/10.1093/ajhp/zxag102",
+          "Bot wall on https://doi.org/10.7326/annals-25-03538",
+          "Bot wall on https://doi.org/10.1016/j.ygyno.2026.01.612",
+          "Re-opened 10 items; dropped 0",
+          "OpenAlex kept 32 dropped_low 168 out_of_scope 831"
+        ]
       }
     },
     "2026-05": {
@@ -2954,6 +3213,62 @@
           "Incapsula wall on osteopathicmedicine.msu.edu",
           "News pages confirmed 5 of 146; campus 140 outside 6 capped 0",
           "Re-opened 3 items; dropped 0"
+        ]
+      },
+      "search_pass": {
+        "finished": "2026-12-15T21:34:43-05:00",
+        "candidates": 47,
+        "kept_new": 0,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 4,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 49",
+          "Query: \"MSU College of Human Medicine\" 2026",
+          "Query: \"College of Osteopathic Medicine\" \"Michigan State\" 2026",
+          "Query: \"College of Nursing\" \"Michigan State University\" 2026",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine 2026",
+          "Query: msutoday.msu.edu \"College of Human Medicine\" 2026",
+          "Query: \"College of Human Medicine\" \"Detroit Free Press\" 2026",
+          "Query: \"College of Human Medicine\" OR \"College of Osteopathic Medicine\" MLive 2026 Michigan State",
+          "Query: \"Michigan State\" \"College of Human Medicine\" \"Lansing State Journal\" 2026",
+          "Query: \"Michigan State\" \"College of Human Medicine\" 2026 \"Detroit News\" OR \"Bridge Michigan\"",
+          "Query: \"College of Human Medicine\" 2026 WKAR OR \"Michigan Public\" OR Crain's OR STAT",
+          "Query: \"College of Nursing\" \"Michigan State\" 2026 appointed OR grant OR award OR dean OR ranking",
+          "Query: \"College of Osteopathic Medicine\" Michigan State 2026 dean OR match OR commencement OR grant OR appointed",
+          "Query: msutoday.msu.edu/news/2026 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: henryfordmsu.org/news 2026 Michigan State",
+          "Query: \"Rx Kids\" OR \"College of Human Medicine\" 2026 \"Bridge Michigan\" OR STAT \"Michigan State\"",
+          "Query: \"College of Human Medicine\" 2026 July OR August OR November OR December Michigan State",
+          "Query: \"Magrath Community Engagement Award\" MSU \"College of Human Medicine\" 2026",
+          "Query: msutoday.msu.edu/news/2026/01 OR msutoday.msu.edu/news/2026/07 OR msutoday.msu.edu/news/2026/12 \"College of Human Medicine\" OR \"College of Nursing\"",
+          "Search URLs already archived 2",
+          "Incapsula wall on healthcare.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on publichealth.msu.edu",
+          "News pages confirmed 25 of 47; campus 31 outside 16 capped 0",
+          "Re-opened 21 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T21:49:46-05:00",
+        "works": 885,
+        "kept_new": 38,
+        "stopped": true,
+        "notes": [
+          "OpenAlex works 885 institution I87216513",
+          "Bot wall on https://doi.org/10.1111/phpp.70098",
+          "Bot wall on https://doi.org/10.1093/ajrccm/aamag162.4283",
+          "Bot wall on https://doi.org/10.1002/nbm.70303",
+          "Bot wall on https://doi.org/10.1016/j.jacig.2026.100733",
+          "Bot wall on https://doi.org/10.1016/s2468-2667(26)00055-1",
+          "Bot wall on https://doi.org/10.1016/j.vaccine.2026.128759",
+          "Bot wall on https://doi.org/10.1002/cam4.71990",
+          "Re-opened 10 items; dropped 1",
+          "OpenAlex kept 38 dropped_low 209 out_of_scope 636"
         ]
       }
     },
@@ -3073,6 +3388,61 @@
           "Incapsula wall on osteopathicmedicine.msu.edu",
           "page confirm failed: IncompleteRead(360175 bytes read)"
         ]
+      },
+      "search_pass": {
+        "finished": "2026-12-15T21:34:43-05:00",
+        "candidates": 47,
+        "kept_new": 2,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 4,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 49",
+          "Query: \"MSU College of Human Medicine\" 2026",
+          "Query: \"College of Osteopathic Medicine\" \"Michigan State\" 2026",
+          "Query: \"College of Nursing\" \"Michigan State University\" 2026",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine 2026",
+          "Query: msutoday.msu.edu \"College of Human Medicine\" 2026",
+          "Query: \"College of Human Medicine\" \"Detroit Free Press\" 2026",
+          "Query: \"College of Human Medicine\" OR \"College of Osteopathic Medicine\" MLive 2026 Michigan State",
+          "Query: \"Michigan State\" \"College of Human Medicine\" \"Lansing State Journal\" 2026",
+          "Query: \"Michigan State\" \"College of Human Medicine\" 2026 \"Detroit News\" OR \"Bridge Michigan\"",
+          "Query: \"College of Human Medicine\" 2026 WKAR OR \"Michigan Public\" OR Crain's OR STAT",
+          "Query: \"College of Nursing\" \"Michigan State\" 2026 appointed OR grant OR award OR dean OR ranking",
+          "Query: \"College of Osteopathic Medicine\" Michigan State 2026 dean OR match OR commencement OR grant OR appointed",
+          "Query: msutoday.msu.edu/news/2026 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: henryfordmsu.org/news 2026 Michigan State",
+          "Query: \"Rx Kids\" OR \"College of Human Medicine\" 2026 \"Bridge Michigan\" OR STAT \"Michigan State\"",
+          "Query: \"College of Human Medicine\" 2026 July OR August OR November OR December Michigan State",
+          "Query: \"Magrath Community Engagement Award\" MSU \"College of Human Medicine\" 2026",
+          "Query: msutoday.msu.edu/news/2026/01 OR msutoday.msu.edu/news/2026/07 OR msutoday.msu.edu/news/2026/12 \"College of Human Medicine\" OR \"College of Nursing\"",
+          "Search URLs already archived 2",
+          "Incapsula wall on healthcare.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on publichealth.msu.edu",
+          "News pages confirmed 25 of 47; campus 31 outside 16 capped 0",
+          "Re-opened 21 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T21:49:46-05:00",
+        "works": 1162,
+        "kept_new": 42,
+        "stopped": true,
+        "notes": [
+          "OpenAlex works 1162 institution I87216513",
+          "Bot wall on https://doi.org/10.1016/j.celrep.2026.117414",
+          "Bot wall on https://doi.org/10.3171/2026.1.jns241395",
+          "Bot wall on https://doi.org/10.1001/jamaoto.2026.1268",
+          "Bot wall on https://doi.org/10.1016/j.jemermed.2026.05.044",
+          "Bot wall on https://doi.org/10.1001/jamadermatol.2026.1697",
+          "Bot wall on https://doi.org/10.1016/j.molcel.2026.06.012",
+          "Re-opened 10 items; dropped 0",
+          "OpenAlex kept 42 dropped_low 200 out_of_scope 909"
+        ]
       }
     },
     "2026-07": {
@@ -3186,6 +3556,65 @@
           "Incapsula wall on osteopathicmedicine.msu.edu",
           "News pages confirmed 12 of 151; campus 136 outside 15 capped 0",
           "Re-opened 9 items; dropped 0"
+        ]
+      },
+      "search_pass": {
+        "finished": "2026-12-15T21:34:43-05:00",
+        "candidates": 47,
+        "kept_new": 1,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 4,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 49",
+          "Query: \"MSU College of Human Medicine\" 2026",
+          "Query: \"College of Osteopathic Medicine\" \"Michigan State\" 2026",
+          "Query: \"College of Nursing\" \"Michigan State University\" 2026",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine 2026",
+          "Query: msutoday.msu.edu \"College of Human Medicine\" 2026",
+          "Query: \"College of Human Medicine\" \"Detroit Free Press\" 2026",
+          "Query: \"College of Human Medicine\" OR \"College of Osteopathic Medicine\" MLive 2026 Michigan State",
+          "Query: \"Michigan State\" \"College of Human Medicine\" \"Lansing State Journal\" 2026",
+          "Query: \"Michigan State\" \"College of Human Medicine\" 2026 \"Detroit News\" OR \"Bridge Michigan\"",
+          "Query: \"College of Human Medicine\" 2026 WKAR OR \"Michigan Public\" OR Crain's OR STAT",
+          "Query: \"College of Nursing\" \"Michigan State\" 2026 appointed OR grant OR award OR dean OR ranking",
+          "Query: \"College of Osteopathic Medicine\" Michigan State 2026 dean OR match OR commencement OR grant OR appointed",
+          "Query: msutoday.msu.edu/news/2026 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: henryfordmsu.org/news 2026 Michigan State",
+          "Query: \"Rx Kids\" OR \"College of Human Medicine\" 2026 \"Bridge Michigan\" OR STAT \"Michigan State\"",
+          "Query: \"College of Human Medicine\" 2026 July OR August OR November OR December Michigan State",
+          "Query: \"Magrath Community Engagement Award\" MSU \"College of Human Medicine\" 2026",
+          "Query: msutoday.msu.edu/news/2026/01 OR msutoday.msu.edu/news/2026/07 OR msutoday.msu.edu/news/2026/12 \"College of Human Medicine\" OR \"College of Nursing\"",
+          "Search URLs already archived 2",
+          "Incapsula wall on healthcare.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on publichealth.msu.edu",
+          "News pages confirmed 25 of 47; campus 31 outside 16 capped 0",
+          "Re-opened 21 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T21:49:46-05:00",
+        "works": 1142,
+        "kept_new": 54,
+        "stopped": true,
+        "notes": [
+          "OpenAlex works 1142 institution I87216513",
+          "Bot wall on https://doi.org/10.1016/j.jaccas.2026.108966",
+          "Bot wall on https://doi.org/10.1016/j.jaad.2026.06.135",
+          "Bot wall on https://doi.org/10.1111/cod.70214",
+          "Bot wall on https://doi.org/10.1016/j.eucr.2026.103536",
+          "Bot wall on https://doi.org/10.1016/j.xnsj.2026.100929",
+          "Bot wall on https://doi.org/10.1001/jamacardio.2026.2435",
+          "Bot wall on https://doi.org/10.1016/j.jvscit.2026.102416",
+          "Bot wall on https://doi.org/10.1016/j.jid.2026.06.673",
+          "Bot wall on https://doi.org/10.1093/jimmun/vkag141.308",
+          "Bot wall on https://doi.org/10.1016/j.ccell.2026.06.022",
+          "Re-opened 10 items; dropped 0",
+          "OpenAlex kept 54 dropped_low 326 out_of_scope 755"
         ]
       }
     },
@@ -3303,6 +3732,60 @@
           "Incapsula wall on osteopathicmedicine.msu.edu",
           "News pages confirmed 7 of 131; campus 124 outside 7 capped 0",
           "Re-opened 1 items; dropped 0"
+        ]
+      },
+      "search_pass": {
+        "finished": "2026-12-15T21:34:43-05:00",
+        "candidates": 47,
+        "kept_new": 1,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 4,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 49",
+          "Query: \"MSU College of Human Medicine\" 2026",
+          "Query: \"College of Osteopathic Medicine\" \"Michigan State\" 2026",
+          "Query: \"College of Nursing\" \"Michigan State University\" 2026",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine 2026",
+          "Query: msutoday.msu.edu \"College of Human Medicine\" 2026",
+          "Query: \"College of Human Medicine\" \"Detroit Free Press\" 2026",
+          "Query: \"College of Human Medicine\" OR \"College of Osteopathic Medicine\" MLive 2026 Michigan State",
+          "Query: \"Michigan State\" \"College of Human Medicine\" \"Lansing State Journal\" 2026",
+          "Query: \"Michigan State\" \"College of Human Medicine\" 2026 \"Detroit News\" OR \"Bridge Michigan\"",
+          "Query: \"College of Human Medicine\" 2026 WKAR OR \"Michigan Public\" OR Crain's OR STAT",
+          "Query: \"College of Nursing\" \"Michigan State\" 2026 appointed OR grant OR award OR dean OR ranking",
+          "Query: \"College of Osteopathic Medicine\" Michigan State 2026 dean OR match OR commencement OR grant OR appointed",
+          "Query: msutoday.msu.edu/news/2026 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: henryfordmsu.org/news 2026 Michigan State",
+          "Query: \"Rx Kids\" OR \"College of Human Medicine\" 2026 \"Bridge Michigan\" OR STAT \"Michigan State\"",
+          "Query: \"College of Human Medicine\" 2026 July OR August OR November OR December Michigan State",
+          "Query: \"Magrath Community Engagement Award\" MSU \"College of Human Medicine\" 2026",
+          "Query: msutoday.msu.edu/news/2026/01 OR msutoday.msu.edu/news/2026/07 OR msutoday.msu.edu/news/2026/12 \"College of Human Medicine\" OR \"College of Nursing\"",
+          "Search URLs already archived 2",
+          "Incapsula wall on healthcare.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on publichealth.msu.edu",
+          "News pages confirmed 25 of 47; campus 31 outside 16 capped 0",
+          "Re-opened 21 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T21:49:46-05:00",
+        "works": 852,
+        "kept_new": 35,
+        "stopped": true,
+        "notes": [
+          "OpenAlex works 852 institution I87216513",
+          "Bot wall on https://doi.org/10.1016/j.jhep.2026.08.017",
+          "Bot wall on https://doi.org/10.1111/bpa.70130",
+          "Bot wall on https://doi.org/10.1080/08982112.2026.2709851",
+          "Bot wall on https://doi.org/10.7759/cureus.114051",
+          "Bot wall on https://doi.org/10.1001/jamanetworkopen.2026.30856",
+          "Re-opened 10 items; dropped 0",
+          "OpenAlex kept 35 dropped_low 183 out_of_scope 630"
         ]
       }
     },
@@ -3422,6 +3905,63 @@
           "News pages confirmed 4 of 120; campus 115 outside 5 capped 0",
           "Re-opened 1 items; dropped 0"
         ]
+      },
+      "search_pass": {
+        "finished": "2026-12-15T21:34:43-05:00",
+        "candidates": 47,
+        "kept_new": 1,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 4,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 49",
+          "Query: \"MSU College of Human Medicine\" 2026",
+          "Query: \"College of Osteopathic Medicine\" \"Michigan State\" 2026",
+          "Query: \"College of Nursing\" \"Michigan State University\" 2026",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine 2026",
+          "Query: msutoday.msu.edu \"College of Human Medicine\" 2026",
+          "Query: \"College of Human Medicine\" \"Detroit Free Press\" 2026",
+          "Query: \"College of Human Medicine\" OR \"College of Osteopathic Medicine\" MLive 2026 Michigan State",
+          "Query: \"Michigan State\" \"College of Human Medicine\" \"Lansing State Journal\" 2026",
+          "Query: \"Michigan State\" \"College of Human Medicine\" 2026 \"Detroit News\" OR \"Bridge Michigan\"",
+          "Query: \"College of Human Medicine\" 2026 WKAR OR \"Michigan Public\" OR Crain's OR STAT",
+          "Query: \"College of Nursing\" \"Michigan State\" 2026 appointed OR grant OR award OR dean OR ranking",
+          "Query: \"College of Osteopathic Medicine\" Michigan State 2026 dean OR match OR commencement OR grant OR appointed",
+          "Query: msutoday.msu.edu/news/2026 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: henryfordmsu.org/news 2026 Michigan State",
+          "Query: \"Rx Kids\" OR \"College of Human Medicine\" 2026 \"Bridge Michigan\" OR STAT \"Michigan State\"",
+          "Query: \"College of Human Medicine\" 2026 July OR August OR November OR December Michigan State",
+          "Query: \"Magrath Community Engagement Award\" MSU \"College of Human Medicine\" 2026",
+          "Query: msutoday.msu.edu/news/2026/01 OR msutoday.msu.edu/news/2026/07 OR msutoday.msu.edu/news/2026/12 \"College of Human Medicine\" OR \"College of Nursing\"",
+          "Search URLs already archived 2",
+          "Incapsula wall on healthcare.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on publichealth.msu.edu",
+          "News pages confirmed 25 of 47; campus 31 outside 16 capped 0",
+          "Re-opened 21 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T21:49:46-05:00",
+        "works": 1188,
+        "kept_new": 37,
+        "stopped": true,
+        "notes": [
+          "OpenAlex works 1188 institution I87216513",
+          "Bot wall on https://doi.org/10.1016/j.jaip.2026.06.010",
+          "Bot wall on https://doi.org/10.1002/mp.70653",
+          "Bot wall on https://doi.org/10.1002/mp.70648",
+          "Bot wall on https://doi.org/10.1016/j.ijrobp.2026.06.1155",
+          "Bot wall on https://doi.org/10.1002/lary.70866",
+          "Bot wall on https://doi.org/10.1200/jco-26-02300",
+          "Bot wall on https://doi.org/10.1001/jamacardio.2026.3823",
+          "Bot wall on https://doi.org/10.7326/annals-26-03792",
+          "Re-opened 11 items; dropped 0",
+          "OpenAlex kept 37 dropped_low 167 out_of_scope 979"
+        ]
       }
     },
     "2026-10": {
@@ -3536,6 +4076,62 @@
           "Wayback candidate URLs 1",
           "News pages confirmed 3 of 117; campus 114 outside 3 capped 0",
           "Re-opened 3 items; dropped 0"
+        ]
+      },
+      "search_pass": {
+        "finished": "2026-12-15T21:34:43-05:00",
+        "candidates": 47,
+        "kept_new": 1,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 4,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 49",
+          "Query: \"MSU College of Human Medicine\" 2026",
+          "Query: \"College of Osteopathic Medicine\" \"Michigan State\" 2026",
+          "Query: \"College of Nursing\" \"Michigan State University\" 2026",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine 2026",
+          "Query: msutoday.msu.edu \"College of Human Medicine\" 2026",
+          "Query: \"College of Human Medicine\" \"Detroit Free Press\" 2026",
+          "Query: \"College of Human Medicine\" OR \"College of Osteopathic Medicine\" MLive 2026 Michigan State",
+          "Query: \"Michigan State\" \"College of Human Medicine\" \"Lansing State Journal\" 2026",
+          "Query: \"Michigan State\" \"College of Human Medicine\" 2026 \"Detroit News\" OR \"Bridge Michigan\"",
+          "Query: \"College of Human Medicine\" 2026 WKAR OR \"Michigan Public\" OR Crain's OR STAT",
+          "Query: \"College of Nursing\" \"Michigan State\" 2026 appointed OR grant OR award OR dean OR ranking",
+          "Query: \"College of Osteopathic Medicine\" Michigan State 2026 dean OR match OR commencement OR grant OR appointed",
+          "Query: msutoday.msu.edu/news/2026 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: henryfordmsu.org/news 2026 Michigan State",
+          "Query: \"Rx Kids\" OR \"College of Human Medicine\" 2026 \"Bridge Michigan\" OR STAT \"Michigan State\"",
+          "Query: \"College of Human Medicine\" 2026 July OR August OR November OR December Michigan State",
+          "Query: \"Magrath Community Engagement Award\" MSU \"College of Human Medicine\" 2026",
+          "Query: msutoday.msu.edu/news/2026/01 OR msutoday.msu.edu/news/2026/07 OR msutoday.msu.edu/news/2026/12 \"College of Human Medicine\" OR \"College of Nursing\"",
+          "Search URLs already archived 2",
+          "Incapsula wall on healthcare.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on publichealth.msu.edu",
+          "News pages confirmed 25 of 47; campus 31 outside 16 capped 0",
+          "Re-opened 21 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T21:49:46-05:00",
+        "works": 1121,
+        "kept_new": 31,
+        "stopped": true,
+        "notes": [
+          "OpenAlex works 1121 institution I87216513",
+          "Bot wall on https://doi.org/10.1016/j.envres.2026.125777",
+          "Bot wall on https://doi.org/10.1016/j.soard.2026.10.001",
+          "Bot wall on https://doi.org/10.1002/cnr2.70719",
+          "Bot wall on https://doi.org/10.1016/j.neuron.2026.09.010",
+          "Bot wall on https://doi.org/10.1016/j.jgo.2026.104653",
+          "Bot wall on https://doi.org/10.1111/ijd.70751",
+          "Bot wall on https://doi.org/10.1016/s0140-6736(26)01767-8",
+          "Re-opened 11 items; dropped 0",
+          "OpenAlex kept 31 dropped_low 199 out_of_scope 889"
         ]
       }
     },
@@ -3654,6 +4250,61 @@
           "News pages confirmed 3 of 115; campus 114 outside 1 capped 0",
           "Re-opened 2 items; dropped 0"
         ]
+      },
+      "search_pass": {
+        "finished": "2026-12-15T21:34:43-05:00",
+        "candidates": 47,
+        "kept_new": 2,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 4,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 49",
+          "Query: \"MSU College of Human Medicine\" 2026",
+          "Query: \"College of Osteopathic Medicine\" \"Michigan State\" 2026",
+          "Query: \"College of Nursing\" \"Michigan State University\" 2026",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine 2026",
+          "Query: msutoday.msu.edu \"College of Human Medicine\" 2026",
+          "Query: \"College of Human Medicine\" \"Detroit Free Press\" 2026",
+          "Query: \"College of Human Medicine\" OR \"College of Osteopathic Medicine\" MLive 2026 Michigan State",
+          "Query: \"Michigan State\" \"College of Human Medicine\" \"Lansing State Journal\" 2026",
+          "Query: \"Michigan State\" \"College of Human Medicine\" 2026 \"Detroit News\" OR \"Bridge Michigan\"",
+          "Query: \"College of Human Medicine\" 2026 WKAR OR \"Michigan Public\" OR Crain's OR STAT",
+          "Query: \"College of Nursing\" \"Michigan State\" 2026 appointed OR grant OR award OR dean OR ranking",
+          "Query: \"College of Osteopathic Medicine\" Michigan State 2026 dean OR match OR commencement OR grant OR appointed",
+          "Query: msutoday.msu.edu/news/2026 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: henryfordmsu.org/news 2026 Michigan State",
+          "Query: \"Rx Kids\" OR \"College of Human Medicine\" 2026 \"Bridge Michigan\" OR STAT \"Michigan State\"",
+          "Query: \"College of Human Medicine\" 2026 July OR August OR November OR December Michigan State",
+          "Query: \"Magrath Community Engagement Award\" MSU \"College of Human Medicine\" 2026",
+          "Query: msutoday.msu.edu/news/2026/01 OR msutoday.msu.edu/news/2026/07 OR msutoday.msu.edu/news/2026/12 \"College of Human Medicine\" OR \"College of Nursing\"",
+          "Search URLs already archived 2",
+          "Incapsula wall on healthcare.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on publichealth.msu.edu",
+          "News pages confirmed 25 of 47; campus 31 outside 16 capped 0",
+          "Re-opened 21 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T21:49:46-05:00",
+        "works": 848,
+        "kept_new": 36,
+        "stopped": true,
+        "notes": [
+          "OpenAlex works 848 institution I87216513",
+          "Bot wall on https://doi.org/10.1016/j.jhep.2026.10.021",
+          "Bot wall on https://doi.org/10.1016/s2665-9913(26)00312-7",
+          "Bot wall on https://doi.org/10.1002/lary.71049",
+          "Bot wall on https://doi.org/10.1016/j.outlook.2026.102939",
+          "Bot wall on https://doi.org/10.1177/19427891261510857",
+          "Bot wall on https://doi.org/10.1002/alr.70312",
+          "Re-opened 10 items; dropped 0",
+          "OpenAlex kept 36 dropped_low 181 out_of_scope 629"
+        ]
       }
     },
     "2026-12": {
@@ -3744,6 +4395,56 @@
           "Wayback candidate URLs 2",
           "Incapsula wall on humanmedicine.msu.edu",
           "News pages confirmed 0 of 114; campus 114 outside 0 capped 0"
+        ]
+      },
+      "search_pass": {
+        "finished": "2026-12-15T21:34:43-05:00",
+        "candidates": 47,
+        "kept_new": 0,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 4,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 49",
+          "Query: \"MSU College of Human Medicine\" 2026",
+          "Query: \"College of Osteopathic Medicine\" \"Michigan State\" 2026",
+          "Query: \"College of Nursing\" \"Michigan State University\" 2026",
+          "Query: \"Henry Ford\" \"Michigan State\" medicine 2026",
+          "Query: msutoday.msu.edu \"College of Human Medicine\" 2026",
+          "Query: \"College of Human Medicine\" \"Detroit Free Press\" 2026",
+          "Query: \"College of Human Medicine\" OR \"College of Osteopathic Medicine\" MLive 2026 Michigan State",
+          "Query: \"Michigan State\" \"College of Human Medicine\" \"Lansing State Journal\" 2026",
+          "Query: \"Michigan State\" \"College of Human Medicine\" 2026 \"Detroit News\" OR \"Bridge Michigan\"",
+          "Query: \"College of Human Medicine\" 2026 WKAR OR \"Michigan Public\" OR Crain's OR STAT",
+          "Query: \"College of Nursing\" \"Michigan State\" 2026 appointed OR grant OR award OR dean OR ranking",
+          "Query: \"College of Osteopathic Medicine\" Michigan State 2026 dean OR match OR commencement OR grant OR appointed",
+          "Query: msutoday.msu.edu/news/2026 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: henryfordmsu.org/news 2026 Michigan State",
+          "Query: \"Rx Kids\" OR \"College of Human Medicine\" 2026 \"Bridge Michigan\" OR STAT \"Michigan State\"",
+          "Query: \"College of Human Medicine\" 2026 July OR August OR November OR December Michigan State",
+          "Query: \"Magrath Community Engagement Award\" MSU \"College of Human Medicine\" 2026",
+          "Query: msutoday.msu.edu/news/2026/01 OR msutoday.msu.edu/news/2026/07 OR msutoday.msu.edu/news/2026/12 \"College of Human Medicine\" OR \"College of Nursing\"",
+          "Search URLs already archived 2",
+          "Incapsula wall on healthcare.msu.edu",
+          "Incapsula wall on osteopathicmedicine.msu.edu",
+          "Incapsula wall on humanmedicine.msu.edu",
+          "Incapsula wall on publichealth.msu.edu",
+          "News pages confirmed 25 of 47; campus 31 outside 16 capped 0",
+          "Re-opened 21 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
+      },
+      "openalex_pass": {
+        "finished": "2026-12-15T21:49:46-05:00",
+        "works": 0,
+        "kept_new": 0,
+        "stopped": true,
+        "notes": [
+          "OpenAlex 2026-12-01 status 429",
+          "OpenAlex stopped at 2026-12-01 status 429",
+          "OpenAlex works 0 institution I87216513",
+          "OpenAlex kept 0 dropped_low 0 out_of_scope 0"
         ]
       }
     }

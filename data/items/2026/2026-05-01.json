@@ -1,0 +1,177 @@
+{
+  "date": "2026-05-01",
+  "items": [
+    {
+      "id": "20260501-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [
+        "Ashley E Akrami"
+      ],
+      "type": "publication",
+      "headline": "Updated trends in the global prevalence and burden of mental disorders, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023",
+      "summary": "Ashley E Akrami at the College of Osteopathic Medicine published a paper in The Lancet.",
+      "sources": [
+        {
+          "name": "The Lancet",
+          "url": "https://doi.org/10.1016/s0140-6736(26)00519-2",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20260501-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Indermeet Kohli",
+        "Henry W. Lim"
+      ],
+      "type": "publication",
+      "headline": "From Ultraviolet to Visible Light: Emerging Concepts in Comprehensive Photoprotection",
+      "summary": "Indermeet Kohli and colleagues at the College of Human Medicine published a paper in Photodermatology Photoimmunology & Photomedicine.",
+      "sources": [
+        {
+          "name": "Photodermatology Photoimmunology & Photomedicine",
+          "url": "https://doi.org/10.1111/phpp.70098",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260501-003",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Fabrice Mowbray",
+        "Joseph Miller"
+      ],
+      "type": "publication",
+      "headline": "Overlooking Barriers to Safe and Effective Emergency Department Discharge",
+      "summary": "Fabrice Mowbray and colleagues in Nursing at the College of Nursing published a paper in Academic Emergency Medicine.",
+      "sources": [
+        {
+          "name": "Academic Emergency Medicine",
+          "url": "https://doi.org/10.1111/acem.70320",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260501-004",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "D Worku",
+        "Sara Gezahegn"
+      ],
+      "type": "publication",
+      "headline": "Mixed Septic and Bland Pulmonary Emboli With Cavitary Lung Lesions in a Patient With Complicated Rectal Adenocarcinoma",
+      "summary": "D Worku and colleagues at the College of Human Medicine published a paper in American Journal of Respiratory and Critical Care Medicine.",
+      "sources": [
+        {
+          "name": "American Journal of Respiratory and Critical Care Medicine",
+          "url": "https://doi.org/10.1093/ajrccm/aamag162.4283",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260501-005",
+      "college": "Human Medicine",
+      "department": "Integrative Biology",
+      "people": [
+        "Kyle Miller"
+      ],
+      "type": "publication",
+      "headline": "Neuronal degeneration: Axons bend without breaking by controlling microtubule motion",
+      "summary": "Kyle Miller in Integrative Biology at the College of Human Medicine published a paper in Current Biology.",
+      "sources": [
+        {
+          "name": "Current Biology",
+          "url": "https://doi.org/10.1016/j.cub.2026.04.019",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20260501-006",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": [
+        "Dawit Worku"
+      ],
+      "type": "publication",
+      "headline": "When Chemotherapy Breathes Trouble: Gemcitabine Lung Injury Mimicking ARDS in a Rare Renal Medullary Carcinoma",
+      "summary": "Dawit Worku in Internal Medicine at the College of Human Medicine published a paper in American Journal of Respiratory and Critical Care Medicine.",
+      "sources": [
+        {
+          "name": "American Journal of Respiratory and Critical Care Medicine",
+          "url": "https://doi.org/10.1093/ajrccm/aamag162.2922",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260501-007",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Nadeed Sadique"
+      ],
+      "type": "publication",
+      "headline": "Interlaminar versus sublaminar lumbar decompression: a retrospective study on patient satisfaction as measured by PROMIS outcomes",
+      "summary": "Nadeed Sadique at the College of Human Medicine published a paper in Journal of Spine Surgery.",
+      "sources": [
+        {
+          "name": "Journal of Spine Surgery",
+          "url": "https://doi.org/10.21037/jss-25-159",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

@@ -22,6 +22,36 @@
       "score_reason": "Source tier 1 40; type 0; extra outlets 0; significance 12; recency 5.",
       "flag": "risk",
       "confidence": "medium"
+    },
+    {
+      "id": "20260429-002",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Joshua Emakhu",
+        "Indra Adrianto",
+        "Andrew Bossick",
+        "Joseph Miller",
+        "Albert Levin",
+        "Wan‐Ting Su"
+      ],
+      "type": "publication",
+      "headline": "Early emergency department decision support for heart failure hospitalization using triage-level unstructured and structured data: a retrospective cohort study",
+      "summary": "Joshua Emakhu and colleagues in Epidemiology and Biostatistics at the College of Human Medicine published a paper in BMC Medical Informatics and Decision Making.",
+      "sources": [
+        {
+          "name": "BMC Medical Informatics and Decision Making",
+          "url": "https://doi.org/10.1186/s12911-026-03481-6",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

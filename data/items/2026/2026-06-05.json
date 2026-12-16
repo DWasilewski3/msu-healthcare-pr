@@ -1,0 +1,55 @@
+{
+  "date": "2026-06-05",
+  "items": [
+    {
+      "id": "20260605-001",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "people": [
+        "Joshua Reynolds"
+      ],
+      "type": "press-release",
+      "headline": "Researchers Train AI for Second Opinions on Skin Soft Tissue Infections | Henry Ford + MSU",
+      "summary": "There is no diagnostic tool to help medical professionals determine which conditions require hospitalization for intravenous antibiotics and which can be treated with medicine at home, so treatment becomes a subjective decision, according to Joshua Reynolds, M.D., an emergency medicine physician and associate professor at the Michigan State University College of Human Medicine. Joshua Reynolds said \"Throughout the history of medicine, we’ve relied on clinicians recognizing these four signs of inflammation, but physical diagnosis is hampered by variations in skin color and other underlying conditions\".",
+      "sources": [
+        {
+          "name": "Henry Ford Health + MSU",
+          "url": "https://henryfordmsu.org/news-and-events/news/2026/06/researchers-train-ai-for-second-opinions-on-skin-soft-tissue-infections",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260605-002",
+      "college": "Human Medicine",
+      "department": "Health Policy and Health Services",
+      "people": [
+        "Arjun Teotia"
+      ],
+      "type": "publication",
+      "headline": "Scrolling into substance use: Social media use frequency and substance use among U.S. high school students",
+      "summary": "Arjun Teotia in Health Policy and Health Services at the College of Human Medicine published a paper in Drug and Alcohol Dependence Reports.",
+      "sources": [
+        {
+          "name": "Drug and Alcohol Dependence Reports",
+          "url": "https://doi.org/10.1016/j.dadr.2026.100453",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

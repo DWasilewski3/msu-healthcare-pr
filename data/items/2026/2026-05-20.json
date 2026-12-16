@@ -1,0 +1,60 @@
+{
+  "date": "2026-05-20",
+  "items": [
+    {
+      "id": "20260520-001",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Daniel W. Griepp",
+        "Daniel A. Carr",
+        "Gustavo M. Anton",
+        "Jeffrey P. Turnbull",
+        "Joshua Caskey",
+        "Noah Elagamy"
+      ],
+      "type": "publication",
+      "headline": "Cervical Sagittal Alignment and Patient-Reported Outcomes in Posterior Cervical Fusion: A Longitudinal Comparative Cohort Study",
+      "summary": "Daniel W. Griepp and colleagues in Neurosurgery at the College of Human Medicine published a paper in The International Journal of Spine Surgery.",
+      "sources": [
+        {
+          "name": "The International Journal of Spine Surgery",
+          "url": "https://doi.org/10.14444/8892",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260520-002",
+      "college": "Human Medicine",
+      "department": "Dermatology",
+      "people": [
+        "David M. Ozog"
+      ],
+      "type": "publication",
+      "headline": "How We Do It: Botulinum Toxin as an Adjunct to Improve Full-Thickness Skin Graft Survival of the Distal Digit",
+      "summary": "David M. Ozog in Dermatology at the College of Human Medicine published a paper in Dermatologic Surgery.",
+      "sources": [
+        {
+          "name": "Dermatologic Surgery",
+          "url": "https://doi.org/10.1097/dss.0000000000005194",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

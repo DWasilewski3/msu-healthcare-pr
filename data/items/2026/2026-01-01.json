@@ -1,0 +1,372 @@
+{
+  "date": "2026-01-01",
+  "items": [
+    {
+      "id": "20260101-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Amarnath Rambhatla"
+      ],
+      "type": "publication",
+      "headline": "Global Andrology Forum Clinical Guidelines on Antioxidant Use in the Treatment of Male Infertility",
+      "summary": "Amarnath Rambhatla at the College of Human Medicine published a paper in The World Journal of Men s Health.",
+      "sources": [
+        {
+          "name": "The World Journal of Men s Health",
+          "url": "https://doi.org/10.5534/wjmh.250290",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260101-002",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Fabrice Mowbray",
+        "Satheesh Gunaga",
+        "Joseph Miller",
+        "Sunita Ghosh"
+      ],
+      "type": "publication",
+      "headline": "Mismatch Between Emergency Physician Follow‐Up Recommendations and Primary Care Visit Attendance Among Older Adults: A Retrospective Cohort Study",
+      "summary": "Fabrice Mowbray and colleagues in Nursing at the College of Nursing published a paper in Academic Emergency Medicine.",
+      "sources": [
+        {
+          "name": "Academic Emergency Medicine",
+          "url": "https://doi.org/10.1111/acem.70232",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260101-003",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Tobias Walbert",
+        "Hwasoo Shin",
+        "Lonni R Schultz",
+        "David Nerenz",
+        "James Snyder",
+        "D Mohn"
+      ],
+      "type": "publication",
+      "headline": "Electronic assessment of health-related quality of life in glioblastoma patients using the EORTC-QLQ-C30/EORTC-BN20 and the PROMIS system in clinical practice",
+      "summary": "Tobias Walbert and colleagues in Public Health Sciences at the College of Human Medicine published a paper in Neuro-Oncology Advances.",
+      "sources": [
+        {
+          "name": "Neuro-Oncology Advances",
+          "url": "https://doi.org/10.1093/noajnl/vdag055",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260101-004",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "people": [
+        "Laasya Koduri",
+        "Shivani Anandhasenthil",
+        "Lisa Zou",
+        "Ripla Arora",
+        "Annmarie Vilkins"
+      ],
+      "type": "publication",
+      "headline": "The gap between prevalence of primary dysmenorrhea and available treatment strategies",
+      "summary": "Laasya Koduri and colleagues in Obstetrics, Gynecology and Reproductive Biology at the College of Human Medicine published a paper in Reproduction and Fertility.",
+      "sources": [
+        {
+          "name": "Reproduction and Fertility",
+          "url": "https://doi.org/10.1530/raf-25-0103",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260101-005",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Tobias Walbert"
+      ],
+      "type": "publication",
+      "headline": "Combination of metronomic oral pazopanib and topotecan for recurrent glioblastoma with and without previous bevacizumab: Results from a phase 2 clinical trial",
+      "summary": "Tobias Walbert in Neurosurgery at the College of Human Medicine published a paper in Neuro-Oncology Advances.",
+      "sources": [
+        {
+          "name": "Neuro-Oncology Advances",
+          "url": "https://doi.org/10.1093/noajnl/vdaf261",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260101-006",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Nirajan Budhathoki"
+      ],
+      "type": "publication",
+      "headline": "On Generalized Inverse Pareto Family of Distributions: Properties and Applications",
+      "summary": "Nirajan Budhathoki in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Journal of Probability and Statistics.",
+      "sources": [
+        {
+          "name": "Journal of Probability and Statistics",
+          "url": "https://doi.org/10.1155/jpas/5176530",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260101-007",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Nirajan Budhathoki"
+      ],
+      "type": "publication",
+      "headline": "Modeling COVID‐19 Outcomes Using a New Extended Inverse Burr Distribution",
+      "summary": "Nirajan Budhathoki in Epidemiology and Biostatistics at the College of Human Medicine published a paper in Journal of Probability and Statistics.",
+      "sources": [
+        {
+          "name": "Journal of Probability and Statistics",
+          "url": "https://doi.org/10.1155/jpas/9920669",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260101-008",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Jamie Roberman"
+      ],
+      "type": "publication",
+      "headline": "Missed Opportunities for Pre-Exposure Prophylaxis Initiation in Persons with Newly Diagnosed HIV Infection at Henry Ford Health",
+      "summary": "Jamie Roberman in Public Health Sciences at the College of Human Medicine published a paper in Open Forum Infectious Diseases.",
+      "sources": [
+        {
+          "name": "Open Forum Infectious Diseases",
+          "url": "https://doi.org/10.1093/ofid/ofaf695.534",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "low",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260101-009",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "people": [
+        "Joseph Miller",
+        "Fiona Clowney"
+      ],
+      "type": "publication",
+      "headline": "Thromboelastography Associates to Decreased Plasma Transfusions in the Medical Intensive Care Unit: A Retrospective Study",
+      "summary": "Joseph Miller and colleagues in Emergency Medicine at the College of Human Medicine published a paper in Critical Care Research and Practice.",
+      "sources": [
+        {
+          "name": "Critical Care Research and Practice",
+          "url": "https://doi.org/10.1155/ccrp/5575261",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260101-010",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Nirajan Budhathoki"
+      ],
+      "type": "publication",
+      "headline": "Prevalence and Factors Associated With Severe Obesity Among U.S. Adults: A Cross‐Sectional Study",
+      "summary": "Nirajan Budhathoki in Public Health Sciences at the College of Human Medicine published a paper in Journal of Obesity.",
+      "sources": [
+        {
+          "name": "Journal of Obesity",
+          "url": "https://doi.org/10.1155/jobe/3831008",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260101-011",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Bhavya Tikaria",
+        "Aaron Wasserman",
+        "Bana Abolibdeh",
+        "Charles Hong"
+      ],
+      "type": "publication",
+      "headline": "Optimization of Small-Molecule Wnt Pathway Activation with CHIR99021 for Human Induced Pluripotent Stem Cell Differentiation to Cardiomyocytes.",
+      "summary": "Bhavya Tikaria and colleagues in Medicine at the College of Human Medicine published a paper in PubMed.",
+      "sources": [
+        {
+          "name": "PubMed",
+          "url": "https://openalex.org/W7163719621",
+          "tier": 2
+        }
+      ],
+      "score": 23,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260101-012",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "people": [
+        "Li Zhang",
+        "Ye Xiong",
+        "Michael Chopp",
+        "Yanlu Zhang",
+        "Liang Chen"
+      ],
+      "type": "publication",
+      "headline": "Therapeutic Effects of N -Acetyl-Seryl-Aspartyl-Lysyl-Proline on Functional Recovery in Male and Female Rats after Traumatic Brain Injury",
+      "summary": "Li Zhang and colleagues in Physiology at the College of Human Medicine published a paper in Neurotrauma Reports.",
+      "sources": [
+        {
+          "name": "Neurotrauma Reports",
+          "url": "https://doi.org/10.1177/2689288x261480487",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20260101-013",
+      "college": "Human Medicine",
+      "department": "Pharmacology and Toxicology",
+      "people": [
+        "Norbert E. Kaminski"
+      ],
+      "type": "risk",
+      "headline": "Erratum: Retraction of the landmark glyphosate safety publication by Williams, Kroes and Munro (2000) should be reversed.",
+      "summary": "A correction notice was published for work involving Norbert E. Kaminski in Pharmacology and Toxicology at the College of Human Medicine. The notice is recorded as negative coverage, with no judgment added beyond what the source says.",
+      "sources": [
+        {
+          "name": "PubMed Central",
+          "url": "https://openalex.org/W7212016471",
+          "tier": 2
+        }
+      ],
+      "score": 35,
+      "score_reason": "Source tier 2 18; type 0; extra outlets 0; significance 12; recency 5.",
+      "flag": "risk",
+      "confidence": "low"
+    },
+    {
+      "id": "20260101-014",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Nirajan Budhathoki"
+      ],
+      "type": "publication",
+      "headline": "Food Away From Home and Body Mass Index: Insights From a Quantile Regression Analysis of NHANES 2011–2020",
+      "summary": "Nirajan Budhathoki in Epidemiology and Biostatistics at the College of Human Medicine published a paper in BioMed Research International.",
+      "sources": [
+        {
+          "name": "BioMed Research International",
+          "url": "https://doi.org/10.1155/bmri/6298673",
+          "tier": 3
+        }
+      ],
+      "score": 15,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

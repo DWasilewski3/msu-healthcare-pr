@@ -22,6 +22,31 @@
       "score_reason": "Source tier 1 40; type 0; extra outlets 0; significance 12; recency 5.",
       "flag": "risk",
       "confidence": "high"
+    },
+    {
+      "id": "20260910-002",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Shengfang Song",
+        "Yaqun Yuan",
+        "Zhehui Luo",
+        "Honglei Chen"
+      ],
+      "type": "publication",
+      "headline": "High Pesticide Exposure Events and Self-Reported and Measured Olfactory Dysfunction",
+      "summary": "Shengfang Song and colleagues in Epidemiology and Biostatistics at the College of Human Medicine published a paper in JAMA Otolaryngology–Head & Neck Surgery.",
+      "sources": [
+        {
+          "name": "JAMA Otolaryngology–Head & Neck Surgery",
+          "url": "https://doi.org/10.1001/jamaoto.2026.2605",
+          "tier": 1
+        }
+      ],
+      "score": 70,
+      "score_reason": "Source tier 1 40; type 25; extra outlets 0; significance 0; recency 5.",
+      "flag": "none",
+      "confidence": "high"
     }
   ]
 }
