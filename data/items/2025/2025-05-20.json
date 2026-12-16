@@ -47,6 +47,39 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250520-003",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "MSU Health Care Ranked Among 2025 Best Employers",
+      "summary": "MSU Health Care - based in East Lansing - is the only Michigan health care company to appear among the for 2025. Becker's Hospital Review said \"the organization offers 100% free healthcare for employees and dependents, a 10% 401(k) contribution and discounted tuition, leading to increased workforce stability and satisfaction.\".",
+      "sources": [
+        {
+          "name": "975now.com",
+          "url": "https://975now.com/ixp/694/p/msu-healthcare-top-workplace-2025/",
+          "tier": 3
+        },
+        {
+          "name": "witl.com",
+          "url": "https://witl.com/msu-healthcare-top-workplace-2025/",
+          "tier": 3
+        },
+        {
+          "name": "wmmq.com",
+          "url": "https://wmmq.com/ixp/694/p/msu-healthcare-top-workplace-2025/",
+          "tier": 3
+        }
+      ],
+      "score": 33,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 15; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

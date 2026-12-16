@@ -1,0 +1,25 @@
+{
+  "date": "2025-05-07",
+  "items": [
+    {
+      "id": "20250507-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "What are Ozempic feet ? All about the latest side effect of GLP - 1 medications",
+      "summary": "hellomagazine.com published a story involving the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "hellomagazine.com",
+          "url": "https://www.hellomagazine.com/healthandbeauty/health-and-fitness/830514/what-are-ozempic-feet-all-about-the-latest-side-effect-of-glp-1-medications/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

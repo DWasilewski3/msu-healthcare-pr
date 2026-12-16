@@ -99,6 +99,28 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250512-005",
+      "college": "Human Medicine",
+      "department": "Earth and Environmental Sciences",
+      "people": [
+        "Julie Libarkin"
+      ],
+      "type": "news",
+      "headline": "MSU researchers , administrators cope with estimated $82 million lost in funding cuts",
+      "summary": "— Photo by Donté Smith | The State News Julie Libarkin is waiting for the other shoe to drop. Julie Libarkin said \"I feel it physically in my body\".",
+      "sources": [
+        {
+          "name": "statenews.com",
+          "url": "https://statenews.com/article/2025/05/msu-researchers-administrators-cope-with-estimated-82-million-lost-in-funding-cuts",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

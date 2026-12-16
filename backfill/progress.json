@@ -1652,7 +1652,32 @@
         "Bot wall on https://doi.org/10.1093/sleep/zsaf090.0477",
         "Bot wall on https://doi.org/10.1093/aje/kwaf110",
         "Re-opened 18 items; dropped 10"
-      ]
+      ],
+      "news_pass": {
+        "finished": "2026-12-15T19:01:48-05:00",
+        "candidates": 15,
+        "kept_new": 7,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 3,
+        "dropped_unverified": 0,
+        "notes": [
+          "GDELT query 4 status 429",
+          "GDELT candidates 26",
+          "EurekAlert query 0 links 50",
+          "EurekAlert query 1 links 12",
+          "EurekAlert query 2 links 50",
+          "EurekAlert query 3 links 0",
+          "EurekAlert candidates 112",
+          "Wayback humanmedicine.msu.edu/news/* status 0",
+          "Wayback osteopathicmedicine.msu.edu/news* status 0",
+          "Wayback nursing.msu.edu/news* status 200",
+          "Wayback henryfordmsu.org/news* status 0",
+          "Wayback candidate URLs 3",
+          "News pages confirmed 15 of 141; campus 115 outside 26 capped 0",
+          "Re-opened 8 items; dropped 1"
+        ]
+      }
     },
     "2025-06": {
       "status": "done",

@@ -53,6 +53,46 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250515-003",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Study links long COVID brain fog to inflammation and stress markers",
+      "summary": "news-medical.net published a story involving the College of Human Medicine. Judith Arnetz said \"Although this is a small study and more work needs to be done, from a clinical application standpoint, physicians potentially can identify individuals who are struggling sooner and provide wrap-around care that could be helpful to them\".",
+      "sources": [
+        {
+          "name": "news-medical.net",
+          "url": "https://www.news-medical.net/news/20250515/Study-links-long-COVID-brain-fog-to-inflammation-and-stress-markers.aspx",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20250515-004",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Study provides insight into long COVID symptoms",
+      "summary": "yahoo.com published a story involving the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "yahoo.com",
+          "url": "https://www.yahoo.com/news/study-provides-insight-long-covid-204314138.html",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

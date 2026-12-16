@@ -50,6 +50,29 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250514-003",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Ingham County : Vaccination triggered false positive measles test for Michigan baby",
+      "summary": "Her infection was reported April 14, and she exposed others at multiple locations in Lansing, East Lansing and Okemos, including at a farmers market, a preschool/day care center, a restaurant, a hospital emergency department and a building on the Michigan State University campus. Nike Shoyinka said \"This situation is a reminder of why timely vaccination is so important\".",
+      "sources": [
+        {
+          "name": "yahoo.com",
+          "url": "https://www.yahoo.com/news/ingham-county-vaccination-triggered-false-145744746.html",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }
