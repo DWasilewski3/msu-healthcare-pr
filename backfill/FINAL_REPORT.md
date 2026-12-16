@@ -1,34 +1,34 @@
 # Backfill final report
 
-Window: 2024-01-01 through 2026-12-13. Threshold stayed at 25 for 2024, 2025, and 2026. Year pages are under the 15 MB limit, so the threshold was not raised.
+Window: 2024-01-01 through 2026-12-13. Threshold stayed at 25 for publications. A later news pass kept verified campus headlines, press releases, and outside coverage even when the score was under 25. Year pages are under the 15 MB limit, so nothing was dropped to shrink them.
 
 | Year | HTML size |
 | --- | ---: |
-| 2024 | 312 KB |
-| 2025 | 654 KB |
-| 2026 | 160 KB |
+| 2024 | 399 KB |
+| 2025 | 731 KB |
+| 2026 | 209 KB |
 
-Kept items are the scored records in `data/items/`. Dropped counts are `dropped_low_score` from `backfill/progress.json`. Risk items and Henry Ford Health + MSU items were kept even when the score was under 25.
+Kept items are the scored records in `data/items/`. Dropped counts are `dropped_low_score` from the publication pass in `backfill/progress.json`. Risk items, Henry Ford Health + MSU items, and verified news and press releases were kept even when the score was under 25.
 
 ## Totals
 
-532 items kept. 4,007 items dropped under the score threshold.
+658 items kept. The publication pass dropped 4,007 items under the score threshold. The news pass did not add to that drop count.
 
 | Year | Kept | Dropped under 25 | Risk | Henry Ford Health + MSU |
 | --- | ---: | ---: | ---: | ---: |
-| 2024 | 145 | 1,512 | 12 | 107 |
-| 2025 | 333 | 1,848 | 9 | 259 |
-| 2026 | 54 | 647 | 7 | 37 |
+| 2024 | 196 | 1,512 | 12 | 112 |
+| 2025 | 381 | 1,848 | 9 | 263 |
+| 2026 | 81 | 647 | 7 | 42 |
 
-2026 covers January through 13 December. The newest backfill day file is 2026-11-20. December 1-13 2026 produced no kept items.
+2026 covers January through 13 December. The newest backfill day file is 2026-11-30. December 1-13 2026 produced no kept items.
 
 ### By type
 
 | Year | Publication | Risk | News | Press release | Appointment |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 2024 | 129 | 12 | 4 | 0 | 0 |
-| 2025 | 320 | 9 | 2 | 1 | 1 |
-| 2026 | 44 | 7 | 3 | 0 | 0 |
+| 2024 | 129 | 12 | 48 | 7 | 0 |
+| 2025 | 320 | 9 | 46 | 5 | 1 |
+| 2026 | 44 | 7 | 22 | 8 | 0 |
 
 No kept item has type grant, award, conference, or social.
 
@@ -36,9 +36,9 @@ No kept item has type grant, award, conference, or social.
 
 | Year | Human Medicine | Osteopathic Medicine | Nursing |
 | --- | ---: | ---: | ---: |
-| 2024 | 122 | 23 | 0 |
-| 2025 | 299 | 30 | 4 |
-| 2026 | 49 | 3 | 2 |
+| 2024 | 161 | 31 | 4 |
+| 2025 | 340 | 37 | 4 |
+| 2026 | 70 | 6 | 5 |
 
 ## Top 10 scores by year
 
@@ -103,7 +103,7 @@ Official social accounts were left uncovered. Collection would have required a l
 
 Pediatrics, Surgery, and Emergency Medicine remain thin. The reference list already records those directories as gaps, and a bare department name was not assigned to a college when Human Medicine and Osteopathic Medicine both use it.
 
-Nursing is 0 items in 2024, 4 in 2025, and 2 in 2026. PubMed was queried for the College of Nursing. Almost all of those papers scored under 25.
+Nursing is 4 items in 2024, 4 in 2025, and 5 in 2026. PubMed was queried for the College of Nursing. Almost all of those papers scored under 25. The news pass added the 2024 nursing items and three of the 2026 items.
 
 Grants were queried through NIH RePORTER, NSF, and the first page of USAspending. Non-competing NIH awards under $1 million were omitted. No kept item has type grant or award. Many health-college awards could not be tied to one of the three colleges from the agency text.
 
@@ -111,23 +111,31 @@ OpenAlex uses institution `I87216513`, one day at a time. The free daily budget 
 
 CourtListener returned 401 because the public search requires a token. A few months timed out instead. No court records were added.
 
-MSU Today on the Wayback Machine timed out or returned 503 on most months. College of Osteopathic Medicine article pages often returned an Incapsula wall, which was left as a gap. Nursing news CDX results were essentially empty.
+MSU Today on the Wayback Machine failed or returned an empty CDX result on 29 months. The nursing news CDX failed or was empty on 35 months. Henry Ford Health + MSU news failed on 20 months. Human Medicine CDX failed on 17 months and Osteopathic Medicine CDX failed on 13. A second cache name was used when a saved 200 response was not CDX JSON. Live pages on humanmedicine.msu.edu hit an Incapsula wall on 19 months, and osteopathicmedicine.msu.edu did on 23 months. Those walls were not bypassed.
 
-GDELT returned 429 on many queries. Wires that named Henry Ford and Michigan State without naming one of the three colleges were not filed.
+GDELT returned 429 on 71 queries. Wires that named Henry Ford and Michigan State without naming one of the three colleges were not filed. EurekAlert's quoted institution search is not limited to one month, so the release list was cached once and reused. A release was kept only when the opened page named Michigan State and the date fell in the window. The College of Nursing query often returned no links.
 
 Europe PMC timed out on 13 months. bioRxiv or medRxiv timed out on 8 months. Those months kept the other sources. Publisher DOI pages sometimes returned 401 or 403. Items with a PMID were checked on PubMed. API-confirmed publications without a PMID were kept, and the bot wall was noted.
 
 Fifty kept items have confidence low. They stayed because the item otherwise met a keep rule.
 
+## News pass
+
+The publication months were not rebuilt. A news-only pass appended stories to the existing day files and left every existing id in place. Campus and press-release URLs were opened without the old 45-page cap. Outside pages were capped at 80 per month after sorting by outlet tier. A new story whose title matched an existing publication was merged onto that item instead of filed again. In this run, no title matched closely enough to merge, so the new stories are their own items.
+
+A quote is copied into `summary` only when the opened page contains the sentence and a nearby attribution (`said`, `says`, or `according to`) with a person's name. A job title in front of the name is skipped. A last name is used only when that person's full name appears once on the same page. If either the words or the speaker is missing, the quote is left out. 59 stories include a quote: 20 in 2024, 25 in 2025, and 14 in 2026. 118 of the 136 news and press-release items scored under 25 and were kept because the page was verified.
+
+Official college hosts supply the college when the article text does not name one: `humanmedicine.msu.edu` is Human Medicine, `osteopathicmedicine.msu.edu` is Osteopathic Medicine, and `nursing.msu.edu` is Nursing. MSU Today, Henry Ford Health + MSU, and outside outlets still need a college phrase or a single health-unit department in the page text.
+
 ## Validation and push
 
-`python scripts/validate.py` reported `Validated 312 data files.` `python scripts/build_site.py` wrote `site/2024/index.html`, `site/2025/index.html`, `site/2026/index.html`, and `site/index.html`. The year selector lists 2026, 2025, and 2024.
+`python scripts/validate.py` reported `Validated 387 data files.` `python scripts/build_site.py` wrote `site/2024/index.html` (408,745 bytes), `site/2025/index.html` (748,998 bytes), and `site/2026/index.html` (213,962 bytes). The year selector lists 2026, 2025, and 2024.
 
-Each month was committed as `Backfill YYYY-MM` and pushed to `origin/main`. Two extra commits titled `backfill data` contain cached response files that were still untracked when a later commit ran. Day files dated 2026-12-14 and 2026-12-15 belong to the daily bot and were left in place. No item id collides. `data/state.json` is set to `last_run` `2026-12-14T00:00:00-05:00`, `last_item_date` `2026-11-20`, and `cursor` `backfill-complete-2026-12-13`.
+Publication months were committed as `Backfill YYYY-MM`. News months were committed as `Backfill news YYYY-MM` and pushed to `origin/main`. Day files dated 2026-12-14 and 2026-12-15 belong to the daily bot and were left in place. No item id collides. `data/state.json` is set to `last_run` `2026-12-14T00:00:00-05:00`, `last_item_date` `2026-11-30`, and `cursor` `backfill-complete-2026-12-13`.
 
 ## For David to review
 
-- The daily bot has already written 2026-12-14 and 2026-12-15. `last_item_date` is the newest backfill day, 2026-11-20. Before the next daily run, decide whether the bot should start after 2026-12-15 so it does not rewrite November and December.
+- The daily bot has already written 2026-12-14 and 2026-12-15. `last_item_date` is the newest backfill day, 2026-11-30. Before the next daily run, decide whether the bot should start after 2026-12-15 so it does not rewrite November and December.
 - 451 names in `backfill/people-found-not-in-reference.json` are on kept items and are absent from `data/researchers.json`.
 - Several score-70 papers are weak PR stories that stayed because the reference lists an author in a health college and the paper shows Michigan State. Examples include the nanoparticle protein-corona paper, the genome-wide association paper, and "Adaptability to climate change is difficult to predict."
 - The author correction on cerebral palsy scored 70 because it sits in a flagship journal.
