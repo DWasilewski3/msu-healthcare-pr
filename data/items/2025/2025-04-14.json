@@ -1,0 +1,25 @@
+{
+  "date": "2025-04-14",
+  "items": [
+    {
+      "id": "20250414-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "Announcing the One Health Council and task forces | Office of the President",
+      "summary": "As I shared earlier this semester , Michigan State is uniquely positioned to help solve the world’s biggest challenges by embracing an integrated approach — one that recognizes the profound interconnectedness of human, animal, plant and environmental health.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://president.msu.edu/communications/2025/04/2025-04-15-announcing-the-one-health-council-and-task-force",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

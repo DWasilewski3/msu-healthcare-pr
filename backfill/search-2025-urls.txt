@@ -1,0 +1,89 @@
+# Query: "MSU College of Human Medicine" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01
+https://msutoday.msu.edu/news/2025/02/one-team-one-health-strengthen-unify-health-sciences
+https://msutoday.msu.edu/news/2025/02/henry-ford-msu-researchers-collaborate-pancreatic-cancer
+https://msutoday.msu.edu/news/2025/02/rx-kids-celebrates-programs-first-birthday
+https://msutoday.msu.edu/news/2025/03/faculty-view-michigan-needs-more-primary-care-doctors-julie-phillips
+https://msutoday.msu.edu/news/2025/03/msu-medical-students-celebrate-match-day-2025-across-michigan
+https://msutoday.msu.edu/news/2025/03/msu-researchers-make-progress-toward-non-hormonal-treatment-for-endometriosis
+https://msutoday.msu.edu/news/2025/04/school-based-asthma-therapy-improves-student-health-lowers-medical-costs
+https://msutoday.msu.edu/news/2025/06/a-community-approach-to-street-medicine-in-traverse-city
+
+# Query: "Michigan State University" "College of Human Medicine" June 2025 after:2025-06-01 before:2025-07-01
+https://www.wcmu.org/local-regional-news/2025-06-13/go-to-the-people-msu-street-medicine-program-on-the-move-in-northern-michigan
+
+# Query: "MSU College of Human Medicine" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01
+https://msutoday.msu.edu/news/2025/08/expanding-public-health-footprint-in-downtown-flint
+https://msutoday.msu.edu/news/2025/08/flint-registry-secures-federal-funding
+https://msutoday.msu.edu/news/2025/09/msu-medical-schools-welcome-nearly-500-aspiring-physicians
+https://msutoday.msu.edu/news/2025/09/supratik-rayamajhi-recommended-as-interim-dean-of-college-of-human-medicine
+https://msutoday.msu.edu/news/2025/11/rx-kids-launches-in-six-wayne-county-cities
+https://msutoday.msu.edu/news/2025/11/rx-kids-linked-to-civic-engagement
+https://msutoday.msu.edu/news/2025/12/msu-scientists-create-first-human-heart-organoid-to-replicate-a-fib
+
+# Query: msutoday.msu.edu/news/2025/10 "College of Human Medicine" OR "College of Nursing" OR "Osteopathic Medicine"
+https://msutoday.msu.edu/news/2025/10/a-passion-for-rural-health-brings-medical-students-to-midland-campus
+https://msutoday.msu.edu/news/2025/10/msu-pediatric-researcher-receives-nih-directors-transformative-research-award
+https://msutoday.msu.edu/news/2025/10/at-least-1-in-6-pregnant-michigan-women-uses-cannabis
+https://msutoday.msu.edu/news/2025/10/how-northwest-michigan-preschoolers-learn-to-like-fruits-vegetables-mindfulness
+
+# Query: "Michigan State" "College of Osteopathic Medicine" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01
+https://msutoday.msu.edu/news/2025/04/early-assurance-program-osteopathic-medicine
+
+# Query: "Michigan State" "College of Osteopathic Medicine" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01
+https://msutoday.msu.edu/news/2025/07/msu-osteopathic-medicine-program-makes-history-do-demand-grows
+
+# Query: nursing.msu.edu news 2025 (January OR February OR March OR April OR May OR June) dean OR grant OR ranking OR appointed after:2025-01-01 before:2025-07-01
+https://nursing.msu.edu/news-events/news/2025/01/75
+https://nursing.msu.edu/news-events/news/2025/02/college-jumps-8-spots-in-research-rankings
+https://nursing.msu.edu/news-events/news/2025/05/1st-msu-research-foundation-professor-in-college-history-named
+https://nursing.msu.edu/news-events/news/2025/05/crna-program-receives-reaccreditation
+https://msutoday.msu.edu/news/2025/05/rose-program-cuts-rates-of-postpartum-depression-in-half-while-saving-money
+
+# Query: nursing.msu.edu news 2025 (July OR August OR September OR October OR November OR December) dean OR grant OR ranking OR appointed after:2025-07-01 before:2026-01-01
+https://nursing.msu.edu/news-events/news/2025/08/college-of-nursing-honors-summer-graduates-at-pinning-ceremony
+https://msutoday.msu.edu/news/2025/09/college-of-nursing-honors-summer-graduates-at-pinning-ceremony
+https://nursing.msu.edu/news-events/news/2025/09/bsn-program-jumps-11-spots-in-rankings
+https://nursing.msu.edu/news-events/news/2025/09/researcher-receives-prestigious-public-health-award
+https://nursing.msu.edu/news-events/news/2025/11/a-homecoming-75-years-in-the-making
+https://nursing.msu.edu/news-events/news/2025/11/faculty-member-named-mi-nurse-practitioner-of-the-year
+
+# Query: henryfordmsu.org/news 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01
+https://henryfordmsu.org/news-and-events/news/2025/01/new-clinical-agreement-furthers-michigan-state-university-and-henry-ford-health-partnership
+https://henryfordmsu.org/news-and-events/news/2025/02/partnership-commemorates-four-years-of-continued-growth-and-success
+https://henryfordmsu.org/news-and-events/news/2025/02/henry-ford-and-msu-researchers-collaborate-to-shift-pancreatic-cancer-outlook-from-bleak-to-bright
+https://henryfordmsu.org/news-and-events/news/2025/02/support-the-ryse-med-program-and-become-a-mentor-today
+https://henryfordmsu.org/news-and-events/news/2025/03/the-next-generation-of-msu-medical-students-match-at-henry-ford-health
+https://henryfordmsu.org/news-and-events/news/2025/03/henry-ford-physician-and-msu-doctoral-students-develop-innovative-medical-communication-solution
+https://henryfordmsu.org/news-and-events/news/2025/04/msu-do-students-to-begin-new-clinical-training-at-henry-ford
+https://henryfordmsu.org/news-and-events/news/2025/04/innovation-symposium-elevates-strategic-collaboration
+https://henryfordmsu.org/news-and-events/news/2025/05/henry-ford-and-msu-research-center-celebrates-another-milestone-with-beam-signing
+https://henryfordmsu.org/news-and-events/news/2025/05/a-spartan-dedicated-to-the-health-of-michiganders
+https://henryfordmsu.org/news-and-events/news/2025/06/henry-ford--and-msu-celebrate-milestone-moment-in-research-center-construction
+https://henryfordmsu.org/news-and-events/news/2025/06/henry-ford-and-msu-welcomes-pioneering-cancer-physician-scientist
+
+# Query: henryfordmsu.org/news 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01
+https://henryfordmsu.org/news-and-events/news/2025/07/henry-ford-and-msu-launch-innovation-hub
+https://henryfordmsu.org/news-and-events/news/2025/07/henry-ford-and-msu-researchers-study-head-and-neck-cancer-with-new-$3m-grant
+https://henryfordmsu.org/news-and-events/news/2025/07/msu-college-of-human-medicine-names-six-interim-department-chairs
+https://henryfordmsu.org/news-and-events/news/2025/09/leadership-academy-aims-to-foster-innovation-and-collaboration
+https://henryfordmsu.org/news-and-events/news/2025/10/henry-ford-and-msu-partnership-recognized-at-msu-homecoming
+https://henryfordmsu.org/news-and-events/news/2025/11/high-school-students-learn-that-a-career-in-medicine-is-possible
+https://henryfordmsu.org/news-and-events/news/2025/12/catalyzing-collaboration---2025-neuroscience-seed-funding-recipients
+
+# Query: site:statenews.com ("College of Human Medicine" OR "College of Nursing" OR "Osteopathic Medicine" OR "Henry Ford") 2025
+https://statenews.com/article/2025/02/msu-to-consider-combining-colleges-of-human-medicine-and-osteopathic-medicine
+https://statenews.com/article/2025/02/msu-college-of-osteopathic-medicine-honors-black-legacies-at-annual-lecture-series
+https://statenews.com/article/2025/03/headline-msu-college-accused-of-soliciting-fees-for-applications-it-never-reviews
+https://statenews.com/article/2025/09/msu-college-of-human-medicine-dean-resigns
+https://statenews.com/article/2025/09/provost-talks-budget-cuts-layoffs-one-team-one-health
+https://statenews.com/article/2025/11/guest-commentary-college-of-nursing-deserves-a-future-as-bold-as-its-past
+
+# Query: site:michiganpublic.org ("College of Human Medicine" OR "College of Nursing" OR "Rx Kids" OR "Henry Ford Health") "Michigan State" 2025
+https://www.michiganpublic.org/health/2025-02-14/moms-babies-in-parts-of-the-upper-peninsula-will-now-get-cash-aid
+https://www.michiganpublic.org/health/2025-03-17/cash-aid-program-for-moms-babies-expanding-to-pontiac
+https://www.michiganpublic.org/health/2025-08-20/wayne-oakland-county-communities-to-give-cash-aid-to-pregnant-moms-babies
+
+# Query: site:president.msu.edu ("One Team, One Health" OR "health sciences" OR "College of Nursing" OR "College of Human Medicine" OR "Henry Ford") 2025
+https://president.msu.edu/communications/2025/02/2025-02-27-health-sciences
+https://president.msu.edu/communications/2025/04/2025-04-15-announcing-the-one-health-council-and-task-force
+https://president.msu.edu/communications/2025/06/2025-06-19-health-offices-realignment

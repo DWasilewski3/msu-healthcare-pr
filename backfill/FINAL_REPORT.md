@@ -4,20 +4,20 @@ Window: 2024-01-01 through 2026-12-13. Threshold stayed at 25 for publications. 
 
 | Year | HTML size |
 | --- | ---: |
-| 2024 | 456 KB |
-| 2025 | 735 KB |
-| 2026 | 1,036 KB |
+| 2024 | 458 KB |
+| 2025 | 825 KB |
+| 2026 | 1,037 KB |
 
 Kept items are the scored records in `data/items/`. Dropped counts are `dropped_low_score` from the publication pass in `backfill/progress.json`. Risk items, Henry Ford Health + MSU items, and verified news and press releases were kept even when the score was under 25.
 
 ## Totals
 
-1,134 items kept. Publication scoring dropped 6,236 items under the score threshold. Of those, 2,229 are 2026 OpenAlex papers under the floor. The news pass did not add to that drop count.
+1,176 items kept. Publication scoring dropped 6,236 items under the score threshold. Of those, 2,229 are 2026 OpenAlex papers under the floor. The news pass did not add to that drop count.
 
 | Year | Kept | Dropped under 25 | Risk | Henry Ford Health + MSU |
 | --- | ---: | ---: | ---: | ---: |
-| 2024 | 222 | 1,512 | 12 | 114 |
-| 2025 | 382 | 1,848 | 9 | 263 |
+| 2024 | 223 | 1,512 | 12 | 114 |
+| 2025 | 423 | 1,848 | 9 | 276 |
 | 2026 | 530 | 2,876 | 11 | 394 |
 
 2026 covers January through 13 December. The newest backfill day file is 2026-11-30. December 1-13 2026 produced no kept items. OpenAlex stopped on 1 December 2026 with status 429, before any December day was read.
@@ -26,8 +26,8 @@ Kept items are the scored records in `data/items/`. Dropped counts are `dropped_
 
 | Year | Publication | Risk | News | Press release | Appointment |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 2024 | 129 | 12 | 49 | 32 | 0 |
-| 2025 | 320 | 9 | 46 | 5 | 2 |
+| 2024 | 129 | 12 | 49 | 33 | 0 |
+| 2025 | 320 | 9 | 47 | 43 | 4 |
 | 2026 | 471 | 11 | 22 | 25 | 1 |
 
 No kept item has type grant, award, conference, or social.
@@ -36,8 +36,8 @@ No kept item has type grant, award, conference, or social.
 
 | Year | Human Medicine | Osteopathic Medicine | Nursing |
 | --- | ---: | ---: | ---: |
-| 2024 | 173 | 41 | 8 |
-| 2025 | 340 | 37 | 5 |
+| 2024 | 173 | 41 | 9 |
+| 2025 | 367 | 42 | 14 |
 | 2026 | 468 | 41 | 21 |
 
 ## Top 10 scores by year
@@ -103,7 +103,7 @@ Official social accounts were left uncovered. Collection would have required a l
 
 Pediatrics, Surgery, and Emergency Medicine remain thin. The reference list already records those directories as gaps, and a bare department name was not assigned to a college when Human Medicine and Osteopathic Medicine both use it.
 
-Nursing is 8 items in 2024, 5 in 2025, and 21 in 2026. PubMed was queried for the College of Nursing. Almost all of those papers scored under 25. The news pass added the 2024 nursing items. The web search added the interim-dean notes, the research-funding ranking, and the U.S. News climb. The OpenAlex refill added the rest of the 2026 nursing papers.
+Nursing is 9 items in 2024, 14 in 2025, and 21 in 2026. PubMed was queried for the College of Nursing. Almost all of those papers scored under 25. The news pass added the 2024 nursing items. The web search added the interim-dean notes, the research-funding ranking, and the U.S. News climb. The OpenAlex refill added the rest of the 2026 nursing papers. The 2025 search added the 75-year history, the nurse-anesthesiology reaccreditation, and the Research Foundation professor note.
 
 Grants were queried through NIH RePORTER, NSF, and the first page of USAspending. Non-competing NIH awards under $1 million were omitted. No kept item has type grant or award. Many health-college awards could not be tied to one of the three colleges from the agency text.
 
@@ -164,9 +164,15 @@ The same search pass was run for 2024 after the 2026 refill. OpenAlex was still 
 
 Incapsula hosts were not requested again. MLive, Lansing State Journal, Michigan Public, STAT, and president.msu.edu did not return a 2024 story that could be opened. Hits that did not confirm were not filed. Day files 2026-12-14 and 2026-12-15 were not edited.
 
+## 2025 web search
+
+The same search pass was run for 2025. OpenAlex was still rate-limited, so no new papers were appended. 64 new https URLs were opened. 57 confirmed, 42 stories were added, and 2 were merged into items already on file. One of the new stories, the College of Nursing 75th anniversary, is filed on 2024-12-31. The 2025 stories include Rx Kids in Flint and six Wayne County cities, Match Day, the early-assurance pathway, the interim Human Medicine dean recommendation, six interim department chairs, the nurse-anesthesiology reaccreditation, and the first Research Foundation professor in the College of Nursing.
+
+Incapsula hosts were not requested again. Detroit Free Press, MLive, Detroit News, Lansing State Journal, and Bridge Michigan headlines were not collected as URLs. WKAR, STAT, and Crain's Detroit did not return a 2025 story that could be opened. Hits that did not confirm were not filed. Day files 2026-12-14 and 2026-12-15 were not edited.
+
 ## Validation and push
 
-`python scripts/validate.py` reported `Validated 565 data files.` `python scripts/build_site.py` wrote `site/2024/index.html` (466,858 bytes), `site/2025/index.html` (752,428 bytes), and `site/2026/index.html` (1,061,342 bytes). The year selector lists 2026, 2025, and 2024. `site/2026/index.html` is under the 15 MB stop.
+`python scripts/validate.py` reported `Validated 583 data files.` `python scripts/build_site.py` wrote `site/2024/index.html` (468,939 bytes), `site/2025/index.html` (844,987 bytes), and `site/2026/index.html` (1,061,492 bytes). The year selector lists 2026, 2025, and 2024. `site/2026/index.html` is under the 15 MB stop.
 
 Publication months were committed as `Backfill YYYY-MM`. News months were committed as `Backfill news YYYY-MM` and pushed to `origin/main`. The search and OpenAlex refill is committed with this report. Day files dated 2026-12-14 and 2026-12-15 belong to the daily bot and were left in place. No item id collides. `data/state.json` is set to `last_run` `2026-12-14T00:00:00-05:00`, `last_item_date` `2026-11-30`, and `cursor` `backfill-complete-2026-12-13`. `last_item_date` was not moved, because no new backfill day after 2026-11-30 falls on or before 2026-12-13.
 

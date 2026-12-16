@@ -73,6 +73,29 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250805-004",
+      "college": "Human Medicine",
+      "department": "MSU-Hurley Children's Hospital Pediatric Public Health Initiative",
+      "people": [
+        "Mona Hanna",
+        "Nicole Jones"
+      ],
+      "type": "press-release",
+      "headline": "MSU’s Flint Registry secures federal funding to continue public health work in the community | MSUToday",
+      "summary": "Congressionally allocated and Department of Health and Human Services–supported, the Flint Registry is grant-funded by the Centers for Disease Control and Prevention to the Michigan State University College of Human Medicine Charles Stewart Mott Department of Public Health . This grant renewal is a win for public health in Flint and nationwide. said Mona Hanna , pediatrician and associate dean for Public Health at the MSU College of Human Medicine. Mona Hanna said \"We are so grateful to the CDC and our congressional leaders for ensuring that we can continue this critical work\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/08/flint-registry-secures-federal-funding",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

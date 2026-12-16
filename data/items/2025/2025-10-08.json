@@ -62,6 +62,29 @@
       "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
       "flag": "none",
       "confidence": "medium"
+    },
+    {
+      "id": "20251008-004",
+      "college": "Human Medicine",
+      "department": "College of Human Medicine (college-level appointment)",
+      "people": [
+        "Emily Linnert",
+        "Keith English"
+      ],
+      "type": "press-release",
+      "headline": "MSU pediatric researcher receives NIH Director’s Transformative Research Award | MSUToday",
+      "summary": "Keith English, chair of the College of Human Medicine’s Department of Pediatrics and Human Development, said the project has a lot of potential. said English. Keith English said \"This is a major advance in understanding how neurons communicate with each other\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/10/msu-pediatric-researcher-receives-nih-directors-transformative-research-award",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

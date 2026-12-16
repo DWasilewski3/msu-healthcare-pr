@@ -73,6 +73,32 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250623-004",
+      "college": "Human Medicine",
+      "department": "Radiation Oncology",
+      "people": [
+        "Benjamin Movsas",
+        "Adnan Munkarah"
+      ],
+      "type": "press-release",
+      "headline": "Henry Ford + MSU Welcomes Pioneering Cancer Physician-Scientist | Henry Ford + MSU",
+      "summary": "He will also hold a dual academic appointment in the Department of Radiology at Michigan State University’s College of Osteopathic Medicine as a professor.",
+      "sources": [
+        {
+          "name": "Henry Ford Health + MSU",
+          "url": "https://henryfordmsu.org/news-and-events/news/2025/06/henry-ford-and-msu-welcomes-pioneering-cancer-physician-scientist",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

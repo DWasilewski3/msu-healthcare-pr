@@ -522,6 +522,29 @@
       "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
       "flag": "none",
       "confidence": "medium"
+    },
+    {
+      "id": "20250501-022",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Gayle Lourens",
+        "Leigh Small"
+      ],
+      "type": "press-release",
+      "headline": "CRNA program receives reaccreditation | College of Nursing",
+      "summary": "The Michigan State University College of Nursing’s Nurse Anesthesiology program recently received re-accreditation for 10 years from the Council on Accreditation for Nurse Anesthesia Programs. Program Director Gayle Lourens said accreditation confirms the program meets or exceeds national standards and prepares graduates to enter the profession as certified registered nurse anesthetists.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://nursing.msu.edu/news-events/news/2025/05/crna-program-receives-reaccreditation",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

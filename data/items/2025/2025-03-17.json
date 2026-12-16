@@ -1,0 +1,27 @@
+{
+  "date": "2025-03-17",
+  "items": [
+    {
+      "id": "20250317-001",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "people": [
+        "Julie Phillips"
+      ],
+      "type": "press-release",
+      "headline": "Faculty voice: Michigan needs more primary care doctors | MSUToday",
+      "summary": "Julie Phillips is a family medicine physician at MSU Health Care and chair of MSU College of Human Medicine’s Department of Family Medicine.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/03/faculty-view-michigan-needs-more-primary-care-doctors-julie-phillips",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

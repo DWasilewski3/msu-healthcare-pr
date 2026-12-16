@@ -1,0 +1,28 @@
+{
+  "date": "2025-10-13",
+  "items": [
+    {
+      "id": "20251013-001",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "Henry Ford + MSU Partnership Recognized at MSU Homecoming | Henry Ford + MSU",
+      "summary": "Joining Hubbard on the field before kick-off was Michigan State University President Kevin M. Guskiewicz, Ph.D., Henry Ford Health President and CEO Bob Riney and Henry Ford + MSU Chief Administrative Officer Teri Grieb.",
+      "sources": [
+        {
+          "name": "Henry Ford Health + MSU",
+          "url": "https://henryfordmsu.org/news-and-events/news/2025/10/henry-ford-and-msu-partnership-recognized-at-msu-homecoming",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

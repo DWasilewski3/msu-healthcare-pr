@@ -27,6 +27,28 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20251113-002",
+      "college": "Human Medicine",
+      "department": "MSU-Hurley Children's Hospital Pediatric Public Health Initiative",
+      "people": [
+        "Mona Hanna"
+      ],
+      "type": "press-release",
+      "headline": "Rx Kids linked to higher civic engagement, voter turnout | MSUToday",
+      "summary": "Mona Hanna , director of Rx Kids and associate dean for public health at the MSU College of Human Medicine . To date, the program has reached nearly 4,000 in 17 Michigan communities and inspired a $270 million MSU grant in the fiscal year 2026 state of Michigan budget.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/11/rx-kids-linked-to-civic-engagement",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "date": "2025-11-09",
+  "items": [
+    {
+      "id": "20251109-001",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Joshua Winowiecki",
+        "Leigh Small"
+      ],
+      "type": "press-release",
+      "headline": "A homecoming 75 years in the making | College of Nursing",
+      "summary": "The weekend was a homecoming 75 years in the making, celebrating the generations of College of Nursing faculty, staff, students and alumni who have played a role in advancing the health of individuals and communities since 1950. said Dean Leigh Small. Leigh Small said \"We were proud to come together during the Homecoming Weekend and many associated college events to share some amazing stories and reflect on our 75-year history. It was wonderful to honor the many achievements of our Spartan Nurse community\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://nursing.msu.edu/news-events/news/2025/11/a-homecoming-75-years-in-the-making",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

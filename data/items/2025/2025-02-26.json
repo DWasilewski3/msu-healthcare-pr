@@ -26,6 +26,26 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250226-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "Reimagining Michigan State University health sciences | Office of the President",
+      "summary": "The report offers several bold options for MSU’s health sciences strategy, positioning the university as a model for addressing complex health challenges and advancing medical education, research and clinical services as one team.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://president.msu.edu/communications/2025/02/2025-02-27-health-sciences",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "date": "2025-05-29",
+  "items": [
+    {
+      "id": "20250529-001",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "people": [
+        "Jennifer Johnson"
+      ],
+      "type": "press-release",
+      "headline": "ROSE program cuts rates of postpartum depression in half while saving money | MSUToday",
+      "summary": "Five randomized clinical studies have demonstrated that the ROSE program prevents half of cases of postpartum depression, a remarkable feat. reported one participant who received early and successful treatment for PPD thanks to her knowledge from ROSE. For researcher Jennifer Johnson, wider use of the ROSE program is an obvious next step when the success rate is so high.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/05/rose-program-cuts-rates-of-postpartum-depression-in-half-while-saving-money",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

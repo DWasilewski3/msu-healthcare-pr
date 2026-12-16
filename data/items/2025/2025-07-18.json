@@ -1,0 +1,61 @@
+{
+  "date": "2025-07-18",
+  "items": [
+    {
+      "id": "20250718-001",
+      "college": "Human Medicine",
+      "department": "Dermatology",
+      "people": [
+        "Qing-Sheng Mi",
+        "Dohun Pyeon",
+        "Steven Chang",
+        "Benjamin Movsas"
+      ],
+      "type": "press-release",
+      "headline": "New $3M Grant Allows Henry Ford + MSU Researchers to Study the Impact of HPV on Head and Neck Cancers | Henry Ford + MSU",
+      "summary": "Researchers from Henry Ford Health + Michigan State University Health Sciences have been awarded a $3 million grant from the National Institute of Dental and Craniofacial Research to study new treatments for patients who have head and neck cancer caused by the human papillomavirus, or HPV. said Dohun Pyeon, Ph.D., professor of microbiology, genetics, and immunology in the MSU College of Human Medicine and College of Natural Science and principal investigator on this research. Dohun Pyeon said \"HPVs cause most cervical cancers and approximately 25% of head and neck cancers, and that number is rising sharply\".",
+      "sources": [
+        {
+          "name": "Henry Ford Health + MSU",
+          "url": "https://henryfordmsu.org/news-and-events/news/2025/07/henry-ford-and-msu-researchers-study-head-and-neck-cancer-with-new-$3m-grant",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20250718-002",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Steven Kalkanis",
+        "Aron Sousa",
+        "Benjamin Movsas",
+        "Craig G. Rogers"
+      ],
+      "type": "appointment",
+      "headline": "MSU College of Human Medicine Names Six Interim Department Chairs | Henry Ford + MSU",
+      "summary": "They will serve in pivotal roles and help develop the medical school’s newly established departments as part of the Henry Ford Health + Michigan State University Health Sciences partnership. said Aron Sousa, M.D., Henry Ford + MSU board member and dean of the College of Human Medicine. Aron Sousa said \"I’m proud to welcome six renowned physicians to the ranks\".",
+      "sources": [
+        {
+          "name": "Henry Ford Health + MSU",
+          "url": "https://henryfordmsu.org/news-and-events/news/2025/07/msu-college-of-human-medicine-names-six-interim-department-chairs",
+          "tier": 3
+        }
+      ],
+      "score": 35,
+      "score_reason": "Source tier 3 10; type 12; extra outlets 0; significance 8; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}

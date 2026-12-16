@@ -130,6 +130,32 @@
       "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
       "flag": "none",
       "confidence": "medium"
+    },
+    {
+      "id": "20250227-007",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "people": [
+        "Jennifer Johnson",
+        "Jeffrey MacKeigan"
+      ],
+      "type": "press-release",
+      "headline": "One Team, One Health initiative to strengthen, unify MSU Health Sciences | MSUToday",
+      "summary": "The council’s report offers several bold options for reimagining MSU’s health sciences strategy, positioning the university as a model for addressing complex health challenges and advancing health and wellness as one team.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/02/one-team-one-health-strengthen-unify-health-sciences",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

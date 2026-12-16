@@ -20,6 +20,29 @@
       "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
       "flag": "none",
       "confidence": "medium"
+    },
+    {
+      "id": "20251015-002",
+      "college": "Human Medicine",
+      "department": "College of Human Medicine (college-level appointment)",
+      "people": [
+        "Emily Linnert",
+        "Ban Al-Sahab"
+      ],
+      "type": "press-release",
+      "headline": "At least 1 in 6 pregnant Michigan women uses cannabis | MSUToday",
+      "summary": "The American College of Obstetricians and Gynecologists recommends against cannabis use during pregnancy and while breastfeeding. said lead researcher Ban Al-Sahab , assistant professor in the Department of Family Medicine in the College of Human Medicine. Ban Al-Sahab said \"With increased legalization, cannabis becomes more accessible, affordable and perceived as safe\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/10/at-least-1-in-6-pregnant-michigan-women-uses-cannabis",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

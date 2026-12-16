@@ -1,0 +1,28 @@
+{
+  "date": "2025-08-26",
+  "items": [
+    {
+      "id": "20250826-001",
+      "college": "Human Medicine",
+      "department": "MSU-Hurley Children's Hospital Pediatric Public Health Initiative",
+      "people": [
+        "Josh Kennedy",
+        "Aron Sousa"
+      ],
+      "type": "press-release",
+      "headline": "MSU College of Human Medicine expands public health footprint in downtown Flint | MSUToday",
+      "summary": "The Michigan State University College of Human Medicine , along with community partners, cut the ribbon on its expanded public health research facility in downtown Flint today.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/08/expanding-public-health-footprint-in-downtown-flint",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

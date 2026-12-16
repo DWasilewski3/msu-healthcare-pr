@@ -28,6 +28,29 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250225-002",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Leigh Small",
+        "Susan Buchholz"
+      ],
+      "type": "press-release",
+      "headline": "College jumps 8 spots in research rankings | College of Nursing",
+      "summary": "The college’s ranking has jumped 34 spots since 2020 and is the second-highest NIH-funded college of nursing in the state. said Susan Buchholz, the college’s associate dean for research. Susan Buchholz said \"The Blue Ridge rankings set the bar for excellence in national research, and with the support of the Nursing Research Office team, our scholars have led the college from a ranking of 69 in 2020 to a high of 35 this year\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://nursing.msu.edu/news-events/news/2025/02/college-jumps-8-spots-in-research-rankings",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

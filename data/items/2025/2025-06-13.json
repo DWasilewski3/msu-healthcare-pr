@@ -51,6 +51,29 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250613-003",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "people": [
+        "David Klee",
+        "Kelly Clark"
+      ],
+      "type": "news",
+      "headline": "'Go to the people': MSU Street Medicine program on the move in northern Michigan",
+      "summary": "David Klee is the community associate dean of the MSU College of Human Medicine Traverse City campus and associate program director for the MSU-affiliated Munson Family Residency Program. David Klee said \"We want to have connection between our medical, our mental health groups and our housing groups\".",
+      "sources": [
+        {
+          "name": "www.wcmu.org",
+          "url": "https://www.wcmu.org/local-regional-news/2025-06-13/go-to-the-people-msu-street-medicine-program-on-the-move-in-northern-michigan",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

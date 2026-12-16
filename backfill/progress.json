@@ -1637,31 +1637,31 @@
         ]
       },
       "search_pass_refill": {
-        "finished": "2026-12-15T22:22:56-05:00",
-        "candidates": 38,
-        "kept_new": 5,
+        "finished": "2026-12-15T22:44:44-05:00",
+        "candidates": 64,
+        "kept_new": 1,
         "merged_into_existing": 0,
         "dropped_low_score": 0,
-        "dropped_not_in_scope": 3,
+        "dropped_not_in_scope": 13,
         "dropped_unverified": 0,
         "notes": [
-          "Search URLs listed 38",
-          "Query: \"MSU College of Human Medicine\" 2024",
-          "Query: site:msutoday.msu.edu \"College of Human Medicine\" 2024",
-          "Query: site:msutoday.msu.edu/news/2024 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
-          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2024",
-          "Query: site:msutoday.msu.edu \"Osteopathic Medicine\" 2024",
-          "Query: site:msutoday.msu.edu \"College of Nursing\" 2024",
-          "Query: \"Henry Ford\" \"Michigan State\" medicine OR nursing OR partnership 2024",
-          "Query: henryfordmsu.org/news 2024",
-          "Query: site:msutoday.msu.edu \"Rx Kids\" 2024",
-          "Query: site:freep.com \"College of Human Medicine\" 2024",
-          "Query: site:wkar.org \"Henry Ford\" \"Michigan State\" 2024",
-          "Query: site:detroitnews.com \"Henry Ford\" \"Michigan State\" 2024",
-          "Query: site:crainsdetroit.com \"Henry Ford\" \"Michigan State\" 2024",
+          "Search URLs listed 64",
+          "Query: \"MSU College of Human Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State University\" \"College of Human Medicine\" June 2025 after:2025-06-01 before:2025-07-01",
+          "Query: \"MSU College of Human Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: msutoday.msu.edu/news/2025/10 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: nursing.msu.edu news 2025 (January OR February OR March OR April OR May OR June) dean OR grant OR ranking OR appointed after:2025-01-01 before:2025-07-01",
+          "Query: nursing.msu.edu news 2025 (July OR August OR September OR October OR November OR December) dean OR grant OR ranking OR appointed after:2025-07-01 before:2026-01-01",
+          "Query: henryfordmsu.org/news 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: henryfordmsu.org/news 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: site:statenews.com (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\" OR \"Henry Ford\") 2025",
+          "Query: site:michiganpublic.org (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Rx Kids\" OR \"Henry Ford Health\") \"Michigan State\" 2025",
+          "Query: site:president.msu.edu (\"One Team, One Health\" OR \"health sciences\" OR \"College of Nursing\" OR \"College of Human Medicine\" OR \"Henry Ford\") 2025",
           "Search URLs already archived 0",
-          "News pages confirmed 30 of 38; campus 29 outside 9 capped 0",
-          "Re-opened 27 items; dropped 0",
+          "News pages confirmed 57 of 64; campus 54 outside 10 capped 0",
+          "Re-opened 44 items; dropped 0",
           "Drop counts are for the whole search, not this month alone."
         ]
       }
@@ -1749,6 +1749,35 @@
           "News pages confirmed 5 of 141; campus 135 outside 6 capped 0",
           "Re-opened 2 items; dropped 0"
         ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:44:44-05:00",
+        "candidates": 64,
+        "kept_new": 0,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 13,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 64",
+          "Query: \"MSU College of Human Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State University\" \"College of Human Medicine\" June 2025 after:2025-06-01 before:2025-07-01",
+          "Query: \"MSU College of Human Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: msutoday.msu.edu/news/2025/10 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: nursing.msu.edu news 2025 (January OR February OR March OR April OR May OR June) dean OR grant OR ranking OR appointed after:2025-01-01 before:2025-07-01",
+          "Query: nursing.msu.edu news 2025 (July OR August OR September OR October OR November OR December) dean OR grant OR ranking OR appointed after:2025-07-01 before:2026-01-01",
+          "Query: henryfordmsu.org/news 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: henryfordmsu.org/news 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: site:statenews.com (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\" OR \"Henry Ford\") 2025",
+          "Query: site:michiganpublic.org (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Rx Kids\" OR \"Henry Ford Health\") \"Michigan State\" 2025",
+          "Query: site:president.msu.edu (\"One Team, One Health\" OR \"health sciences\" OR \"College of Nursing\" OR \"College of Human Medicine\" OR \"Henry Ford\") 2025",
+          "Search URLs already archived 0",
+          "News pages confirmed 57 of 64; campus 54 outside 10 capped 0",
+          "Re-opened 44 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
       }
     },
     "2025-02": {
@@ -1832,6 +1861,35 @@
           "Incapsula wall on osteopathicmedicine.msu.edu",
           "News pages confirmed 19 of 190; campus 162 outside 28 capped 0",
           "Re-opened 15 items; dropped 1"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:44:44-05:00",
+        "candidates": 64,
+        "kept_new": 5,
+        "merged_into_existing": 1,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 13,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 64",
+          "Query: \"MSU College of Human Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State University\" \"College of Human Medicine\" June 2025 after:2025-06-01 before:2025-07-01",
+          "Query: \"MSU College of Human Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: msutoday.msu.edu/news/2025/10 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: nursing.msu.edu news 2025 (January OR February OR March OR April OR May OR June) dean OR grant OR ranking OR appointed after:2025-01-01 before:2025-07-01",
+          "Query: nursing.msu.edu news 2025 (July OR August OR September OR October OR November OR December) dean OR grant OR ranking OR appointed after:2025-07-01 before:2026-01-01",
+          "Query: henryfordmsu.org/news 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: henryfordmsu.org/news 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: site:statenews.com (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\" OR \"Henry Ford\") 2025",
+          "Query: site:michiganpublic.org (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Rx Kids\" OR \"Henry Ford Health\") \"Michigan State\" 2025",
+          "Query: site:president.msu.edu (\"One Team, One Health\" OR \"health sciences\" OR \"College of Nursing\" OR \"College of Human Medicine\" OR \"Henry Ford\") 2025",
+          "Search URLs already archived 0",
+          "News pages confirmed 57 of 64; campus 54 outside 10 capped 0",
+          "Re-opened 44 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
         ]
       }
     },
@@ -1921,6 +1979,35 @@
           "News pages confirmed 2 of 175; campus 169 outside 6 capped 0",
           "Re-opened 2 items; dropped 0"
         ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:44:44-05:00",
+        "candidates": 64,
+        "kept_new": 4,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 13,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 64",
+          "Query: \"MSU College of Human Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State University\" \"College of Human Medicine\" June 2025 after:2025-06-01 before:2025-07-01",
+          "Query: \"MSU College of Human Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: msutoday.msu.edu/news/2025/10 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: nursing.msu.edu news 2025 (January OR February OR March OR April OR May OR June) dean OR grant OR ranking OR appointed after:2025-01-01 before:2025-07-01",
+          "Query: nursing.msu.edu news 2025 (July OR August OR September OR October OR November OR December) dean OR grant OR ranking OR appointed after:2025-07-01 before:2026-01-01",
+          "Query: henryfordmsu.org/news 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: henryfordmsu.org/news 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: site:statenews.com (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\" OR \"Henry Ford\") 2025",
+          "Query: site:michiganpublic.org (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Rx Kids\" OR \"Henry Ford Health\") \"Michigan State\" 2025",
+          "Query: site:president.msu.edu (\"One Team, One Health\" OR \"health sciences\" OR \"College of Nursing\" OR \"College of Human Medicine\" OR \"Henry Ford\") 2025",
+          "Search URLs already archived 0",
+          "News pages confirmed 57 of 64; campus 54 outside 10 capped 0",
+          "Re-opened 44 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
       }
     },
     "2025-04": {
@@ -2009,6 +2096,35 @@
           "News pages confirmed 11 of 173; campus 156 outside 17 capped 0",
           "Re-opened 8 items; dropped 0"
         ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:44:44-05:00",
+        "candidates": 64,
+        "kept_new": 4,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 13,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 64",
+          "Query: \"MSU College of Human Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State University\" \"College of Human Medicine\" June 2025 after:2025-06-01 before:2025-07-01",
+          "Query: \"MSU College of Human Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: msutoday.msu.edu/news/2025/10 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: nursing.msu.edu news 2025 (January OR February OR March OR April OR May OR June) dean OR grant OR ranking OR appointed after:2025-01-01 before:2025-07-01",
+          "Query: nursing.msu.edu news 2025 (July OR August OR September OR October OR November OR December) dean OR grant OR ranking OR appointed after:2025-07-01 before:2026-01-01",
+          "Query: henryfordmsu.org/news 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: henryfordmsu.org/news 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: site:statenews.com (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\" OR \"Henry Ford\") 2025",
+          "Query: site:michiganpublic.org (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Rx Kids\" OR \"Henry Ford Health\") \"Michigan State\" 2025",
+          "Query: site:president.msu.edu (\"One Team, One Health\" OR \"health sciences\" OR \"College of Nursing\" OR \"College of Human Medicine\" OR \"Henry Ford\") 2025",
+          "Search URLs already archived 0",
+          "News pages confirmed 57 of 64; campus 54 outside 10 capped 0",
+          "Re-opened 44 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
       }
     },
     "2025-05": {
@@ -2096,6 +2212,35 @@
           "Wayback candidate URLs 3",
           "News pages confirmed 15 of 141; campus 115 outside 26 capped 0",
           "Re-opened 8 items; dropped 1"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:44:44-05:00",
+        "candidates": 64,
+        "kept_new": 4,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 13,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 64",
+          "Query: \"MSU College of Human Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State University\" \"College of Human Medicine\" June 2025 after:2025-06-01 before:2025-07-01",
+          "Query: \"MSU College of Human Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: msutoday.msu.edu/news/2025/10 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: nursing.msu.edu news 2025 (January OR February OR March OR April OR May OR June) dean OR grant OR ranking OR appointed after:2025-01-01 before:2025-07-01",
+          "Query: nursing.msu.edu news 2025 (July OR August OR September OR October OR November OR December) dean OR grant OR ranking OR appointed after:2025-07-01 before:2026-01-01",
+          "Query: henryfordmsu.org/news 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: henryfordmsu.org/news 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: site:statenews.com (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\" OR \"Henry Ford\") 2025",
+          "Query: site:michiganpublic.org (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Rx Kids\" OR \"Henry Ford Health\") \"Michigan State\" 2025",
+          "Query: site:president.msu.edu (\"One Team, One Health\" OR \"health sciences\" OR \"College of Nursing\" OR \"College of Human Medicine\" OR \"Henry Ford\") 2025",
+          "Search URLs already archived 0",
+          "News pages confirmed 57 of 64; campus 54 outside 10 capped 0",
+          "Re-opened 44 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
         ]
       }
     },
@@ -2187,6 +2332,35 @@
           "Incapsula wall on osteopathicmedicine.msu.edu",
           "News pages confirmed 1 of 171; campus 171 outside 0 capped 0"
         ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:44:44-05:00",
+        "candidates": 64,
+        "kept_new": 5,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 13,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 64",
+          "Query: \"MSU College of Human Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State University\" \"College of Human Medicine\" June 2025 after:2025-06-01 before:2025-07-01",
+          "Query: \"MSU College of Human Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: msutoday.msu.edu/news/2025/10 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: nursing.msu.edu news 2025 (January OR February OR March OR April OR May OR June) dean OR grant OR ranking OR appointed after:2025-01-01 before:2025-07-01",
+          "Query: nursing.msu.edu news 2025 (July OR August OR September OR October OR November OR December) dean OR grant OR ranking OR appointed after:2025-07-01 before:2026-01-01",
+          "Query: henryfordmsu.org/news 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: henryfordmsu.org/news 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: site:statenews.com (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\" OR \"Henry Ford\") 2025",
+          "Query: site:michiganpublic.org (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Rx Kids\" OR \"Henry Ford Health\") \"Michigan State\" 2025",
+          "Query: site:president.msu.edu (\"One Team, One Health\" OR \"health sciences\" OR \"College of Nursing\" OR \"College of Human Medicine\" OR \"Henry Ford\") 2025",
+          "Search URLs already archived 0",
+          "News pages confirmed 57 of 64; campus 54 outside 10 capped 0",
+          "Re-opened 44 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
+        ]
       }
     },
     "2025-07": {
@@ -2273,6 +2447,35 @@
           "Incapsula wall on humanmedicine.msu.edu",
           "Incapsula wall on osteopathicmedicine.msu.edu",
           "page confirm failed: IncompleteRead(391982 bytes read)"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:44:44-05:00",
+        "candidates": 64,
+        "kept_new": 3,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 13,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 64",
+          "Query: \"MSU College of Human Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State University\" \"College of Human Medicine\" June 2025 after:2025-06-01 before:2025-07-01",
+          "Query: \"MSU College of Human Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: msutoday.msu.edu/news/2025/10 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: nursing.msu.edu news 2025 (January OR February OR March OR April OR May OR June) dean OR grant OR ranking OR appointed after:2025-01-01 before:2025-07-01",
+          "Query: nursing.msu.edu news 2025 (July OR August OR September OR October OR November OR December) dean OR grant OR ranking OR appointed after:2025-07-01 before:2026-01-01",
+          "Query: henryfordmsu.org/news 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: henryfordmsu.org/news 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: site:statenews.com (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\" OR \"Henry Ford\") 2025",
+          "Query: site:michiganpublic.org (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Rx Kids\" OR \"Henry Ford Health\") \"Michigan State\" 2025",
+          "Query: site:president.msu.edu (\"One Team, One Health\" OR \"health sciences\" OR \"College of Nursing\" OR \"College of Human Medicine\" OR \"Henry Ford\") 2025",
+          "Search URLs already archived 0",
+          "News pages confirmed 57 of 64; campus 54 outside 10 capped 0",
+          "Re-opened 44 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
         ]
       }
     },
@@ -2364,6 +2567,35 @@
           "Wayback candidate URLs 0",
           "News pages confirmed 13 of 161; campus 112 outside 49 capped 0",
           "Re-opened 3 items; dropped 0"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:44:44-05:00",
+        "candidates": 64,
+        "kept_new": 3,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 13,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 64",
+          "Query: \"MSU College of Human Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State University\" \"College of Human Medicine\" June 2025 after:2025-06-01 before:2025-07-01",
+          "Query: \"MSU College of Human Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: msutoday.msu.edu/news/2025/10 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: nursing.msu.edu news 2025 (January OR February OR March OR April OR May OR June) dean OR grant OR ranking OR appointed after:2025-01-01 before:2025-07-01",
+          "Query: nursing.msu.edu news 2025 (July OR August OR September OR October OR November OR December) dean OR grant OR ranking OR appointed after:2025-07-01 before:2026-01-01",
+          "Query: henryfordmsu.org/news 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: henryfordmsu.org/news 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: site:statenews.com (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\" OR \"Henry Ford\") 2025",
+          "Query: site:michiganpublic.org (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Rx Kids\" OR \"Henry Ford Health\") \"Michigan State\" 2025",
+          "Query: site:president.msu.edu (\"One Team, One Health\" OR \"health sciences\" OR \"College of Nursing\" OR \"College of Human Medicine\" OR \"Henry Ford\") 2025",
+          "Search URLs already archived 0",
+          "News pages confirmed 57 of 64; campus 54 outside 10 capped 0",
+          "Re-opened 44 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
         ]
       }
     },
@@ -2459,6 +2691,35 @@
           "Incapsula wall on osteopathicmedicine.msu.edu",
           "News pages confirmed 5 of 146; campus 139 outside 7 capped 0",
           "Re-opened 1 items; dropped 0"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:44:44-05:00",
+        "candidates": 64,
+        "kept_new": 3,
+        "merged_into_existing": 1,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 13,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 64",
+          "Query: \"MSU College of Human Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State University\" \"College of Human Medicine\" June 2025 after:2025-06-01 before:2025-07-01",
+          "Query: \"MSU College of Human Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: msutoday.msu.edu/news/2025/10 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: nursing.msu.edu news 2025 (January OR February OR March OR April OR May OR June) dean OR grant OR ranking OR appointed after:2025-01-01 before:2025-07-01",
+          "Query: nursing.msu.edu news 2025 (July OR August OR September OR October OR November OR December) dean OR grant OR ranking OR appointed after:2025-07-01 before:2026-01-01",
+          "Query: henryfordmsu.org/news 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: henryfordmsu.org/news 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: site:statenews.com (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\" OR \"Henry Ford\") 2025",
+          "Query: site:michiganpublic.org (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Rx Kids\" OR \"Henry Ford Health\") \"Michigan State\" 2025",
+          "Query: site:president.msu.edu (\"One Team, One Health\" OR \"health sciences\" OR \"College of Nursing\" OR \"College of Human Medicine\" OR \"Henry Ford\") 2025",
+          "Search URLs already archived 0",
+          "News pages confirmed 57 of 64; campus 54 outside 10 capped 0",
+          "Re-opened 44 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
         ]
       }
     },
@@ -2577,6 +2838,35 @@
         "notes": [
           "OpenAlex stopped at 2024-06-03 status 429",
           "OpenAlex not started; daily limit already hit"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:44:44-05:00",
+        "candidates": 64,
+        "kept_new": 4,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 13,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 64",
+          "Query: \"MSU College of Human Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State University\" \"College of Human Medicine\" June 2025 after:2025-06-01 before:2025-07-01",
+          "Query: \"MSU College of Human Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: msutoday.msu.edu/news/2025/10 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: nursing.msu.edu news 2025 (January OR February OR March OR April OR May OR June) dean OR grant OR ranking OR appointed after:2025-01-01 before:2025-07-01",
+          "Query: nursing.msu.edu news 2025 (July OR August OR September OR October OR November OR December) dean OR grant OR ranking OR appointed after:2025-07-01 before:2026-01-01",
+          "Query: henryfordmsu.org/news 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: henryfordmsu.org/news 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: site:statenews.com (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\" OR \"Henry Ford\") 2025",
+          "Query: site:michiganpublic.org (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Rx Kids\" OR \"Henry Ford Health\") \"Michigan State\" 2025",
+          "Query: site:president.msu.edu (\"One Team, One Health\" OR \"health sciences\" OR \"College of Nursing\" OR \"College of Human Medicine\" OR \"Henry Ford\") 2025",
+          "Search URLs already archived 0",
+          "News pages confirmed 57 of 64; campus 54 outside 10 capped 0",
+          "Re-opened 44 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
         ]
       }
     },
@@ -2701,6 +2991,35 @@
         "notes": [
           "OpenAlex stopped at 2024-06-03 status 429",
           "OpenAlex not started; daily limit already hit"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:44:44-05:00",
+        "candidates": 64,
+        "kept_new": 5,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 13,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 64",
+          "Query: \"MSU College of Human Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State University\" \"College of Human Medicine\" June 2025 after:2025-06-01 before:2025-07-01",
+          "Query: \"MSU College of Human Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: msutoday.msu.edu/news/2025/10 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: nursing.msu.edu news 2025 (January OR February OR March OR April OR May OR June) dean OR grant OR ranking OR appointed after:2025-01-01 before:2025-07-01",
+          "Query: nursing.msu.edu news 2025 (July OR August OR September OR October OR November OR December) dean OR grant OR ranking OR appointed after:2025-07-01 before:2026-01-01",
+          "Query: henryfordmsu.org/news 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: henryfordmsu.org/news 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: site:statenews.com (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\" OR \"Henry Ford\") 2025",
+          "Query: site:michiganpublic.org (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Rx Kids\" OR \"Henry Ford Health\") \"Michigan State\" 2025",
+          "Query: site:president.msu.edu (\"One Team, One Health\" OR \"health sciences\" OR \"College of Nursing\" OR \"College of Human Medicine\" OR \"Henry Ford\") 2025",
+          "Search URLs already archived 0",
+          "News pages confirmed 57 of 64; campus 54 outside 10 capped 0",
+          "Re-opened 44 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
         ]
       }
     },
@@ -2861,6 +3180,35 @@
         "notes": [
           "OpenAlex stopped at 2024-06-03 status 429",
           "OpenAlex not started; daily limit already hit"
+        ]
+      },
+      "search_pass_refill": {
+        "finished": "2026-12-15T22:44:44-05:00",
+        "candidates": 64,
+        "kept_new": 1,
+        "merged_into_existing": 0,
+        "dropped_low_score": 0,
+        "dropped_not_in_scope": 13,
+        "dropped_unverified": 0,
+        "notes": [
+          "Search URLs listed 64",
+          "Query: \"MSU College of Human Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State University\" \"College of Human Medicine\" June 2025 after:2025-06-01 before:2025-07-01",
+          "Query: \"MSU College of Human Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: msutoday.msu.edu/news/2025/10 \"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\"",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: \"Michigan State\" \"College of Osteopathic Medicine\" 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: nursing.msu.edu news 2025 (January OR February OR March OR April OR May OR June) dean OR grant OR ranking OR appointed after:2025-01-01 before:2025-07-01",
+          "Query: nursing.msu.edu news 2025 (July OR August OR September OR October OR November OR December) dean OR grant OR ranking OR appointed after:2025-07-01 before:2026-01-01",
+          "Query: henryfordmsu.org/news 2025 (January OR February OR March OR April OR May OR June) after:2025-01-01 before:2025-07-01",
+          "Query: henryfordmsu.org/news 2025 (July OR August OR September OR October OR November OR December) after:2025-07-01 before:2026-01-01",
+          "Query: site:statenews.com (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Osteopathic Medicine\" OR \"Henry Ford\") 2025",
+          "Query: site:michiganpublic.org (\"College of Human Medicine\" OR \"College of Nursing\" OR \"Rx Kids\" OR \"Henry Ford Health\") \"Michigan State\" 2025",
+          "Query: site:president.msu.edu (\"One Team, One Health\" OR \"health sciences\" OR \"College of Nursing\" OR \"College of Human Medicine\" OR \"Henry Ford\") 2025",
+          "Search URLs already archived 0",
+          "News pages confirmed 57 of 64; campus 54 outside 10 capped 0",
+          "Re-opened 44 items; dropped 0",
+          "Drop counts are for the whole search, not this month alone."
         ]
       }
     },

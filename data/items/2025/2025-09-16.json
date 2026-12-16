@@ -1,0 +1,28 @@
+{
+  "date": "2025-09-16",
+  "items": [
+    {
+      "id": "20250916-001",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Kim Arcoleo",
+        "Susan Buchholz"
+      ],
+      "type": "press-release",
+      "headline": "Researcher receives prestigious public health award | College of Nursing",
+      "summary": "Kim Arcoleo received the APHA Maternal and Child Health Section Effective Practice Award for her impact on improving asthma care in school settings. Kim Arcoleo said \"I am humbled and honored to receive this award\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://nursing.msu.edu/news-events/news/2025/09/researcher-receives-prestigious-public-health-award",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

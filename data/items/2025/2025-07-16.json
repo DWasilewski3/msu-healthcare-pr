@@ -101,6 +101,31 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250716-005",
+      "college": "Osteopathic Medicine",
+      "department": "Communications",
+      "people": [
+        "Terri Hughes-Lazzell",
+        "Joyce deJong",
+        "Brian Schutte",
+        "John Goudreau"
+      ],
+      "type": "press-release",
+      "headline": "MSU’s osteopathic medicine program makes history as national interest in D.O.s grows | MSUToday",
+      "summary": "The Michigan State University College of Osteopathic Medicine has achieved an important milestone, becoming the first osteopathic medical school to be included in the prestigious National Institutes of Health Medical Scientist Training Program, or MSTP. This award officially recognizes MSU’s D.O.-Ph.D . Physician-Scientist Training Program as one of the top dual-degree programs in the U.S., elevating its influence in the biomedical research community.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/07/msu-osteopathic-medicine-program-makes-history-do-demand-grows",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

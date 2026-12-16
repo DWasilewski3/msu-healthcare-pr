@@ -20,6 +20,29 @@
       "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
       "flag": "none",
       "confidence": "medium"
+    },
+    {
+      "id": "20251116-002",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Ann Sheehan",
+        "Leigh Small"
+      ],
+      "type": "press-release",
+      "headline": "Faculty member named MI Nurse Practitioner of the Year | College of Nursing",
+      "summary": "The Michigan Council of Nurse Practitioners (MICNP) has named a Michigan State University College of Nursing faculty member as its Ann Sheehan, the college’s assistant dean for practice, innovation and professional education, won the award, which honors those for excellence in clinical practice, education and mentorship, volunteerism, and service, scholarly contributions, health equity and access, leadership, MICNP involvement, and promotion of the profession. said Sheehan, who joined the college in 2015. Ann Sheehan said \"I truly love my work as a nurse practitioner and advocate. Being recognized for the care I provide and the advocacy I’m passionate about is deeply humbling — and incredibly energizing\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://nursing.msu.edu/news-events/news/2025/11/faculty-member-named-mi-nurse-practitioner-of-the-year",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

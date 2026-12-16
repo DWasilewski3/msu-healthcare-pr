@@ -1,0 +1,27 @@
+{
+  "date": "2025-06-19",
+  "items": [
+    {
+      "id": "20250619-001",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "people": [
+        "Michael Brown"
+      ],
+      "type": "press-release",
+      "headline": "MSU health offices realignment | Office of the President",
+      "summary": "Brown will continue to serve as chair of emergency medicine in the College of Human Medicine.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://president.msu.edu/communications/2025/06/2025-06-19-health-offices-realignment",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

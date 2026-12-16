@@ -1,0 +1,27 @@
+{
+  "date": "2025-04-10",
+  "items": [
+    {
+      "id": "20250410-001",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Kimberly Arcoleo"
+      ],
+      "type": "press-release",
+      "headline": "MSU research: School-based asthma therapy improves student health, lowers medical costs | MSUToday",
+      "summary": "Students say that they like learning to be responsible for taking their medication, they can run around outside, and they feel better when they take their medicine regularly. said Kimberly Arcoleo , professor at the Michigan State University College of Nursing and primary investigator on the new research. she added. Kimberly Arcoleo said \"We help families get better adherence to kids’ asthma control medication regimens by having the school nurses give them their meds on the days that they go to school\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/04/school-based-asthma-therapy-improves-student-health-lowers-medical-costs",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

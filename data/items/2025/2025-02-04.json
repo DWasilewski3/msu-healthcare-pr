@@ -50,6 +50,38 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250204-003",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Jeff Klomp",
+        "Jennifer Klomp",
+        "Howard Crawford"
+      ],
+      "type": "press-release",
+      "headline": "Henry Ford + MSU researchers collaborate to shift pancreatic cancer outlook from bleak to bright | MSUToday",
+      "summary": "Klomp, who is also an assistant professor in the Department of Medicine at the Michigan State University College of Human Medicine , recently joined MSU , partly because of the opportunity to conduct team science with pancreatic cancer researchers at Henry Ford Health. Jennifer Klomp said \"I completely believe in team science\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/02/henry-ford-msu-researchers-collaborate-pancreatic-cancer",
+          "tier": 3
+        },
+        {
+          "name": "Henry Ford Health + MSU",
+          "url": "https://henryfordmsu.org/news-and-events/news/2025/02/henry-ford-and-msu-researchers-collaborate-to-shift-pancreatic-cancer-outlook-from-bleak-to-bright",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
     }
   ]
 }

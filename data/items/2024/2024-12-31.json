@@ -1,0 +1,25 @@
+{
+  "date": "2024-12-31",
+  "items": [
+    {
+      "id": "20241231-001",
+      "college": "Nursing",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "Celebrating 75 Years of Spartan Nurses | College of Nursing",
+      "summary": "From its 1950 founding to today, the MSU College of Nursing reflects on 75 years of education, research, practice, alumni impact and continued growth. The MSU College of Nursing celebrates 75 years since the MSU Board of Trustees approved the Department of Nursing Education in 1950.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://nursing.msu.edu/news-events/news/2025/01/75",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

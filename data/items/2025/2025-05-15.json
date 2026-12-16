@@ -93,6 +93,29 @@
       "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
       "flag": "none",
       "confidence": "medium"
+    },
+    {
+      "id": "20250515-005",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Leigh Small",
+        "Jiying Ling"
+      ],
+      "type": "press-release",
+      "headline": "1st MSU Research Foundation Professor in college history named | College of Nursing",
+      "summary": "Professor Jiying Ling was named the MSU College of Nursing’s first MSU Research Foundation Professor. Jiying Ling said \"I am truly humbled to be named an MSU Research Foundation Professor\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://nursing.msu.edu/news-events/news/2025/05/1st-msu-research-foundation-professor-in-college-history-named",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }

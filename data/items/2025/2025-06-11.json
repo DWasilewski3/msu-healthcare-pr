@@ -119,6 +119,28 @@
       "categories": [
         "Henry Ford Health + MSU"
       ]
+    },
+    {
+      "id": "20250611-006",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "people": [
+        "David Klee"
+      ],
+      "type": "press-release",
+      "headline": "A community approach to street medicine in Traverse City | MSUToday",
+      "summary": "While many rural areas have limited services for people experiencing homelessness, Traverse City benefits from a unique partnership with Munson Healthcare, Goodwill Northern Michigan, Traverse Health Clinic and the Michigan State University College of Human Medicine’s Traverse City campus . The city and five surrounding counties are served by Traverse City Street Medicine — one of the few rural-based programs in the country — where patients receive treatment for chronic illnesses, infections, injuries, respiratory issues, substance use disorders and other conditions.",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/06/a-community-approach-to-street-medicine-in-traverse-city",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
     }
   ]
 }
