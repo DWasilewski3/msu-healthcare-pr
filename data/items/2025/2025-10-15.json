@@ -1,0 +1,25 @@
+{
+  "date": "2025-10-15",
+  "items": [
+    {
+      "id": "20251015-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "Spartan Bus Tour highlights MSU Upper Peninsula partnerships",
+      "summary": "Guskiewicz says, Bus tour participants will visit places like Iron Mountain — MSU head basketball coach Tom Izzo’s hometown — where an iron mine offers an immersive look into the region’s mining heritage. Stuart Johnson said \"Having MSU leadership and the Spartan Bus Tour visit our campus is an affirmation of the incredible work our students, residents and faculty are doing every day\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/10/spartan-bus-tour-upper-peninsula",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

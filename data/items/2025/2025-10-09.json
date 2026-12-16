@@ -1,0 +1,25 @@
+{
+  "date": "2025-10-09",
+  "items": [
+    {
+      "id": "20251009-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Packers announce updates to medical staff",
+      "summary": "Metzler received his undergrad from the University of Wisconsin-Madison and his medical degree from the Michigan State University College of Human Medicine.",
+      "sources": [
+        {
+          "name": "packers.com",
+          "url": "https://www.packers.com/news/packers-announce-updates-to-medical-staff-oct-9-2025",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

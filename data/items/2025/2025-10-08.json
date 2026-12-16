@@ -1,0 +1,67 @@
+{
+  "date": "2025-10-08",
+  "items": [
+    {
+      "id": "20251008-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "Michigan makes historic investment in families through Rx Kids",
+      "summary": "The state of Michigan has committed $270 million to Michigan State University’s Rx Kids program, the nation’s first community-wide prenatal and infant cash prescription, enabling expansion over the next three years to more communities and families across the state. Rx Kids said \"With this expanded support, we have the opportunity to bring Rx Kids to more communities across Michigan — and continue MSU’s long-standing mission of solving big problems and serving the people of our great state\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2025/10/michigan-makes-historic-investment-in-families-through-rx-kids",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20251008-002",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Michigan invests $270M in Rx Kids program",
+      "summary": "(WNEM) – The state of Michigan is giving $270 million to Michigan State University’s Rx Kids program. Rx Kids said \"With this expanded support, we have the opportunity to bring Rx Kids to more communities across Michigan — and continue MSU’s long-standing mission of solving big problems and serving the people of our great state\".",
+      "sources": [
+        {
+          "name": "wnem.com",
+          "url": "https://www.wnem.com/2025/10/08/michigan-invests-270m-rx-kids-program/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20251008-003",
+      "college": "Human Medicine",
+      "department": "MSU-Hurley Children's Hospital Pediatric Public Health Initiative",
+      "people": [
+        "Mona Hanna"
+      ],
+      "type": "news",
+      "headline": "State Boosts Rx Kids Cash Aid for New Mothers and Infants",
+      "summary": "wrif.com published a story involving Mona Hanna at the College of Human Medicine. Mona Hanna said \"What legislators understood is that this program was addressing the polycrisis that the state is facing\".",
+      "sources": [
+        {
+          "name": "wrif.com",
+          "url": "https://wrif.com/2025/10/08/state-boosts-rx-kids-cash-aid-for-new-mothers-and-infants/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
