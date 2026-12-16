@@ -1,0 +1,25 @@
+{
+  "date": "2026-03-13",
+  "items": [
+    {
+      "id": "20260313-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "news",
+      "headline": "Gunman Dead After Vehicle Ramming Attack at Michigan Synagogue",
+      "summary": "Pierre Share Tweet Email FBI members work on the site after the Michigan State Police reported an active shooting incident at the Temple Israel Synagogue in West Bloomfield, Michigan, US, March 12, 2026. Donald Trump said \"Before we begin, I want to send our love to the Michigan Jewish community and all of the people in Detroit, Detroit area, following the attack on the Jewish synagogue early today\".",
+      "sources": [
+        {
+          "name": "algemeiner.com",
+          "url": "https://www.algemeiner.com/2026/03/12/gunman-dead-car-ramming-attack-michigan-synagogue/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

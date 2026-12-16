@@ -1,0 +1,27 @@
+{
+  "date": "2026-04-01",
+  "items": [
+    {
+      "id": "20260401-001",
+      "college": "Human Medicine",
+      "department": "MSU-Hurley Children's Hospital Pediatric Public Health Initiative",
+      "people": [
+        "Mona Hanna"
+      ],
+      "type": "news",
+      "headline": "Rx Kids program now offering financial aid to Montmorency County families",
+      "summary": "The initiative is a public-private partnership led by Michigan State University and administered by GiveDirectly . Mona Hanna said \"Rx Kids is proving that when we invest directly in families, it works, whether they live in a rural county like Montmorency or in the heart of a major city\".",
+      "sources": [
+        {
+          "name": "9and10news.com",
+          "url": "https://www.9and10news.com/2026/04/01/rx-kids-program-now-offering-financial-aid-to-montmorency-county-families/",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}

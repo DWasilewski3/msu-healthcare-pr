@@ -1,0 +1,28 @@
+{
+  "date": "2026-03-25",
+  "items": [
+    {
+      "id": "20260325-001",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [],
+      "type": "press-release",
+      "headline": "MSU scientists uncover how HPV - positive cancers hide from the immune system",
+      "summary": "A team of scientists at Henry Ford Health + Michigan State University Health Sciences have uncovered a mechanism that allows certain head and neck cancers to hide from the immune system, a discovery that could change how some of the most treatment resistant tumors are approached. Dohun Pyeon said \"The most exciting part is that our discovery worked on tumors that were previously impossible to treat\".",
+      "sources": [
+        {
+          "name": "Michigan State University",
+          "url": "https://msutoday.msu.edu/news/2026/03/msu-scientists-uncover-how-hpv-positive-cancers-hide-from-immune-system",
+          "tier": 3
+        }
+      ],
+      "score": 18,
+      "score_reason": "Source tier 3 10; type 0; extra outlets 0; significance 3; recency 5.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    }
+  ]
+}
