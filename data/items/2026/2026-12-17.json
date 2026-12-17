@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "id": "20261217-001",
+      "college": "Human Medicine",
+      "department": "Surgery",
+      "people": [
+        "Howard Crawford",
+        "Yuehua Cui"
+      ],
+      "type": "news",
+      "headline": "WILX: MSU, Henry Ford Health study finds differences in pancreatic tumor samples from Black and non-Black patients",
+      "summary": "WILX reported that a Michigan State University and Henry Ford Health study mapped pancreatic tumor samples and found differences in cancer cells and surrounding immune cells between samples from Black and non-Black patients. Samples from Black patients had fewer classical cells, more intermediate cells and more B cells, and the researchers said the findings do not mean patients should be treated differently based on race.",
+      "sources": [
+        {
+          "name": "WILX News 10",
+          "url": "https://www.wilx.com/2026/12/17/msu-henry-ford-health-study-finds-differences-pancreatic-tumor-samples-black-non-black-patients/",
+          "tier": 3
+        }
+      ],
+      "score": 48,
+      "score_reason": "Local TV news (tier 3, about 12 of 40), TV news feature on a joint MSU and Henry Ford Health cancer study (13 of 25), 1 outlet (3 of 15), pancreatic cancer and health equity interest (15 of 15), aired Dec 16 evening (5 of 5). Crawford is a Henry Ford Health employee listed in the Henry Ford Health + MSU directory under Surgery in Human Medicine; Cui is listed under Statistics and Probability in Human Medicine.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261217-002",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Charles Hong"
+      ],
+      "type": "news",
+      "headline": "TODAY: A hidden blood pressure reading, pulse pressure, can offer clues about heart health",
+      "summary": "A TODAY.com Expert Tip of the Day article explains pulse pressure, the difference between the top and bottom blood pressure numbers, and notes that a wide pulse pressure can signal stiff blood vessels and cardiovascular risk. Dr. Charles Hong, chair of medicine at MSU's College of Human Medicine, said pulse pressure is a good number to have because it reflects something else going on, and that getting it under control may lower the risk of dying from dementia.",
+      "sources": [
+        {
+          "name": "TODAY.com",
+          "url": "https://www.today.com/health/diet-fitness/pulse-pressure-hidden-reading-heart-disease-brain-blood-pressure-rcna614900",
+          "tier": 2
+        }
+      ],
+      "score": 55,
+      "score_reason": "National consumer news site (tier 2, about 24 of 40), national expert mention (12 of 25), 1 outlet (3 of 15), broad heart health interest (11 of 15), published Dec 17 (5 of 5).",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261217-003",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Medical Specialties",
+      "people": [
+        "Karl B Seydel"
+      ],
+      "type": "publication",
+      "headline": "Admission brain MRI links severe edema to death but not disability in pediatric cerebral malaria",
+      "summary": "A study in The Journal of Infectious Diseases analyzed admission brain MRIs from 266 children with cerebral malaria in Blantyre, Malawi. Death occurred almost exclusively in children with severe edema, while survival with neurological sequelae was independent of edema severity, suggesting edema reduction strategies may reduce mortality but not morbidity.",
+      "sources": [
+        {
+          "name": "The Journal of Infectious Diseases (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43197203/",
+          "tier": 2
+        }
+      ],
+      "score": 42,
+      "score_reason": "Respected society journal (tier 2, about 22 of 40), original clinical imaging study (10 of 25), 1 outlet (3 of 15), pediatric global health interest (4 of 15), published online Dec 16 (3 of 5).",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261217-004",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "people": [
+        "Amanda Ali",
+        "Thomas G Wilson"
+      ],
+      "type": "publication",
+      "headline": "Review examines microRNAs across tissues of the osteoarthritic joint and their roles in tissue crosstalk",
+      "summary": "A review in Current Rheumatology Reports summarizes evidence on microRNA expression and function in non-cartilage tissues of the osteoarthritic joint, including synovium and subchondral bone. It describes microRNAs as joint-wide drivers of osteoarthritis pathology that regulate tissue-dependent processes and mediate crosstalk between tissues.",
+      "sources": [
+        {
+          "name": "Current Rheumatology Reports (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43197357/",
+          "tier": 2
+        }
+      ],
+      "score": 36,
+      "score_reason": "Specialty review journal (tier 2, about 20 of 40), review article (6 of 25), 1 outlet (3 of 15), osteoarthritis interest (4 of 15), published Dec 16 (3 of 5). Authors list the Bone and Joint Center, Henry Ford Health + Michigan State University Health Sciences; roster lists Ali under Orthopaedics. Thomas G Wilson is not on the current roster; matched on stated MSU affiliation.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261217-005",
+      "college": "Osteopathic Medicine",
+      "department": "Emergency Medicine",
+      "people": [
+        "Aaron Dora-Laskey"
+      ],
+      "type": "publication",
+      "headline": "Statewide emergency department network distributed more than 10,000 naloxone kits over five years",
+      "summary": "A study in The Journal of Emergency Medicine describes a statewide program supporting take-home naloxone distribution by emergency departments in Michigan. Across 46 participating EDs, more than 10,000 naloxone rescue kits were distributed from March 2020 to March 2025, which the authors say shows a reproducible model for using EDs to widen naloxone access.",
+      "sources": [
+        {
+          "name": "The Journal of Emergency Medicine (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43198255/",
+          "tier": 3
+        }
+      ],
+      "score": 32,
+      "score_reason": "Specialty journal (tier 3, about 12 of 40), descriptive program evaluation (8 of 25), 1 outlet (3 of 15), opioid overdose prevention interest (6 of 15), indexed Dec 16 (3 of 5). Dora-Laskey lists the MSU College of Osteopathic Medicine Department of Emergency Medicine; authors are not on the current roster; matched on stated MSU affiliation.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261217-006",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [
+        "Casey Gerlach"
+      ],
+      "type": "publication",
+      "headline": "Case-based review highlights delayed diagnosis of midgut malrotation in older children and adolescents",
+      "summary": "A case-based review in The American Surgeon describes one adolescent and two older children with midgut malrotation who presented with nonspecific, recurrent abdominal pain. It discusses delayed diagnosis, imaging, diagnostic pitfalls and surgical management, noting that the Ladd's procedure remains the standard treatment.",
+      "sources": [
+        {
+          "name": "The American Surgeon (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43197604/",
+          "tier": 3
+        }
+      ],
+      "score": 22,
+      "score_reason": "Specialty journal (tier 3, about 10 of 40), case-based review (4 of 25), 1 outlet (3 of 15), limited public interest (2 of 15), published online Dec 16 (3 of 5). Gerlach is an MSU College of Osteopathic Medicine medical student; authors are not on the current roster; matched on stated MSU affiliation. Senior authors list Henry Ford - Genesys Hospital.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261217-007",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Stuart C. Gordon"
+      ],
+      "type": "publication",
+      "headline": "Review looks beyond PPAR agonists at emerging treatments for primary biliary cholangitis",
+      "summary": "A review in Expert Opinion on Pharmacotherapy covers currently approved therapies for primary biliary cholangitis and looks ahead to treatments aimed at reducing symptom burden, preventing disease progression and re-inducing immune tolerance. The authors note that pruritus, fatigue, cognitive dysfunction and progressive fibrosis still affect many patients.",
+      "sources": [
+        {
+          "name": "Expert Opinion on Pharmacotherapy (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43132651/",
+          "tier": 2
+        }
+      ],
+      "score": 33,
+      "score_reason": "Specialty journal (tier 2, about 18 of 40), review article (6 of 25), 1 outlet (3 of 15), liver disease interest (4 of 15), published online Dec 7 and Crossref-indexed Dec 17 (2 of 5). Gordon lists Henry Ford Health and MSU College of Human Medicine; authors are not on the current roster; matched on stated MSU affiliation.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261217-008",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "people": [
+        "Halime Meryem Soylu"
+      ],
+      "type": "publication",
+      "headline": "Review compares current drug options for uterine fibroids in premenopausal women",
+      "summary": "A review in Expert Opinion on Pharmacotherapy links fibroid pathobiology to nonhormonal and hormonal drug options and compares them for bleeding control, fibroid volume, safety, duration of use and regulatory status. The authors say oral GnRH antagonists with add-back therapy are the most substantial advance in fibroid pharmacotherapy, though access remains a barrier.",
+      "sources": [
+        {
+          "name": "Expert Opinion on Pharmacotherapy (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43165748/",
+          "tier": 2
+        }
+      ],
+      "score": 32,
+      "score_reason": "Specialty journal (tier 2, about 18 of 40), review article (6 of 25), 1 outlet (3 of 15), women's health interest (3 of 15), published online Dec 12 and Crossref-indexed Dec 17 (2 of 5). Soylu lists Hurley Medical Center and MSU College of Human Medicine; authors are not on the current roster; matched on stated MSU affiliation.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261217-009",
+      "college": "Human Medicine",
+      "department": "Hematology and Oncology",
+      "people": [
+        "Maria Diab"
+      ],
+      "type": "publication",
+      "headline": "Population-based atlas compares rare exocrine pancreatic malignancies in the United States",
+      "summary": "A Cancers study used SEER data through 2023 to compare 20 histologic groups of rare exocrine pancreatic malignancies on incidence, treatment receipt and survival. Incidence trends, treatment receipt and median survival varied substantially by histology, and the authors call for histology-specific investigation rather than extrapolating from conventional pancreatic ductal adenocarcinoma.",
+      "sources": [
+        {
+          "name": "Cancers (MDPI)",
+          "url": "https://doi.org/10.3390/cancers18244032",
+          "tier": 3
+        }
+      ],
+      "score": 30,
+      "score_reason": "Open-access journal (tier 3, about 12 of 40), population-based analysis (8 of 25), 1 outlet (3 of 15), pancreatic cancer interest (4 of 15), published Dec 16 (3 of 5). Diab lists Michigan State University/Henry Ford Health Sciences and is a Henry Ford Health employee listed in the Henry Ford Health + MSU directory under Hematology Oncology in Human Medicine.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261217-010",
+      "college": "Osteopathic Medicine",
+      "department": "Physiology",
+      "people": [
+        "Isabella Tamulevich",
+        "Heidi L. Lujan",
+        "Stephen E. DiCarlo"
+      ],
+      "type": "publication",
+      "headline": "Teaching models show that arterial pressure-wave propagation is not blood transport",
+      "summary": "A Frontiers in Physiology paper introduces a coil spring and a wave-machine demonstrator to help students see that arterial pressure waves travel much faster than blood itself moves. The models also illustrate reflection, transmission, impedance mismatch and superposition through a predict-observe-explain sequence.",
+      "sources": [
+        {
+          "name": "Frontiers in Physiology",
+          "url": "https://doi.org/10.3389/fphys.2026.2006079",
+          "tier": 3
+        }
+      ],
+      "score": 24,
+      "score_reason": "Open-access journal (tier 3, about 12 of 40), physiology education methods paper (4 of 25), 1 outlet (3 of 15), limited public interest (2 of 15), published online Dec 2 and indexed Dec 17 (3 of 5). All three authors list the Department of Physiology, MSU College of Osteopathic Medicine; roster lists DiCarlo under Human Medicine Physiology. Tamulevich and Lujan are not on the current roster; matched on stated MSU affiliation.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261217-011",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Elizabeth N Rudzki"
+      ],
+      "type": "publication",
+      "headline": "Review examines how host-associated microbes shape reproductive life histories",
+      "summary": "A review in Gut Microbes synthesizes evidence across species on how host-associated microbes influence reproductive timing, output and capacity. It also discusses vertically transmitted reproductive parasites and links between microbial perturbations and human reproductive disorders.",
+      "sources": [
+        {
+          "name": "Gut Microbes (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43200223/",
+          "tier": 2
+        }
+      ],
+      "score": 31,
+      "score_reason": "Specialty journal (tier 2, about 18 of 40), review article (5 of 25), 1 outlet (3 of 15), limited public interest (2 of 15), indexed Dec 16 (3 of 5). Rudzki lists the MSU Department of Epidemiology and Biostatistics, a College of Human Medicine department; authors are not on the current roster; matched on stated MSU affiliation.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
