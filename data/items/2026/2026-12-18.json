@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "id": "20261218-001",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "people": [
+        "Kristy Townsend"
+      ],
+      "type": "appointment",
+      "headline": "MSU names Kristy Townsend associate vice president for health research",
+      "summary": "MSU's Office of Research and Innovation announced that Kristy Townsend, formerly of The Ohio State University, has been appointed associate vice president for health research and professor of physiology in the College of Human Medicine. She will begin the role on Feb. 20, 2027.",
+      "sources": [
+        {
+          "name": "MSU Office of Research and Innovation",
+          "url": "https://research.msu.edu/news/msu-names-kristy-townsend-associate-vice-president-health-research",
+          "tier": 3
+        }
+      ],
+      "score": 52,
+      "score_reason": "University news site (tier 3, about 12 of 40), senior health research leadership appointment tied to a College of Human Medicine professorship (18 of 25), 1 outlet (3 of 15), university-wide health research significance (14 of 15), published Dec 17 (5 of 5). Townsend is not yet on the roster; she starts Feb. 20, 2027.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261218-002",
+      "college": "Human Medicine",
+      "department": "Advertising and Public Relations",
+      "people": [
+        "Dar Meshi"
+      ],
+      "type": "publication",
+      "headline": "Paper argues smartphones are mistaken for objects of addiction because of their persistence and versatility",
+      "summary": "In a paper in Addiction, Dar Meshi and co-author Jens Binder of Nottingham Trent University examine why smartphones are mistaken for objects of addiction, focusing on the roles of persistence and versatility.",
+      "sources": [
+        {
+          "name": "Addiction (via DOI)",
+          "url": "https://doi.org/10.1111/add.70780",
+          "tier": 2
+        }
+      ],
+      "score": 38,
+      "score_reason": "Leading specialty journal (tier 2, about 22 of 40), commentary/journal article (6 of 25), 1 outlet (3 of 15), smartphone and addiction debate has broad public interest (5 of 15), published Dec 17 (2 of 5). Meshi is on the roster under Human Medicine, Advertising and Public Relations. No abstract is available, so the summary stays close to the title.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261218-003",
+      "college": "Human Medicine",
+      "department": "Statistics and Probability",
+      "people": [
+        "Marianne Huebner"
+      ],
+      "type": "publication",
+      "headline": "Study compares coping strategies and sensory behaviors of Masters weightlifters in warm-up and competition",
+      "summary": "A study in Frontiers in Sports and Active Living surveyed 197 Masters weightlifters about behavioral strategies used during warm-up and on the competition platform. Warm-up featured more auditory and externally oriented behaviors, platform performance emphasized visual focus and interoceptive regulation, and older athletes more often reported task-oriented coping.",
+      "sources": [
+        {
+          "name": "Frontiers in Sports and Active Living",
+          "url": "https://doi.org/10.3389/fspor.2026.1925784",
+          "tier": 3
+        }
+      ],
+      "score": 27,
+      "score_reason": "Open-access journal (tier 3, about 12 of 40), original survey study (6 of 25), 1 outlet (3 of 15), limited public interest (3 of 15), published online Dec 3 and indexed in PubMed Dec 18 (3 of 5). Huebner is on the roster under Human Medicine, Statistics and Probability.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261218-004",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Christine Chau"
+      ],
+      "type": "publication",
+      "headline": "Review finds robotic skull base tumor surgery limited by instrument size, articulation and lack of haptic feedback",
+      "summary": "A review in Frontiers in Oncology examines whether current robotic systems can overcome the constraints of skull base tumor surgery. It finds gains in visualization, stability and ergonomics, but says instrument size, limited articulation, lack of tissue-level haptic feedback and poor adaptability still hinder routine clinical adoption.",
+      "sources": [
+        {
+          "name": "Frontiers in Oncology",
+          "url": "https://doi.org/10.3389/fonc.2026.2012092",
+          "tier": 3
+        }
+      ],
+      "score": 26,
+      "score_reason": "Open-access journal (tier 3, about 12 of 40), review article (5 of 25), 1 outlet (3 of 15), surgical technology interest (3 of 15), published Dec 17 (3 of 5). Chau lists the MSU College of Human Medicine; not on the current roster; matched on stated MSU affiliation.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261218-005",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Mohammad Rezayee",
+        "Jason Tremblay"
+      ],
+      "type": "publication",
+      "headline": "Analysis of TOP-CABG trial finds three months of dual antiplatelet therapy favored over twelve after bypass surgery",
+      "summary": "A causal policy learning analysis in Perioperative Medicine used data from 2,290 participants in the TOP-CABG randomized trial to compare personalized and uniform de-escalation of dual antiplatelet therapy after coronary artery bypass grafting. The shorter three-month regimen gave a longer bleeding-free survival time, and the learned rules assigned every participant to three months.",
+      "sources": [
+        {
+          "name": "Perioperative Medicine",
+          "url": "https://doi.org/10.1186/s13741-026-00779-x",
+          "tier": 3
+        }
+      ],
+      "score": 27,
+      "score_reason": "Open-access specialty journal (tier 3, about 12 of 40), secondary analysis of a randomized trial (7 of 25), 1 outlet (3 of 15), cardiac surgery care interest (3 of 15), published Dec 17 (2 of 5). Rezayee and Tremblay list the MSU College of Human Medicine; not on the current roster; matched on stated MSU affiliation.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261218-006",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Momodou G. Bah"
+      ],
+      "type": "publication",
+      "headline": "Bibliometric analysis maps neurosurgical research output in Guinea",
+      "summary": "A bibliometric analysis in the Egyptian Journal of Neurosurgery reviewed 27 neurosurgery studies from Guinea published between 1996 and 2024. Most were retrospective cohort studies, Guinean authors made up about 72 percent of all authors, and the authors recommend ways to strengthen neurosurgery research capacity in the country.",
+      "sources": [
+        {
+          "name": "Egyptian Journal of Neurosurgery",
+          "url": "https://doi.org/10.1186/s41984-026-00747-z",
+          "tier": 3
+        }
+      ],
+      "score": 20,
+      "score_reason": "Specialty journal (tier 3, about 9 of 40), bibliometric study (4 of 25), 1 outlet (3 of 15), limited public interest (2 of 15), published Dec 16 (2 of 5). Bah lists the MSU College of Human Medicine alongside a Conakry hospital; not on the current roster; matched on stated MSU affiliation.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
