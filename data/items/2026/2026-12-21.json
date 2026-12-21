@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "id": "20261221-001",
+      "college": "Human Medicine",
+      "department": "Emergency Medicine",
+      "people": ["J. Adam Oostema", "Mathew J. Reeves"],
+      "type": "publication",
+      "headline": "Rural Michigan EMS stroke triage protocol shifted transport destinations and sped some early stroke care",
+      "summary": "A pilot pre-post study in the Journal of the American Heart Association evaluated a severity-based EMS stroke triage protocol across 5 rural Michigan counties. The protocol was associated with changes in destination selection and early care processes for patients with suspected or confirmed stroke.",
+      "sources": [
+        {"name": "Journal of the American Heart Association (via DOI)", "url": "https://doi.org/10.1161/jaha.126.053959", "tier": 2},
+        {"name": "PubMed", "url": "https://pubmed.ncbi.nlm.nih.gov/43158144/", "tier": 2}
+      ],
+      "score": 58,
+      "score_reason": "Journal of the American Heart Association, a respected specialty journal (tier 2, about 26 of 40), peer-reviewed pilot study with clinical relevance (16 of 25), 1 outlet (3 of 15), rural stroke care is a public health concern (9 of 15), published Dec 18 (4 of 5). Oostema is on the roster as John Oostema, CHM Emergency Medicine; Reeves is on the roster, CHM Epidemiology and Biostatistics.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261221-002",
+      "college": "Human Medicine",
+      "department": "Internal Medicine",
+      "people": ["David A. Kalmbach", "Christopher L. Drake", "Philip Cheng"],
+      "type": "publication",
+      "headline": "Study finds circadian phase predicts simulated driving impairment in night-shift workers",
+      "summary": "A study in the Journal of Biological Rhythms followed 53 night-shift workers from metropolitan Detroit. Controlling for sleep time, circadian phase measured by dim-light melatonin onset predicted lane position variability, lane violations, speed variability and crash counts in a driving simulator, with impairment lowest near melatonin onset.",
+      "sources": [
+        {"name": "Journal of Biological Rhythms (via PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43218892/", "tier": 2}
+      ],
+      "score": 50,
+      "score_reason": "Specialty journal (tier 2, about 22 of 40), original study (12 of 25), 1 outlet (3 of 15), night-shift driving safety has public interest (8 of 15), indexed Dec 21 (5 of 5). Kalmbach and Cheng are on the roster; Drake states College of Human Medicine Internal Medicine affiliation but is not on the current roster. Henry Ford Health and MSU collaboration.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": ["Henry Ford Health + MSU"]
+    },
+    {
+      "id": "20261221-003",
+      "college": "Osteopathic Medicine",
+      "department": "Radiation Oncology",
+      "people": ["Stephen L. Brown"],
+      "type": "publication",
+      "headline": "Study tests flexible 2D scintillating coatings for real-time dosimetry in ultra-high dose rate FLASH radiotherapy",
+      "summary": "A study in Physica Medica examined challenges of real-time 2D dosimetry at ultra-high dose rates and tested a camera and scintillation sheet combination in a converted linear accelerator. The coating showed a linear response with the number of pulses, and it was applied ex vivo to a rat brain, a mouse hindlimb and a whole-body mouse.",
+      "sources": [
+        {"name": "Physica Medica (via PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43216354/", "tier": 2}
+      ],
+      "score": 38,
+      "score_reason": "Specialty medical physics journal (tier 2, about 18 of 40), methods study (8 of 25), 1 outlet (3 of 15), FLASH radiotherapy methods are a specialist topic (5 of 15), indexed Dec 20 (4 of 5). Brown is on the roster as a Henry Ford Health employee affiliated with Michigan State University; the affiliation states Henry Ford Health, Michigan State University.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": ["Henry Ford Health + MSU"]
+    },
+    {
+      "id": "20261221-004",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": ["Linda S. Weglicki"],
+      "type": "news",
+      "headline": "College of Nursing celebrates 66 graduates at fall pinning ceremony",
+      "summary": "The College of Nursing celebrated 66 graduating students at its fall pinning ceremony on Dec. 18 and recognized student award winners. The fall graduates bring the college's 2026 alumni cohort to 295.",
+      "sources": [
+        {"name": "MSU College of Nursing", "url": "https://nursing.msu.edu/news-events/news/2026/12/college-celebrates-66-new-graduates", "tier": 3}
+      ],
+      "score": 30,
+      "score_reason": "College news site (tier 3, about 10 of 40), college event (6 of 25), 1 outlet (3 of 15), nursing workforce milestone (7 of 15), published Dec 18 (4 of 5). Interim Dean Linda S. Weglicki is quoted and is on the roster.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261221-005",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "people": ["Bin Chen", "Edmund Ellsworth", "David G. Morgan", "Sing Lee"],
+      "type": "conference",
+      "headline": "Bin Chen and colleagues present three Alzheimer's Association conference abstracts on drug screening and risk prediction",
+      "summary": "The Alzheimer's & Dementia abstract supplements include three abstracts listing Bin Chen: an EHR-based screen of drug associations with progression from mild cognitive impairment to Alzheimer's disease, a deep learning screen of compounds that reverse Alzheimer's-associated transcriptional phenotypes, and risk prediction for Alzheimer's onset from electronic health records using large language models.",
+      "sources": [
+        {"name": "Alzheimer's & Dementia abstract supplement (via PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43212864/", "tier": 2},
+        {"name": "Alzheimer's & Dementia abstract supplement (via PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43212893/", "tier": 2},
+        {"name": "Alzheimer's & Dementia abstract supplement (via PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43215612/", "tier": 2}
+      ],
+      "score": 32,
+      "score_reason": "Conference abstracts in a leading Alzheimer's journal supplement (tier 2, about 18 of 40), abstracts only (4 of 25), 3 abstracts from 1 supplement (4 of 15), neurodegeneration interest (4 of 15), indexed Dec 19-21 (4 of 5). Bin Chen is on the roster; Ellsworth, Morgan and Sing Lee are roster co-authors on the deep learning abstract.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261221-006",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": ["Honglei Chen", "Chenxi Li", "Yaqun Yuan", "Zhehui Luo"],
+      "type": "conference",
+      "headline": "Epidemiology researchers present Alzheimer's Association abstracts on smell, taste and cognitive impairment",
+      "summary": "Two abstracts in the Alzheimer's & Dementia public health supplement, listing Honglei Chen, examine sensory loss and cognition. One links poor olfaction and lower adherence to the MIND diet with lower cognitive scores in older adults, and the other finds preliminary evidence that poor gustation may add to olfactory dysfunction in predicting mild cognitive impairment.",
+      "sources": [
+        {"name": "Alzheimer's & Dementia abstract supplement (via PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43215127/", "tier": 2},
+        {"name": "Alzheimer's & Dementia abstract supplement (via PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43215324/", "tier": 2}
+      ],
+      "score": 30,
+      "score_reason": "Conference abstracts in a leading Alzheimer's journal supplement (tier 2, about 18 of 40), abstracts only (4 of 25), 2 abstracts (3 of 15), neurodegeneration interest (4 of 15), indexed Dec 20 (4 of 5). All four named MSU authors are on the roster in Epidemiology and Biostatistics.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261221-007",
+      "college": "Osteopathic Medicine",
+      "department": "Physiology",
+      "people": ["Elisabeta Tinc", "Heidi L. Lujan", "Stephen E. DiCarlo"],
+      "type": "publication",
+      "headline": "Teaching models make venous return mechanisms visible for physiology students",
+      "summary": "A paper in Frontiers in Physiology describes hands-on physical models of venous return, including respiratory-pump, skeletal muscle pump and arterial-pump modules, so students can observe and manipulate mechanisms that are hard to visualize.",
+      "sources": [
+        {"name": "Frontiers in Physiology", "url": "https://doi.org/10.3389/fphys.2026.2044513", "tier": 3}
+      ],
+      "score": 27,
+      "score_reason": "Frontiers journal (tier 3, about 10 of 40), teaching methods paper (6 of 25), 1 outlet (3 of 15), physiology education interest (3 of 15), published Dec 21 (5 of 5). All three authors state Department of Physiology, College of Osteopathic Medicine. DiCarlo is on the roster (listed under Human Medicine Physiology via the Henry Ford Health + MSU directory); Tinc and Lujan are not on the current roster.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261221-008",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": ["Muaaz Wajahath"],
+      "type": "publication",
+      "headline": "Study links prior meniscectomy to higher stiffness and revision risk after total knee arthroplasty",
+      "summary": "A retrospective cohort study in Orthopedic Reviews matched 19,694 adults undergoing primary total knee arthroplasty who had a prior meniscectomy with 19,694 who had not. Prior meniscectomy was associated with modest increases in early complications and sustained higher risks of stiffness procedures and revision.",
+      "sources": [
+        {"name": "Orthopedic Reviews (via DOI)", "url": "https://doi.org/10.52965/001c.173700", "tier": 3}
+      ],
+      "score": 28,
+      "score_reason": "Specialty journal (tier 3, about 10 of 40), retrospective cohort study (8 of 25), 1 outlet (3 of 15), orthopedic outcomes interest (4 of 15), indexed Dec 18 (3 of 5). Wajahath states College of Human Medicine affiliation and is not on the current roster.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261221-009",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": ["Victor Akinyemi"],
+      "type": "publication",
+      "headline": "Review examines how glioblastoma cells shift toward aggressive mesenchymal states",
+      "summary": "A review in Neuroglia examines the proneural-to-mesenchymal transition in glioblastoma, describing it as a dynamic and reversible shift shaped by intrinsic molecular programs and signals from the tumor microenvironment.",
+      "sources": [
+        {"name": "Neuroglia", "url": "https://doi.org/10.3390/neuroglia7040050", "tier": 3}
+      ],
+      "score": 25,
+      "score_reason": "Specialty journal (tier 3, about 10 of 40), review (6 of 25), 1 outlet (3 of 15), brain tumor biology interest (3 of 15), published Dec 19 (3 of 5). Akinyemi states College of Human Medicine affiliation and is not on the current roster.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261221-010",
+      "college": "Human Medicine",
+      "department": "Chemistry",
+      "people": ["Liangliang Sun"],
+      "type": "publication",
+      "headline": "Protocol chapter describes large-scale top-down proteomics of Arabidopsis leaf and chloroplast proteomes",
+      "summary": "A methods chapter in a Methods in Molecular Biology volume outlines a workflow for large-scale top-down proteomic analysis of Arabidopsis thaliana leaves and chloroplasts, including extraction, fractionation, capillary zone electrophoresis-tandem mass spectrometry and data analysis.",
+      "sources": [
+        {"name": "Methods in Molecular Biology (via DOI)", "url": "https://doi.org/10.1007/978-1-0716-5739-3_8", "tier": 3}
+      ],
+      "score": 22,
+      "score_reason": "Methods book series (tier 3, about 8 of 40), protocol chapter (4 of 25), 1 outlet (3 of 15), plant proteomics methods are a specialist topic (2 of 15), published Dec 21 (5 of 5). Sun is on the roster under Human Medicine, Chemistry.",
+      "flag": "none",
+      "confidence": "high"
+    }
+  ]
+}
