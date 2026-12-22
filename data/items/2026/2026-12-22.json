@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "id": "20261222-001",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "people": [
+        "Krista Mehari"
+      ],
+      "type": "news",
+      "headline": "Study finds about 1 in 10 adults have faced partner gun threats, with holidays adding risk",
+      "summary": "MSU Today reported that a national study published in JAMA Network Open and co-led by Krista Mehari, an associate professor in the Charles Stewart Mott Department of Public Health at the College of Human Medicine, found that roughly 1 in 10 U.S. adults who have been in a romantic relationship have experienced nonfatal gun-related abuse by a partner. Survivors reported significantly higher levels of severe trauma and suicidal thoughts, and the story notes that police interventions for domestic violence rise by roughly 20% in December. WLNS, also carried on MSN, covered the same MSU release.",
+      "sources": [
+        {
+          "name": "MSU Today",
+          "url": "https://msutoday.msu.edu/news/2026/12/gun-violence-threats",
+          "tier": 3
+        },
+        {
+          "name": "WLNS 6 News (also on MSN)",
+          "url": "https://www.wlns.com/msu-news/msu-study-1-in-10-threatened-with-a-gun-by-a-romantic-partner/",
+          "tier": 3
+        }
+      ],
+      "score": 55,
+      "score_reason": "University news site and local TV (tier 3, about 12 of 40), coverage of a national JAMA Network Open study (14 of 25), 2 outlets (6 of 15), intimate partner violence and firearm safety have broad public interest (15 of 15), published Dec 21 at 3:20 PM and 3:56 PM ET (5 of 5). Mehari is identified as College of Human Medicine faculty but is not on the current roster.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261222-002",
+      "college": "Human Medicine",
+      "department": "Pediatrics and Human Development",
+      "people": [
+        "Bin Chen"
+      ],
+      "type": "publication",
+      "headline": "MoTIF-X uses molecular motifs to combine multiple views of molecules for drug discovery",
+      "summary": "A paper in the Journal of Cheminformatics introduces MoTIF-X, a motif-centered framework that uses molecular motifs as anchors for integrating molecular graphs, SMILES strings and 3D conformational information. The authors report that it achieved the lowest mean absolute error on all nine OpenADMET ExpansionRx endpoints and provides attribution at the substructure level.",
+      "sources": [
+        {
+          "name": "Journal of Cheminformatics (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224530/",
+          "tier": 2
+        }
+      ],
+      "score": 42,
+      "score_reason": "Specialty journal (tier 2, about 20 of 40), original methods paper (10 of 25), 1 outlet (3 of 15), computational drug discovery is a specialist topic (4 of 15), published Dec 21 (5 of 5). Bin Chen is on the roster in Pediatrics and Human Development and lists the Center for AI-enabled Drug Discovery, College of Human Medicine.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261222-003",
+      "college": "Osteopathic Medicine",
+      "department": "Pharmacology and Toxicology",
+      "people": [
+        "Edmund Ellsworth"
+      ],
+      "type": "publication",
+      "headline": "RXR agonist suppresses cutaneous T-cell lymphoma in mice without the dyslipidemia linked to bexarotene",
+      "summary": "A study in the Journal of Investigative Dermatology reports that an RXR agonist suppresses cutaneous T-cell lymphoma in a murine model without the dyslipidemia associated with bexarotene. Edmund Ellsworth of Michigan State University is a co-author.",
+      "sources": [
+        {
+          "name": "Journal of Investigative Dermatology (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223314/",
+          "tier": 2
+        }
+      ],
+      "score": 45,
+      "score_reason": "Specialty society journal (tier 2, about 22 of 40), original preclinical study (11 of 25), 1 outlet (3 of 15), skin lymphoma treatment interest (4 of 15), indexed Dec 21 evening (5 of 5). Ellsworth is on the roster in Osteopathic Medicine, Pharmacology and Toxicology; the paper lists Michigan State University.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261222-004",
+      "college": "Human Medicine",
+      "department": "Obstetrics, Gynecology and Reproductive Biology",
+      "people": [
+        "Oana Blaga"
+      ],
+      "type": "publication",
+      "headline": "Study explores barriers and facilitators to patient navigators in Romanian maternal and child health care",
+      "summary": "A mixed-methods study in PLOS One interviewed 16 key informants, including nine patient navigators from Romania's first maternal and child health patient navigator training program. Participants rated patient navigators as highly important, and major integration barriers included the absence of dedicated maternal and child health patient navigator positions.",
+      "sources": [
+        {
+          "name": "PLOS One (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222365/",
+          "tier": 2
+        }
+      ],
+      "score": 40,
+      "score_reason": "Broad peer-reviewed journal (tier 2, about 18 of 40), original mixed-methods study (10 of 25), 1 outlet (3 of 15), maternal and child health access interest (4 of 15), published Dec 21 (5 of 5). Oana Blaga is on the roster in Obstetrics, Gynecology and Reproductive Biology, and the paper lists that College of Human Medicine department.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261222-005",
+      "college": "Human Medicine",
+      "department": "Dermatology",
+      "people": [
+        "Li Zhou",
+        "Qing-Sheng Mi",
+        "Bobby Zuniga"
+      ],
+      "type": "publication",
+      "headline": "Review examines how oncohistone mutations create targetable vulnerabilities in cancer",
+      "summary": "A review in Critical Reviews in Oncology/Hematology describes how recurrent somatic mutations in histone genes reshape transcription, tumor biology and the immune microenvironment, and evaluates emerging therapeutic vulnerabilities in chromatin maintenance, DNA repair and antitumor immunity. It notes that H3 K27M-mutant diffuse midline glioma is the first clinical example in which a histone mutation defines treatment eligibility.",
+      "sources": [
+        {
+          "name": "Critical Reviews in Oncology/Hematology (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223474/",
+          "tier": 2
+        }
+      ],
+      "score": 40,
+      "score_reason": "Specialty review journal (tier 2, about 20 of 40), review (7 of 25), 1 outlet (3 of 15), cancer biology interest (5 of 15), published Dec 21 (5 of 5). Li Zhou and Qing-Sheng Mi are on the roster as Henry Ford Health employees affiliated with MSU; authors list Henry Ford Health and the College of Human Medicine. Henry Ford Health and MSU collaboration.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261222-006",
+      "college": "Osteopathic Medicine",
+      "department": "PA Medicine",
+      "people": [
+        "Heather Trudeau",
+        "Adam Storts"
+      ],
+      "type": "publication",
+      "headline": "PA journal article reviews overactive bladder",
+      "summary": "An article in JAAPA, the journal of the American Academy of Physician Associates, in its Quick Recertification Series covers overactive bladder. Heather Trudeau and Adam J. Storts are assistant professors in the MSU PA program.",
+      "sources": [
+        {
+          "name": "JAAPA (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224645/",
+          "tier": 2
+        }
+      ],
+      "score": 28,
+      "score_reason": "Professional association journal (tier 2, about 16 of 40), short recertification series article (4 of 25), 1 outlet (3 of 15), clinical education topic (2 of 15), published Dec 22 (5 of 5). Trudeau and Storts are on the roster in Osteopathic Medicine, PA Medicine.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261222-007",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "people": [
+        "Joseph Gardinier",
+        "Chunbin Zhang",
+        "Shabana Ali",
+        "Amit Chougule",
+        "Jordan Denbow"
+      ],
+      "type": "publication",
+      "headline": "Preprint finds ARHGEF3 suppresses osteocyte responses to mechanical loading and bone adaptation to exercise",
+      "summary": "A Research Square preprint reports that ARHGEF3 contributes to flow- and ATP-induced RhoA activation in osteocytes and is required for purinergic signaling to attenuate osteocyte mechanotransduction. In vivo, Arhgef3 deletion enhanced exercise-induced increases in cortical bone area while preserving bone strength.",
+      "sources": [
+        {
+          "name": "Research Square (preprint)",
+          "url": "https://www.researchsquare.com/article/rs-12077516/v1",
+          "tier": 3
+        }
+      ],
+      "score": 27,
+      "score_reason": "Preprint server (tier 3, about 8 of 40), original study not peer reviewed (8 of 25), 1 outlet (3 of 15), bone biology interest (3 of 15), posted Dec 21 (5 of 5). Authors state Michigan State University College of Human Medicine and Henry Ford Health affiliations; none are on the current roster. Henry Ford Health and MSU collaboration.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261222-008",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Elliot C. Pennington"
+      ],
+      "type": "publication",
+      "headline": "Evaluation shares lessons from a mentorship program for early career pediatric surgeons, fellows and residents",
+      "summary": "A qualitative evaluation in the Journal of Pediatric Surgery describes a mentorship program run by the American Academy of Pediatrics Section on Surgery, launched in July 2022 with 60 mentees paired with mentors. Most survey responders wanted to continue meeting, and reported weaknesses included variable mentor engagement and limited program structure.",
+      "sources": [
+        {
+          "name": "Journal of Pediatric Surgery (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223318/",
+          "tier": 2
+        }
+      ],
+      "score": 32,
+      "score_reason": "Specialty journal (tier 2, about 20 of 40), qualitative program evaluation (6 of 25), 1 outlet (3 of 15), surgical education interest (3 of 15), published Dec 21 (5 of 5). Pennington states Corewell Health Grand Rapids Hospitals and Michigan State University College of Human Medicine affiliation and is not on the current roster.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261222-009",
+      "college": "Osteopathic Medicine",
+      "department": "College-level",
+      "people": [
+        "Adediwura Adegbite"
+      ],
+      "type": "publication",
+      "headline": "Review asks whether alignment philosophy changes outcomes after total knee arthroplasty",
+      "summary": "A review in the Journal of Knee Surgery examined randomized trials, registries and patient-reported outcomes comparing mechanical, kinematic and newer individualized alignment strategies in primary total knee arthroplasty. Advantages reported for kinematic alignment were inconsistent and generally did not persist with longer follow-up.",
+      "sources": [
+        {
+          "name": "The Journal of Knee Surgery (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223581/",
+          "tier": 2
+        }
+      ],
+      "score": 30,
+      "score_reason": "Specialty journal (tier 2, about 18 of 40), review (6 of 25), 1 outlet (3 of 15), orthopedic outcomes interest (3 of 15), published Dec 21 (5 of 5). Adegbite states Michigan State University College of Osteopathic Medicine affiliation and is not on the current roster.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
