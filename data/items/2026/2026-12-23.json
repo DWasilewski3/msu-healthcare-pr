@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "id": "20261223-001",
+      "college": "Human Medicine",
+      "department": "Hematology and Oncology",
+      "people": [
+        "Maria Diab"
+      ],
+      "type": "publication",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ],
+      "headline": "Phase Ib/II trial evaluates combined IL-6 and PD-1 blockade in metastatic pancreatic cancer",
+      "summary": "A phase Ib/II clinical trial in Clinical Cancer Research evaluated siltuximab plus spartalizumab in 35 patients with metastatic pancreatic ductal adenocarcinoma. The combination was well tolerated with no dose-limiting toxicities and produced systemic immune changes, though clinical responses were limited in heavily pretreated patients.",
+      "sources": [
+        {
+          "name": "Clinical Cancer Research (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43226781/",
+          "tier": 2
+        }
+      ],
+      "score": 76,
+      "score_reason": "High-impact oncology specialty journal reporting a phase Ib/II clinical trial with Henry Ford Health + MSU Health Sciences affiliation.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261223-002",
+      "college": "Osteopathic Medicine",
+      "department": "Radiology",
+      "people": [
+        "Chunqi Qian"
+      ],
+      "type": "publication",
+      "headline": "High-field multinuclear MRI platform maps sodium relaxation in human cortical organoids",
+      "summary": "A study in Cell Reports Methods describes a 14-tesla multinuclear MRI platform using a custom dual-tuned coil to map sodium relaxation and tissue microstructure in fixed human cortical organoids. The results link regional sodium relaxation differences to underlying tissue structure.",
+      "sources": [
+        {
+          "name": "Cell Reports Methods (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227944/",
+          "tier": 2
+        }
+      ],
+      "score": 74,
+      "score_reason": "Cell Press methods journal reporting a novel high-field MRI imaging platform by an MSU Radiology researcher.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261223-003",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "people": [
+        "Krista Mehari"
+      ],
+      "type": "publication",
+      "headline": "Qualitative study explores firearm suicide precipitants and prevention views in the U.S. Gulf Coast",
+      "summary": "A qualitative study in Injury Prevention interviewed 249 U.S. Gulf Coast residents, including 87 who knew someone who died by or attempted firearm suicide. Participants highlighted combined life stressors, depression, and relationship difficulties, and recommended broader mental health support, limits on gun access during mental health crises, and stigma reduction.",
+      "sources": [
+        {
+          "name": "Injury Prevention (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43228565/",
+          "tier": 2
+        }
+      ],
+      "score": 72,
+      "score_reason": "Respected BMJ public health journal addressing firearm suicide prevention with strong public interest.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261223-004",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Joshua Winowiecki"
+      ],
+      "type": "news",
+      "headline": "Ask the expert: What AI scribes mean for nurses and patient care",
+      "summary": "MSU Today published a Q&A adapted from The Conversation with Joshua Winowiecki, assistant professor and director of the Center for Practice Transformation at the College of Nursing, on hospitals testing AI scribes with nurses. He explains how hospital rooms differ from clinic visits, outlines risks of inaccurate notes and privacy concerns, and advises patients on their right to ask questions or decline recording.",
+      "sources": [
+        {
+          "name": "MSU Today",
+          "url": "https://msutoday.msu.edu/news/2026/12/ai-scribes",
+          "tier": 3
+        }
+      ],
+      "score": 70,
+      "score_reason": "Timely MSU Today expert Q&A featuring College of Nursing faculty on AI tools in hospital care, adapted from The Conversation.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261223-005",
+      "college": "Osteopathic Medicine",
+      "department": "Psychiatry",
+      "people": [
+        "Michael J. Boivin",
+        "Alla Sikorskii"
+      ],
+      "type": "publication",
+      "headline": "Study tracks persistent eye symptoms and ocular surface health in Ebola survivors in the Democratic Republic of the Congo",
+      "summary": "A PLOS One study assessed 110 Ebola virus disease survivors, 104 close contacts, and 109 healthy controls 3.5 years after the 2018-2020 outbreak in eastern Democratic Republic of the Congo. Survivors reported significantly more eye pain, redness, and blurred vision, even though objective corneal thickness and tear-production measures remained preserved.",
+      "sources": [
+        {
+          "name": "PLOS One (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227221/",
+          "tier": 2
+        }
+      ],
+      "score": 68,
+      "score_reason": "Peer-reviewed global health study co-authored by two MSU Psychiatry faculty tracking long-term outcomes in Ebola survivors.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261223-006",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Daniel Isaac"
+      ],
+      "type": "publication",
+      "headline": "Proof-of-concept study evaluates large language models for spotting misdiagnosed paroxysmal nocturnal hemoglobinuria",
+      "summary": "A systematic review and proof-of-concept study in Orphanet Journal of Rare Diseases converted 68 delayed or misdiagnosed cases of paroxysmal nocturnal hemoglobinuria into standardized clinical vignettes and tested three large language models. The models listed the rare blood disorder among the top five diagnoses in roughly 81% to 89.7% of complete vignettes when blood-breakdown clues were present.",
+      "sources": [
+        {
+          "name": "Orphanet Journal of Rare Diseases (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43229243/",
+          "tier": 2
+        }
+      ],
+      "score": 66,
+      "score_reason": "Peer-reviewed rare-disease journal examining AI-assisted recognition of delayed diagnoses by MSU and McLaren Greater Lansing authors.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261223-007",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Nagib Chalfoun"
+      ],
+      "type": "publication",
+      "headline": "Multicenter study tracks long-term rhythm outcomes of hybrid ablation for persistent atrial fibrillation",
+      "summary": "A retrospective multicenter study of 350 patients in the Journal of Cardiovascular Electrophysiology found favorable 1- to 3-year rhythm outcomes after hybrid Convergent ablation for persistent atrial fibrillation, alongside a 3.4% major complication rate. Apparent benefits of add-on procedures did not hold up in sensitivity analyses.",
+      "sources": [
+        {
+          "name": "Journal of Cardiovascular Electrophysiology (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227227/",
+          "tier": 2
+        }
+      ],
+      "score": 63,
+      "score_reason": "Multicenter cardiology specialty journal study co-authored by College of Human Medicine faculty.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261223-008",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Muaaz Wajahath"
+      ],
+      "type": "publication",
+      "headline": "Economic analysis finds 43% to 46.5% real decline in Medicare work-component valuation for total hip replacement since 2008",
+      "summary": "An economic analysis in The Journal of Arthroplasty found that standardized national Medicare physician work-component valuation for primary total hip arthroplasty fell 19.3% nominally and 43.0% to 46.5% after inflation from 2008 through 2023.",
+      "sources": [
+        {
+          "name": "The Journal of Arthroplasty (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43228013/",
+          "tier": 2
+        }
+      ],
+      "score": 60,
+      "score_reason": "Leading orthopedics journal analyzing long-term Medicare payment trends, with stated College of Human Medicine affiliation.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261223-009",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "people": [
+        "Crystal Cederna"
+      ],
+      "type": "publication",
+      "headline": "Focus groups examine school staff perspectives on student mental health challenges in a low-income Midwestern high school",
+      "summary": "A study in the Journal of Community Psychology analyzed five focus groups with 25 school staff at a low-income urban Midwestern high school. Staff pointed to student mental health needs shaped by school resource limits, unmet staff needs, stigma, and family financial strain.",
+      "sources": [
+        {
+          "name": "Journal of Community Psychology (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230459/",
+          "tier": 2
+        }
+      ],
+      "score": 58,
+      "score_reason": "Community psychology journal study by Charles Stewart Mott Department of Public Health faculty on adolescent mental health.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261223-010",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "people": [
+        "Joan Ilardo"
+      ],
+      "type": "publication",
+      "headline": "Case study draws community practice lessons from a decade of the statewide Michigan Dementia Coalition",
+      "summary": "A retrospective case study in the Journal of Gerontological Social Work examined how Michigan Dementia Coalition activities from 2016 to 2026 built and sustained a statewide grassroots coalition supporting people living with dementia, their care partners, and communities.",
+      "sources": [
+        {
+          "name": "Journal of Gerontological Social Work (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43229522/",
+          "tier": 2
+        }
+      ],
+      "score": 56,
+      "score_reason": "Specialty gerontology journal profiling a 10-year statewide Michigan dementia coalition led with CHM Family Medicine involvement.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261223-011",
+      "college": "Osteopathic Medicine",
+      "department": "Institute for Global Health",
+      "people": [
+        "Chelsea Wentworth"
+      ],
+      "type": "publication",
+      "headline": "Mixed-methods study evaluates how farmers markets can tailor outreach to reach more shoppers",
+      "summary": "A mixed-methods study in the Journal of Agriculture, Food Systems, and Community Development found that farmers markets' current marketing aligns broadly with existing shoppers, while priorities differ for families using food assistance benefits, suggesting outreach to nonshoppers needs targeted strategies.",
+      "sources": [
+        {
+          "name": "Journal of Agriculture, Food Systems, and Community Development",
+          "url": "https://doi.org/10.5304/jafscd.2026.161.021",
+          "tier": 2
+        }
+      ],
+      "score": 52,
+      "score_reason": "Peer-reviewed community food systems study co-authored by Institute for Global Health faculty.",
+      "flag": "none",
+      "confidence": "high"
+    }
+  ]
+}
