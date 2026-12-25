@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "id": "20261225-001",
+      "college": "Human Medicine",
+      "department": "Public Health Sciences",
+      "people": [
+        "Eric Adjei Boakye",
+        "Minerva So"
+      ],
+      "type": "publication",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ],
+      "headline": "Study finds transportation problems delayed medical care for 6.5% of U.S. cancer survivors",
+      "summary": "A study in The Oncologist used 2022-2023 National Health Interview Survey data from 5,982 U.S. adults with a history of cancer and found that 6.5% delayed medical care in the past year because they lacked reliable transportation. Delays were more common among survivors ages 18 to 64, non-Hispanic Black survivors, women, never-married survivors, and those with three or more other health conditions.",
+      "sources": [
+        {
+          "name": "The Oncologist (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237641/",
+          "tier": 2
+        },
+        {
+          "name": "The Oncologist",
+          "url": "https://doi.org/10.1093/oncolo/oyag507",
+          "tier": 2
+        }
+      ],
+      "score": 64,
+      "score_reason": "Specialty oncology journal (tier 2, about 28 of 40), original national survey study (16 of 25), 1 outlet (3 of 15), cancer survivorship and access to care have broad public interest (12 of 15), published online Dec 24 (5 of 5). Boakye is a Henry Ford Health employee listed under Public Health Sciences in Human Medicine and also lists an MSU College of Human Medicine affiliation; Minerva So lists the MSU College of Osteopathic Medicine.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261225-002",
+      "college": "Human Medicine",
+      "department": "Public Health",
+      "people": [
+        "Krista Mehari"
+      ],
+      "type": "news",
+      "headline": "Detroit News: Holiday pressures bring focus to gun threats in abusive relationships",
+      "summary": "The Detroit News reported on Dec. 24 that a Michigan State University study led by Krista Mehari found roughly 1 in 10 U.S. adults who have been in a romantic relationship have experienced gun-related threats or intimidation from a partner. The article notes higher holiday-season domestic violence risk and says the research was co-led by Mehari, an associate professor in MSU's Charles Stewart Mott Department of Public Health, with findings published Dec. 9 in JAMA Network Open.",
+      "sources": [
+        {
+          "name": "The Detroit News",
+          "url": "https://www.detroitnews.com/story/news/local/michigan/2026/12/24/gun-related-partner-abuse-affects-1-in-10-adults-michigan-state-university-study-finds/93350665007/",
+          "tier": 2
+        }
+      ],
+      "score": 57,
+      "score_reason": "Major regional outlet (tier 2, about 28 of 40), new Detroit News coverage of a national JAMA Network Open study already noted on Dec 22 (10 of 25), 1 outlet (3 of 15), intimate partner violence and firearm safety have broad public interest (14 of 15), published Dec 24 at 12:44 PM ET (5 of 5). Mehari is identified as College of Human Medicine faculty but is not on the current roster.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261225-003",
+      "college": "Osteopathic Medicine",
+      "department": "Orthopedics",
+      "people": [
+        "Toufic Jildeh"
+      ],
+      "type": "publication",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ],
+      "headline": "Review covers diagnosis and treatment of subscapularis tendon tears",
+      "summary": "A review in JBJS Reviews describes subscapularis tendon tears as commonly under-recognized and undertreated, and summarizes examination, imaging, repair choices, and options for tears that cannot be repaired. It notes that no single exam maneuver is sensitive enough on its own and that retraction and fatty infiltration are among the strongest predictors of poor outcome.",
+      "sources": [
+        {
+          "name": "JBJS Reviews (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239873/",
+          "tier": 2
+        },
+        {
+          "name": "JBJS Reviews",
+          "url": "https://doi.org/10.2106/JBJS.RVW.26.00173",
+          "tier": 2
+        }
+      ],
+      "score": 52,
+      "score_reason": "Specialty orthopedic review journal (tier 2, about 26 of 40), clinical review (10 of 25), 1 outlet (3 of 15), shoulder injury care has moderate public interest (8 of 15), published online Dec 24 (5 of 5). Jildeh is on the roster under Osteopathic Medicine, Orthopedics; coauthor Joshua Castle lists Henry Ford Health orthopaedic surgery.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261225-004",
+      "college": "Human Medicine",
+      "department": "Kinesiology",
+      "people": [
+        "David Ferguson"
+      ],
+      "type": "publication",
+      "headline": "Hypothesis paper links early-life growth restriction to weaker responses to exercise training",
+      "summary": "A hypothesis paper in Exercise and Sport Sciences Reviews proposes that early-life growth restriction raises lifelong chronic disease risk and may also weaken the body's response to exercise training. The authors hypothesize that disrupted bile acid signaling during development programs a conservation response that limits heart, muscle, and brain adaptation to training.",
+      "sources": [
+        {
+          "name": "Exercise and Sport Sciences Reviews (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237994/",
+          "tier": 2
+        },
+        {
+          "name": "Exercise and Sport Sciences Reviews",
+          "url": "https://doi.org/10.1249/JES.0000000000000407",
+          "tier": 2
+        }
+      ],
+      "score": 48,
+      "score_reason": "Specialty review journal (tier 2, about 26 of 40), hypothesis paper rather than new trial results (8 of 25), 1 outlet (3 of 15), exercise and early-life health have moderate public interest (6 of 15), published online Dec 24 (5 of 5). Ferguson is on the roster under Human Medicine, Kinesiology.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261225-005",
+      "college": "Osteopathic Medicine",
+      "department": "Osteopathic Medicine",
+      "people": [
+        "Janice Kim"
+      ],
+      "type": "publication",
+      "headline": "Review summarizes skin side effects of JAK and TYK2 inhibitors and how clinicians manage them",
+      "summary": "A review in JEADV Clinical Practice summarizes trial and real-world evidence on skin reactions linked to JAK and TYK2 inhibitors, drugs increasingly used for inflammatory skin diseases. Reported reactions include acne-like, eczema-like, psoriasis-like, and pigment changes, and the authors propose a management approach based on the type of rash.",
+      "sources": [
+        {
+          "name": "JEADV Clinical Practice",
+          "url": "https://doi.org/10.1002/jvc2.70521",
+          "tier": 2
+        }
+      ],
+      "score": 44,
+      "score_reason": "Specialty dermatology journal (tier 2, about 22 of 40), clinical review (8 of 25), 1 outlet (3 of 15), skin side effects of common immune-modulating drugs have moderate public interest (6 of 15), published Dec 24 (5 of 5). Janice Kim lists the Michigan State University College of Osteopathic Medicine but is not on the current roster.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
