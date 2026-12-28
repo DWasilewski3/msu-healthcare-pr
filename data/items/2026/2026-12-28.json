@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "id": "20261228-001",
+      "college": "Human Medicine",
+      "department": "Kinesiology",
+      "people": [
+        "Rajiv Ranganathan"
+      ],
+      "type": "publication",
+      "headline": "Study tests a trunk-controlled interface as an alternative to a sewing-machine pedal",
+      "summary": "An early-access paper in IEEE Journal of Biomedical and Health Informatics, published Dec. 25, evaluated a body-machine interface that uses trunk movements to control a sewing machine and compared it with conventional pedal control. Twenty-four novice participants completed a standardized sewing assessment; the two groups learned at comparable rates, and the interface group had fewer presser-foot lift errors during training and fewer errors on the first transfer trial.",
+      "sources": [
+        {
+          "name": "IEEE Journal of Biomedical and Health Informatics",
+          "url": "https://ieeexplore.ieee.org/document/11868063/",
+          "tier": 2
+        },
+        {
+          "name": "DOI",
+          "url": "https://doi.org/10.1109/jbhi.2026.3768107",
+          "tier": 2
+        }
+      ],
+      "score": 56,
+      "score_reason": "Respected specialty journal (tier 2, about 26 of 40), original early-access study (14 of 25), 1 outlet (3 of 15), accessibility of workplace equipment has public interest (9 of 15), published Dec 25 (4 of 5). Rajiv Ranganathan is on the College of Human Medicine kinesiology roster.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261228-002",
+      "college": "Human Medicine",
+      "department": "College of Human Medicine",
+      "people": [
+        "Aditi T. Prabhu"
+      ],
+      "type": "publication",
+      "headline": "Systematic review maps endometriosis found outside the pelvis",
+      "summary": "A systematic review in the European Journal of Obstetrics, Gynecology, and Reproductive Biology reviewed 784 studies covering 1,861 patients with endometriosis outside the pelvis. The most common sites were the chest, diaphragm, nerves, and lymph nodes; 58.9% also had pelvic endometriosis, surgery was the main treatment, and recurrence was documented in 15.1%.",
+      "sources": [
+        {
+          "name": "European Journal of Obstetrics, Gynecology, and Reproductive Biology (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243725/",
+          "tier": 2
+        },
+        {
+          "name": "DOI",
+          "url": "https://doi.org/10.1016/j.ejogrb.2026.115648",
+          "tier": 2
+        }
+      ],
+      "score": 52,
+      "score_reason": "Respected specialty journal (tier 2, about 26 of 40), systematic review (12 of 25), 1 outlet (3 of 15), diagnostic delay in endometriosis has public-health interest (8 of 15), electronic publication Dec 25 and PubMed entry Dec 27 (3 of 5). Aditi T. Prabhu lists Michigan State University College of Human Medicine but is not on the current roster.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261228-003",
+      "college": "Osteopathic Medicine",
+      "department": "Orthopedics",
+      "people": [
+        "Toufic Jildeh",
+        "Dustin J. Kress"
+      ],
+      "type": "publication",
+      "headline": "Editorial commentary says knee X-ray view changes the measured correction after high tibial osteotomy",
+      "summary": "An editorial commentary in Arthroscopy, published Dec. 27, says standing front-view and bent-knee X-rays of the knee are not interchangeable after medial opening-wedge high tibial osteotomy. It recommends comparing each follow-up X-ray with the matching preoperative view, matched for knee bend, beam angle, and limb rotation.",
+      "sources": [
+        {
+          "name": "Arthroscopy (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243567/",
+          "tier": 2
+        },
+        {
+          "name": "DOI",
+          "url": "https://doi.org/10.1002/arj.70974",
+          "tier": 2
+        }
+      ],
+      "score": 46,
+      "score_reason": "Respected specialty journal (tier 2, about 26 of 40), editorial commentary rather than a new trial (8 of 25), 1 outlet (3 of 15), surgical follow-up measurement has specialist interest (6 of 15), published Dec 27 (3 of 5). Toufic Jildeh is on the College of Osteopathic Medicine orthopedics roster; Dustin J. Kress lists Michigan State University and is not on the current roster.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261228-004",
+      "college": "Osteopathic Medicine",
+      "department": "Global Health Initiative",
+      "people": [
+        "Caitlyn Placek"
+      ],
+      "type": "publication",
+      "headline": "Study examines barriers mothers in Toronto face when seeking substance-use treatment",
+      "summary": "A study in Women's Reproductive Health, published online Dec. 25, used in-depth interviews to examine how community and institutional conditions shape mothers' access to substance-use services and their views of recovery in Toronto. Women described barriers at community and institutional levels, while describing recovery in terms of self-discovery and inner strength.",
+      "sources": [
+        {
+          "name": "Women's Reproductive Health",
+          "url": "https://doi.org/10.1080/23293691.2026.2780168",
+          "tier": 2
+        }
+      ],
+      "score": 50,
+      "score_reason": "Specialty journal (tier 2, about 24 of 40), original qualitative study (12 of 25), 1 outlet (3 of 15), mothers' access to substance-use care has public interest (8 of 15), published online Dec 25 (3 of 5). Caitlyn Placek lists the College of Osteopathic Medicine and Henry Ford Health Global Health Initiative.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261228-005",
+      "college": "Osteopathic Medicine",
+      "department": "Orthopedics",
+      "people": [
+        "Toufic Jildeh",
+        "Lafi S. Khalil"
+      ],
+      "type": "publication",
+      "headline": "Editorial commentary says adolescent Latarjet outcomes look favorable, but selection criteria remain unclear",
+      "summary": "An editorial commentary in Arthroscopy, published Dec. 25, says bone-block shoulder stabilization in adolescents has shown favorable outcomes, but argues that results are hard to interpret when studies do not report bone loss and risk-stratification data. It calls growing enthusiasm for earlier bone-block stabilization in young patients a promising trend that is not yet complete.",
+      "sources": [
+        {
+          "name": "Arthroscopy (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242211/",
+          "tier": 2
+        },
+        {
+          "name": "DOI",
+          "url": "https://doi.org/10.1002/arj.70948",
+          "tier": 2
+        }
+      ],
+      "score": 47,
+      "score_reason": "Respected specialty journal (tier 2, about 26 of 40), editorial commentary (8 of 25), 1 outlet (3 of 15), shoulder instability in young athletes has specialist interest (6 of 15), published Dec 25 (4 of 5). Toufic Jildeh is on the College of Osteopathic Medicine orthopedics roster; coauthor Lafi S. Khalil lists Henry Ford Health.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261228-006",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Candice Johnson",
+        "Danielle Gartner",
+        "Kipling Bohnert",
+        "A. Emiko Blalock"
+      ],
+      "type": "conference",
+      "headline": "EPICOH abstract examines work-related stress and poor sleep among CDC workers after a leadership change",
+      "summary": "An abstract published online Dec. 26 in an Occupational and Environmental Medicine supplement for the EPICOH 2026 conference is titled \"Work-related stress and poor sleep among workers at the U.S. Centers for Disease Control and Prevention after a change in government leadership.\" The authors include Michigan State University researchers Candice Johnson, Danielle Gartner, Kipling Bohnert and A. Emiko Blalock. The abstract text could not be read from the publisher page.",
+      "sources": [
+        {
+          "name": "Occupational and Environmental Medicine",
+          "url": "https://doi.org/10.1136/oemed-2026-epicohabstracts.298",
+          "tier": 2
+        }
+      ],
+      "score": 38,
+      "score_reason": "Specialty journal supplement (tier 2, about 22 of 40), conference abstract (8 of 25), 1 outlet (3 of 15), workplace stress and sleep have moderate public interest (4 of 15), published online Dec 26 (1 of 5). Findings beyond the title were not available.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261228-007",
+      "college": "Human Medicine",
+      "department": "Epidemiology and Biostatistics",
+      "people": [
+        "Candice Johnson"
+      ],
+      "type": "conference",
+      "headline": "EPICOH abstract discusses limits of death certificates for studying cancer deaths in military populations",
+      "summary": "An abstract published online Dec. 26 in an Occupational and Environmental Medicine supplement for the EPICOH 2026 conference is titled \"Limitations and opportunities for the use of death certificates to study cancer mortality in military populations.\" Candice Johnson of Michigan State University's Department of Epidemiology and Biostatistics is listed with Duke University coauthors. The abstract text could not be read from the publisher page.",
+      "sources": [
+        {
+          "name": "Occupational and Environmental Medicine",
+          "url": "https://doi.org/10.1136/oemed-2026-epicohabstracts.388",
+          "tier": 2
+        }
+      ],
+      "score": 36,
+      "score_reason": "Specialty journal supplement (tier 2, about 22 of 40), conference abstract (7 of 25), 1 outlet (3 of 15), methods for studying cancer deaths have specialist interest (3 of 15), published online Dec 26 (1 of 5). Findings beyond the title were not available.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
