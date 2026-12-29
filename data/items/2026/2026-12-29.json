@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "20261229-001",
+      "college": "Nursing",
+      "department": "Nursing",
+      "people": [
+        "Jutamas Suwannawat",
+        "Angela Chia-Chen Chen",
+        "Tsui-Sui Annie Kao",
+        "Kimberly Arcoleo"
+      ],
+      "type": "publication",
+      "headline": "Scoping review links resilience with lower stress, depression, and anxiety among Thai emerging adults",
+      "summary": "A scoping review in the Western Journal of Nursing Research, published online Dec. 29, examined resilience, stress, and depressive and anxiety symptoms among Thai emerging adults ages 18 to 25. Of 305 articles screened, 20 were included; resilience was negatively associated with stress, depressive symptoms, and anxiety symptoms, and the authors say culturally sensitive frameworks are needed.",
+      "sources": [
+        {
+          "name": "Western Journal of Nursing Research",
+          "url": "https://doi.org/10.1177/01939459261510519",
+          "tier": 2
+        }
+      ],
+      "score": 48,
+      "score_reason": "Specialty nursing journal (tier 2, about 22 of 40), scoping review (10 of 25), 1 outlet (3 of 15), mental health in young adults has public interest (8 of 15), published online Dec 29 (5 of 5). Angela Chia-Chen Chen, Tsui-Sui Annie Kao, and Kimberly Arcoleo are on the College of Nursing roster; Jutamas Suwannawat lists the College of Nursing, Michigan State University.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261229-002",
+      "college": "Human Medicine",
+      "department": "Earth and Environmental Sciences",
+      "people": [
+        "Julie Libarkin"
+      ],
+      "type": "publication",
+      "headline": "Ten simple rules offer guidance for more equitable academic job interviews",
+      "summary": "A paper in PLOS Computational Biology, published Dec. 28, introduces 10 rules to help hiring bodies plan faculty interviews that promote equity. The rules were developed from a survey of personal experiences of people involved in academic hiring in the United States, and the article provides example documents and checklists.",
+      "sources": [
+        {
+          "name": "PLOS Computational Biology",
+          "url": "https://doi.org/10.1371/journal.pcbi.1015025",
+          "tier": 2
+        },
+        {
+          "name": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43250060/",
+          "tier": 3
+        }
+      ],
+      "score": 40,
+      "score_reason": "PLOS journal (tier 2, about 22 of 40), guidance article rather than a new empirical health study (7 of 25), 1 outlet (3 of 15), equitable hiring has limited health-news interest (4 of 15), published Dec 28 (4 of 5). Julie Libarkin is on the College of Human Medicine roster through the Henry Ford Health + MSU researcher directory.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261229-003",
+      "college": "Human Medicine",
+      "department": "Food Science and Human Nutrition",
+      "people": [
+        "Jenifer I. Fenton"
+      ],
+      "type": "publication",
+      "headline": "Study finds wide differences in mineral content among commercial bovine liver supplements",
+      "summary": "A paper in Exploration of Foods and Foodomics, published Dec. 28, analyzed 40 commercial bovine liver supplements for minerals and selected potentially toxic elements. Mineral concentrations varied considerably among products, and cadmium was the most frequently quantifiable potentially toxic element, found in 65.0% of samples.",
+      "sources": [
+        {
+          "name": "Exploration of Foods and Foodomics",
+          "url": "https://doi.org/10.37349/eff.2026.1010219",
+          "tier": 3
+        }
+      ],
+      "score": 38,
+      "score_reason": "Specialty journal (tier 3, about 12 of 40), original product analysis (12 of 25), 1 outlet (3 of 15), supplement mineral content has consumer interest (7 of 15), published Dec 28 (4 of 5). Jenifer I. Fenton is on the College of Human Medicine roster in Food Science and Human Nutrition.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261229-004",
+      "college": "Human Medicine",
+      "department": "Biochemistry and Molecular Biology",
+      "people": [
+        "George Mias"
+      ],
+      "type": "publication",
+      "headline": "Revised preprint reanalyzes gene-activity patterns in idiopathic pulmonary fibrosis",
+      "summary": "A revised bioRxiv preprint, version 2 posted Dec. 28, integrated raw lung RNA sequencing data from five studies, covering 221 samples from 89 donors, to look for shared signals in idiopathic pulmonary fibrosis. The pooled analysis found gene-activity changes tied to tissue scarring and immune pathways, and a classification model correctly classified 83 of 89 held-out donors. This is a preprint and has not been peer reviewed.",
+      "sources": [
+        {
+          "name": "bioRxiv (preprint)",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.06.24.734263v2",
+          "tier": 3
+        }
+      ],
+      "score": 31,
+      "score_reason": "Preprint server (tier 3, about 8 of 40), revised reanalysis not peer reviewed (9 of 25), 1 outlet (3 of 15), lung scarring disease has public interest (7 of 15), version 2 posted Dec 28 (4 of 5). George Mias is on the College of Human Medicine roster in Biochemistry and Molecular Biology.",
+      "flag": "none",
+      "confidence": "high"
+    }
+  ]
+}
