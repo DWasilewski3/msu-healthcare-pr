@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "id": "20261230-001",
+      "college": "Human Medicine",
+      "department": "Kinesiology",
+      "people": [
+        "Matthew Harkey"
+      ],
+      "type": "publication",
+      "headline": "Study finds adolescents waited longer for return-to-sport clearance after ACL reconstruction over the past decade",
+      "summary": "A study in the Orthopaedic Journal of Sports Medicine, indexed in PubMed on Dec. 30, analyzed ARROW registry data on 1,549 adolescents ages 13 to 20 who had a first, uncomplicated ACL reconstruction between 2015 and 2023. After accounting for age, sex, graft type, meniscal procedure, and site, mean time to clearance was longer in 2020 (9.28 months), 2021 (9.50 months), and 2023 (9.77 months) than in 2015 (8.59 months).",
+      "sources": [
+        {
+          "name": "Orthopaedic Journal of Sports Medicine",
+          "url": "https://doi.org/10.1177/23259671261486965",
+          "tier": 2
+        },
+        {
+          "name": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255855/",
+          "tier": 3
+        }
+      ],
+      "score": 46,
+      "score_reason": "Specialty sports medicine journal (tier 2, about 22 of 40), registry analysis of return-to-sport timing (14 of 25), 1 outlet (3 of 15), youth sports injury recovery has public interest (8 of 15), indexed Dec 30 (5 of 5). Matthew Harkey is on the College of Human Medicine roster in Kinesiology and is also listed for the College of Osteopathic Medicine.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261230-002",
+      "college": "Human Medicine",
+      "department": "Pharmacology and Toxicology",
+      "people": [
+        "Brian Johnson"
+      ],
+      "type": "publication",
+      "headline": "Study links PSMA PET changes with response to pre-surgery treatment in high-risk prostate cancer",
+      "summary": "A paper in Clinical Genitourinary Cancer, indexed in PubMed on Dec. 29, reports a single-arm trial of 30 men with high-risk localized or oligometastatic prostate cancer who received chemotherapy plus hormone therapy before prostatectomy. A drop in the PSMA PET signal of the main tumor after treatment was seen in all but 3 patients who progressed immediately after surgery, and a higher baseline signal was associated with progression within 12 months.",
+      "sources": [
+        {
+          "name": "Clinical Genitourinary Cancer",
+          "url": "https://doi.org/10.1016/j.clgc.2026.102732",
+          "tier": 2
+        },
+        {
+          "name": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251402/",
+          "tier": 3
+        }
+      ],
+      "score": 45,
+      "score_reason": "Specialty cancer journal (tier 2, about 20 of 40), clinical trial imaging result (15 of 25), 1 outlet (3 of 15), prostate cancer treatment monitoring has public interest (9 of 15), indexed Dec 29 (4 of 5). Brian Johnson is on the College of Human Medicine roster in Pharmacology and Toxicology.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261230-003",
+      "college": "Human Medicine",
+      "department": "Electrical and Computer Engineering",
+      "people": [
+        "Andrew J. Mason"
+      ],
+      "type": "publication",
+      "headline": "Researchers describe a low-cost 3D-printed device that collects airborne particles into liquid",
+      "summary": "A paper in Sensors, published Dec. 29, presents a 3D-printed curved microfluidic device that continuously collects airborne particles into liquid. The authors report cut-off diameters near the particle sizes used for fine-particle air monitoring and say each capture curve can be made for less than one U.S. dollar.",
+      "sources": [
+        {
+          "name": "Sensors",
+          "url": "https://doi.org/10.3390/s0004694156",
+          "tier": 2
+        }
+      ],
+      "score": 40,
+      "score_reason": "Specialty sensors journal (tier 2, about 18 of 40), methods paper with a health-exposure application (12 of 25), 1 outlet (3 of 15), air pollution exposure has public interest (8 of 15), published Dec 29 (5 of 5). Andrew J. Mason is on the College of Human Medicine roster in Electrical and Computer Engineering.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261230-004",
+      "college": "Human Medicine",
+      "department": "Physiology",
+      "people": [
+        "Jaewon Sim",
+        "Alex D. Chapman",
+        "Gwendolyn R. Urbain",
+        "Aaryn M. Edwards",
+        "Geoffroy Laumet"
+      ],
+      "type": "publication",
+      "headline": "Preprint finds a set of pain-sensing neurons is not required for light sensitivity in migraine-like mouse models",
+      "summary": "A Research Square preprint, indexed in PubMed on Dec. 30, describes a mouse light-sensitivity assay based on facial grimacing and tests it after three migraine triggers. Removing TRPV1-expressing pain-sensing neurons did not reduce light hypersensitivity. This is a preprint and has not been peer reviewed.",
+      "sources": [
+        {
+          "name": "Research Square (preprint)",
+          "url": "https://doi.org/10.21203/rs.3.rs-12050952/v1",
+          "tier": 3
+        },
+        {
+          "name": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255364/",
+          "tier": 3
+        }
+      ],
+      "score": 36,
+      "score_reason": "Preprint server (tier 3, about 8 of 40), new assay and mechanistic finding not peer reviewed (12 of 25), 1 outlet (3 of 15), migraine light sensitivity has public interest (9 of 15), indexed Dec 30 (5 of 5). Geoffroy Laumet is on the College of Human Medicine roster in Physiology.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261230-005",
+      "college": "Human Medicine",
+      "department": "Anesthesiology",
+      "people": [
+        "Yuya Takahashi",
+        "Rachel Diehl",
+        "Christine Acho",
+        "Michael Isley",
+        "Carlo Pancaro"
+      ],
+      "type": "publication",
+      "headline": "Case series examines controlled blood removal during cesarean delivery in patients with severe heart disease",
+      "summary": "A case series in the International Journal of Obstetric Anesthesia, indexed in PubMed on Dec. 29, describes controlled phlebotomy in four patients with severe cardiovascular disease who had cesarean deliveries between 2018 and 2025. Pressure responses varied, and the authors say the clinical benefit of controlled phlebotomy remains unproven. The authors list Henry Ford Health and Michigan State University College of Human Medicine.",
+      "sources": [
+        {
+          "name": "International Journal of Obstetric Anesthesia",
+          "url": "https://doi.org/10.1016/j.ijoa.2026.105352",
+          "tier": 2
+        },
+        {
+          "name": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43250384/",
+          "tier": 3
+        }
+      ],
+      "score": 35,
+      "score_reason": "Specialty anesthesia journal (tier 2, about 18 of 40), small case series (8 of 25), 1 outlet (3 of 15), childbirth with severe heart disease has clinical interest (7 of 15), indexed Dec 29 (4 of 5). Authors state Henry Ford Health and MSU College of Human Medicine affiliations but are not on the current roster.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261230-006",
+      "college": "Human Medicine",
+      "department": "Integrative Biology",
+      "people": [
+        "Samantha M. Westcott",
+        "Elizabeth A. Heath-Heckman",
+        "Heather L. Eisthen"
+      ],
+      "type": "publication",
+      "headline": "Researchers publish a staging table for California newt larvae after hatching",
+      "summary": "A paper in PLOS ONE, published Dec. 29, presents 13 stages of post-embryonic development for the California newt, based mainly on limb changes through metamorphosis. The authors say time from hatching is not a reliable way to standardize studies of developing larvae.",
+      "sources": [
+        {
+          "name": "PLOS ONE",
+          "url": "https://doi.org/10.1371/journal.pone.0364109",
+          "tier": 2
+        }
+      ],
+      "score": 34,
+      "score_reason": "PLOS ONE (tier 2, about 18 of 40), descriptive developmental staging table (8 of 25), 1 outlet (3 of 15), limited direct public-health interest (4 of 15), published Dec 29 (5 of 5). Heather L. Eisthen is on the College of Human Medicine roster in Integrative Biology.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261230-007",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Eanas S. Yassa"
+      ],
+      "type": "publication",
+      "headline": "International survey finds wide use of endovascular repair for rare infected and inflammatory aortic aneurysms",
+      "summary": "An international survey in Annals of Vascular Surgery, indexed in PubMed on Dec. 29, included 96 practicing vascular surgeons from 23 countries. Endovascular repair was reported by 80.2% of respondents for infective native aortic aneurysms and 94.8% for inflammatory aortic aneurysms, and institutional preference for open surgery was a leading barrier. Eanas S. Yassa is listed as an investigator with a Michigan State University College of Human Medicine affiliation.",
+      "sources": [
+        {
+          "name": "Annals of Vascular Surgery",
+          "url": "https://doi.org/10.1016/j.avsg.2026.12.090",
+          "tier": 2
+        },
+        {
+          "name": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43250798/",
+          "tier": 3
+        }
+      ],
+      "score": 34,
+      "score_reason": "Specialty vascular journal (tier 2, about 18 of 40), international practice survey (10 of 25), 1 outlet (3 of 15), rare aortic disease treatment has specialist interest (5 of 15), indexed Dec 29 (4 of 5). Eanas S. Yassa lists the College of Human Medicine but is not on the current roster.",
+      "flag": "none",
+      "confidence": "medium"
+    },
+    {
+      "id": "20261230-008",
+      "college": "Human Medicine",
+      "department": "Dermatology",
+      "people": [
+        "Jesse Veenstra",
+        "Ben J. Friedman"
+      ],
+      "type": "publication",
+      "headline": "Comment discusses the added value of gene expression in predicting skin cancer risk",
+      "summary": "A comment in the Journal of the American Academy of Dermatology, published online Dec. 29, discusses the incremental value of gene expression in predicting risk for cutaneous squamous cell carcinoma, in response to Ratner and colleagues. No abstract was available in the PubMed record.",
+      "sources": [
+        {
+          "name": "Journal of the American Academy of Dermatology",
+          "url": "https://doi.org/10.1016/j.jaad.2026.09.162",
+          "tier": 2
+        },
+        {
+          "name": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254069/",
+          "tier": 3
+        }
+      ],
+      "score": 32,
+      "score_reason": "Specialty dermatology journal (tier 2, about 22 of 40), comment rather than a new study (6 of 25), 1 outlet (3 of 15), skin cancer risk prediction has clinical interest (5 of 15), published Dec 29 (5 of 5). Jesse Veenstra is on the College of Human Medicine roster in Dermatology and is a Henry Ford Health employee; the affiliation lists Henry Ford Health and Michigan State University.",
+      "flag": "none",
+      "confidence": "medium",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261230-009",
+      "college": "Human Medicine",
+      "department": "College-level",
+      "people": [
+        "Emily Radner"
+      ],
+      "type": "publication",
+      "headline": "Case report describes a rare lung infection in a young adult with tropical fish aquarium exposure",
+      "summary": "A case report in Private Practice Infectious Disease, dated Dec. 31, 2026, describes a healthy 20-year-old man with heavy exposure to tropical fish aquariums who developed cavitary lung disease caused by Mycobacterium szulgai. Emily Radner lists the College of Human Medicine, Michigan State University.",
+      "sources": [
+        {
+          "name": "Private Practice Infectious Disease",
+          "url": "https://doi.org/10.55636/ppid06040022",
+          "tier": 3
+        }
+      ],
+      "score": 28,
+      "score_reason": "Small specialty journal (tier 3, about 10 of 40), single case report (7 of 25), 1 outlet (3 of 15), rare infection has limited public interest (4 of 15), dated Dec 31 and publicly posted (4 of 5). Emily Radner lists the College of Human Medicine but is not on the current roster.",
+      "flag": "none",
+      "confidence": "medium"
+    }
+  ]
+}
