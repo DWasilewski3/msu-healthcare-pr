@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "id": "20261231-001",
+      "college": "Human Medicine",
+      "department": "Family Medicine",
+      "people": [
+        "Masako Morishita",
+        "Robert Wahl"
+      ],
+      "type": "publication",
+      "headline": "Study finds a modest drop in children's blood lead levels after portable air filtration in older Michigan homes",
+      "summary": "A quasi-experimental study in Toxics, published online Dec. 30, followed 18 Michigan families with children under 6 whose blood lead levels were above 3.5 micrograms per deciliter and who lived in housing built before 1978. Over an 8-week portable air filtration period, the mean blood lead level fell by 1.33 micrograms per deciliter, but the authors say the small sample and study design mean other factors may have contributed and the findings should be interpreted with caution.",
+      "sources": [
+        {
+          "name": "Toxics",
+          "url": "https://doi.org/10.3390/toxics0004699050",
+          "tier": 2
+        }
+      ],
+      "score": 56,
+      "score_reason": "Specialty environmental health journal (tier 2, about 20 of 40), community intervention on childhood lead exposure (16 of 25), 1 outlet (3 of 15), Michigan childhood lead exposure has strong public interest (13 of 15), published online Dec 30 (5 of 5). Masako Morishita is on the College of Human Medicine roster in Family Medicine, and Robert Wahl is on the roster in the MSU-Hurley Children's Hospital Pediatric Public Health Initiative.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261231-002",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "people": [
+        "Taeho Kim",
+        "Ian Lee",
+        "Tavarekere N. Nagaraja",
+        "Christiane Mallett"
+      ],
+      "type": "publication",
+      "headline": "Study tests exosome-coated nanoparticles designed to image and treat glioblastoma in mice",
+      "summary": "A paper in ChemBioChem, indexed in PubMed on Dec. 30, describes exosome-coated, gadolinium-doped Prussian blue nanoparticles intended to combine imaging contrast with light-based heating. In mouse models of glioblastoma, the particles preferentially accumulated in tumor regions, and light-based treatment reduced tumor volume, with a greater reduction in the gadolinium-doped group.",
+      "sources": [
+        {
+          "name": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256775/",
+          "tier": 3
+        },
+        {
+          "name": "ChemBioChem",
+          "url": "https://doi.org/10.1002/cbic.70653",
+          "tier": 2
+        }
+      ],
+      "score": 50,
+      "score_reason": "Specialty chemistry journal (tier 2, about 18 of 40), preclinical brain-tumor imaging and treatment study (14 of 25), 1 outlet (3 of 15), glioblastoma treatment has public interest (10 of 15), indexed Dec 30 (5 of 5). Taeho Kim and Ian Lee are College of Human Medicine roster members; Tavarekere N. Nagaraja and Christiane Mallett are College of Osteopathic Medicine roster members. Henry Ford Hospital coauthors and MSU affiliations make this a Henry Ford Health + MSU collaboration.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261231-003",
+      "college": "Human Medicine",
+      "department": "Neurosurgery",
+      "people": [
+        "Ana C. deCarvalho",
+        "Jack Rock",
+        "Ian Lee",
+        "Tobias Walbert",
+        "Ana Valeria Castro",
+        "Houtan Noushmehr",
+        "James Snyder"
+      ],
+      "type": "publication",
+      "headline": "Preprint reports a blood-based DNA methylation test that classified several brain tumor types",
+      "summary": "A bioRxiv preprint posted Dec. 30 describes a serum DNA methylation classifier for central nervous system tumors, using liquid biopsy samples from patients with glioma, meningioma, ependymoma, and pituitary tumors. The authors report a median accuracy of 90.3% for a four-class classifier and say the blood-based methylation patterns were concordant with tissue-based patterns. The work is a preprint and has not been peer reviewed.",
+      "sources": [
+        {
+          "name": "bioRxiv",
+          "url": "https://doi.org/10.64898/2026.12.18.775168",
+          "tier": 3
+        }
+      ],
+      "score": 48,
+      "score_reason": "Preprint server (tier 3, about 12 of 40), liquid biopsy classifier for brain tumors (16 of 25), 1 outlet (3 of 15), noninvasive brain tumor classification has public interest (12 of 15), posted Dec 30 (5 of 5). Listed authors are on the College of Human Medicine roster and the affiliations name Henry Ford Health + Michigan State University.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261231-004",
+      "college": "Human Medicine",
+      "department": "Otolaryngology – Head and Neck Surgery",
+      "people": [
+        "Samantha Tam"
+      ],
+      "type": "publication",
+      "headline": "Invited commentary discusses what counts as a meaningful change in a swallowing quality-of-life score",
+      "summary": "An invited commentary in JAMA Otolaryngology–Head & Neck Surgery, published online Dec. 30, discusses interpretation of the MD Anderson Dysphagia Inventory, a measure of swallowing-related quality of life used in head and neck cancer trials. The authors say questions remain about which differences in those scores are meaningful to patients, and that a study by Manduchi and colleagues in the same issue advances understanding of which differences could be considered clinically meaningful.",
+      "sources": [
+        {
+          "name": "JAMA Otolaryngology–Head & Neck Surgery",
+          "url": "https://doi.org/10.1001/jamaoto.2026.3998",
+          "tier": 1
+        }
+      ],
+      "score": 52,
+      "score_reason": "JAMA specialty journal (tier 1, about 32 of 40), invited commentary rather than a new study (10 of 25), 1 outlet (3 of 15), swallowing after head and neck cancer has public interest (8 of 15), published online Dec 30 (5 of 5). Samantha Tam is on the College of Human Medicine roster and lists Henry Ford Health and Michigan State University affiliations.",
+      "flag": "none",
+      "confidence": "high",
+      "categories": [
+        "Henry Ford Health + MSU"
+      ]
+    },
+    {
+      "id": "20261231-005",
+      "college": "Human Medicine",
+      "department": "Biomedical Engineering",
+      "people": [
+        "Masako Harada"
+      ],
+      "type": "publication",
+      "headline": "Study finds shorter transfection time increased plasmid DNA packaged inside extracellular vesicles",
+      "summary": "A paper in Cellular and Molecular Bioengineering, indexed in PubMed on Dec. 30, tested how transfection incubation and collection timing affected plasmid DNA packaging in extracellular vesicles from HEK293T cells. Longer incubation increased total vesicle yield, but shorter incubation times produced more DNA copies per vesicle.",
+      "sources": [
+        {
+          "name": "Cellular and Molecular Bioengineering",
+          "url": "https://doi.org/10.1007/s12195-026-00968-0",
+          "tier": 2
+        },
+        {
+          "name": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256303/",
+          "tier": 3
+        }
+      ],
+      "score": 38,
+      "score_reason": "Specialty bioengineering journal (tier 2, about 16 of 40), laboratory methods study (10 of 25), 1 outlet (3 of 15), delivery of genetic material has moderate public interest (6 of 15), indexed Dec 30 though the journal lists an earlier online date of Nov 25 (3 of 5). Masako Harada is on the College of Human Medicine roster in Biomedical Engineering.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20261231-006",
+      "college": "Human Medicine",
+      "department": "Biochemistry and Molecular Biology",
+      "people": [
+        "Min-Hao Kuo"
+      ],
+      "type": "publication",
+      "headline": "Protocol describes a zebrafish model that injects disease-related tau protein into the brain",
+      "summary": "A methods paper in the Journal of Visualized Experiments, indexed in PubMed on Dec. 30, describes injecting recombinant human hyperphosphorylated tau into the brains of adult wild-type zebrafish. One week later, the authors report changes in swimming behavior and regional tau staining, and they present the protocol as a way to study tau-related neurological changes.",
+      "sources": [
+        {
+          "name": "Journal of Visualized Experiments",
+          "url": "https://www.jove.com/t/74397",
+          "tier": 2
+        },
+        {
+          "name": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43257313/",
+          "tier": 3
+        }
+      ],
+      "score": 40,
+      "score_reason": "Specialty methods journal (tier 2, about 16 of 40), protocol paper (10 of 25), 1 outlet (3 of 15), Alzheimer-related tau research has public interest (8 of 15), indexed Dec 30 though the journal lists Dec 3 (3 of 5). Min-Hao Kuo is on the College of Human Medicine roster in Biochemistry and Molecular Biology and is also listed for the College of Osteopathic Medicine.",
+      "flag": "none",
+      "confidence": "high"
+    }
+  ]
+}
