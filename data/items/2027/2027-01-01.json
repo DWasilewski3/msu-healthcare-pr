@@ -1,0 +1,87 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "id": "20270101-001",
+      "college": "Human Medicine",
+      "department": "Kinesiology",
+      "people": [
+        "Matthew Harkey"
+      ],
+      "type": "publication",
+      "headline": "Study finds whole-knee MRI patterns that modestly distinguish later typical or accelerated knee osteoarthritis",
+      "summary": "A paper in Osteoarthritis and Cartilage Open, indexed in PubMed on Dec. 31, tested whether image patterns from whole-knee MRI scans taken before knee osteoarthritis appeared could distinguish people who later developed typical or accelerated knee osteoarthritis from those who did not over the next 4 years. The authors report modest-to-moderate discrimination, with cross-validated accuracy scores of 0.62 for typical knee osteoarthritis and 0.72 for accelerated knee osteoarthritis.",
+      "sources": [
+        {
+          "name": "Osteoarthritis and Cartilage Open",
+          "url": "https://doi.org/10.1016/j.ocarto.2026.100922",
+          "tier": 2
+        },
+        {
+          "name": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261135/",
+          "tier": 3
+        }
+      ],
+      "score": 52,
+      "score_reason": "Specialty osteoarthritis journal (tier 2, about 22 of 40), imaging study of later knee osteoarthritis (14 of 25), 1 outlet (3 of 15), knee osteoarthritis risk has public interest (8 of 15), indexed Dec 31 (5 of 5). Matthew Harkey is on the College of Human Medicine roster in Kinesiology and is also listed for the College of Osteopathic Medicine.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20270101-002",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Alexander R. Zheutlin"
+      ],
+      "type": "publication",
+      "headline": "Study finds loss-framed cholesterol messages slightly raised young adults' willingness to pay for preventive medicine",
+      "summary": "A randomized online experiment in the American Journal of Preventive Cardiology, indexed in PubMed on Dec. 31, compared loss-framed and gain-framed cholesterol risk messages among 2,382 U.S. adults under 40 without cardiovascular disease. Loss framing raised median willingness to pay for monthly preventive medication to $30, compared with $25 for gain framing, but willingness to pay for exercise or diet changes and stated intentions for any of the three approaches did not differ significantly.",
+      "sources": [
+        {
+          "name": "American Journal of Preventive Cardiology",
+          "url": "https://doi.org/10.1016/j.ajpc.2026.102578",
+          "tier": 2
+        },
+        {
+          "name": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260551/",
+          "tier": 3
+        }
+      ],
+      "score": 50,
+      "score_reason": "Specialty preventive cardiology journal (tier 2, about 20 of 40), randomized messaging experiment (14 of 25), 1 outlet (3 of 15), cholesterol prevention in young adults has public interest (8 of 15), indexed Dec 31 (5 of 5), with an earlier electronic date of Oct. 24, 2026. Alexander R. Zheutlin has previously been credited in Medicine at the College of Human Medicine.",
+      "flag": "none",
+      "confidence": "high"
+    },
+    {
+      "id": "20270101-003",
+      "college": "Human Medicine",
+      "department": "Medicine",
+      "people": [
+        "Kirby P. Mayer",
+        "Felipe González-Seguel"
+      ],
+      "type": "publication",
+      "headline": "Survey finds health professionals see value in muscle ultrasound for hospital care but face barriers to using it",
+      "summary": "A mixed-methods study in the Journal of Physiotherapy, published Dec. 31 and indexed in PubMed that day, surveyed 641 health professionals and interviewed 40 about muscle ultrasound in acute adult hospital care. Participants often saw clinical value in the scans, while reported barriers included access to a supervisor or mentor, training, resources for reading the images, and time to capture and interpret them.",
+      "sources": [
+        {
+          "name": "Journal of Physiotherapy",
+          "url": "https://doi.org/10.1016/j.jphys.2026.11.009",
+          "tier": 2
+        },
+        {
+          "name": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263753/",
+          "tier": 3
+        }
+      ],
+      "score": 46,
+      "score_reason": "Specialty physiotherapy journal (tier 2, about 20 of 40), mixed-methods survey of clinical adoption (12 of 25), 1 outlet (3 of 15), hospital rehabilitation practice has moderate public interest (6 of 15), published and indexed Dec 31 (5 of 5). Kirby P. Mayer and Felipe González-Seguel list the Department of Medicine, College of Human Medicine, Michigan State University.",
+      "flag": "none",
+      "confidence": "high"
+    }
+  ]
+}
